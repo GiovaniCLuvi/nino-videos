@@ -782,13 +782,24 @@
       "comentario": "O que o Nino pede: pelo pai ou pela vó Dita? E por quê? 📮",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-11-28T18:05-03:00",
+          "id": "18432871234151948",
+          "link": "https://www.instagram.com/reel/DgTLWhghfqv/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-11-28T18:05-03:00",
+          "id": "6b0b42004b4a88ecad1856e9",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
