@@ -812,13 +812,24 @@
       "comentario": "Qual é a história que o seu pai ou o seu avô conta toda vez? 🐟",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-11-28T21:04-03:00",
+          "id": "18056858906811848",
+          "link": "https://www.instagram.com/reel/DgTf39ehEzf/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-11-28T21:04-03:00",
+          "id": "6b0b6c06353adf77e43e9776",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
