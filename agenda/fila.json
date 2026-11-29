@@ -842,13 +842,24 @@
       "comentario": "A sua mãe também dizia que gostava da parte que ninguém queria? Qual era? 🍮",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-11-29T12:04-03:00",
+          "id": "18030605126876998",
+          "link": "https://www.instagram.com/reel/DgVG4S0hd_5/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-11-29T12:04-03:00",
+          "id": "6b0c3efa3669a69735822a17",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
