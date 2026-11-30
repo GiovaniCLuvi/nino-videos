@@ -522,13 +522,24 @@
       "comentario": "Quantos sábados o seu pai vendeu por você? 🤍",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-11-30T18:04-03:00",
+          "id": "17907810159603697",
+          "link": "https://www.instagram.com/reel/DgYU621BrD6/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-11-30T18:05-03:00",
+          "id": "6b0de4ece558fe3e3b895cb0",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
