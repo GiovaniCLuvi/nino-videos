@@ -932,13 +932,24 @@
       "comentario": "Na sua família, quem mora longe e você queria trazer pra perto? Me conta por quê 📮",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-11-29T21:05-03:00",
+          "id": "18103821101079000",
+          "link": "https://www.instagram.com/reel/DgWEwOXA-oV/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-11-29T21:05-03:00",
+          "id": "6b0cbdade3365ec5eb70ebc0",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     }
