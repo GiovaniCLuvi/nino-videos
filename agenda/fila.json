@@ -582,13 +582,24 @@
       "comentario": "Quem segura o guarda-chuva em cima de você? 🤍",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-01T12:04-03:00",
+          "id": "17897203359437528",
+          "link": "https://www.instagram.com/reel/DgaQghTorKa/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-01T12:05-03:00",
+          "id": "6b0ee20d63f030d2009d6ab8",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
