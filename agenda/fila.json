@@ -612,13 +612,24 @@
       "comentario": "Quem você precisa escutar hoje, sem olhar o celular? 🤍",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-01T18:04-03:00",
+          "id": "18186747082442101",
+          "link": "https://www.instagram.com/reel/Dga5ssktYEB/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-01T18:04-03:00",
+          "id": "6b0f366438a231c5d65a6477",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
