@@ -552,13 +552,24 @@
       "comentario": "Pra toda família que se escolheu 🤍",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-11-30T21:06-03:00",
+          "id": "17992627455085682",
+          "link": "https://www.instagram.com/reel/DgYprTeKkhr/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-11-30T21:06-03:00",
+          "id": "6b0e0f78e1c05312386e2f9b",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
