@@ -672,13 +672,24 @@
       "comentario": "Qual lembrança você nunca venderia? 🤍",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-02T12:06-03:00",
+          "id": "18004084401012461",
+          "link": "https://www.instagram.com/reel/Dgc1de_ODE7/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-02T12:06-03:00",
+          "id": "6b1033ee9c91f422bc080990",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
