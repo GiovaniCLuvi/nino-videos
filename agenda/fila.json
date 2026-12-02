@@ -702,13 +702,24 @@
       "comentario": "Com quem você precisa derrubar um tijolo hoje? 🤍",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-02T18:05-03:00",
+          "id": "17966186892253459",
+          "link": "https://www.instagram.com/reel/DgdeloYBFxu/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-02T18:05-03:00",
+          "id": "6b1088191b76541cb822e314",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
