@@ -642,13 +642,24 @@
       "comentario": "Qual luz você pode acender hoje com uma ligação? 🤍",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-01T21:05-03:00",
+          "id": "18029322176927061",
+          "link": "https://www.instagram.com/reel/DgbOYfChqfE/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-01T21:05-03:00",
+          "id": "6b0f60c109e463d266812cb0",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
