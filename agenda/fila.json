@@ -351,13 +351,24 @@
       "comentario": "O que você ainda pede pra sua avó te ensinar? 🤍",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-03T18:05-03:00",
+          "id": "18192912595411592",
+          "link": "https://www.instagram.com/reel/DggDWyruxy5/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-03T18:05-03:00",
+          "id": "6b11d99bc4c015e9aab9e79b",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
