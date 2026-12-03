@@ -732,13 +732,24 @@
       "comentario": "Se você sentasse no banco, que idade você viraria? 🤍",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-02T21:04-03:00",
+          "id": "18132067276877631",
+          "link": "https://www.instagram.com/reel/DgdzHervQ2C/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-02T21:05-03:00",
+          "id": "6b10b22167c6715c7f88af1d",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
