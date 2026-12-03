@@ -321,13 +321,24 @@
       "comentario": "Qual o tamanho da sua sombra hoje? 🤍",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-03T12:05-03:00",
+          "id": "18130247383683552",
+          "link": "https://www.instagram.com/reel/DgfaIDNIsfv/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-03T12:05-03:00",
+          "id": "6b11851f3c00d1e8a90bfcfe",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
