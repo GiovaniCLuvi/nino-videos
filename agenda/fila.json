@@ -441,13 +441,24 @@
       "comentario": "Escreve aqui um 'e se der certo' pra você 🤍",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-04T18:05-03:00",
+          "id": "17984732679134257",
+          "link": "https://www.instagram.com/reel/DgioLU9SK3Q/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-04T18:05-03:00",
+          "id": "6b132b1b7e43b0ed0bcbc25f",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
