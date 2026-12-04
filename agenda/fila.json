@@ -411,13 +411,24 @@
       "comentario": "Toda rua tem uma 'bruxa'. Qual era a história de verdade da sua? 🤍",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-04T12:05-03:00",
+          "id": "17895647493688117",
+          "link": "https://www.instagram.com/reel/Dgh-9owTC7B/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-04T12:05-03:00",
+          "id": "6b12d6ab83f5a4bb017a9d51",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
