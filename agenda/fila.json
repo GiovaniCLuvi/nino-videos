@@ -381,13 +381,24 @@
       "comentario": "Qual lembrança sua não tem foto nenhuma, e você lembra inteirinha? 🤍",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-03T21:05-03:00",
+          "id": "18016544171995129",
+          "link": "https://www.instagram.com/reel/DggX-9Mtosv/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-03T21:05-03:00",
+          "id": "6b1203c5d427c4fe260ef9eb",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
