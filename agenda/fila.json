@@ -471,13 +471,24 @@
       "comentario": "Manda um bom dia hoje pra alguém que você não fala faz tempo 🤍",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-04T21:05-03:00",
+          "id": "18114431069271020",
+          "link": "https://www.instagram.com/reel/Dgi8yh_NAgH/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-04T21:06-03:00",
+          "id": "6b1355655ee560c984f64ca3",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
