@@ -531,13 +531,24 @@
       "comentario": "Você trocaria? Por um dia? 🤍",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-05T18:05-03:00",
+          "id": "17895583998686932",
+          "link": "https://www.instagram.com/reel/DglM6fHhxr_/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-05T18:05-03:00",
+          "id": "6b147c7d523beb4322a54eba",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
