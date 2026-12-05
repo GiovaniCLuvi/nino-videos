@@ -501,13 +501,24 @@
       "comentario": "Às vezes a chuva que você sente não é sua. Se precisar conversar, o CVV atende de graça no 188, a qualquer hora 🤍",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-05T12:05-03:00",
+          "id": "18095944409226487",
+          "link": "https://www.instagram.com/reel/Dgkjt-YBnuS/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-05T12:05-03:00",
+          "id": "6b142831423793499046a63f",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
