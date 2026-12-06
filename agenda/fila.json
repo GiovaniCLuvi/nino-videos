@@ -272,13 +272,24 @@
       "comentario": "Qual seria o desejo inteiro do seu pai? 🤍",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-06T12:05-03:00",
+          "id": "18190739326420290",
+          "link": "https://www.instagram.com/reel/DgnIibyA_Gr/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-06T12:07-03:00",
+          "id": "6b1579a688f1587c31063539",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
