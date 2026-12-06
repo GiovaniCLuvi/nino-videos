@@ -561,13 +561,24 @@
       "comentario": "Que elogio você nunca ouviu, e queria ouvir? 🤍",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-05T21:05-03:00",
+          "id": "18002607717050840",
+          "link": "https://www.instagram.com/reel/DglhiOvyzgK/",
+          "comentario": "feito (fixar no app)"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "pausada",
+          "motivo": "rede pausada em config.redes_pausadas"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-05T21:05-03:00",
+          "id": "6b14a6b793620f844834ca21",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
