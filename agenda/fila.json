@@ -1190,6 +1190,20 @@
           "status": "pendente"
         }
       }
+    },
+    {
+      "id": "csr-c03-o-celular-que-apita",
+      "quando": "2026-12-12T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/refs/heads/claude/project-thread-o9l6pq/cidade-sem-regra/videos/C03-o-celular-que-apita.mp4",
+      "titulo": "O celular que apita",
+      "tiktok_conta": "cidade.semregra",
+      "legenda": "Nessa cidade, o celular apita quando quem você ama pensa em outra pessoa 📱💔 Você ligaria esse aplicativo na sua casa?\n\n#nessacidade #historia #animação #ciume #plottwist",
+      "comentario": "Você teria coragem de ligar esse aplicativo?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
     }
   ]
 }
