@@ -13,18 +13,31 @@ def _h():
     return {"Authorization": f"Bearer {chave}", "Content-Type": "application/json"}
 
 
-def conta_tiktok():
+def _limpa(u):
+    return (u or "").lower().lstrip("@").strip()
+
+
+def conta_tiktok(usuario=None):
+    """Conta TikTok conectada no Zernio. Com usuario (ex. "nino.historia"), so aceita essa conta:
+    nunca posta na conta errada quando ha mais de uma conectada."""
     r = requests.get(f"{API}/accounts", headers=_h(), timeout=60)
     r.raise_for_status()
     contas = r.json().get("accounts", [])
     tk = [c for c in contas if c.get("platform") == "tiktok"]
     if not tk:
         raise RuntimeError("nenhuma conta TikTok conectada no Zernio")
+    if usuario:
+        alvo = _limpa(usuario)
+        tk = [c for c in tk if alvo in (_limpa(c.get("username")), _limpa(c.get("displayName")))]
+        if not tk:
+            raise RuntimeError(f"conta TikTok @{alvo} não está conectada no Zernio")
+    elif len(tk) > 1:
+        raise RuntimeError("mais de uma conta TikTok no Zernio: defina tiktok_conta no post ou tiktok_conta_zernio na config")
     return tk[0]["_id"], tk[0].get("username") or tk[0].get("displayName")
 
 
 def postar(post, cfg):
-    conta, nome = conta_tiktok()
+    conta, nome = conta_tiktok(post.get("tiktok_conta") or cfg.get("tiktok_conta_zernio"))
     corpo = {
         "content": post["legenda"][:2200],
         "mediaItems": [{"type": "video", "url": post["video"]}],
