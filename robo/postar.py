@@ -37,7 +37,7 @@ def main():
     mudou_fila = mudou_cofre = False
     agora_ = agora()
     if simular and cfg.get("tiktok_modo") == "zernio":
-        print("Zernio: conta TikTok conectada =", zernio.conta_tiktok())
+        print("Zernio: conta TikTok padrão =", zernio.conta_tiktok(cfg.get("tiktok_conta_zernio")))
 
     for post in fila.get("posts", []):
         quando = datetime.fromisoformat(post["quando"])

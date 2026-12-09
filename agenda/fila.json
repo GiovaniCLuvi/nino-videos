@@ -7,7 +7,8 @@
     "tiktok_privacidade": "SELF_ONLY",
     "redes_pausadas": [
       "youtube"
-    ]
+    ],
+    "tiktok_conta_zernio": "nino.historia"
   },
   "posts": [
     {
@@ -1159,6 +1160,20 @@
           "modo": "zernio",
           "conta": "nino.historia",
           "link": null
+        }
+      }
+    },
+    {
+      "id": "csr-c01-a-mancha-roxa",
+      "quando": "2026-12-10T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/refs/heads/claude/project-thread-o9l6pq/cidade-sem-regra/videos/C01-a-mancha-roxa.mp4",
+      "titulo": "A mancha roxa",
+      "tiktok_conta": "cidade.semregra",
+      "legenda": "Nessa cidade, toda mentira deixa uma mancha roxa na pele 🟣 Quem ia ficar mais roxo na sua casa: você ou quem dorme do seu lado?\n\n#nessacidade #historia #animação #casal #plottwist",
+      "comentario": "Na sua casa, quem ia ficar mais roxo: você ou quem dorme do seu lado?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
         }
       }
     }
