@@ -1232,6 +1232,81 @@
           "status": "pendente"
         }
       }
+    },
+    {
+      "id": "pai-p01",
+      "quando": "2026-12-10T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/P01-acordei-como-o-pior-pai-ep1.mp4",
+      "titulo": "Acordei como o pior pai, ep. 1",
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "legenda": "Dormi como o Davi e acordei como o pior pai da rua 📺 Ep. 1\n\nEle devia contar pra Cláudia que não é o Rogério? Sim ou não?\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "Ele devia contar pra Cláudia? Sim ou não?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "roca-r01",
+      "quando": "2026-12-10T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R01-na-roca-da-vo-a-vassoura-parte1.mp4",
+      "titulo": "A vassoura, parte 1",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "legenda": "Na roça da minha vó, ninguém varria a casa depois que o sol se punha 🧹🕯️ A vassoura, parte 1\n\n#causos #terror #roça #historiadeterror #animação",
+      "comentario": "Na sua família também tinha alguma regra que ninguém explicava?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "pai-p02",
+      "quando": "2026-12-11T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/P02-acordei-como-o-pior-pai-ep2.mp4",
+      "titulo": "Acordei como o pior pai, ep. 2",
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "legenda": "A redação da Bia e um homem enorme no portão 📺 Ep. 2\n\nNo lugar dele: contava tudo pra Cláudia ou resolvia sozinho com o Tonhão?\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "Contava pra Cláudia ou resolvia sozinho com o Tonhão?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "roca-r02",
+      "quando": "2026-12-11T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R02-na-roca-da-vo-a-vassoura-parte2.mp4",
+      "titulo": "A vassoura, parte 2",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "legenda": "Quem varre de noite chama alguém. E naquela noite, alguém veio 🧹🌙 A vassoura, parte 2\n\n#causos #terror #roça #historiadeterror #animação",
+      "comentario": "Você teria coragem de ir até a varanda?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "roca-r03",
+      "quando": "2026-12-12T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R03-na-roca-da-vo-a-vassoura-parte3.mp4",
+      "titulo": "A vassoura, parte 3",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "legenda": "Só tinha um jeito de mandar embora quem foi chamado 🧂🕯️ A vassoura, parte 3 (final)\n\nNa sua família também tinha uma regra dessas que ninguém explicava?\n\n#causos #terror #roça #historiadeterror #animação",
+      "comentario": "Qual era a regra estranha da sua família?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
     }
   ]
 }
