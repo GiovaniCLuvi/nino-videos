@@ -1176,6 +1176,20 @@
           "status": "pendente"
         }
       }
+    },
+    {
+      "id": "csr-c02-casamento-com-validade",
+      "quando": "2026-12-11T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/refs/heads/claude/project-thread-o9l6pq/cidade-sem-regra/videos/C02-casamento-com-validade.mp4",
+      "titulo": "Casamento com validade",
+      "tiktok_conta": "cidade.semregra",
+      "legenda": "Nessa cidade, todo casamento vem com prazo de validade 💍⏳ Se o seu vencesse essa semana, você renovava ou pedia o vitalício?\n\n#nessacidade #historia #animação #casamento #plottwist",
+      "comentario": "Se o seu casamento tivesse validade, você renovava?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
     }
   ]
 }
