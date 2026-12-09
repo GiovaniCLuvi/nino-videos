@@ -1204,6 +1204,34 @@
           "status": "pendente"
         }
       }
+    },
+    {
+      "id": "csr-c04-a-heranca-das-visitas",
+      "quando": "2026-12-13T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/refs/heads/claude/project-thread-o9l6pq/cidade-sem-regra/videos/C04-a-heranca-das-visitas.mp4",
+      "titulo": "A herança das visitas",
+      "tiktok_conta": "cidade.semregra",
+      "legenda": "Nessa cidade, a herança vai pra quem mais visitou 👵📖 Na sua família, quem ia ficar com tudo?\n\n#nessacidade #historia #animação #familia #plottwist",
+      "comentario": "Na sua família, quem ia ficar com tudo?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "csr-c05-ex-na-mesma-rua",
+      "quando": "2026-12-14T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/refs/heads/claude/project-thread-o9l6pq/cidade-sem-regra/videos/C05-ex-na-mesma-rua.mp4",
+      "titulo": "Ex na mesma rua",
+      "tiktok_conta": "cidade.semregra",
+      "legenda": "Nessa cidade, todo ex mora na mesma rua que você 🏠😬 Quantas casas teria a sua Rua dos Ex?\n\n#nessacidade #historia #animação #ex #plottwist",
+      "comentario": "Quantas casas teria a sua Rua dos Ex?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
     }
   ]
 }
