@@ -1175,8 +1175,7 @@
         "tiktok": {
           "status": "pendente"
         }
-      },
-      "zernio_chave": "ZERNIO_API_KEY_CSR"
+      }
     }
   ]
 }
