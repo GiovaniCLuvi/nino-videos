@@ -61,11 +61,11 @@ Desenho exato de cada sprite (validado na folha), textos secundários dos balõe
 - Console limpo, nada de `alert()`, abre em menos de 1 s.
 
 ## Pontos de atenção
-1. **Datas em formatos mistos:** `+0000` sem dois-pontos, ISO sem segundos, segundos unix. Têm que funcionar no Safari. Teste `datas: formatos do robô` (Tarefa 1).
-2. **Fila com status desconhecido, rede faltando ou post sem título:** mostra o valor cru com estilo neutro, sem quebrar. Teste `fila: status desconhecido não quebra` (Tarefa 6).
-3. **Limite da API com vários aparelhos na mesma rede:** recua até o reset e mostra aviso discreto. Teste `api: 403 agenda recuo até o reset` (Tarefa 6).
-4. **dpr fracionário e celular de 360 px:** escala inteira com área segura. Teste `escala: celulares e TV` (Tarefa 5).
-5. **Aparelho em outro fuso (TV em UTC) e virada do dia:** "hoje" é o dia de Brasília. Teste `datas: dia de Brasília perto da meia-noite` (Tarefa 1).
+1. **Datas em formatos mistos:** `+0000` sem dois-pontos, ISO sem segundos, segundos unix. Têm que funcionar no Safari. Teste `datas: formatos do robô` (Task 1).
+2. **Fila com status desconhecido, rede faltando ou post sem título:** mostra o valor cru com estilo neutro, sem quebrar. Teste `fila: status desconhecido não quebra` (Task 6).
+3. **Limite da API com vários aparelhos na mesma rede:** recua até o reset e mostra aviso discreto. Teste `api: 403 agenda recuo até o reset` (Task 6).
+4. **dpr fracionário e celular de 360 px:** escala inteira com área segura. Teste `escala: celulares e TV` (Task 5).
+5. **Aparelho em outro fuso (TV em UTC) e virada do dia:** "hoje" é o dia de Brasília. Teste `datas: dia de Brasília perto da meia-noite` (Task 1).
 
 ---
 
@@ -73,47 +73,47 @@ Desenho exato de cada sprite (validado na folha), textos secundários dos balõe
 
 Verificação usada em todas: servir a pasta `docs/` (`python -m http.server`) e abrir no Edge sem janela, controlado pelo protocolo de depuração (script local, fora do repositório). Ele tira screenshots, lê `window.__testes` e junta os erros do console.
 
-### Tarefa 1: Esqueleto, datas e modo teste
+### Task 1: Esqueleto, datas e modo teste
 **Arquivos:** criar `docs/escritorio.html`
 **Produz:** `PARAM`; `agora()` (respeita `?hora=`); `parseData(v) → ms|NaN`; `diaBR(ms) → 'AAAA-MM-DD'`; `horaBR(ms) → 'HH:MM'`; `horaCurta(ms) → '18h'|'18h30'`; `teste(nome, fn)`, `igual(a, b)`. Com `?teste=1`, mostra a lista e grava `window.__testes = {total, falhas: []}`.
 - [ ] Testes: `parseData('2026-12-06T15:05:01+0000') === Date.UTC(2026,11,6,15,5,1)`; `parseData('2026-11-24T12:12-03:00') === Date.UTC(2026,10,24,15,12)`; `parseData(1796569515) === 1796569515000`; `isNaN(parseData('x'))`; `diaBR(Date.UTC(2026,11,11,2,30)) === '2026-12-10'`; `horaCurta` de 18:00 e 18:30 de Brasília dá `'18h'` e `'18h30'`.
 - [ ] Rodar e ver falhar; implementar; rodar e ver passar.
 - [ ] **Pronto quando:** `?teste=1` todo verde e console limpo. Commit.
 
-### Tarefa 2: Paleta, luz, fonte 3×5 e painéis 9-slice
+### Task 2: Paleta, luz, fonte 3×5 e painéis 9-slice
 **Produz:** `PALETA [{k, hex, nome}]` (32), `COR[k]`; `LUZ.{sombra,tarde,noite,acesa}[k] → k`; `FONTE[ch] → 5 linhas de 3`; `textoPx(ctx, txt, x, y, k)`; `largTexto(txt)`; `painel9(estilo, tema) → dataURL` (`painel`, `botao`, `botaoApertado`, `alerta`, `balao`), aplicado em variáveis CSS.
 - [ ] Testes: `paleta: 32 cores únicas com as 4 das contas`; `paleta: mapas de luz cobrem a paleta e não saem dela`; `fonte: glifos 3×5 e todo texto do canvas tem glifo`; `css: nenhuma cor fora da paleta` (varre os hex do `<style>`).
 - [ ] Falhar, implementar, passar.
 - [ ] **Pronto quando:** testes verdes. Commit.
 
-### Tarefa 3: Sprites e folha de referência (`?folha=1`)
+### Task 3: Sprites e folha de referência (`?folha=1`)
 **Produz:** `sprite(nome, quadro, luz, espelhar?) → canvas` (com cache); `ANIM[ator][acao] = {quadros, ms, loop}`. Robôs: `carteiro`, `analista`, `pesquisador`, `produtor` (ações `parado`, `andarBaixo`, `andarCima`, `andarLado`, `digitar`, `cafe`, `alongar`, `regar`, `dormir`, `comemorar`). Mascotes `nino`, `cidade`, `roca`, `pai` (`parado`, `especial`, `comemorar`), mais o `gato`. Móveis e objetos, entre eles `envelope` recolorível e `confete`.
 - [ ] Testes: `sprites: só chaves da paleta`; `sprites: quadros de uma animação do mesmo tamanho`; `sprites: toda animação com tempo e loop`; `sprites: nenhum pixel semitransparente` (lê o alfa dos canvas gerados).
 - [ ] Desenhar a folha: paleta com hex, fonte, painéis 9-slice, cada sprite em 4× com nome, animações rodando e o checklist da `pixel-art-sprites`.
 - [ ] Screenshot da folha; conferir silhueta, contorno, luz de cima à esquerda e ausência de *pillow shading*; corrigir.
 - [ ] **Pronto quando:** testes verdes e folha revisada. Commit.
 
-### Tarefa 4: Mundo, colisão e caminhos
+### Task 4: Mundo, colisão e caminhos
 **Produz:** `MUNDO {W:384, H:224, T:16, COLS:24, LINHAS:14}`; `MOVEIS [{tipo, tx, ty, ...}]`; `livre(tx, ty) → bool`; `PONTOS[nome] → {tx, ty, dir}`; `caminho(de, para) → [{tx, ty}] | null`.
 - [ ] Testes: `caminho: contorna móveis`; `caminho: todo ponto alcança todos os outros`; `caminho: destino bloqueado dá null`.
 - [ ] Falhar, implementar, passar; `?grade=1` desenha os tiles bloqueados.
 - [ ] **Pronto quando:** testes verdes. Commit.
 
-### Tarefa 5: Render, escala e céu de Brasília
+### Task 5: Render, escala e céu de Brasília
 **Produz:** `escala(cssW, cssH, dpr) → {s, vw, vx}`; `fase(horaDecimal) → 'madrugada'|'manha'|'dia'|'tarde'|'por'|'noite'`; laço `quadro(t)` com fundo em cache por luz, céu dinâmico na janela, objetos ordenados por y, detalhes vivos (vapor, poeira no feixe da janela, monitores, plantas de 1 px, lâmpadas à noite, gato).
 - [ ] Testes: `escala: celulares e TV`: (390,700,3)→{s:3,vw:384}; (412,700,2.625)→{s:3,vw:360}; (360,700,2)→{s:2,vw:360}; (1536,896,1)→{s:4,vw:384}. `fase: horários de Brasília`: 7→`manha`, 12→`dia`, 18,7→`por`, 21→`noite`.
 - [ ] Falhar, implementar, passar.
 - [ ] Screenshots com `?hora=10`, `?hora=18:40` e `?hora=21`; tempo médio por quadro < 4 ms.
 - [ ] **Pronto quando:** céu e luz certos nas três horas. Commit.
 
-### Tarefa 6: Dados reais, cache e consultas com recuo
+### Task 6: Dados reais, cache e consultas com recuo
 **Produz:** `contaDoPost(p)` (vazio ou `nino.historia` = `nino`); `redesAtivas(p, cfg)`; `infoStatus(status, quando, agora) → {rotulo, tipo}`; `lerHistorico(csv)`; `resumoContas(estado, agora)` (próximo, último e resultado, seguidores, crescimento de 7 dias, dias de fila, erros); `estadoRelogio(runs, runsRelogio, agora) → {estado, desde, rodando}`; `calcAlertas(estado, agora) → [{nivel, texto, alvo}]`; `saude(alertas, conexao)`; `postsDeHoje(estado, agora)`; `falasDe(id, estado, agora) → string[]`; `ESTADO`; `planejarApi(resp, agora)`.
 - [ ] Testes com dados de exemplo: `fila: conta vazia e nino.historia viram Nino`; `fila: status desconhecido não quebra`; `fila: dias de fila (Pior Pai acaba em 2 dias)`; `relógio: rodando = ok; 5 h sem rodar = parado`; `alertas: erro, perdido, fila<3, créditos<2, robô>4h, métricas>30h`; `api: 403 agenda recuo até o reset`; `histórico: crescimento de 7 dias`.
 - [ ] Falhar, implementar, passar.
 - [ ] Carregar dados reais; com a rede bloqueada, mostrar o cache e "sem conexão, dados de hh:mm".
 - [ ] **Pronto quando:** testes verdes e as duas situações conferidas. Commit.
 
-### Tarefa 7: Simulação da equipe
+### Task 7: Simulação da equipe
 **Produz:** `ATORES`; `decidir(ator, estado, agora)`; `evento(tipo, dados)` (`postado`, `erro`, `medindo`).
 Objetos que mostram dado: a telinha de cada mesa (seguidores + seta de 7 dias), o quadro do Analista (mini-gráfico do `historico.csv`), o medidor de créditos do Estúdio com 4 barrinhas de dias de fila e o LED do relógio (verde piscando se o "Relógio do robô" está rodando ou rodou há pouco; vermelho se passou de 4 h).
 Regras: o Carteiro pega o envelope 15 min antes ou com "Postar vídeos" rodando, vai à mesa e depois à porta. `postado` novo solta confete na mesa; `erro`/`perdido` deixa o Carteiro parado com "!" vermelho. O Analista visita as 4 mesas às 07:17 ou com "Métricas do dia" rodando. O Pesquisador fica ativo das 07:40 às 08:00 e mostra o tema se houver tendência. O Produtor cuida dos créditos e da fila. Movimento reduzido: todos na posição de casa, no quadro 0.
@@ -121,27 +121,27 @@ Regras: o Carteiro pega o envelope 15 min antes ou com "Postar vídeos" rodando,
 - [ ] Falhar, implementar, passar.
 - [ ] **Pronto quando:** no demo dá para ver a entrega e o confete. Commit.
 
-### Tarefa 8: Interface
+### Task 8: Interface
 **Produz:** topo, faixa de alertas, painel "Equipe" (todas as contas e robôs como botões), cartões de detalhe (conta: próximo post, último post e resultado, seguidores e 7 dias, dias de fila, alertas; robô: o que faz e os dados dele), gaveta no celular, seleção ligada entre canvas e painel, balões (no máximo 3, ou 2 no celular), "Agenda de hoje" em raias, região `aria-live` para eventos.
 - [ ] Revisão `no-ai-design-slop` (portões compactos e teste de remoção) nos screenshots de 390×844 e 1440×900, claro e escuro; corrigir o que aparecer.
 - [ ] Teste manual só com teclado: Tab chega a tudo, Enter abre, Esc fecha e o foco volta.
 - [ ] **Pronto quando:** screenshots revisados e teclado ok. Commit.
 
-### Tarefa 9: Modo TV e som
+### Task 9: Modo TV e som
 **Produz:** botão e tecla F; tela cheia 16:9; sem gaveta; letras maiores; foco alterna entre as 4 contas a cada 20 s; Wake Lock quando houver. Som desligado por padrão; bipes WebAudio quando um post sai; preferência no `localStorage`.
 - [ ] Screenshot 1920×1080 em `?tv=1&demo=1`; conferir a rotação e o som ligado/desligado.
 - [ ] **Pronto quando:** layout TV ok e nenhum som sem ser ligado. Commit.
 
-### Tarefa 10: Modo demo e robustez
+### Task 10: Modo demo e robustez
 **Produz:** `dadosDemo(agora)`: post saindo em 3 min com run em andamento, erro, perdido, Pior Pai com 2 dias de fila, relógio parado há 5 h, créditos para 1 vídeo, tendência do dia; depois de 25 s o post vira `postado`. Estados vazios (conta sem post, conta sem métricas). Tudo protegido com `try/catch` por seção.
 - [ ] Screenshots do demo com todos os estados visíveis; cenário com `fila.json` sem `posts` e `metricas.json` sem `contas`.
 - [ ] **Pronto quando:** nada quebra e o console fica limpo. Commit.
 
-### Tarefa 11: Link no painel
+### Task 11: Link no painel
 **Arquivos:** `docs/painel.html` (só o link "Escritório" no topo).
 - [ ] **Pronto quando:** o diff tem só o link. Commit.
 
-### Tarefa 12: Verificação final e PR
+### Task 12: Verificação final e PR
 - [ ] Screenshots: 390×844, 1440×900 e TV 1920×1080 (modo TV); claro e escuro; dia e `?hora=21`; demo.
 - [ ] Console limpo em todos; abertura < 1 s (`domContentLoaded`); `?teste=1` verde.
 - [ ] Push da branch `escritorio-virtual` e PR descrito para a sessão de integração. **Sem merge na main.**
