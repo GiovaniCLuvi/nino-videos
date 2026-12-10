@@ -173,7 +173,7 @@ const FONTE = Object.fromEntries((
 ).split(' ').filter(Boolean).map(s => [s[0], s.slice(2).split('/')]));
 FONTE[' '] = FONTE._; delete FONTE._;
 // todo texto desenhado no canvas precisa estar aqui (o teste confere os glifos)
-const TEXTOS_CANVAS = ['INTERNET', '0123456789', '.,:+-!?/%↑↓', 'NO AR', 'VOZ', 'FILA'];
+const TEXTOS_CANVAS = ['INTERNET', '0123456789', '.,:+-!?/%↑↓', 'NO AR', 'VOZ', 'FILA', 'KM'];
 
 function largTexto(txt) {
   let w = 0;
@@ -441,6 +441,8 @@ function registrarRobo(papel) {
   const cima = [[B.esqCima, 1, 9], [B.dirCima, 12, 9]];
   const acoes = {
     parado: [Q({}), Q({ bob: 1 })],
+    costas: [Q({ vista: 'costas' }), Q({ vista: 'costas', bob: 1 })],
+    lado: [Q({ vista: 'lado', pernas: 'junto' }), Q({ vista: 'lado', pernas: 'junto', bob: 1 })],
     andarBaixo: [Q({ bob: 1 }), Q({ pernas: 'ergueD' }), Q({ bob: 1 }), Q({ pernas: 'ergueE' })],
     andarCima: [Q({ vista: 'costas', bob: 1 }), Q({ vista: 'costas', pernas: 'ergueE' }), Q({ vista: 'costas', bob: 1 }), Q({ vista: 'costas', pernas: 'ergueD' })],
     andarLado: [
@@ -819,6 +821,8 @@ const ANIM = {};
 for (const r of Object.keys(PAPEL)) {
   ANIM[r] = {
     parado: { sprite: r + '.parado', quadros: [0, 1], ms: [600, 500], loop: true },
+    costas: { sprite: r + '.costas', quadros: [0, 1], ms: [600, 500], loop: true },
+    lado: { sprite: r + '.lado', quadros: [0, 1], ms: [600, 500], loop: true },
     andarBaixo: { sprite: r + '.andarBaixo', quadros: [0, 1, 2, 3], ms: 140, loop: true },
     andarCima: { sprite: r + '.andarCima', quadros: [0, 1, 2, 3], ms: 140, loop: true },
     andarLado: { sprite: r + '.andarLado', quadros: [0, 1, 2, 3], ms: 140, loop: true },
@@ -909,7 +913,7 @@ const MOVEIS = (() => {
   add(movel('estante', 'estante', 6, 3, 3, 1));
   add(movel('planta', 'planta', 9, 3, 1, 1, { anim: 'planta' }));
   add(movel('luminaria', 'luminaria', 16, 3, 1, 1, { anim: 'luminaria' }));
-  const balcao = add(movel('balcao', 'balcao', 19, 4, 4, 1));
+  const balcao = add(movel('balcao', 'balcao', 19, 4, 4, 1, { dy: 4 })); // mais baixo: o Carteiro aparece da cintura para cima
   add(sobre(balcao, 'plantinha', 'plantinha', 2, 5, { anim: 'plantinha' }));
   // cantinho de cada conta: mesa com telinha, mascote e o que é dela
   const mesaN = add(movel('mesa', 'mesa', 5, 6, 3, 1, { conta: 'nino' }));
@@ -1000,7 +1004,7 @@ const PONTOS = {
 // Caminho em grade (4 vizinhos) por BFS a partir do destino; na volta prefere
 // seguir reto, então o boneco anda em "L" em vez de zigue-zague.
 const VIZ = [[1, 0], [-1, 0], [0, 1], [0, -1]];
-function caminho(de, para) {
+function caminho(de, para, evitar = null) {
   if (!para || !livre(para.tx, para.ty)) return null;
   const C = MUNDO.COLS, L = MUNDO.LINHAS;
   if (!(de.tx >= 0 && de.tx < C && de.ty >= 0 && de.ty < L)) return null;
@@ -1013,7 +1017,7 @@ function caminho(de, para) {
     for (const [dx, dy] of VIZ) {
       const nx = x + dx, ny = y + dy, q = nx + ny * C;
       if (nx < 0 || ny < 0 || nx >= C || ny >= L || dist[q] >= 0) continue;
-      if (!livre(nx, ny) && q !== ini) continue; // quem já está num tile bloqueado ainda sai dele
+      if ((!livre(nx, ny) || (evitar && evitar.has(q))) && q !== ini) continue; // quem já está num tile bloqueado ainda sai dele
       dist[q] = dist[p] + 1;
       fila.push(q);
     }
@@ -1272,23 +1276,122 @@ const ACAO_FIXA = { planta: 'balancar', plantinha: 'balancar', lamparina: 'chama
   nino: 'parado', cidade: 'parado', roca: 'parado', pai: 'parado' };
 const FIXOS = MOVEIS.filter(m => !m.parede).map((m, i) => ({ ...m, desvio: (i * 977) % 2600 }));
 
-// equipe de robôs: começa em casa; a SIMULAÇÃO (Task 7) faz andar e trabalhar
-const ATORES = Object.keys(PAPEL).map((id, i) => {
-  const p = PONTOS['casa.' + id];
-  return { id, x: p.tx * MUNDO.T + (p.ox || 0), y: p.ty * MUNDO.T, acao: 'parado', dir: p.dir, desde: 0, desvio: i * 431 };
-});
+// cadeira de cada robô na casa dele (de noite dormem sentados); não bloqueia o
+// mapa, mas os colegas desviam dela (caminho com `evitar`)
+for (const id of Object.keys(PAPEL)) {
+  const p = PONTOS['casa.' + id], a = ARTE.cadeira;
+  FIXOS.push({ tipo: 'cadeira', sprite: 'cadeira', x: p.tx * MUNDO.T + Math.floor((MUNDO.T - a.w) / 2), y: p.ty * MUNDO.T + 15 - a.h,
+    z: p.ty * MUNDO.T + 13.5, desvio: 0, conta: null, anim: null });
+}
 
 // telinhas (monitor das mesas e a TV do Pai): retângulo da tela em px do mundo
 function telaDe(m) { return m.sprite === 'tv' ? { x: m.x + 2, y: m.y + 6, w: 18, h: 13 } : { x: m.x + 2, y: m.y + 2, w: 18, h: 13 }; }
 
 const CENA = { palco: null, cv: null, cx: null, buf: null, bx: null, s: 1, vw: MUNDO.W, vx: 0, dpr: 1,
-  rodando: false, ultimo: 0, n: 0, ms: 0, portaAberta: false };
+  rodando: false, ultimo: 0, n: 0, ms: 0, tSim: 0 };
 const MQ_REDUZIDO = typeof matchMedia === 'function' ? matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
 function movimento() { return !MQ_REDUZIDO.matches; }
+
+// pose parada conforme o lado para onde olha (de costas na mesa, de lado na conversa)
+function poseDe(a) {
+  if (a.acao !== 'parado') return a.acao;
+  return a.dir === 'cima' ? 'costas' : a.dir === 'esq' || a.dir === 'dir' ? 'lado' : 'parado';
+}
+function zzz(b, x, y, t, cor) {
+  b.fillStyle = cor;
+  const n = Math.floor(t / 900) % 3;
+  for (let j = 0; j <= n; j++) {
+    const zx = x + j * 2, zy = y - j * 4;
+    b.fillRect(zx, zy, 3, 1); b.fillRect(zx + 1, zy + 1, 1, 1); b.fillRect(zx, zy + 2, 3, 1);
+  }
+}
+// "!" vermelho sobre a cabeça (erro na fila, voz acabando): sempre aceso, mesmo de noite
+function desenharMarca(b, x, y, t, mexe) {
+  const mx = x + 5, my = y - 10 - (mexe && Math.floor(t / 450) % 2 ? 1 : 0);
+  b.fillStyle = COR.R; b.fillRect(mx + 1, my, 3, 9); b.fillRect(mx, my + 1, 5, 7);
+  b.fillStyle = COR.w; b.fillRect(mx + 1, my + 1, 3, 7);
+  b.fillStyle = COR.r; b.fillRect(mx + 2, my + 2, 1, 3); b.fillRect(mx + 2, my + 6, 1, 1);
+}
+// balãozinho "..." de quem está falando na conversa
+function bolha(b, x, y) {
+  b.fillStyle = COR.d; b.fillRect(x + 1, y, 7, 6); b.fillRect(x, y + 1, 9, 4); b.fillRect(x + 2, y + 6, 1, 1);
+  b.fillStyle = COR.w; b.fillRect(x + 1, y + 1, 7, 4);
+  b.fillStyle = COR.d; for (const dx of [2, 4, 6]) b.fillRect(x + dx, y + 3, 1, 1);
+}
+function desenharAtor(b, a, z, luzDe, t, mexe, falando) {
+  const anim = ANIM[a.id][poseDe(a)] || ANIM[a.id].parado;
+  const i = indiceAnim(anim, mexe ? SIM.t - a.desde + a.desvio : 0), dy = anim.dy ? anim.dy[i] : 0;
+  const x = Math.round(a.x), y = Math.round(a.y) + MUNDO.T - 26 + dy, luz = luzDe(x + 8, z);
+  b.drawImage(sprite(anim.sprite, anim.quadros[i], luz, a.dir === 'esq'), x, y);
+  if (a.item) b.drawImage(sprite(a.item, 0, luz), x + (a.dir === 'esq' ? -2 : 9), y + 15);
+  if (a.marca) desenharMarca(b, x, y, t, mexe);
+  else if (a.acao === 'dormir' && mexe) zzz(b, x + 11, y + 1, t + a.desvio, COR[(LUZ[luz] || {}).w || 'w']);
+  else if (falando) bolha(b, x + 4, y - 8);
+}
+// telinha da conta: seguidores em cima, seta e ganho de 7 dias embaixo (tela acesa: sem luz da cena)
+function desenharTelinha(b, o, r, ta) {
+  const tl = telaDe(o);
+  b.fillStyle = COR.x;
+  b.fillRect(tl.x, tl.y + Math.floor(ta / 140 + o.desvio) % tl.h, tl.w, 1);
+  const meio = (txt, y, k) => textoPx(b, txt, tl.x + Math.floor((tl.w - largTexto(txt)) / 2), y, k);
+  if (!r || r.seguidores == null) { meio('-', tl.y + 4, 'l'); return; }
+  meio(numeroCurto(r.seguidores, 4), tl.y + 1, 'w');
+  const d = r.cresc7 ? r.cresc7.delta : null;
+  if (d == null) meio('-', tl.y + 7, 'l');
+  else if (d === 0) meio('0', tl.y + 7, 'l');
+  else meio((d > 0 ? '↑' : '↓') + numeroCurto(d, 3), tl.y + 7, d > 0 ? '9' : 's');
+}
+// tela da cabine do estúdio: barra de créditos de voz e 4 barrinhas de dias de fila
+function desenharMedidor(b, o, dc) {
+  const x = o.x + 31, y = o.y + 13; // tela de 30×16
+  textoPx(b, 'VOZ', x + 1, y + 2, 'l');
+  b.fillStyle = COR.K; b.fillRect(x + 14, y + 3, 15, 3);
+  if (dc.voz) {
+    b.fillStyle = COR[dc.voz.videos < 2 ? 's' : dc.voz.videos < 10 ? 'Y' : '9'];
+    b.fillRect(x + 14, y + 3, Math.max(dc.voz.videos > 0 ? 1 : 0, Math.round(15 * dc.voz.fracao)), 3);
+  }
+  textoPx(b, 'FILA', x + 1, y + 9, 'l');
+  if (!dc.fila) return;
+  Object.keys(CONTAS).forEach((c, i) => {
+    const dias = Math.min(7, dc.contas[c].diasFila), alt = Math.max(1, dias);
+    b.fillStyle = COR[dias ? CONTAS[c].cor : 's'];
+    b.fillRect(x + 18 + i * 3, y + 15 - alt, 2, alt);
+  });
+}
+// quadro do Analista: ganho de seguidores por dia (14 dias, empilhado por conta)
+function desenharGrafico(b, q, barras, lm) {
+  const k = c => COR[lm ? lm[c] : c], x0 = q.x + 4, base = q.y + 32;
+  const tem = barras.some(d => Object.keys(d.porConta).length);
+  const soma = barras.slice(-7).reduce((s, d) => s + d.total, 0);
+  textoPx(b, tem ? (soma < 0 ? '-' : '+') + numeroCurto(soma, 5) : '-', x0, q.y + 4, lm ? lm[soma < 0 ? 'R' : '7'] : soma < 0 ? 'R' : '7');
+  b.fillStyle = k('l'); b.fillRect(x0, base, 56, 1);
+  // um dia fora da curva (vídeo que viralizou) não achata os outros: a escala para no
+  // 2º maior × 1,5 e a barra que passa dela ganha um corte branco perto do topo
+  const pos = barras.map(d => Object.values(d.porConta).reduce((s, v) => s + Math.max(0, v), 0));
+  const [m1 = 0, m2 = 0] = [...pos].sort((a, c) => c - a), ALT = 17;
+  const teto = Math.max(1, m2 > 0 && m1 > 3 * m2 ? m2 * 1.5 : m1);
+  barras.forEach((d, i) => {
+    let topo = base, usado = 0;
+    for (const c of Object.keys(CONTAS)) {
+      const v = d.porConta[c];
+      if (!(v > 0) || usado >= ALT) continue;
+      const alt = Math.min(ALT - usado, Math.max(1, Math.round(v / teto * ALT)));
+      b.fillStyle = k(CONTAS[c].cor); b.fillRect(x0 + i * 4, topo - alt, 3, alt);
+      topo -= alt; usado += alt;
+    }
+    if (pos[i] > teto) { b.fillStyle = k('w'); b.fillRect(x0 + i * 4, base - ALT + 3, 3, 1); }
+    if (d.total < 0) { b.fillStyle = k('s'); b.fillRect(x0 + i * 4, base + 1, 3, 1); }
+  });
+}
 
 function desenharQuadro(t) {
   const ini = performance.now();
   const b = CENA.bx, ms = agora(), mexe = movimento(), ta = mexe ? t : 0;
+  // a equipe vive no tempo real (passo limitado: aba escondida não acumula)
+  const dt = CENA.tSim ? Math.min(100, Math.max(0, t - CENA.tSim)) : 0;
+  CENA.tSim = t;
+  simular(SIM, dt, ms, ESTADO, { reduzido: !mexe });
+  const dc = dadosDaCena(ms);
   const p = partesBR(ms), hd = p.hora + p.min / 60 + p.seg / 3600;
   const f = fase(hd), L = luzDaFase(f);
   const mapa = LUZ[L.cena];
@@ -1299,14 +1402,13 @@ function desenharQuadro(t) {
   b.drawImage(ceu(f, ms, mexe, hd), jan.x, jan.y);
   b.drawImage(fundo(L.pocas ? 'noite+' : L.cena, L.feixe ? f : null), 0, 0);
   // porta aberta (o Carteiro saindo para a internet)
-  if (CENA.portaAberta) {
+  if (SIM.portaAberta) {
     const p = MOVEIS.find(m => m.tipo === 'porta'), pl = MOVEIS.find(m => m.tipo === 'placaInternet');
     b.drawImage(sprite('porta', 1, L.cena), p.x, p.y);
     b.drawImage(sprite('placaInternet', 0, 'dia'), pl.x, pl.y);
-    b.fillStyle = COR.Y;
     textoPx(b, 'INTERNET', pl.x + Math.floor((ARTE.placaInternet.w - largTexto('INTERNET')) / 2), pl.y + 2, 'Y');
   }
-  // relógio de parede com a hora de Brasília e o dia no calendário
+  // relógio de parede (hora de Brasília) com o LED do "Relógio do robô" no centro, e o dia no calendário
   const rel = MOVEIS.find(m => m.tipo === 'relogio'), cal = MOVEIS.find(m => m.tipo === 'calendario');
   const ponteiro = (ang, comp, k) => {
     b.fillStyle = cor(k);
@@ -1314,7 +1416,12 @@ function desenharQuadro(t) {
   };
   ponteiro((p.hora % 12 + p.min / 60) / 12 * 2 * Math.PI, 3.2, 'k');
   ponteiro(p.min / 60 * 2 * Math.PI, 5.2, 'K');
+  const led = dc.relogio.estado; // ok: verde piscando; parado (> 4 h): vermelho; sem dado: cinza
+  b.fillStyle = COR[led === 'parado' ? 's' : led === 'ok' ? (!mexe || Math.floor(t / 700) % 2 === 0 ? '9' : '7') : 'g'];
+  b.fillRect(rel.x + 7, rel.y + 7, 2, 2);
   textoPx(b, String(p.dia), cal.x + Math.floor((ARTE.calendario.w - largTexto(String(p.dia))) / 2), cal.y + 8, mapa ? mapa.k : 'k');
+  const quadro = MOVEIS.find(m => m.tipo === 'quadro');
+  desenharGrafico(b, quadro, dc.barras, LUZ[luzDe(quadro.x + 32, PISO * MUNDO.T + 2)]);
   // feixe com poeira
   if (L.feixe && mexe) {
     b.fillStyle = COR.w;
@@ -1327,13 +1434,33 @@ function desenharQuadro(t) {
   // objetos e equipe, do fundo para a frente (pé mais alto primeiro)
   const lista = [];
   for (const m of FIXOS) lista.push(m);
-  for (const a of ATORES) lista.push({ ator: a, z: a.y + MUNDO.T - 2 });
+  for (const a of SIM.atores) if (!a.fora) lista.push({ ator: a, z: a.y + MUNDO.T - 2 });
   lista.sort((a, c) => a.z - c.z);
+  const emConversa = SIM.atores.filter(a => a.ponto === 'conversa.a' || a.ponto === 'conversa.b').length === 2;
+  const prod = SIM.atores.find(a => a.id === 'produtor');
+  const gravando = prod.ponto === 'casa.produtor' && prod.acao === 'digitar';
   for (const o of lista) {
     if (o.ator) {
-      const a = o.ator, anim = ANIM[a.id][a.acao] || ANIM[a.id].parado;
-      const i = indiceAnim(anim, ta - a.desde + a.desvio), dy = anim.dy ? anim.dy[i] : 0;
-      b.drawImage(sprite(anim.sprite, anim.quadros[i], luzDe(a.x + 8, o.z), a.dir === 'esq'), a.x, a.y + MUNDO.T - 26 + dy);
+      const a = o.ator, vez = Math.floor(SIM.t / 1600) % 2 === (a.ponto === 'conversa.a' ? 0 : 1);
+      desenharAtor(b, a, o.z, luzDe, t, mexe, emConversa && a.ponto && a.ponto.startsWith('conversa.') && vez);
+      continue;
+    }
+    const luz = luzDe(o.x + ARTE[o.sprite].w / 2, o.z);
+    if (o.tipo === 'mascote') {
+      const m = SIM.mascotes[o.conta], acao = m ? m.acao : 'parado';
+      const anim = ANIM[o.anim][acao] || ANIM[o.anim].parado;
+      const i = indiceAnim(anim, mexe ? SIM.t - m.desde + o.desvio : 0), dy = anim.dy ? anim.dy[i] : 0;
+      b.drawImage(sprite(anim.sprite, anim.quadros[i], luz), o.x, o.y + dy);
+      if (o.conta === 'nino') { // a bola descansa no chão; no "especial" ela quica
+        const it = ANIM.nino.especial.item, pos = acao === 'especial' ? it.pos[i] : it.pos[0];
+        b.drawImage(sprite('bola', 0, luz), o.x + pos[0], o.y + pos[1] + (acao === 'especial' ? 0 : 1) + dy);
+      }
+      continue;
+    }
+    if (o.tipo === 'placaNoAr') { // acende quando o Produtor está gravando no microfone
+      b.drawImage(sprite('placaNoAr', gravando ? 1 : 0, gravando ? 'dia' : luz), o.x, o.y);
+      const lm = LUZ[luz];
+      textoPx(b, 'NO AR', o.x + Math.floor((ARTE.placaNoAr.w - largTexto('NO AR')) / 2), o.y + 2, gravando ? 'w' : lm ? lm.r : 'r');
       continue;
     }
     let q = 0;
@@ -1343,30 +1470,20 @@ function desenharQuadro(t) {
       q = anim.quadros[indiceAnim(anim, ta + o.desvio)];
     }
     if (o.tipo === 'luminaria') q = L.lampadas ? 1 : 0;
-    const luz = luzDe(o.x + ARTE[o.sprite].w / 2, o.z);
-    const nome = o.tipo === 'mascote' ? ANIM[o.anim][acao].sprite : o.sprite;
-    b.drawImage(sprite(nome, q, luz), o.x, o.y);
-    if (o.tipo === 'mascote' && o.conta === 'nino') {
-      const pos = ANIM.nino.especial.item.pos[0];
-      b.drawImage(sprite('bola', 0, luz), o.x + pos[0], o.y + pos[1] + 1);
-    }
-    if (o.tipo === 'telinha') {
-      const tl = telaDe(o);
-      b.fillStyle = COR.x;
-      b.fillRect(tl.x, tl.y + Math.floor(ta / 140 + o.desvio) % tl.h, tl.w, 1);
-    }
+    b.drawImage(sprite(o.sprite, q, luz), o.x, o.y);
+    if (o.tipo === 'telinha') desenharTelinha(b, o, dc.contas[o.conta], ta);
+    if (o.tipo === 'cabine') desenharMedidor(b, o, dc);
     if (o.tipo === 'caneca' || o.tipo === 'cafeteira') {
       const vx = o.tipo === 'caneca' ? o.x - 1 : o.x + 14, vy = o.tipo === 'caneca' ? o.y - 6 : o.y + 1;
       b.drawImage(sprite('vapor', indiceAnim(ANIM.vapor.subir, ta + o.desvio), L.cena), vx, vy);
     }
-    if (o.tipo === 'gato' && mexe) {
-      b.fillStyle = cor('w');
-      const k = Math.floor(t / 900) % 3;
-      for (let j = 0; j <= k; j++) {
-        const zx = o.x + 12 + j * 2, zy = o.y - 2 - j * 4;
-        b.fillRect(zx, zy, 3, 1); b.fillRect(zx + 1, zy + 1, 1, 1); b.fillRect(zx, zy + 2, 3, 1);
-      }
-    }
+    if (o.tipo === 'gato' && mexe) zzz(b, o.x + 12, o.y - 2, t, cor('w'));
+  }
+  // confete por cima de tudo, em cor viva; pisca antes de sumir
+  for (const c of SIM.confetes) {
+    if (c.vida < 450 && Math.floor(c.vida / 90) % 2) continue;
+    const q = c.parado ? 2 : (Math.floor(SIM.t / 90) + c.q) % 4;
+    b.drawImage(sprite('confete.' + c.k, q, 'dia'), Math.round(c.x), Math.round(c.y));
   }
   if (PARAM.grade) desenharGrade(b);
   // amplia o pedaço visível (área segura sempre inclusa) por fator inteiro
@@ -1942,6 +2059,399 @@ function montarTopo(alvo) {
   setInterval(atualizar, 1000);
   atualizar();
 }
+
+// =====================================================================
+// SIMULAÇÃO: a equipe olha os dados reais e decide o que fazer. Cada robô
+// segue um plano (passos: ir a um ponto, fazer uma ação por um tempo, pegar
+// ou soltar o envelope, abrir a porta…). Plano mais urgente passa na frente;
+// quem está andando troca no próximo tile. Sem dado, ninguém inventa
+// trabalho: a equipe fica só na rotina do escritório.
+// =====================================================================
+const VELOCIDADE = 28;           // px por segundo
+const ANTES_DO_POST = 15 * 60e3; // o Carteiro busca o envelope 15 min antes
+const PRIO = { ocioso: 1, conversa: 1, dormir: 2, festa: 2, conferir: 3, cuidar: 3, ronda: 3, pesquisa: 3, erro: 4, alerta: 4, entrega: 5 };
+
+// gerador repetível (mulberry32): nos testes a simulação é sempre a mesma
+function aleatorio(semente) {
+  let s = semente >>> 0;
+  return () => {
+    s = (s + 0x6D2B79F5) >>> 0;
+    let t = Math.imul(s ^ (s >>> 15), 1 | s);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function posDe(nome) { const p = PONTOS[nome]; return { x: p.tx * MUNDO.T + (p.ox || 0), y: p.ty * MUNDO.T }; }
+function estaEm(a, nome) { const p = posDe(nome); return a.x === p.x && a.y === p.y; }
+function tileDe(a) { return { tx: Math.floor((a.x + 4) / MUNDO.T), ty: Math.floor((a.y + 8) / MUNDO.T) }; }
+// tiles sob a "caixa dos pés" (8×8 px na base do boneco)
+function tilesSobPes(a) {
+  const r = [], T = MUNDO.T;
+  for (let ty = Math.floor((a.y + 8) / T); ty <= Math.floor((a.y + 15) / T); ty++)
+    for (let tx = Math.floor((a.x + 4) / T); tx <= Math.floor((a.x + 11) / T); tx++) r.push([tx, ty]);
+  return r;
+}
+
+function novoAtor(id, i = 0) {
+  const p = posDe('casa.' + id);
+  return { id, x: p.x, y: p.y, dir: PONTOS['casa.' + id].dir, acao: 'parado', desde: 0, desvio: i * 431,
+    plano: null, passo: 0, pendente: null, rota: [], destino: null, ponto: 'casa.' + id, espera: 0,
+    item: null, marca: null, fora: false, porta: false, entregues: new Set(), feito: {}, chamado: null, decidirEm: 0 };
+}
+function novaSimulacao(rnd = Math.random) {
+  return { rnd, t: 0, atores: Object.keys(PAPEL).map(novoAtor), confetes: [], portaAberta: false, reduzido: false,
+    vistos: null, ultimo: null, proxEspecial: 15000,
+    mascotes: Object.fromEntries(Object.keys(CONTAS).map(c => [c, { acao: 'parado', desde: 0, ate: 0 }])) };
+}
+
+// ---------------------------------------------------------------------
+// decisões: o que cada robô faz agora, a partir dos dados
+// ---------------------------------------------------------------------
+function postParaEntregar(e, agoraMs, entregues) {
+  if (!e || !e.fila) return null;
+  return Object.values(resumoContas(e, agoraMs)).map(r => r.proximo)
+    .filter(p => p && !entregues.has(p.id) && p.quando - agoraMs <= ANTES_DO_POST)
+    .sort((x, y) => x.quando - y.quando)[0] || null;
+}
+function temErro(e, agoraMs) {
+  return !!(e && e.fila) && Object.values(resumoContas(e, agoraMs)).some(r => r.erros.length > 0);
+}
+function runAtivo(e, arq, nome) { return runsDe(e, arq, nome).find(r => ATIVO.includes(r.status)) || null; }
+
+// rotina sem dado: trabalhar em casa, café, alongar, regar a planta, janela, servidor, conversa
+const OCIOSO = [
+  { peso: 4, passos: (a, r) => [{ ir: 'casa.' + a.id }, { fazer: r() < 0.6 ? 'digitar' : 'parado', ms: 5000 + r() * 9000 }] },
+  { peso: 1.4, ponto: 'cafe', passos: () => [{ ir: 'cafe' }, { fazer: 'cafe', ms: 4600 }] },
+  { peso: 0.9, passos: a => [{ ir: 'casa.' + a.id }, { fazer: 'alongar', ms: 2800 }] },
+  { peso: 0.8, ponto: 'planta', passos: () => [{ ir: 'planta' }, { fazer: 'regar', ms: 3400 }] },
+  { peso: 0.7, ponto: 'janela', passos: () => [{ ir: 'janela' }, { fazer: 'parado', ms: 4200 }] },
+  { peso: 0.6, ponto: 'servidor', passos: () => [{ ir: 'servidor' }, { fazer: 'parado', ms: 3400 }] },
+  { peso: 1, conversa: true },
+];
+function ocioso(a, rnd, ocupados) {
+  const ok = OCIOSO.filter(o => !(o.ponto && ocupados.has(o.ponto)) &&
+    !(o.conversa && (ocupados.has('conversa.a') || ocupados.has('conversa.b'))));
+  let x = rnd() * ok.reduce((s, o) => s + o.peso, 0);
+  const o = ok.find(c => (x -= c.peso) < 0) || ok[0];
+  return o.conversa ? { tipo: 'conversa', prio: PRIO.conversa, passos: [] } // a simulação acha o par
+    : { tipo: 'ocioso', prio: PRIO.ocioso, passos: o.passos(a, rnd) };
+}
+
+function decidir(a, e, agoraMs, rnd = Math.random, ocupados = new Set()) {
+  e = e || {};
+  const p = partesBR(agoraMs), h = p.hora + p.min / 60, casa = 'casa.' + a.id;
+  const plano = (tipo, passos, extra) => ({ tipo, prio: PRIO[tipo], passos, ...extra });
+  // urgente: post para sair, erro na fila, voz acabando, ronda das métricas, pesquisa da manhã
+  if (a.id === 'carteiro') {
+    const post = postParaEntregar(e, agoraMs, a.entregues);
+    if (post) {
+      const c = post.conta;
+      return plano('entrega', [
+        { ir: 'escaninho.' + c }, { fazer: 'parado', ms: 900 }, { pegar: 'envelope.' + c },
+        { ir: 'mesa.' + c }, { mascote: c, acao: 'especial', ms: 2600 }, { fazer: 'parado', ms: 1600 },
+        { ir: 'porta' }, { porta: true }, { fazer: 'parado', ms: 500 }, { sumir: 2600 }, { soltar: true }, { marcar: post.id },
+        { fazer: 'parado', ms: 500 }, { porta: false }, { ir: casa },
+      ], { post: post.id, conta: c });
+    }
+    if (temErro(e, agoraMs)) return plano('erro', [{ ir: casa }, { fazer: 'parado', ms: 8000 }], { marca: '!' });
+  }
+  if (a.id === 'produtor' && e.creditos && videosDeVoz(e.creditos) < 2) {
+    return plano('alerta', [{ ir: casa }, { fazer: 'parado', ms: 8000 }], { marca: '!' });
+  }
+  if (a.id === 'analista') {
+    const run = runAtivo(e, 'metricas.yml', WORKFLOW.metricas);
+    const chaves = [a.chamado, run && 'metricas:' + run.id, h >= 7 + 17 / 60 && h < 7 + 35 / 60 && 'ronda:' + diaBR(agoraMs)]
+      .filter(c => c && !a.feito[c]);
+    if (chaves.length) {
+      return plano('ronda', [
+        ...Object.keys(CONTAS).flatMap(c => [{ ir: 'mesa.' + c }, { fazer: 'parado', ms: 1500 }]),
+        { ir: 'quadro' }, { fazer: 'parado', ms: 3200 }, { ir: casa },
+      ], { chave: chaves[0], chaves });
+    }
+  }
+  if (a.id === 'pesquisador' && h >= 7 + 40 / 60 && h < 8) {
+    return plano('pesquisa', [
+      { ir: 'estante' }, { fazer: 'parado', ms: 2600 }, { ir: 'jornais' }, { fazer: 'parado', ms: 2400 },
+      { ir: 'janela' }, { fazer: 'parado', ms: 2000 }, { ir: casa }, { fazer: 'digitar', ms: 3600 },
+    ]);
+  }
+  // de noite (22h às 6h) cada um dorme sentado na sua cadeira
+  if (h >= 22 || h < 6) return plano('dormir', [{ ir: casa }, { fazer: 'dormir', ms: 60e3 }]);
+  // rotina com dado: conferir o escaninho enquanto "Postar vídeos" roda; olhar a fila mais curta
+  if (a.id === 'carteiro') {
+    const run = runAtivo(e, 'postar.yml', WORKFLOW.postar);
+    if (run && !a.feito['conferir:' + run.id]) {
+      const prox = proximoPost(e, agoraMs);
+      return plano('conferir', [{ ir: 'escaninho.' + (prox ? prox.conta : 'nino') }, { fazer: 'parado', ms: 1800 }, { ir: casa }],
+        { chave: 'conferir:' + run.id });
+    }
+  }
+  if (a.id === 'produtor' && e.fila) {
+    const chave = 'cuidar:' + Math.floor(agoraMs / (6 * 60e3));
+    if (!a.feito[chave]) {
+      const curta = Object.values(resumoContas(e, agoraMs)).sort((x, y) => x.diasFila - y.diasFila)[0];
+      return plano('cuidar', [{ ir: 'mesa.' + curta.id }, { fazer: 'parado', ms: 2200 }, { ir: casa }, { fazer: 'digitar', ms: 6000 }],
+        { chave, conta: curta.id });
+    }
+  }
+  return ocioso(a, rnd, ocupados);
+}
+
+// ---------------------------------------------------------------------
+// execução: anda de tile em tile, cumpre os passos, troca de plano
+// ---------------------------------------------------------------------
+function ocupadosPor(sim, a) {
+  const s = new Set();
+  for (const b of sim.atores) if (b !== a) { if (b.ponto) s.add(b.ponto); if (b.destino) s.add(b.destino); }
+  return s;
+}
+function escolher(sim, a, e, agoraMs) {
+  const d = decidir(a, e, agoraMs, sim.rnd, ocupadosPor(sim, a));
+  if (d.tipo !== 'conversa') return d;
+  if (a.plano) return null; // só puxa conversa quem está livre
+  const livres = sim.atores.filter(b => b !== a && !b.rota.length && !b.fora && !b.pendente && (!b.plano || b.plano.tipo === 'ocioso'));
+  if (!livres.length) return { tipo: 'ocioso', prio: PRIO.ocioso, passos: OCIOSO[0].passos(a, sim.rnd) };
+  const par = livres[Math.floor(sim.rnd() * livres.length)], ms = 7000 + sim.rnd() * 3000;
+  iniciarPlano(sim, par, { tipo: 'conversa', prio: PRIO.conversa, passos: [{ ir: 'conversa.b' }, { fazer: 'parado', ms }] });
+  return { tipo: 'conversa', prio: PRIO.conversa, passos: [{ ir: 'conversa.a' }, { fazer: 'parado', ms }] };
+}
+function mudarPlano(sim, a, d) {
+  if (a.rota.length || a.fora) a.pendente = d; // troca no próximo tile (ou quando voltar da rua)
+  else iniciarPlano(sim, a, d);
+}
+function iniciarPlano(sim, a, d) {
+  Object.assign(a, { plano: d, passo: 0, pendente: null, espera: 0, rota: [], marca: d.marca || null, item: null, porta: false });
+  proximoPasso(sim, a);
+}
+function concluir(a) {
+  const pl = a.plano;
+  for (const c of pl.chaves || (pl.chave ? [pl.chave] : [])) a.feito[c] = true;
+  if (a.chamado && a.feito[a.chamado]) a.chamado = null;
+  a.plano = null;
+  a.decidirEm = 0;
+}
+function proximoPasso(sim, a) {
+  for (let n = 0; n < 32 && a.plano; n++) {
+    if (a.passo >= a.plano.passos.length) { concluir(a); return; }
+    const s = a.plano.passos[a.passo++];
+    if (s.ir) { if (iniciarRota(sim, a, s.ir)) return; continue; }
+    if (s.fazer) { a.acao = s.fazer; a.desde = sim.t; a.espera = s.ms; return; }
+    if (s.sumir) { a.fora = true; a.espera = s.sumir; return; }
+    if (s.porta !== undefined) a.porta = s.porta;
+    if (s.pegar) a.item = s.pegar;
+    if (s.soltar) a.item = null;
+    if (s.marcar) a.entregues.add(s.marcar);
+    if (s.mascote) animarMascote(sim, s.mascote, s.acao, s.ms);
+  }
+}
+// rota em px: centro dos tiles do caminho + o ajuste fino (ox) do ponto, sem voltar meio tile
+function iniciarRota(sim, a, nome) {
+  const alvo = PONTOS[nome];
+  if (!alvo) return false;
+  const fim = posDe(nome), T = MUNDO.T;
+  if (a.x === fim.x && a.y === fim.y) { a.destino = nome; chegou(sim, a); return false; }
+  const evitar = new Set();
+  for (const b of sim.atores) if (b !== a) { const c = PONTOS['casa.' + b.id]; evitar.add(c.tx + c.ty * MUNDO.COLS); }
+  const tiles = caminho(tileDe(a), alvo, evitar);
+  if (!tiles) return false; // sem caminho: fica onde está
+  const pts = tiles.map(c => ({ x: c.tx * T, y: c.ty * T }));
+  if (a.x === pts[0].x && a.y === pts[0].y) pts.shift();
+  else if (pts.length > 1 && Math.sign(pts[1].x - pts[0].x) === Math.sign(a.x - pts[0].x) && pts[1].y === pts[0].y) pts.shift();
+  const n = pts.length, ult = tiles[tiles.length - 1];
+  if (fim.x !== ult.tx * T) {
+    if (n >= 2 && pts[n - 2].y === pts[n - 1].y && Math.sign(pts[n - 2].x - pts[n - 1].x) === Math.sign(fim.x - pts[n - 1].x)) pts.pop();
+    pts.push(fim);
+  }
+  a.rota = pts;
+  a.destino = nome;
+  a.ponto = null;
+  return pts.length > 0;
+}
+function chegou(sim, a) {
+  const p = PONTOS[a.destino];
+  if (p) a.dir = p.dir;
+  a.ponto = a.destino;
+  a.destino = null;
+  a.acao = 'parado';
+  a.desde = sim.t;
+}
+const ANDAR = { baixo: 'andarBaixo', cima: 'andarCima', esq: 'andarLado', dir: 'andarLado' };
+function andar(sim, a, dt) {
+  let resta = VELOCIDADE * dt / 1000;
+  while (resta > 1e-6 && a.rota.length) {
+    const w = a.rota[0], dx = w.x - a.x, dy = w.y - a.y, d = Math.abs(dx) + Math.abs(dy);
+    if (d > 0) {
+      const dir = dx ? (dx > 0 ? 'dir' : 'esq') : dy > 0 ? 'baixo' : 'cima';
+      if (dir !== a.dir || a.acao !== ANDAR[dir]) { a.dir = dir; a.acao = ANDAR[dir]; a.desde = sim.t; }
+    }
+    if (d <= resta) {
+      a.x = w.x; a.y = w.y; resta -= d;
+      a.rota.shift();
+      if (a.pendente) { a.rota = []; return; }
+    } else {
+      if (dx) a.x += Math.sign(dx) * resta; else a.y += Math.sign(dy) * resta;
+      resta = 0;
+    }
+  }
+}
+// movimento reduzido: todos em casa, no quadro 0 (o "!" e o sono continuam valendo)
+function emCasa(sim, e, agoraMs) {
+  for (const a of sim.atores) {
+    const c = 'casa.' + a.id, p = posDe(c);
+    Object.assign(a, { x: p.x, y: p.y, dir: PONTOS[c].dir, rota: [], plano: null, pendente: null, espera: 0,
+      fora: false, porta: false, item: null, ponto: c, destino: null });
+    if (sim.t >= a.decidirEm) {
+      a.decidirEm = sim.t + 2000;
+      const d = decidir(a, e, agoraMs, sim.rnd);
+      a.acao = d.tipo === 'dormir' ? 'dormir' : 'parado';
+      a.marca = d.marca || null;
+    }
+  }
+  sim.portaAberta = false;
+}
+function simular(sim, dt, agoraMs, e, opc = {}) {
+  dt = Math.max(0, Math.min(dt, 250));
+  sim.t += dt;
+  sim.reduzido = !!opc.reduzido;
+  for (const m of Object.values(sim.mascotes)) if (m.acao !== 'parado' && sim.t >= m.ate) { m.acao = 'parado'; m.desde = sim.t; }
+  if (!sim.reduzido && sim.t >= sim.proxEspecial) { // de vez em quando um mascote se mexe
+    const livres = Object.keys(sim.mascotes).filter(c => sim.mascotes[c].acao === 'parado');
+    if (livres.length) animarMascote(sim, livres[Math.floor(sim.rnd() * livres.length)], 'especial', 2200 + sim.rnd() * 1400);
+    sim.proxEspecial = sim.t + 16000 + sim.rnd() * 26000;
+  }
+  // confete: sobe, cai com gravidade, fica no chão e some
+  const s = dt / 1000;
+  for (const c of sim.confetes) {
+    c.vida -= dt;
+    if (c.parado) continue;
+    c.vy += 190 * s; c.x += c.vx * s; c.y += c.vy * s;
+    if (c.vy > 0 && c.y >= c.chao) { c.y = c.chao; c.parado = true; }
+  }
+  sim.confetes = sim.confetes.filter(c => c.vida > 0);
+  if (sim.reduzido) { emCasa(sim, e, agoraMs); return; }
+  for (const a of sim.atores) {
+    if (!a.plano || sim.t >= a.decidirEm) {
+      a.decidirEm = sim.t + 2000;
+      const d = escolher(sim, a, e, agoraMs);
+      if (d && (!a.plano || d.prio > a.plano.prio) && !(a.pendente && a.pendente.prio >= d.prio)) mudarPlano(sim, a, d);
+    }
+    if (a.rota.length) {
+      andar(sim, a, dt);
+      if (!a.rota.length) {
+        if (a.pendente) iniciarPlano(sim, a, a.pendente);
+        else { chegou(sim, a); proximoPasso(sim, a); }
+      }
+    } else if (a.espera > 0) {
+      a.espera -= dt;
+      if (a.espera <= 0) {
+        a.espera = 0;
+        if (a.fora) { a.fora = false; a.dir = 'baixo'; a.acao = 'parado'; a.desde = sim.t; } // voltou da rua
+        if (a.pendente) iniciarPlano(sim, a, a.pendente); else proximoPasso(sim, a);
+      }
+    } else if (a.pendente) iniciarPlano(sim, a, a.pendente);
+    else if (a.plano) proximoPasso(sim, a);
+  }
+  sim.portaAberta = sim.atores.some(a => a.porta);
+}
+
+// ---------------------------------------------------------------------
+// eventos: post que saiu (confete), erro, medição chamada à mão
+// ---------------------------------------------------------------------
+function animarMascote(sim, conta, acao, ms) {
+  const m = sim.mascotes[conta];
+  if (!m || (m.acao === 'comemorar' && acao !== 'comemorar' && sim.t < m.ate)) return;
+  Object.assign(m, { acao, desde: sim.t, ate: sim.t + ms });
+}
+function soltarConfete(sim, conta) {
+  const m = PONTOS['mesa.' + conta], x0 = m.tx * MUNDO.T + (m.ox || 0) + 7, y0 = (m.ty - 1) * MUNDO.T - 14;
+  const cores = [CONTAS[conta].cor, 'Y', 's', 'w', CONTAS[conta].cor, 'Y'];
+  for (let i = 0; i < 36; i++) {
+    sim.confetes.push({ x: x0 + (sim.rnd() - 0.5) * 10, y: y0 + sim.rnd() * 4, vx: (sim.rnd() - 0.5) * 60, vy: -60 - sim.rnd() * 70,
+      k: cores[i % cores.length], vida: 2300 + sim.rnd() * 900, chao: m.ty * MUNDO.T + 6 + sim.rnd() * 9, q: i % 4, parado: false });
+  }
+}
+function evento(tipo, dados = {}, sim = SIM) {
+  const conta = dados && CONTAS[dados.conta] ? dados.conta : null;
+  if (tipo === 'postado' && conta) {
+    animarMascote(sim, conta, 'comemorar', 3200);
+    if (!sim.reduzido) {
+      soltarConfete(sim, conta);
+      const c = sim.atores.find(a => a.id === 'carteiro');
+      if (c && (!c.plano || c.plano.prio < PRIO.festa)) mudarPlano(sim, c, { tipo: 'festa', prio: PRIO.festa, passos: [{ fazer: 'comemorar', ms: 1800 }] });
+    }
+  } else if (tipo === 'erro' || tipo === 'perdido') {
+    for (const a of sim.atores) a.decidirEm = 0; // o Carteiro vê o erro na hora
+  } else if (tipo === 'medindo') {
+    const an = sim.atores.find(a => a.id === 'analista');
+    if (an) { an.chamado = 'medindo:' + Math.round(sim.t); an.decidirEm = 0; }
+  }
+  sim.ultimo = { tipo, conta, em: sim.t };
+}
+// compara a fila com a leitura anterior: post que virou "postado" (ou erro) nas
+// últimas 3 h vira evento. A primeira leitura só registra.
+function detectarEventos(sim, e, agoraMs) {
+  if (!e || !e.fila) return;
+  const antes = sim.vistos, agora = new Map();
+  for (const p of e.fila.posts) {
+    if (CONTAS[contaDoPost(p)] && isFinite(p.quando)) agora.set(p.id, statusDoPost(redesAtivas(p, e.fila.config), p.quando, agoraMs).rotulo);
+  }
+  sim.vistos = agora;
+  if (!antes) return;
+  for (const p of e.fila.posts) {
+    const novo = agora.get(p.id), velho = antes.get(p.id);
+    if (!novo || !velho || novo === velho || Math.abs(agoraMs - p.quando) > 3 * UMA_HORA) continue;
+    if (novo === 'postado') evento('postado', { conta: contaDoPost(p), id: p.id }, sim);
+    else if (novo === STATUS.erro[0] || novo === STATUS.perdido[0]) evento('erro', { conta: contaDoPost(p), id: p.id }, sim);
+  }
+}
+
+// ---------------------------------------------------------------------
+// objetos que mostram dado: telinhas, quadro, medidor do estúdio, LED
+// ---------------------------------------------------------------------
+// novos seguidores por dia: seguidores do dia menos o último ponto anterior (por conta)
+function barrasDoHistorico(h, hoje, dias = 14) {
+  const out = [];
+  for (let i = dias - 1; i >= 0; i--) out.push({ data: somarDias(hoje, -i), porConta: {}, total: 0 });
+  for (const id of Object.keys(CONTAS)) for (const f of fontesDe(id)) {
+    const pts = (h || {})[f.serie];
+    if (!Array.isArray(pts)) continue;
+    for (const b of out) {
+      const i = pts.findIndex(x => x.data === b.data);
+      if (i < 1) continue;
+      const d = pts[i].seguidores - pts[i - 1].seguidores;
+      b.porConta[id] = (b.porConta[id] || 0) + d;
+      b.total += d;
+    }
+  }
+  return out;
+}
+// número que cabe na telinha: até `max` caracteres (2873, 19K, 1M)
+function numeroCurto(n, max) {
+  n = Math.round(Math.abs(n));
+  let s = String(n);
+  if (s.length > max) s = Math.floor(n / 1e3) + 'K';
+  if (s.length > max) s = Math.floor(n / 1e6) + 'M';
+  return s;
+}
+// recalcula uma vez por minuto ou quando chega dado novo (não a cada quadro)
+const CENA_DADOS = { chave: null };
+function dadosDaCena(ms) {
+  const chave = ESTADO.versao + ':' + Math.floor(ms / 60e3);
+  if (CENA_DADOS.chave === chave) return CENA_DADOS;
+  const c = ESTADO.creditos, total = c ? Math.floor((c.limite || 0) / (c.por_video || 520)) : 0;
+  const videos = c ? Math.max(0, videosDeVoz(c)) : 0;
+  return Object.assign(CENA_DADOS, {
+    chave,
+    contas: resumoContas(ESTADO, ms),
+    fila: !!ESTADO.fila,
+    barras: barrasDoHistorico(ESTADO.historico, diaBR(ms), 14),
+    voz: c && total > 0 ? { videos, fracao: Math.min(1, videos / total) } : null,
+    relogio: estadoRelogio(ESTADO.runs, ESTADO.runsRelogio, ms),
+  });
+}
+
+const SIM = novaSimulacao();
+const ATORES = SIM.atores;
 
 // =====================================================================
 // FOLHA DE REFERÊNCIA (?folha=1): paleta, luz, fonte, painéis, cada sprite
@@ -2561,6 +3071,116 @@ teste('dados: texto da conexão ("sem conexão, dados de hh:mm")', () => {
   igual(textoDados({ conexao: 'carregando', dadosEm: 0 }), 'carregando dados…');
 });
 
+// ---------------------------------------------------------------------
+// testes: simulação da equipe
+// ---------------------------------------------------------------------
+teste('simulação: carteiro pega envelope 15 min antes', () => {
+  const e = estadoDe(brutoExemplo());
+  const d = decidir(novoAtor('carteiro'), e, emBR(0, 17, 46)); // o Nino posta às 18h: faltam 14 min
+  igual(d.tipo, 'entrega');
+  igual(d.passos.filter(p => p.ir).map(p => p.ir), ['escaninho.nino', 'mesa.nino', 'porta', 'casa.carteiro'], 'escaninho, mesa, porta');
+  verdade(d.passos.some(p => p.pegar === 'envelope.nino'), 'envelope da cor da conta');
+  verdade(decidir(novoAtor('carteiro'), e, emBR(0, 17, 44)).tipo !== 'entrega', 'faltando 16 min ainda não');
+  const ja = novoAtor('carteiro');
+  ja.entregues.add(d.post);
+  verdade(decidir(ja, e, emBR(0, 17, 50)).tipo !== 'entrega', 'não entrega o mesmo post duas vezes');
+  const b = brutoExemplo();
+  b.runs.workflow_runs[0].status = 'in_progress'; // "Postar vídeos" rodando sem post vencido: só confere o escaninho
+  const conf = decidir(novoAtor('carteiro'), estadoDe(b), A_EX);
+  igual(conf.tipo, 'conferir');
+  verdade(!conf.passos.some(p => p.pegar), 'sem post vencido não há envelope');
+  b.runs.workflow_runs[0].status = 'completed';
+  b.fila.posts.find(p => p.id === 'nino-1-18').redes.tiktok.status = 'erro';
+  const err = decidir(novoAtor('carteiro'), estadoDe(b), A_EX);
+  igual([err.tipo, err.marca], ['erro', '!'], 'erro na fila: parado com "!"');
+  igual(decidir(novoAtor('carteiro'), estadoDe(b), emBR(0, 17, 50)).tipo, 'entrega', 'a entrega vem antes do erro');
+  const sim = novaSimulacao(aleatorio(3)), viu = { envelope: false, mesa: false, porta: false };
+  let t = emBR(0, 17, 46);
+  for (let i = 0; i < 1500; i++) {
+    t += 100;
+    simular(sim, 100, t, e, { reduzido: false });
+    const c = sim.atores.find(a => a.id === 'carteiro');
+    if (c.item === 'envelope.nino') viu.envelope = true;
+    if (viu.envelope && estaEm(c, 'mesa.nino')) viu.mesa = true;
+    if (viu.mesa && sim.portaAberta) viu.porta = true;
+  }
+  igual(viu, { envelope: true, mesa: true, porta: true }, 'pega, leva à mesa e sai pela porta');
+  verdade(sim.atores.find(a => a.id === 'carteiro').entregues.has(d.post), 'marca como entregue');
+});
+
+teste('simulação: nenhum passo cai em tile bloqueado', () => {
+  const e = estadoDe(brutoExemplo()), sim = novaSimulacao(aleatorio(7)), andou = {};
+  const casas = Object.keys(PAPEL).map(id => [id, PONTOS['casa.' + id]]);
+  let t = A_EX;
+  for (let i = 0; i < 10000; i++) {
+    t += 120;
+    simular(sim, 120, t, e, { reduzido: false });
+    for (const a of sim.atores) {
+      for (const [tx, ty] of tilesSobPes(a)) {
+        if (!livre(tx, ty)) throw new Error(`${a.id} em (${tx}, ${ty}), passo ${i}`);
+        const dono = casas.find(([id, p]) => id !== a.id && p.tx === tx && p.ty === ty);
+        if (dono) throw new Error(`${a.id} pisou na cadeira do ${dono[0]}, passo ${i}`);
+      }
+      if (a.rota.length) andou[a.id] = (andou[a.id] || 0) + 1;
+    }
+  }
+  verdade(Object.keys(PAPEL).every(id => andou[id] > 100), 'todos andaram: ' + JSON.stringify(andou));
+});
+
+teste('simulação: analista faz a ronda às 07:17 ou com as métricas rodando', () => {
+  const e = estadoDe(brutoExemplo());
+  const r = decidir(novoAtor('analista'), e, emBR(0, 7, 18));
+  igual(r.tipo, 'ronda');
+  igual(r.passos.filter(p => p.ir).map(p => p.ir), ['mesa.nino', 'mesa.cidade', 'mesa.roca', 'mesa.pai', 'quadro', 'casa.analista']);
+  verdade(decidir(novoAtor('analista'), e, A_EX).tipo !== 'ronda', 'meio-dia sem métricas rodando: sem ronda');
+  const b = brutoExemplo();
+  b.runs.workflow_runs.push(b.run('Métricas do dia', 'metricas.yml', 'in_progress', A_EX - 60e3, A_EX));
+  igual(decidir(novoAtor('analista'), estadoDe(b), A_EX).tipo, 'ronda', 'com "Métricas do dia" rodando');
+  const feito = novoAtor('analista');
+  feito.feito[r.chave] = true;
+  verdade(decidir(feito, e, emBR(0, 7, 20)).tipo !== 'ronda', 'uma ronda por dia');
+  igual(decidir(novoAtor('pesquisador'), e, emBR(0, 7, 45)).tipo, 'pesquisa', 'pesquisador ativo das 07:40 às 08:00');
+  verdade(decidir(novoAtor('pesquisador'), e, emBR(0, 8, 5)).tipo !== 'pesquisa');
+});
+
+teste('simulação: post que sai solta confete na mesa da conta', () => {
+  const sim = novaSimulacao(aleatorio(1)), e = estadoDe(brutoExemplo());
+  evento('postado', { conta: 'cidade' }, sim);
+  const m = PONTOS['mesa.cidade'];
+  verdade(sim.confetes.length >= 16 && sim.confetes.every(c => Math.abs(c.x - (m.tx * 16 + 8)) < 40), 'confete na mesa da Cidade');
+  igual(sim.mascotes.cidade.acao, 'comemorar');
+  for (let i = 0; i < 40; i++) simular(sim, 100, A_EX + i * 100, e, { reduzido: false });
+  igual(sim.confetes.length, 0, 'some em poucos segundos');
+  const b = brutoExemplo(), sim2 = novaSimulacao(aleatorio(2));
+  detectarEventos(sim2, estadoDe(b), emBR(0, 18, 5));
+  igual(sim2.confetes.length, 0, 'a primeira leitura não comemora nada');
+  const p = b.fila.posts.find(x => x.id === 'nino0-18');
+  p.redes.instagram.status = p.redes.tiktok.status = 'postado';
+  detectarEventos(sim2, estadoDe(b), emBR(0, 18, 6));
+  verdade(sim2.confetes.length > 0 && sim2.mascotes.nino.acao === 'comemorar', 'o post das 18h saiu: confete no Nino');
+});
+
+teste('quadro do analista: novos seguidores por dia (14 dias)', () => {
+  const h = lerHistorico('data,rede,seguidores\n2026-12-08,instagram,100\n2026-12-09,instagram,110\n2026-12-10,instagram,125\n' +
+    '2026-12-09,tiktok@naroca.davo,20\n2026-12-10,tiktok@naroca.davo,18\n2026-11-01,tiktok,5\n2026-12-10,tiktok,9');
+  const b = barrasDoHistorico(h, '2026-12-10', 14);
+  igual([b.length, b[0].data, b[13].data], [14, '2026-11-27', '2026-12-10']);
+  igual(b[12].porConta.nino, 10, 'dia 9: +10 no Instagram');
+  igual([b[13].porConta.nino, b[13].porConta.roca, b[13].total], [15 + 4, -2, 17], 'dia 10: Instagram +15, TikTok +4 (desde 01/11), Roça −2');
+  verdade(barrasDoHistorico({}, '2026-12-10', 14).every(x => x.total === 0), 'sem histórico: tudo zero');
+});
+
+teste('simulação: de noite dormem na cadeira; movimento reduzido fica em casa', () => {
+  const e = estadoDe(brutoExemplo());
+  igual(decidir(novoAtor('analista'), e, emBR(0, 23, 0)).tipo, 'dormir');
+  const sim = novaSimulacao(aleatorio(4));
+  for (let i = 0; i < 600; i++) simular(sim, 100, emBR(0, 23, 0) + i * 100, e, { reduzido: false });
+  verdade(sim.atores.every(a => a.acao === 'dormir' && estaEm(a, 'casa.' + a.id)), 'todos dormindo em casa');
+  const parado = novaSimulacao(aleatorio(5));
+  for (let i = 0; i < 50; i++) simular(parado, 100, emBR(0, 17, 50) + i * 100, e, { reduzido: true });
+  verdade(parado.atores.every(a => estaEm(a, 'casa.' + a.id) && !a.rota.length), 'movimento reduzido: todos em casa');
+});
+
 // =====================================================================
 // INÍCIO
 // =====================================================================
@@ -2572,6 +3192,12 @@ else {
   app.classList.add('app-cena');
   montarCena(app);
   montarTopo(app);
+  aoMudarDados(e => detectarEventos(SIM, e, agora()));
+  window.__sim = {
+    evento: (tipo, dados) => evento(tipo, dados, SIM),
+    atores: () => SIM.atores.map(a => ({ id: a.id, x: a.x, y: a.y, acao: a.acao, plano: a.plano && a.plano.tipo, item: a.item, marca: a.marca, fora: a.fora })),
+    confetes: () => SIM.confetes.length, porta: () => SIM.portaAberta,
+  };
   iniciarDados();
 }
 }
