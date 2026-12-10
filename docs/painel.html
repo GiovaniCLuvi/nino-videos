@@ -79,7 +79,7 @@ details{margin-top:8px}summary{cursor:pointer;color:var(--mut);font-size:14px}
       <button id="passados" style="margin-top:12px">Mostrar o que já foi postado</button>
     </section>
     <section>
-      <h2>Métricas do Nino</h2>
+      <h2>Métricas</h2>
       <div class="sub" id="metupd"></div>
       <div class="grid" id="met" style="margin-top:8px"></div>
       <h2>Últimos vídeos</h2>
@@ -88,7 +88,7 @@ details{margin-top:8px}summary{cursor:pointer;color:var(--mut);font-size:14px}
       <div class="grid" id="extra"></div>
     </section>
   </div>
-  <p class="sub" style="margin-top:40px">Os horários estão em horário de Brasília. O painel lê a fila e as métricas direto do robô; as métricas são puxadas uma vez por dia, de manhã. As contas novas (Cidade Sem Regra, Na roça da vó, O pior pai) ainda não têm métricas automáticas.</p>
+  <p class="sub" style="margin-top:40px">Os horários estão em horário de Brasília. O painel lê a fila e as métricas direto do robô; as métricas são puxadas uma vez por dia, de manhã. As contas novas (Cidade Sem Regra, Na roça da vó, O pior pai) são lidas pelo Zernio.</p>
 </div>
 <script>
 {
@@ -212,16 +212,22 @@ function renderMet(m,hist){
     const seg=x.seguidores;const ref=ds.length>7?h[ds[ds.length-8]].s:(ds.length?h[ds[0]].s:null);
     const dif=ref!=null?seg-ref:null;
     const pausa=r==='youtube'&&(cfg.redes_pausadas||[]).includes('youtube');
-    return `<div class="card met"><div class="h"><b>${REDE[r]}</b>${pausa?' · pausado':''}</div><div class="n">${num(seg)}</div><div class="d">seguidores ${dif==null?'':`· <span class="${dif>=0?'up':'down'}">${dif>=0?'+':''}${num(dif)}</span> em 7 dias`}</div>${spark(ds.map(d=>h[d].s))}</div>`;
+    return `<div class="card met"><div class="h"><b>Nino</b> · ${REDE[r]}${pausa?' · pausado':''}</div><div class="n">${num(seg)}</div><div class="d">seguidores ${dif==null?'':`· <span class="${dif>=0?'up':'down'}">${dif>=0?'+':''}${num(dif)}</span> em 7 dias`}</div>${spark(ds.map(d=>h[d].s))}</div>`;
+  }).join('')+Object.entries(m.contas||{}).filter(([u])=>!u.startsWith('_')).map(([u,x])=>{
+    const c=CONTAS[u]||{nome:'@'+u,c:'var(--mut)'};const h=porRede['tiktok@'+u]||{};const ds=Object.keys(h).sort().slice(-21);
+    const seg=x.seguidores;const ref=ds.length>7?h[ds[ds.length-8]].s:(ds.length>1?h[ds[0]].s:null);const dif=ref!=null&&seg!=null?seg-ref:null;
+    const vs=(x.videos||[]).reduce((a,v)=>a+(+v.views||0),0);
+    return `<div class="card met acc" style="--c:${c.c}"><div class="h"><b>${esc(c.nome)}</b> · TikTok</div><div class="n">${seg==null?'—':num(seg)}</div><div class="d">seguidores ${dif==null?'':`· <span class="${dif>=0?'up':'down'}">${dif>=0?'+':''}${num(dif)}</span> em 7 dias`}${(x.videos||[]).length?` · ${num(vs)} views nos últimos ${x.videos.length} vídeos`:''}</div>${spark(ds.map(d=>h[d].s))}${seg==null&&!(x.videos||[]).length?'<div class="sub">O Zernio ainda não mandou números dessa conta.</div>':''}</div>`;
   }).join('');
   const vids=[];
   for(const r of ['instagram','tiktok']){for(const v of ((m.redes||{})[r]||{}).videos||[]){
     const t=typeof v.data==='number'?v.data*1000:Date.parse(v.data);vids.push({r,t,v})}}
+  for(const [u,x] of Object.entries(m.contas||{})){if(u.startsWith('_'))continue;for(const v of x.videos||[]){const t=Date.parse(v.data);if(!isNaN(t))vids.push({r:'tiktok',t,v,u})}}
   vids.sort((a,b)=>b.t-a.t);
   const top=vids.slice(0,12);
-  $('vids').innerHTML=top.length?`<div class="card" style="padding:6px 10px"><table><thead><tr><th>Vídeo</th><th class="r">Views</th><th class="r">Curtidas</th></tr></thead><tbody>${top.map(({r,t,v})=>{
+  $('vids').innerHTML=top.length?`<div class="card" style="padding:6px 10px"><table><thead><tr><th>Vídeo</th><th class="r">Views</th><th class="r">Curtidas</th></tr></thead><tbody>${top.map(({r,t,v,u})=>{
     const ti=String(v.titulo||'').split('\n')[0].replace(/#\S+/g,'').trim().slice(0,60);const l=okUrl(v.link);
-    return `<tr><td>${l?`<a href="${esc(l)}" target="_blank" rel="noopener">${esc(ti)}</a>`:esc(ti)}<div class="muted" style="font-size:12.5px">${REDE[r]} · ${esc(fCurto.format(new Date(t)))}</div></td><td class="r">${num(v.views)}</td><td class="r">${num(v.likes)}</td></tr>`}).join('')}</tbody></table></div>`:'<div class="card">Sem vídeos nas métricas.</div>';
+    return `<tr><td>${l?`<a href="${esc(l)}" target="_blank" rel="noopener">${esc(ti)}</a>`:esc(ti)}<div class="muted" style="font-size:12.5px">${u?esc((CONTAS[u]||{nome:'@'+u}).nome)+' · ':''}${REDE[r]} · ${esc(fCurto.format(new Date(t)))}</div></td><td class="r">${num(v.views)}</td><td class="r">${num(v.likes)}</td></tr>`}).join('')}</tbody></table></div>`:'<div class="card">Sem vídeos nas métricas.</div>';
 }
 
 function renderExtra(cr,run){
