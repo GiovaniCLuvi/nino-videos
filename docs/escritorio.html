@@ -39,8 +39,8 @@ button{font:inherit;color:inherit}
 .faixa{grid-area:faixa;margin-top:12px;display:flex;align-items:center;gap:6px 16px;padding:2px 8px;border:6px solid transparent;border-image:var(--px-alerta) 3 fill/6px stretch;image-rendering:pixelated}
 .faixa[data-nivel=aviso]{border-image-source:var(--px-aviso)}
 .faixa-lista{display:flex;flex-wrap:wrap;gap:2px 28px;list-style:none;margin:0;padding:0;flex:1;min-width:0}
-.alerta{display:inline-flex;align-items:center;gap:8px;min-height:32px;padding:0;background:none;border:0;cursor:pointer;text-align:left}
-.alerta::before{content:'';flex:none;width:10px;height:10px;border:2px solid var(--contorno);background:var(--luz)}
+.alerta{display:inline-flex;align-items:flex-start;gap:8px;min-height:32px;padding:0;background:none;border:0;cursor:pointer;text-align:left}
+.alerta::before{content:'';flex:none;width:10px;height:10px;margin-top:calc(.7em - 7px);border:2px solid var(--contorno);background:var(--luz)}
 .alerta[data-nivel=ruim]::before{background:var(--vermelho)}
 .alerta:hover{text-decoration:underline}
 .faixa-mais{display:none}
@@ -122,22 +122,63 @@ button{font:inherit;color:inherit}
 }
 /* celular: tudo em coluna; o cartão vira gaveta presa embaixo */
 @media (max-width:759px){
-#app.app-cena{display:block;height:auto;padding:0 0 16px}
-.topo{margin:0;gap:2px 12px;padding:8px 12px}
-.topo h1{font-size:20px}
-.topo-hora{font-size:18px}
-.topo-dados{order:9;flex-basis:100%;font-size:14px}
-.topo .bt{min-height:36px;padding:0 6px}
-.bt-texto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.faixa{margin:8px 8px 0}
-.faixa:not([data-aberta]) .faixa-lista li+li{display:none}
-.faixa-mais{display:inline-flex;min-height:36px;font-size:14px}
-.palco{margin-top:8px;border:0;background:none}
-.equipe,.agenda{margin:8px 8px 0}
-.equipe{overflow:visible}
-.equipe[data-aberto] .equipe-lista{display:block}
-.cartao{position:fixed;left:0;right:0;bottom:0;z-index:5;box-sizing:border-box;max-height:72vh;max-height:72dvh;overflow-y:auto;padding:8px 14px 18px;border:6px solid transparent;border-image:var(--px-painel) 3 fill/6px stretch;image-rendering:pixelated}
+html:not([data-tv]) #app.app-cena{display:block;height:auto;padding:0 0 16px}
+html:not([data-tv]) .topo{margin:0;gap:2px 12px;padding:8px 12px}
+html:not([data-tv]) .topo h1{font-size:20px}
+html:not([data-tv]) .topo-hora{font-size:18px}
+html:not([data-tv]) .topo-dados{order:9;flex-basis:100%;font-size:14px}
+html:not([data-tv]) .topo .bt{min-height:36px;padding:0 6px}
+html:not([data-tv]) .bt-texto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+html:not([data-tv]) .faixa{margin:8px 8px 0}
+html:not([data-tv]) .faixa:not([data-aberta]) .faixa-lista li+li{display:none}
+html:not([data-tv]) .faixa-mais{display:inline-flex;min-height:36px;font-size:14px}
+html:not([data-tv]) .palco{margin-top:8px;border:0;background:none}
+html:not([data-tv]) .equipe,html:not([data-tv]) .agenda{margin:8px 8px 0}
+html:not([data-tv]) .equipe{overflow:visible}
+html:not([data-tv]) .equipe[data-aberto] .equipe-lista{display:block}
+html:not([data-tv]) .cartao{position:fixed;left:0;right:0;bottom:0;z-index:5;box-sizing:border-box;max-height:72vh;max-height:72dvh;overflow-y:auto;padding:8px 14px 18px;border:6px solid transparent;border-image:var(--px-painel) 3 fill/6px stretch;image-rendering:pixelated}
 }
+@media (max-width:959px),(max-height:499px){html:not([data-tv]) [data-acao=tv]{display:none}} /* = cabeTV() */
+/* modo TV (tecla F, botão ou ?tv=1): um quadro 16:9 no meio da tela, sem gaveta. A cena fica com a altura toda
+   (escala 4 em 1080p) e a coluna da direita leva os alertas e o cartão da conta em foco. As letras crescem junto
+   com o quadro (--tvk = largura/1920); bordas, ícones e retratos ficam em múltiplos inteiros do pixel (medidasTV) */
+html[data-tv],html[data-tv] body{height:100%;overflow:hidden}
+html[data-tv] body{display:flex;align-items:center}
+[data-tv] #app.app-cena{width:min(100vw,177.78vh);height:min(100vh,56.25vw);margin:0 auto;padding:0 var(--tvm,16px) var(--tvm,16px);column-gap:var(--tvm,16px);font-size:calc(22px*var(--tvk,1));grid-template-rows:auto auto minmax(0,1fr);grid-template-areas:"topo topo" "palco faixa" "palco equipe"}
+[data-tv] .topo{margin:0 calc(-1*var(--tvm,16px));padding:calc(10px*var(--tvk,1)) calc(24px*var(--tvk,1));gap:6px calc(28px*var(--tvk,1))}
+[data-tv] .topo h1{font-size:calc(34px*var(--tvk,1))}
+[data-tv] .topo-hora{font-size:calc(30px*var(--tvk,1))}
+[data-tv] .bt{min-height:calc(50px*var(--tvk,1));padding:0 12px;font-size:calc(20px*var(--tvk,1));border-width:var(--tvb,9px);border-image-width:var(--tvb,9px)}
+[data-tv] .icone{width:calc(var(--tvb,9px)*3);height:calc(var(--tvb,9px)*3)}
+[data-tv] .faixa{margin-top:var(--tvm,16px);padding:calc(6px*var(--tvk,1)) calc(14px*var(--tvk,1));border-width:var(--tvb,9px);border-image-width:var(--tvb,9px)}
+[data-tv] .faixa-lista{flex-direction:column;gap:calc(6px*var(--tvk,1))}
+[data-tv] .alerta{min-height:calc(44px*var(--tvk,1));gap:calc(12px*var(--tvk,1))}
+[data-tv] .alerta::before,[data-tv] .st::before,[data-tv] .topo-saude::before{width:var(--tvq,14px);height:var(--tvq,14px)}
+[data-tv] .alerta::before{margin-top:calc(.7em - var(--tvq,14px)/2 - 2px)}
+[data-tv] .palco{margin-top:var(--tvm,16px);border-width:var(--tvb,9px);border-image-width:var(--tvb,9px)}
+[data-tv] .equipe{--tvc:calc(var(--tvk,1)*var(--tvf,1));margin-top:var(--tvm,16px);padding:calc(12px*var(--tvk,1)) calc(20px*var(--tvk,1)) calc(16px*var(--tvk,1));border-width:var(--tvb,9px);border-image-width:var(--tvb,9px)}
+[data-tv] .equipe[data-aberto]{grid-row:3;display:flex;flex-direction:column}
+[data-tv] .agenda,[data-tv] .fechar{display:none}
+[data-tv] .equipe h2{font-size:calc(28px*var(--tvk,1))}
+[data-tv] .equipe h3{font-size:calc(20px*var(--tvk,1))}
+[data-tv] .item{grid-template-columns:var(--tvi,48px) minmax(0,1fr) auto;padding:4px 6px}
+[data-tv] .item .retrato{width:var(--tvi,48px);height:var(--tvi,48px)}
+[data-tv] .item-linha{font-size:calc(18px*var(--tvk,1))}
+[data-tv] .cartao{font-size:calc(22px*var(--tvc,1))}
+[data-tv] .cartao-cabeca{grid-template-columns:var(--tvr,64px) minmax(0,1fr);column-gap:calc(12px*var(--tvc,1));margin:calc(4px*var(--tvc,1)) 0 calc(20px*var(--tvc,1))}
+[data-tv] .cartao-cabeca .retrato{width:var(--tvr,64px);height:var(--tvr,64px)}
+[data-tv] .cartao h2{font-size:calc(34px*var(--tvc,1))}
+[data-tv] .cartao-cabeca p{font-size:calc(20px*var(--tvc,1))}
+[data-tv] .cartao dt{margin:calc(18px*var(--tvc,1)) 0 calc(2px*var(--tvc,1));font-size:calc(18px*var(--tvc,1))}
+[data-tv] .cartao dt:first-child{margin-top:0}
+[data-tv] .cartao dd small{font-size:calc(18px*var(--tvc,1))}
+[data-tv] .cartao ul{gap:calc(4px*var(--tvc,1))}
+[data-tv] .baloes[data-tam] .balao{font-size:calc(22px*var(--tvk,1))}
+.rodizio{display:none}
+[data-tv] .equipe[data-aberto] .rodizio{display:flex;gap:calc(8px*var(--tvk,1));list-style:none;margin:auto 0 0;padding:var(--tvm,16px) 0 0}
+[data-tv] .rodizio li{flex:1;display:flex;flex-direction:column;align-items:center;gap:calc(4px*var(--tvk,1));padding:calc(6px*var(--tvk,1)) 0;border:var(--tvb,9px) solid transparent;font-size:calc(18px*var(--tvk,1));color:var(--suave);white-space:nowrap}
+[data-tv] .rodizio li[data-atual]{border-image:var(--px-apertado) 3 fill/var(--tvb,9px) stretch;color:var(--texto)}
+[data-tv] .rodizio .retrato{width:var(--tvi,48px);height:var(--tvi,48px)}
 </style>
 </head>
 <body>
@@ -1413,6 +1454,8 @@ const CENA = { palco: null, cv: null, cx: null, buf: null, bx: null, s: 1, vw: M
 const MQ_REDUZIDO = typeof matchMedia === 'function' ? matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
 function movimento() { return !MQ_REDUZIDO.matches; }
 const MQ_CELULAR = typeof matchMedia === 'function' ? matchMedia('(max-width: 759px)') : { matches: false };
+const modoTV = () => document.documentElement.hasAttribute('data-tv');
+function celular() { return MQ_CELULAR.matches && !modoTV(); } // no modo TV nunca é celular: sem gaveta
 // seleção mudou com o movimento reduzido (1 quadro por segundo): desenha já
 function redesenhar() { if (CENA.cx && !movimento()) desenharQuadro(performance.now()); }
 
@@ -1627,16 +1670,23 @@ function desenharQuadro(t) {
 // coluna da direita com a sobra: a cena fica com a maior escala inteira que cabe
 const LADO = { min: 280, max: 440 };
 function ajustarCena() {
-  const dpr = window.devicePixelRatio || 1, app = CENA.palco.parentElement, cel = MQ_CELULAR.matches;
-  const borda = cel ? 0 : 12;
+  const dpr = window.devicePixelRatio || 1, app = CENA.palco.parentElement, cel = celular();
+  let lim = LADO;
+  if (modoTV()) { // a TV é um quadro 16:9 que cresce inteiro: letras e coluna em proporção, o resto em pixel inteiro
+    const m = medidasTV(app.clientWidth);
+    const vars = { '--tvk': m.k.toFixed(3), '--tvb': m.borda + 'px', '--tvq': m.quadrado + 'px', '--tvr': m.retrato + 'px', '--tvi': m.item + 'px', '--tvm': m.margem + 'px' };
+    for (const [n, v] of Object.entries(vars)) if (app.style.getPropertyValue(n) !== v) app.style.setProperty(n, v);
+    lim = m.lado;
+  }
+  const borda = cel ? 0 : 2 * (parseFloat(getComputedStyle(CENA.palco).borderLeftWidth) || 0);
   let w, h;
   if (cel) { w = CENA.palco.clientWidth; h = Math.max(MUNDO.H, innerHeight * 0.6); }
   else {
     const cs = getComputedStyle(app);
     const total = app.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - (parseFloat(cs.columnGap) || 0);
     h = CENA.palco.clientHeight; // a moldura é do palco: clientHeight já não conta a borda
-    const p = escala(total - LADO.min - borda, h, dpr);
-    const lado = Math.max(LADO.min, Math.min(LADO.max, Math.floor(total - AREA_SEGURA * p.s / dpr - borda)));
+    const p = escala(total - lim.min - borda, h, dpr);
+    const lado = Math.max(lim.min, Math.min(lim.max, Math.floor(total - AREA_SEGURA * p.s / dpr - borda)));
     if (app.style.getPropertyValue('--lado') !== lado + 'px') app.style.setProperty('--lado', lado + 'px');
     w = total - lado - borda;
   }
@@ -1656,6 +1706,7 @@ function ajustarCena() {
     CENA.camada.dataset.tam = px < 1.5 ? 'p' : px < 2.5 ? 'm' : 'g';
   }
   desenharQuadro(performance.now());
+  if (CENA.aoAjustar) CENA.aoAjustar();
 }
 function montarCena(alvo) {
   CENA.palco = document.createElement('div');
@@ -2844,6 +2895,9 @@ function pngDe(linhas) {
 }
 const CAUDA = ['.kwwwk.', '..kwk..', '...k...'];
 const ICONE_TEMA = ['..kkkkk..', '.kwwwkkk.', 'kwwwwkkkk', 'kwwwwkkkk', 'kwwwwkkkk', 'kwwwwkkkk', 'kwwwwkkkk', '.kwwwkkk.', '..kkkkk..'];
+const ICONE_SOM = ['...k.....', '..kk...k.', 'kkwk.k..k', 'kwwk..k.k', 'kwwk..k.k', 'kwwk..k.k', 'kkwk.k..k', '..kk...k.', '...k.....'];
+const ICONE_MUDO = ['...k.....', '..kk.....', 'kkwk.....', 'kwwk.k.k.', 'kwwk..k..', 'kwwk.k.k.', 'kkwk.....', '..kk.....', '...k.....'];
+const ICONE_TV = ['.k.....k.', '..k...k..', 'kkkkkkkkk', 'kwwwwwwwk', 'kwwwwwwwk', 'kwwwwwwwk', 'kwwwwwwwk', 'kkkkkkkkk', '.k.....k.'];
 const MARCA_ALERTA = { // o mesmo "!" que aparece em cima dos robôs
   ruim: ['.RRRRR.', 'RwwrwwR', 'RwwrwwR', 'RwwrwwR', 'RwwwwwR', 'RwwrwwR', '.RRRRR.'],
   aviso: ['.kkkkk.', 'kYYkYYk', 'kYYkYYk', 'kYYkYYk', 'kYYYYYk', 'kYYkYYk', '.kkkkk.'],
@@ -2891,14 +2945,17 @@ function montarInterface(alvo, fonte) {
   const limpar = [];
   const ouvir = (quem, tipo, f) => { quem.addEventListener(tipo, f); limpar.push(() => quem.removeEventListener(tipo, f)); };
   let origemFoco = null, semRolar = false, assFaixa = null, assAgenda = null, assCartao = null;
-  const cel = () => MQ_CELULAR.matches;
+  const cel = celular;
 
   // topo: título, hora de Brasília, idade dos dados, saúde e botões
   const hora = el('span', { class: 'topo-hora' }), dados = el('span', { class: 'topo-dados' }), saudeEl = el('span', { class: 'topo-saude' });
   const temaBt = el('button', { class: 'bt', type: 'button', 'data-acao': 'tema', 'aria-pressed': String(document.documentElement.dataset.tema === 'escuro') },
     el('img', { class: 'icone', src: pngDe(ICONE_TEMA), alt: '', width: 18, height: 18 }), el('span', { class: 'bt-texto' }, 'Tema escuro'));
   ouvir(temaBt, 'click', () => aplicarTema(document.documentElement.dataset.tema === 'escuro' ? 'claro' : 'escuro', true));
-  const botoesTopo = el('div', { class: 'topo-botoes' }, temaBt);
+  const botaoTopo = (acao, icone, texto) => el('button', { class: 'bt', type: 'button', 'data-acao': acao, 'aria-pressed': 'false' },
+    el('img', { class: 'icone', src: pngDe(icone), alt: '', width: 18, height: 18 }), el('span', { class: 'bt-texto' }, texto));
+  const somBt = botaoTopo('som', ICONE_MUDO, 'Som'), tvBt = botaoTopo('tv', ICONE_TV, 'Modo TV');
+  const botoesTopo = el('div', { class: 'topo-botoes' }, somBt, tvBt, temaBt);
   const topo = el('header', { class: 'topo' }, el('h1', null, 'Escritório'), hora, dados, saudeEl, botoesTopo);
 
   // faixa de alertas (some quando está tudo certo)
@@ -2928,7 +2985,11 @@ function montarInterface(alvo, fonte) {
     el('h3', null, 'Contas'), el('ul', { class: 'lista' }, Object.keys(CONTAS).map(item)),
     el('h3', null, 'Robôs'), el('ul', { class: 'lista' }, IDS_ROBOS.map(item)));
   const cartao = el('div', { class: 'cartao', id: 'cartao', hidden: true, role: 'region', 'aria-labelledby': 'cartao-titulo' });
-  const equipe = el('aside', { class: 'equipe', 'aria-label': 'Equipe' }, lista, cartao);
+  // modo TV: as 4 contas do rodízio, com a que está na tela marcada (repete o cartão; só para quem olha de longe)
+  const rodizio = el('ol', { class: 'rodizio', 'aria-hidden': 'true' }, Object.keys(CONTAS).map(id =>
+    el('li', { 'data-id': id }, el('img', { class: 'retrato', src: retrato(id), alt: '', width: 32, height: 32 }), el('span', null, CONTAS[id].curto))));
+  const marcarRodizio = () => { for (const li of rodizio.children) li.toggleAttribute('data-atual', li.dataset.id === SEL.id); };
+  const equipe = el('aside', { class: 'equipe', 'aria-label': 'Equipe' }, lista, cartao, rodizio);
 
   // agenda de hoje: uma raia por conta, de 0h a 24h, com a linha do agora
   const passado = el('i', { class: 'passado' }), agoraEl = el('i', { class: 'agora' });
@@ -2949,7 +3010,7 @@ function montarInterface(alvo, fonte) {
     SEL.realce = id;
     redesenhar();
   }
-  function abrir(id, origem, doCanvas) {
+  function abrir(id, origem, doCanvas, focar = true) {
     if (!IDS_EQUIPE.includes(id)) return;
     if (SEL.id && botoes[SEL.id]) botoes[SEL.id].setAttribute('aria-expanded', 'false');
     SEL.id = id;
@@ -2960,8 +3021,10 @@ function montarInterface(alvo, fonte) {
     desenharCartao();
     cartao.hidden = false;
     equipe.setAttribute('data-aberto', '');
+    marcarRodizio();
+    caber();
     const t = cartao.querySelector('h2');
-    if (t) t.focus({ preventScroll: !cel() && !!doCanvas });
+    if (t && focar) t.focus({ preventScroll: !cel() && !!doCanvas });
     if (ui.aoSelecionar) ui.aoSelecionar(id);
     redesenhar();
   }
@@ -2971,13 +3034,15 @@ function montarInterface(alvo, fonte) {
     equipe.removeAttribute('data-aberto');
     if (SEL.id && botoes[SEL.id]) botoes[SEL.id].setAttribute('aria-expanded', 'false');
     SEL.id = null;
+    marcarRodizio();
     const o = origemFoco;
     origemFoco = null;
     if (o && o.isConnected) o.focus({ preventScroll: semRolar });
     if (ui.aoSelecionar) ui.aoSelecionar(null);
     redesenhar();
   }
-  ouvir(document, 'keydown', ev => { if (ev.key === 'Escape' && !cartao.hidden) { ev.preventDefault(); fechar(); } });
+  // no modo TV o Esc é para sair do modo (montarTV), não para fechar o cartão da conta em foco
+  ouvir(document, 'keydown', ev => { if (ev.key === 'Escape' && !cartao.hidden && !modoTV()) { ev.preventDefault(); fechar(); } });
 
   const st = s => el('span', { class: 'st', 'data-tipo': s.tipo }, s.rotulo);
   const rede = r => {
@@ -3023,6 +3088,17 @@ function montarInterface(alvo, fonte) {
         fecharBt),
       el('dl', null, pares));
     if (focado) { const f = cartao.querySelector(`[data-foco="${focado}"]`) || cartao.querySelector('h2'); f.focus({ preventScroll: true }); }
+    if (!cartao.hidden) caber();
+  }
+  // modo TV: o cartão tem de caber inteiro na coluna (ninguém rola a tela da TV); se não cabe, as letras dele encolhem
+  function caber() {
+    if (!modoTV()) return;
+    let f = 1;
+    equipe.style.setProperty('--tvf', '1');
+    while (equipe.scrollHeight > equipe.clientHeight + 1 && f > 0.6) {
+      f = Math.round(f * 100 - 5) / 100;
+      equipe.style.setProperty('--tvf', String(f));
+    }
   }
 
   function desenharFaixa(al, forcar) {
@@ -3118,7 +3194,7 @@ function montarInterface(alvo, fonte) {
     for (const f of limpar) f();
     SEL.id = SEL.realce = null;
   }
-  const ui = { atualizar, tique, avisar, abrir, fechar, destruir, botoes, aoSelecionar: null };
+  const ui = { atualizar, tique, avisar, abrir, fechar, destruir, botoes, aoSelecionar: null, caber, bt: { tema: temaBt, som: somBt, tv: tvBt } };
   atualizar();
   return ui;
 }
@@ -3157,7 +3233,7 @@ function montarBaloes(fonte, abrir) {
   const medir = texto => { regua.textContent = texto; return { texto, w: regua.offsetWidth, h: regua.offsetHeight }; };
   function girar() {
     vez++;
-    const e = fonte.estado() || {}, ms = fonte.agora(), max = MQ_CELULAR.matches ? 2 : 3;
+    const e = fonte.estado() || {}, ms = fonte.agora(), max = celular() ? 2 : 3;
     const urgentes = new Set();
     for (const a of SIM.atores) if (a.marca || (a.plano && a.plano.tipo === 'entrega')) urgentes.add(a.id);
     for (const a of calcAlertas(e, ms)) if (a.nivel === 'ruim' && CONTAS[a.alvo]) urgentes.add(a.alvo);
@@ -3197,6 +3273,105 @@ function montarBaloes(fonte, abrir) {
     }
   }
   return { girar, posicionar, estado: () => ativos.map(a => ({ id: a.id, texto: a.el.textContent, visivel: a.el.style.visibility === 'visible' })) };
+}
+
+// =====================================================================
+// MODO TV E SOM
+// TV: 16:9, letras maiores, sem gaveta, o cartão passa pelas 4 contas a cada
+// 20 s e a tela fica acesa (Wake Lock, quando o navegador tem). Som: bipes
+// 8-bit feitos na hora com WebAudio, só depois que a pessoa liga.
+// =====================================================================
+const TV_TROCA_MS = 20e3;
+// medidas a partir da largura do quadro 16:9 (1920 = TV 1080p): letras e coluna em proporção; moldura,
+// quadradinhos e retratos em múltiplos inteiros do pixel da arte. Sem teto: TV 4K com escala 100% dobra tudo.
+function medidasTV(largura) {
+  const k = largura / 1920, u = Math.max(2, Math.round(3 * k));
+  return {
+    k, borda: 3 * u, quadrado: Math.max(8, Math.round(14 * k)),
+    retrato: 16 * Math.max(2, Math.round(4 * k)), item: 16 * Math.max(2, Math.round(3 * k)),
+    margem: Math.max(8, Math.round(16 * k)), lado: { min: Math.round(360 * k), max: Math.round(640 * k) },
+  };
+}
+// tela deitada de pelo menos 960×500 (TVs 1080p com dpr 2 dizem 960×540); no celular as letras ficariam ilegíveis
+function cabeTV(w, h) { return w >= 960 && h >= 500; }
+function proximaConta(atual) {
+  const ids = Object.keys(CONTAS);
+  return ids[(ids.indexOf(atual) + 1) % ids.length];
+}
+function montarTV(ui) {
+  const raiz = document.documentElement;
+  let ligado = false, vez = null, trava = null, cheia = false;
+  async function manterAcesa() {
+    if (!ligado || trava || document.visibilityState !== 'visible' || !navigator.wakeLock) return;
+    try {
+      trava = await navigator.wakeLock.request('screen');
+      trava.addEventListener('release', () => { trava = null; });
+    } catch (e) { trava = null; } // sem permissão ou sem suporte: a TV só não fica acesa sozinha
+  }
+  function agendar() {
+    clearTimeout(vez);
+    if (ligado) vez = setTimeout(() => ui.abrir(proximaConta(SEL.id), null, true, false), TV_TROCA_MS);
+  }
+  function ligar(v, { telaCheia = true } = {}) {
+    ligado = !!v;
+    raiz.toggleAttribute('data-tv', ligado);
+    ui.bt.tv.setAttribute('aria-pressed', String(ligado));
+    ajustarCena(); // antes de abrir o cartão: os balões medem com as letras do modo novo
+    if (ligado) {
+      if (!CONTAS[SEL.id]) ui.abrir(proximaConta(null), null, true, false);
+      manterAcesa();
+      if (telaCheia && raiz.requestFullscreen && !document.fullscreenElement) raiz.requestFullscreen().then(() => { cheia = true; }, () => {});
+    } else {
+      cheia = false;
+      if (trava) trava.release().catch(() => {});
+      if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(() => {});
+    }
+    agendar();
+    ui.avisar(ligado ? 'Modo TV ligado: a conta na tela troca a cada 20 segundos. Esc ou F para sair.' : 'Modo TV desligado.');
+  }
+  document.addEventListener('visibilitychange', manterAcesa); // o navegador solta a trava quando a aba some
+  // saiu da tela cheia pelo navegador (Esc, gesto): sai do modo TV junto
+  document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && cheia) { cheia = false; if (ligado) ligar(false); } });
+  return { ligar, agendar, alternar: () => ligar(!ligado), get ligado() { return ligado; } };
+}
+
+function somSalvo(v) { return v === '1'; }
+function lerSomSalvo() { try { return somSalvo(localStorage.getItem('escritorio.som')); } catch (e) { return false; } }
+function salvarSom(lig) { try { localStorage.setItem('escritorio.som', lig ? '1' : '0'); } catch (e) { /* sem armazenamento: vale só nesta visita */ } }
+const BIPES = { // [Hz, começo em s, duração em s], onda quadrada
+  postado: [[784, 0, 0.07], [1175, 0.08, 0.12]],
+  liga: [[523, 0, 0.05], [784, 0.06, 0.07]],
+};
+// o áudio só nasce num clique ou tecla (regra do navegador); até lá, ligado mas mudo
+function criarSom(Ctx = window.AudioContext || window.webkitAudioContext || null) {
+  let ligado = false, ctx = null;
+  function audio() {
+    if (!ctx && Ctx) try { ctx = new Ctx(); } catch (e) { Ctx = null; }
+    if (ctx && ctx.state === 'suspended' && ctx.resume) ctx.resume().catch(() => {});
+    return ctx;
+  }
+  return {
+    get ligado() { return ligado; },
+    ligar(v, gesto = true) { ligado = !!v; if (ligado && gesto) audio(); },
+    destravar() { if (ligado) audio(); },
+    tocar(tipo) {
+      const notas = BIPES[tipo];
+      if (!ligado || !ctx || !notas) return false;
+      const t0 = ctx.currentTime + 0.02;
+      for (const [hz, ini, dur] of notas) {
+        const o = ctx.createOscillator(), g = ctx.createGain(), t = t0 + ini;
+        o.type = 'square';
+        o.frequency.value = hz;
+        g.gain.setValueAtTime(0.0001, t);
+        g.gain.exponentialRampToValueAtTime(0.05, t + 0.005);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+        o.connect(g).connect(ctx.destination);
+        o.start(t);
+        o.stop(t + dur + 0.02);
+      }
+      return true;
+    },
+  };
 }
 
 // =====================================================================
@@ -4132,6 +4307,99 @@ teste('interface: legenda da agenda só com os estados que aparecem hoje', () =>
   comInterface({}, caixa => verdade(caixa.querySelector('.agenda .legenda').hidden, 'sem post hoje, sem legenda'));
 });
 
+teste('TV: o foco passa pelas 4 contas em ordem, a cada 20 s, e volta ao Nino', () => {
+  igual(['nino', 'cidade', 'roca', 'pai', 'carteiro', null].map(proximaConta), ['cidade', 'roca', 'pai', 'nino', 'nino', 'nino']);
+  igual(TV_TROCA_MS, 20000);
+});
+teste('TV: as letras crescem com o quadro e a moldura fica em pixel inteiro', () => {
+  const m = l => { const r = medidasTV(l); return [+r.k.toFixed(2), r.borda, r.quadrado, r.retrato, r.item, r.margem, r.lado.min, r.lado.max]; };
+  igual(m(1920), [1, 9, 14, 64, 48, 16, 360, 640], 'TV 1080p');
+  igual(m(960), [0.5, 6, 8, 32, 32, 8, 180, 320], 'TV que se apresenta com 960 px (dpr 2): mesma proporção da 1080p');
+  igual(m(3840), [2, 18, 28, 128, 96, 32, 720, 1280], 'TV 4K com escala 100%');
+  igual([cabeTV(1920, 1080), cabeTV(960, 540), cabeTV(1366, 650), cabeTV(844, 390), cabeTV(768, 1024)], [true, true, true, false, false], 'celular e tablet em pé ficam sem modo TV');
+});
+teste('TV: a faixa do rodízio mostra as 4 contas e marca a que está na tela', () => {
+  comInterface(estadoDe(brutoExemplo()), (caixa, ui) => {
+    const tira = caixa.querySelector('.rodizio');
+    verdade(!!tira, 'a faixa existe');
+    igual([...tira.children].map(li => li.dataset.id), ['nino', 'cidade', 'roca', 'pai']);
+    const atual = () => [...tira.querySelectorAll('[data-atual]')].map(li => li.dataset.id);
+    ui.abrir('roca', null, true, false);
+    igual(atual(), ['roca']);
+    ui.abrir('carteiro', null, true, false);
+    igual(atual(), [], 'robô no cartão: nenhuma conta marcada');
+    ui.abrir('pai', null, true, false);
+    ui.fechar();
+    igual(atual(), []);
+  });
+});
+teste('TV: Esc fica para sair do modo TV e não fecha o cartão', () => {
+  comInterface(estadoDe(brutoExemplo()), (caixa, ui) => {
+    const raiz = document.documentElement;
+    ui.abrir('nino', null, true, false);
+    raiz.setAttribute('data-tv', '');
+    try { document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); }
+    finally { raiz.removeAttribute('data-tv'); }
+    verdade(!caixa.querySelector('.cartao').hidden, 'o cartão continua aberto');
+  });
+});
+teste('TV: o cartão encolhe as letras até caber inteiro na coluna (ninguém rola a tela da TV)', () => {
+  comInterface(estadoDe(brutoExemplo()), (caixa, ui) => {
+    const raiz = document.documentElement, eq = caixa.querySelector('.equipe');
+    raiz.setAttribute('data-tv', '');
+    try {
+      ui.abrir('nino', null, true, false);
+      eq.style.cssText = 'height:auto;overflow-y:auto';
+      const natural = eq.scrollHeight;
+      eq.style.height = Math.round(natural * 0.8) + 'px';
+      ui.caber();
+      const f = parseFloat(eq.style.getPropertyValue('--tvf'));
+      verdade(f < 1 && f >= 0.6, 'encolheu para ' + f);
+      verdade(eq.scrollHeight <= eq.clientHeight + 1, 'coube: ' + eq.scrollHeight + ' em ' + eq.clientHeight);
+      eq.style.height = natural * 2 + 'px';
+      ui.caber();
+      igual(eq.style.getPropertyValue('--tvf'), '1', 'com espaço, volta ao tamanho cheio');
+    } finally { raiz.removeAttribute('data-tv'); }
+  });
+});
+teste('som: desligado por padrão; sem ligar, nem cria o áudio', () => {
+  let criados = 0, notas = 0;
+  class AudioFalso {
+    constructor() { criados++; this.state = 'running'; this.currentTime = 0; this.destination = {}; }
+    createOscillator() { notas++; return { type: '', frequency: { value: 0, setValueAtTime() {} }, connect: x => x, start() {}, stop() {} }; }
+    createGain() { return { gain: { setValueAtTime() {}, exponentialRampToValueAtTime() {} }, connect: x => x }; }
+    resume() { return Promise.resolve(); }
+  }
+  const som = criarSom(AudioFalso);
+  igual([som.ligado, som.tocar('postado'), criados, notas], [false, false, 0, 0], 'desligado: silêncio, nem cria o áudio');
+  som.ligar(true);
+  igual([som.tocar('postado'), criados], [true, 1]);
+  verdade(notas >= 2, 'bipe de pelo menos duas notas');
+  som.ligar(false);
+  igual(som.tocar('postado'), false, 'desligou: para de tocar');
+  igual([somSalvo(null), somSalvo('0'), somSalvo('1')], [false, false, true], 'só começa ligado com a preferência salva');
+  const mudo = criarSom(null);
+  mudo.ligar(true);
+  igual(mudo.tocar('postado'), false, 'navegador sem WebAudio: silêncio, sem erro');
+});
+teste('interface: botões Som e Modo TV no topo, com estado para leitor de tela', () => {
+  comInterface(estadoDe(brutoExemplo()), (caixa, ui) => {
+    const som = caixa.querySelector('[data-acao="som"]'), tv = caixa.querySelector('[data-acao="tv"]');
+    verdade(!!som && !!tv, 'os dois botões existem');
+    igual([som.getAttribute('aria-pressed'), tv.getAttribute('aria-pressed')], ['false', 'false'], 'som e TV começam desligados');
+    verdade(ui.bt.som === som && ui.bt.tv === tv, 'a interface entrega os botões a quem cuida do som e da TV');
+  });
+});
+teste('interface: a troca automática da TV abre o cartão sem roubar o foco', () => {
+  comInterface(estadoDe(brutoExemplo()), (caixa, ui) => {
+    const bt = caixa.querySelector('[data-acao="tema"]');
+    bt.focus();
+    ui.abrir('cidade', null, true, false);
+    verdade(!caixa.querySelector('.cartao').hidden, 'cartão aberto');
+    verdade(document.activeElement === bt, 'o foco ficou onde estava');
+  });
+});
+
 // =====================================================================
 // INÍCIO
 // =====================================================================
@@ -4148,7 +4416,29 @@ else {
   const fonte = { estado: () => ESTADO, agora, ator: id => SIM.atores.find(a => a.id === id) || null };
   const ui = montarInterface(app, fonte);
   const bal = montarBaloes(fonte, id => ui.abrir(id, null, true));
-  ui.aoSelecionar = () => bal.girar();
+  const tv = montarTV(ui);
+  CENA.aoAjustar = () => ui.caber(); // a coluna da TV mudou de tamanho: o cartão volta a caber
+  ui.aoSelecionar = () => { bal.girar(); tv.agendar(); }; // escolha de quem olha segura a TV por mais 20 s
+  ui.bt.tv.addEventListener('click', () => tv.alternar());
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape' && tv.ligado) { ev.preventDefault(); tv.ligar(false); return; }
+    if (ev.key !== 'f' && ev.key !== 'F' || ev.ctrlKey || ev.metaKey || ev.altKey || ev.repeat) return;
+    if (/^(INPUT|TEXTAREA|SELECT)$/.test(ev.target.tagName) || ev.target.isContentEditable) return;
+    if (!tv.ligado && !cabeTV(innerWidth, innerHeight)) return; // tela pequena: sem modo TV (o botão também some)
+    ev.preventDefault();
+    tv.alternar();
+  });
+  // som: desligado até a pessoa ligar; a escolha fica salva neste navegador
+  const som = criarSom();
+  const mostrarSom = () => {
+    ui.bt.som.setAttribute('aria-pressed', String(som.ligado));
+    ui.bt.som.querySelector('img').src = pngDe(som.ligado ? ICONE_SOM : ICONE_MUDO);
+  };
+  som.ligar(lerSomSalvo(), false);
+  mostrarSom();
+  ui.bt.som.addEventListener('click', () => { som.ligar(!som.ligado); salvarSom(som.ligado); mostrarSom(); som.tocar('liga'); });
+  for (const tipo of ['pointerdown', 'keydown']) document.addEventListener(tipo, () => som.destravar(), true);
+  AO_EVENTO.push((tipo, dados, sim) => { if (sim === SIM && tipo === 'postado') som.tocar('postado'); });
   CENA.aoDesenhar = () => bal.posicionar();
   // clique no canvas abre o cartão de quem está ali; o ponteiro em cima mostra a mira branca
   const quem = ev => alvoNoPonto(CENA.vx + ev.offsetX * CENA.dpr / CENA.s, ev.offsetY * CENA.dpr / CENA.s);
@@ -4182,6 +4472,9 @@ else {
   };
   window.__ui = { abrir: id => ui.abrir(id, null, true), fechar: () => ui.fechar(), sel: () => SEL.id, baloes: () => bal.estado(),
     escala: () => ({ s: CENA.s, vw: CENA.vw, dpr: CENA.dpr, lado: getComputedStyle(app).getPropertyValue('--lado') }) };
+  // pela URL não dá para pedir tela cheia (o navegador exige um clique); em tela pequena o ?tv=1 não vale
+  if (PARAM.tv && cabeTV(innerWidth, innerHeight)) tv.ligar(true, { telaCheia: false });
+  window.__tv = { ligado: () => tv.ligado, alternar: () => tv.alternar(), som: () => som.ligado };
   iniciarDados();
 }
 }
