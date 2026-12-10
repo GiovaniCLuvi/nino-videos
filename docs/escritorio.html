@@ -78,6 +78,155 @@ const DESLOC = deslocamentoHora(PARAM.hora, Date.now());
 function agora() { return Date.now() + DESLOC; }
 
 // =====================================================================
+// PALETA: 32 cores fechadas. Tudo (canvas e HTML) sai daqui.
+// Cada cor tem uma chave de 1 caractere usada nos desenhos em texto.
+// =====================================================================
+const PALETA = [
+  // neutros ameixa: contorno, sombras, papel
+  { k: 'k', hex: '#1b1525', nome: 'tinta' },
+  { k: 'K', hex: '#2d2433', nome: 'funda' },
+  { k: 'd', hex: '#463a4d', nome: 'sombra' },
+  { k: 'm', hex: '#6f6072', nome: 'malva' },
+  { k: 'g', hex: '#a5939b', nome: 'cinza' },
+  { k: 'l', hex: '#d8cac2', nome: 'claro' },
+  { k: 'w', hex: '#fff6e6', nome: 'papel' },
+  // madeira e parede
+  { k: 'b', hex: '#4e2c22', nome: 'tronco' },
+  { k: 'B', hex: '#7e4a33', nome: 'madeira-escura' },
+  { k: 'o', hex: '#b4744a', nome: 'madeira' },
+  { k: 'O', hex: '#dba26f', nome: 'madeira-clara' },
+  { k: 'c', hex: '#f1dcb6', nome: 'creme' },
+  // contas: escuro (contorno), base, claro
+  { k: '1', hex: '#8a4a1c', nome: 'nino-escuro' },
+  { k: '2', hex: '#e8a33d', nome: 'nino' },
+  { k: '3', hex: '#ffd98e', nome: 'nino-claro' },
+  { k: '4', hex: '#3b2a78', nome: 'cidade-escuro' },
+  { k: '5', hex: '#7b5cd6', nome: 'cidade' },
+  { k: '6', hex: '#b9a7f4', nome: 'cidade-claro' },
+  { k: '7', hex: '#1d5733', nome: 'roca-escuro' },
+  { k: '8', hex: '#3f9b54', nome: 'roca' },
+  { k: '9', hex: '#9ed98b', nome: 'roca-claro' },
+  { k: 'x', hex: '#173d78', nome: 'pai-escuro' },
+  { k: 'y', hex: '#2f7fd1', nome: 'pai' },
+  { k: 'z', hex: '#95c9f5', nome: 'pai-claro' },
+  // pele, alerta, luz, céu, metal
+  { k: 'p', hex: '#f3c39b', nome: 'pele' },
+  { k: 'P', hex: '#c98559', nome: 'pele-morena' },
+  { k: 'r', hex: '#d63c3c', nome: 'vermelho' },
+  { k: 'R', hex: '#6b1a2c', nome: 'vinho' },
+  { k: 'Y', hex: '#ffe36e', nome: 'luz' },
+  { k: 'n', hex: '#1d2452', nome: 'ceu-noite' },
+  { k: 's', hex: '#f08a6c', nome: 'coral' },
+  { k: 'a', hex: '#8ea6bd', nome: 'aco' },
+];
+const COR = Object.fromEntries(PALETA.map(c => [c.k, c.hex]));
+const RGB = Object.fromEntries(PALETA.map(c => [c.k, [1, 3, 5].map(i => parseInt(c.hex.slice(i, i + 2), 16))]));
+
+// Luz = troca de cor DENTRO da paleta (nunca transparência). 'dia' é a identidade.
+// Pares "de>para"; o que não aparece fica igual.
+function mapaLuz(pares) {
+  const m = Object.fromEntries(PALETA.map(c => [c.k, c.k]));
+  for (const par of pares.trim().split(/\s+/)) m[par[0]] = par[2];
+  return m;
+}
+const LUZ = {
+  // um tom abaixo, puxando para o frio
+  sombra: mapaLuz('K>k d>K m>d g>m l>g w>l b>k B>b o>B O>o c>l 1>b 2>1 3>2 4>k 5>4 6>5 7>k 8>7 9>8 x>n y>x z>y p>P P>B r>R R>k Y>2 n>k s>P a>m'),
+  // pôr do sol: claros esquentam
+  tarde: mapaLuz('w>c c>O l>O g>P O>2 z>l a>g'),
+  // noite sem lâmpada: escuros um tom abaixo, claros dois, frio; luz e céu ficam
+  noite: mapaLuz('K>k d>K m>d g>d l>m w>g b>k B>b o>B O>o c>m 1>b 2>1 3>2 4>k 5>4 6>5 7>k 8>7 9>8 x>n y>x z>y p>P P>B r>R R>k s>P a>m'),
+  // perto da lâmpada à noite: quente e quase dia
+  acesa: mapaLuz('l>c g>l a>l z>l'),
+};
+
+// =====================================================================
+// FONTE 3×5 (texto dentro do canvas: placa, telinhas, medidores)
+// =====================================================================
+const FONTE = Object.fromEntries((
+  'A:.#./#.#/###/#.#/#.# B:##./#.#/##./#.#/##. C:.##/#../#../#../.## D:##./#.#/#.#/#.#/##. ' +
+  'E:###/#../##./#../### F:###/#../##./#../#.. G:.##/#../#.#/#.#/.## H:#.#/#.#/###/#.#/#.# ' +
+  'I:###/.#./.#./.#./### J:..#/..#/..#/#.#/.#. K:#.#/#.#/##./#.#/#.# L:#../#../#../#../### ' +
+  'M:#.#/###/###/#.#/#.# N:##./#.#/#.#/#.#/#.# O:.#./#.#/#.#/#.#/.#. P:##./#.#/##./#../#.. ' +
+  'Q:.#./#.#/#.#/##./.## R:##./#.#/##./#.#/#.# S:.##/#../.#./..#/##. T:###/.#./.#./.#./.#. ' +
+  'U:#.#/#.#/#.#/#.#/### V:#.#/#.#/#.#/#.#/.#. W:#.#/#.#/###/###/#.# X:#.#/#.#/.#./#.#/#.# ' +
+  'Y:#.#/#.#/.#./.#./.#. Z:###/..#/.#./#../### ' +
+  '0:###/#.#/#.#/#.#/### 1:.#./##./.#./.#./### 2:##./..#/.#./#../### 3:##./..#/.#./..#/##. ' +
+  '4:#.#/#.#/###/..#/..# 5:###/#../##./..#/##. 6:.##/#../###/#.#/### 7:###/..#/.#./.#./.#. ' +
+  '8:###/#.#/###/#.#/### 9:###/#.#/###/..#/##. ' +
+  '.:././././# ,:./././#/# ::./#/./#/. +:.../.#./###/.#./... -:.../.../###/.../... ' +
+  '!:#/#/#/./# ?:##./..#/.#./.../.#. /:..#/..#/.#./#../#.. %:#.#/..#/.#./#../#.# ' +
+  '↑:.#./###/.#./.#./.#. ↓:.#./.#./.#./###/.#. _:../../../../..'
+).split(' ').filter(Boolean).map(s => [s[0], s.slice(2).split('/')]));
+FONTE[' '] = FONTE._; delete FONTE._;
+// todo texto desenhado no canvas precisa estar aqui (o teste confere os glifos)
+const TEXTOS_CANVAS = ['INTERNET', '0123456789', '.,:+-!?/%↑↓', 'NO AR', 'VOZ', 'FILA'];
+
+function largTexto(txt) {
+  let w = 0;
+  for (const ch of String(txt).toUpperCase()) w += (FONTE[ch] || FONTE[' '])[0].length + 1;
+  return Math.max(0, w - 1);
+}
+function textoPx(ctx, txt, x, y, k) {
+  ctx.fillStyle = COR[k];
+  for (const ch of String(txt).toUpperCase()) {
+    const g = FONTE[ch] || FONTE[' '];
+    for (let gy = 0; gy < 5; gy++) for (let gx = 0; gx < g[gy].length; gx++) if (g[gy][gx] === '#') ctx.fillRect(x + gx, y + gy, 1, 1);
+    x += g[0].length + 1;
+  }
+}
+
+// =====================================================================
+// PAINÉIS 9-SLICE (bordas em pixel da interface, desenhadas aqui)
+// 7×7: cantos de 3 px; o miolo estica. Moldura de madeira no claro, ameixa no escuro.
+// =====================================================================
+function NOVE(estilo, tema) {
+  const esc = tema === 'escuro';
+  const [o, hi, sh, f] = {
+    painel: esc ? 'kmKd' : 'bOBw',
+    botao: esc ? 'kgdm' : 'bwOc',
+    botaoApertado: esc ? 'kddm' : 'bOOc',
+    alerta: esc ? 'Rrrd' : 'Rrrw',
+  }[estilo] || 'kwww';
+  if (estilo === 'balao') return ['..kkk..', '.kwwwk.', 'kwwwwwk', 'kwwwwwk', 'kwwwwwk', '.kwwwk.', '..kkk..'];
+  const apertado = estilo === 'botaoApertado';
+  const linhas = [];
+  for (let y = 0; y < 7; y++) {
+    let s = '';
+    for (let x = 0; x < 7; x++) {
+      const borda = x === 0 || y === 0 || x === 6 || y === 6;
+      if (borda) s += (x === 0 || x === 6) && (y === 0 || y === 6) ? '.' : o;
+      else if (apertado) s += y === 1 || x === 1 ? sh : f;
+      else if (y === 1 && x < 5 || x === 1 && y < 6) s += hi;
+      else if (y === 5 || x === 5) s += sh;
+      else s += f;
+    }
+    linhas.push(s);
+  }
+  return linhas;
+}
+const cache9 = {};
+function painel9(estilo, tema) {
+  const chave = estilo + '/' + tema;
+  if (cache9[chave]) return cache9[chave];
+  const cv = document.createElement('canvas'); cv.width = 7; cv.height = 7;
+  const cx = cv.getContext('2d');
+  NOVE(estilo, tema).forEach((l, y) => [...l].forEach((ch, x) => { if (ch !== '.') { cx.fillStyle = COR[ch]; cx.fillRect(x, y, 1, 1); } }));
+  return (cache9[chave] = cv.toDataURL('image/png'));
+}
+
+// variáveis CSS: --<nome> para cada cor e --px-<estilo>-<tema> para cada 9-slice
+function publicarPaletaCSS() {
+  let css = ':root{' + PALETA.map(c => '--' + c.nome + ':' + c.hex).join(';');
+  for (const e of ['painel', 'botao', 'botaoApertado', 'alerta', 'balao'])
+    for (const t of ['claro', 'escuro']) css += ';--px-' + e + '-' + t + ':url(' + painel9(e, t) + ')';
+  const el = document.createElement('style');
+  el.id = 'paleta-css';
+  el.textContent = css + '}';
+  document.head.appendChild(el);
+}
+
+// =====================================================================
 // TESTES: executor mínimo; ?teste=1 roda tudo e publica window.__testes
 // =====================================================================
 const TESTES = [];
@@ -139,10 +288,67 @@ teste('parâmetros da URL', () => {
   igual(lerParametros('?tema=roxo').tema, null, 'tema desconhecido é ignorado');
 });
 
+// ---------------------------------------------------------------------
+// testes: paleta, luz, fonte e painéis
+// ---------------------------------------------------------------------
+teste('paleta: 32 cores únicas com as 4 das contas', () => {
+  igual(PALETA.length, 32);
+  igual(new Set(PALETA.map(c => c.k)).size, 32, 'chaves únicas');
+  igual(new Set(PALETA.map(c => c.hex)).size, 32, 'cores únicas');
+  igual(new Set(PALETA.map(c => c.nome)).size, 32, 'nomes únicos');
+  verdade(PALETA.every(c => c.k.length === 1 && c.k !== '.'), 'chave de 1 caractere, sem o ponto');
+  verdade(PALETA.every(c => /^#[0-9a-f]{6}$/.test(c.hex)), 'hex minúsculo de 6 dígitos');
+  for (const h of ['#e8a33d', '#7b5cd6', '#3f9b54', '#2f7fd1']) verdade(PALETA.some(c => c.hex === h), 'falta ' + h);
+  verdade(!PALETA.some(c => c.hex === '#000000'), 'sem preto puro');
+});
+teste('paleta: mapas de luz cobrem a paleta e não saem dela', () => {
+  for (const nome of ['sombra', 'tarde', 'noite', 'acesa']) {
+    for (const c of PALETA) verdade(LUZ[nome][c.k] && COR[LUZ[nome][c.k]], nome + ': ' + c.k + ' sem destino válido');
+  }
+  verdade(PALETA.every(c => LUZ.sombra[c.k] !== c.k || c.k === 'k'), 'sombra escurece tudo menos a tinta');
+});
+teste('fonte: glifos 3×5 e todo texto do canvas tem glifo', () => {
+  for (const [ch, g] of Object.entries(FONTE)) {
+    igual(g.length, 5, ch + ' altura');
+    verdade(g.every(l => l.length === g[0].length && l.length >= 1 && l.length <= 3 && /^[#.]+$/.test(l)), ch + ' largura');
+  }
+  for (const t of TEXTOS_CANVAS) for (const ch of t.toUpperCase()) verdade(FONTE[ch], 'sem glifo para "' + ch + '" em ' + t);
+  igual(largTexto('IN'), 3 + 1 + 3);
+  igual(largTexto('1.2'), 3 + 1 + 1 + 1 + 3);
+});
+teste('fonte: textoPx desenha os pixels do glifo', () => {
+  const cv = document.createElement('canvas'); cv.width = 4; cv.height = 6;
+  const cx = cv.getContext('2d', { willReadFrequently: true });
+  textoPx(cx, '1', 0, 0, 'k');
+  const d = cx.getImageData(0, 0, 3, 5).data;
+  const linhas = [];
+  for (let y = 0; y < 5; y++) { let s = ''; for (let x = 0; x < 3; x++) s += d[(y * 3 + x) * 4 + 3] === 255 ? '#' : '.'; linhas.push(s); }
+  igual(linhas, FONTE['1']);
+  igual([d[0 * 4], d[1 * 4]], [0, parseInt(COR.k.slice(1, 3), 16)], 'cor da tinta');
+});
+teste('painéis 9-slice: 7×7, só cores da paleta, cantos vazados', () => {
+  for (const estilo of ['painel', 'botao', 'botaoApertado', 'alerta', 'balao']) for (const tema of ['claro', 'escuro']) {
+    const l = NOVE(estilo, tema);
+    igual(l.length, 7, estilo + ' altura');
+    verdade(l.every(r => r.length === 7 && [...r].every(ch => ch === '.' || COR[ch])), estilo + '/' + tema + ': chave fora da paleta');
+    igual(l[0][0], '.', estilo + ' canto');
+    verdade(painel9(estilo, tema).startsWith('data:image/png'), 'dataURL');
+  }
+});
+teste('css: nenhuma cor fora da paleta', () => {
+  const css = [...document.querySelectorAll('style')].map(s => s.textContent).join('\n').replace(/url\([^)]*\)/g, 'url()');
+  verdade(!/\b(rgba?|hsla?|hwb|lab|lch|oklab|oklch|color-mix)\(/i.test(css), 'função de cor no CSS');
+  verdade(!/:\s*[^;{}]*\b(white|black|red|blue|green|gr[ae]y|silver|orange|purple|yellow|pink|brown)\b/i.test(css), 'cor por nome no CSS');
+  const validos = new Set(PALETA.map(c => c.hex));
+  for (const h of css.match(/#[0-9a-fA-F]{3,8}\b/g) || []) verdade(validos.has(h.toLowerCase()), 'cor fora da paleta no CSS: ' + h);
+  verdade(/--tinta:\s*#/.test(css), 'variáveis da paleta publicadas no CSS');
+});
+
 // =====================================================================
 // INÍCIO
 // =====================================================================
-if (/[?&]teste=1/.test(location.search)) rodarTestes(document.getElementById('app'));
+publicarPaletaCSS();
+if (PARAM.teste) rodarTestes(document.getElementById('app'));
 }
 </script>
 </body>
