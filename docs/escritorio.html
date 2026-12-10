@@ -9,7 +9,15 @@
 <title>Escritório</title>
 <style>
 body{margin:0;font:16px/1.5 monospace;background:var(--tinta);color:var(--papel)}
-.palco{position:relative;height:100vh;height:100dvh;overflow:hidden;display:flex;align-items:center;justify-content:center}
+#app.app-cena{display:flex;flex-direction:column;height:100vh;height:100dvh}
+.topo{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;padding:8px 16px;background:var(--funda);color:var(--papel);border-bottom:2px solid var(--tinta)}
+.topo h1{margin:0;font-size:18px}
+.topo-dados{color:var(--claro)}
+.topo-saude::before{content:'';display:inline-block;width:8px;height:8px;margin-right:6px;background:currentColor}
+.topo-saude[data-nivel=ok]{color:var(--roca-claro)}
+.topo-saude[data-nivel=aviso]{color:var(--luz)}
+.topo-saude[data-nivel=ruim]{color:var(--coral)}
+.palco{position:relative;flex:1;min-height:0;overflow:hidden;display:flex;align-items:center;justify-content:center}
 .cena{display:block;image-rendering:crisp-edges;image-rendering:pixelated}
 </style>
 </head>
@@ -1408,6 +1416,534 @@ function montarCena(alvo) {
 }
 
 // =====================================================================
+// DADOS: só GET em arquivos públicos do repositório e na API do GitHub.
+// Nada de token, POST ou IA. Guarda só o que a página mostra (nada
+// pessoal) e deixa o último dado bom no localStorage para abrir sem rede.
+// =====================================================================
+const RAW = 'https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/';
+const API = 'https://api.github.com/repos/GiovaniCLuvi/nino-videos/';
+const UMA_HORA = 3600e3, UM_DIA = 864e5;
+const CONTAS = {
+  nino: { nome: 'Nino', curto: 'Nino', arroba: 'nino.historia', cor: '2' },
+  cidade: { nome: 'Cidade Sem Regra', curto: 'Cidade', arroba: 'cidade.semregra', cor: '5' },
+  roca: { nome: 'Na roça da vó', curto: 'Roça', arroba: 'naroca.davo', cor: '8' },
+  pai: { nome: 'O pior pai da rua', curto: 'Pior Pai', arroba: 'opiorpai.darua', cor: 'y' },
+};
+const CONTA_POR_ARROBA = Object.fromEntries(Object.entries(CONTAS).map(([id, c]) => [c.arroba, id]));
+const NOME_REDE = { instagram: 'Instagram', tiktok: 'TikTok', youtube: 'YouTube' };
+const WORKFLOW = { postar: 'Postar vídeos', metricas: 'Métricas do dia', relogio: 'Relógio do robô' };
+
+// ---------------------------------------------------------------------
+// textos e números em pt-BR
+// ---------------------------------------------------------------------
+const SEMANA = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
+function fmtNum(n) { const s = String(Math.round(Math.abs(n))).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); return n < 0 ? '−' + s : s; }
+function fmtCompacto(n) {
+  const um = (v, suf) => (Math.round(v * 10) / 10).toFixed(1).replace(/\.0$/, '').replace('.', ',') + ' ' + suf;
+  return Math.abs(n) >= 1e6 ? um(n / 1e6, 'mi') : Math.abs(n) >= 1e4 ? um(n / 1e3, 'mil') : fmtNum(n);
+}
+function sinal(n) { return n > 0 ? '+' + fmtNum(n) : fmtNum(n); }
+function plural(n, um, varios) { return fmtNum(n) + ' ' + (n === 1 ? um : varios); }
+function curto(t, n) { t = String(t || ''); return t.length <= n ? t : t.slice(0, n - 1).trimEnd() + '…'; }
+function diasEntre(a, b) { return Math.round((Date.parse(a + 'T12:00:00Z') - Date.parse(b + 'T12:00:00Z')) / UM_DIA); }
+function somarDias(dia, n) { const d = new Date(dia + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); }
+function dataCurta(ms) { const p = partesBR(ms); return dois(p.dia) + '/' + dois(p.mes); }
+function quandoCurto(ms, agoraMs) {
+  const d = diasEntre(diaBR(ms), diaBR(agoraMs)), h = horaCurta(ms);
+  if (d === 0) return 'hoje ' + h;
+  if (d === 1) return 'amanhã ' + h;
+  if (d === -1) return 'ontem ' + h;
+  return (d > 1 && d < 7 ? SEMANA[partesBR(ms).sem] : dataCurta(ms)) + ' ' + h;
+}
+function duracao(ms) {
+  const min = Math.round(ms / 60e3);
+  return min < 60 ? plural(min, 'minuto', 'minutos') : min < 48 * 60 ? Math.round(min / 60) + ' h' : plural(Math.round(min / 1440), 'dia', 'dias');
+}
+
+// ---------------------------------------------------------------------
+// limpeza: cada arquivo vira só o que a página usa. Idempotente (o cache
+// passa por aqui de novo). Valor estranho vira vazio, nunca exceção.
+// ---------------------------------------------------------------------
+function objeto(v) { return v && typeof v === 'object' && !Array.isArray(v) ? v : null; }
+function texto(v, max = 120) { return v == null || typeof v === 'object' ? '' : String(v).replace(/\s+/g, ' ').trim().slice(0, max); }
+function numero(v) {
+  const n = typeof v === 'number' ? v : typeof v === 'string' && v.trim() !== '' ? Number(v) : NaN;
+  return isFinite(n) ? n : null;
+}
+const CHAVE_OK = /^[a-z0-9][\w.@-]{0,59}$/i; // nada de __proto__ e afins
+const HOSTS_OK = /^(www\.|m\.|vm\.)?(tiktok\.com|instagram\.com|youtube\.com|youtu\.be)$/;
+function linkSeguro(v) {
+  if (typeof v !== 'string') return null;
+  try {
+    const u = new URL(v);
+    if (u.protocol !== 'https:' || !HOSTS_OK.test(u.hostname)) return null;
+    for (const k of [...u.searchParams.keys()]) if (/^utm_/i.test(k)) u.searchParams.delete(k);
+    u.hash = '';
+    return u.toString();
+  } catch (e) { return null; }
+}
+function limparFila(f) {
+  f = objeto(f);
+  if (!f) return null;
+  const cfg = objeto(f.config) || {};
+  const posts = (Array.isArray(f.posts) ? f.posts : []).map(objeto).filter(Boolean).map(p => {
+    const redes = {};
+    for (const [r, v] of Object.entries(objeto(p.redes) || {})) {
+      const o = objeto(v);
+      if (o && CHAVE_OK.test(r)) redes[r] = { status: typeof o.status === 'string' ? o.status.slice(0, 40) : texto(o.status, 40) || null, em: parseData(o.em), link: linkSeguro(o.link) };
+    }
+    return { id: texto(p.id, 80), quando: parseData(p.quando), titulo: texto(p.titulo), tiktok_conta: texto(p.tiktok_conta, 60), redes };
+  });
+  return {
+    config: { redes_pausadas: (Array.isArray(cfg.redes_pausadas) ? cfg.redes_pausadas : []).map(x => texto(x, 20)), atraso_max_horas: numero(cfg.atraso_max_horas) ?? 3 },
+    posts,
+  };
+}
+function limparVideos(v) {
+  return (Array.isArray(v) ? v : []).map(objeto).filter(Boolean).slice(0, 80).map(x => ({
+    titulo: texto(x.titulo), data: parseData(x.data), views: numero(x.views), likes: numero(x.likes), link: linkSeguro(x.link),
+  }));
+}
+function limparMetricas(m) {
+  m = objeto(m);
+  if (!m) return null;
+  const mapa = o => {
+    const r = {};
+    for (const [k, v] of Object.entries(objeto(o) || {})) {
+      const x = objeto(v);
+      if (x && CHAVE_OK.test(k)) r[k] = { seguidores: numero(x.seguidores), videos: limparVideos(x.videos) };
+    }
+    return r;
+  };
+  return { atualizado: parseData(m.atualizado), redes: mapa(m.redes), contas: mapa(m.contas) };
+}
+function limparCreditos(c) {
+  c = objeto(c);
+  return c && { limite: numero(c.limite), usado: numero(c.usado), por_video: numero(c.por_video), renova: parseData(c.renova), lido_em: parseData(c.lido_em) };
+}
+function limparTendencias(t) {
+  if (t == null) return null;
+  const o = objeto(t);
+  const lista = Array.isArray(t) ? t : o ? o.tendencias || o.itens || o.temas || o.ideias || [] : [];
+  const itens = (Array.isArray(lista) ? lista : []).map(x => {
+    if (typeof x === 'string') return { tema: texto(x, 60), nota: null };
+    const i = objeto(x);
+    return i && { tema: texto(i.tema ?? i.titulo ?? i.nome ?? i.assunto ?? i.ideia, 60), nota: numero(i.nota ?? i.score ?? i.pontos ?? i.potencial) };
+  }).filter(x => x && x.tema);
+  itens.sort((a, b) => (b.nota ?? -1e9) - (a.nota ?? -1e9));
+  return { em: o ? parseData(o.atualizado ?? o.data ?? o.em) : NaN, itens: itens.slice(0, 5) };
+}
+function limparRuns(d) {
+  const lista = Array.isArray(d) ? d : objeto(d) && Array.isArray(d.workflow_runs) ? d.workflow_runs : [];
+  return lista.map(objeto).filter(Boolean).slice(0, 20).map(r => ({
+    id: numero(r.id), name: texto(r.name, 60), path: texto(r.path, 120), status: texto(r.status, 20), conclusion: texto(r.conclusion, 20) || null,
+    event: texto(r.event, 30), created_at: texto(r.created_at, 40), run_started_at: texto(r.run_started_at, 40) || null, updated_at: texto(r.updated_at, 40),
+  }));
+}
+function limparArquivos(d) {
+  return Array.isArray(d) ? d.map(x => typeof x === 'string' ? x : objeto(x) && x.name).filter(n => typeof n === 'string' && /^[\w.-]{1,80}$/.test(n)) : null;
+}
+// historico.csv: "data,rede,seguidores,views_somadas,videos"; vários por dia (vale o último)
+function lerHistorico(csv) {
+  const linhas = String(csv || '').replace(/^﻿/, '').split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+  if (!linhas.length) return {};
+  let cab = linhas[0].toLowerCase().split(',').map(s => s.trim());
+  const temCab = cab.includes('data') && cab.includes('rede');
+  if (!temCab) cab = ['data', 'rede', 'seguidores', 'views_somadas', 'videos'];
+  const [iD, iR, iS, iV, iN] = ['data', 'rede', 'seguidores', 'views_somadas', 'videos'].map(k => cab.indexOf(k));
+  const porDia = {};
+  for (const l of linhas.slice(temCab ? 1 : 0)) {
+    const c = l.split(',').map(s => s.trim());
+    const data = c[iD] || '', rede = c[iR] || '', seg = numero(c[iS]);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(data) || !CHAVE_OK.test(rede) || seg == null) continue;
+    (porDia[rede] = porDia[rede] || {})[data] = { data, seguidores: seg, views: numero(c[iV]), videos: numero(c[iN]) };
+  }
+  return limparSeries(Object.fromEntries(Object.entries(porDia).map(([k, v]) => [k, Object.values(v)])));
+}
+function limparSeries(h) {
+  const r = {};
+  for (const [k, pts] of Object.entries(objeto(h) || {})) {
+    if (!CHAVE_OK.test(k) || !Array.isArray(pts)) continue;
+    const ok = pts.map(objeto).filter(p => p && /^\d{4}-\d{2}-\d{2}$/.test(p.data) && numero(p.seguidores) != null)
+      .map(p => ({ data: p.data, seguidores: numero(p.seguidores), views: numero(p.views), videos: numero(p.videos) }))
+      .sort((a, b) => (a.data < b.data ? -1 : a.data > b.data ? 1 : 0));
+    if (ok.length) r[k] = ok;
+  }
+  return r;
+}
+function estadoDe(b) {
+  b = objeto(b) || {};
+  return {
+    fila: limparFila(b.fila), metricas: limparMetricas(b.metricas), creditos: limparCreditos(b.creditos),
+    historico: typeof b.historico === 'string' ? lerHistorico(b.historico) : limparSeries(b.historico),
+    tendencias: limparTendencias(b.tendencias), runs: limparRuns(b.runs), runsRelogio: limparRuns(b.runsRelogio),
+  };
+}
+
+// ---------------------------------------------------------------------
+// leitura: contas, status, resumo, relógio do robô, alertas e falas
+// ---------------------------------------------------------------------
+function contaDoPost(p) {
+  const a = p && typeof p.tiktok_conta === 'string' ? p.tiktok_conta.trim().replace(/^@/, '') : '';
+  return a === '' ? 'nino' : CONTA_POR_ARROBA[a] || null;
+}
+const FORA = ['pausada', 'so_manual', 'so_tiktok']; // a rede não entra neste post
+function redesAtivas(p, cfg) {
+  const pausadas = cfg && Array.isArray(cfg.redes_pausadas) ? cfg.redes_pausadas : [];
+  return Object.entries(objeto(p && p.redes) || {})
+    .filter(([r, v]) => objeto(v) && !FORA.includes(v.status) && !(pausadas.includes(r) && v.status !== 'postado'));
+}
+const STATUS = {
+  postado: ['postado', 'ok'], erro: ['erro', 'ruim'], perdido: ['perdeu o horário', 'ruim'],
+  rascunho_no_tiktok: ['rascunho no TikTok', 'aviso'], pausada: ['pausado', 'neutro'],
+  so_tiktok: ['só TikTok', 'neutro'], so_manual: ['só manual', 'neutro'],
+};
+const ATRASO = 40 * 60e3;
+function infoStatus(status, quando, agoraMs) {
+  if (status === 'pendente') {
+    return isFinite(quando) && isFinite(agoraMs) && agoraMs - quando > ATRASO ? { rotulo: 'atrasado', tipo: 'aviso' } : { rotulo: 'agendado', tipo: 'info' };
+  }
+  if (typeof status === 'string' && Object.hasOwn(STATUS, status)) return { rotulo: STATUS[status][0], tipo: STATUS[status][1] };
+  return { rotulo: texto(status, 40) || 'sem status', tipo: 'neutro' };
+}
+function statusDoPost(ativas, quando, agoraMs) {
+  if (!ativas.length) return { rotulo: 'sem rede ativa', tipo: 'neutro' };
+  const st = ativas.map(([, v]) => v.status);
+  for (const s of ['erro', 'perdido', 'pendente', 'rascunho_no_tiktok']) if (st.includes(s)) return infoStatus(s, quando, agoraMs);
+  return infoStatus(st.find(s => s !== 'postado') ?? 'postado', quando, agoraMs);
+}
+function resumoPost(p, cfg, agoraMs) {
+  const ativas = redesAtivas(p, cfg);
+  return {
+    id: p.id, conta: contaDoPost(p), quando: p.quando, titulo: p.titulo || '(sem título)',
+    status: statusDoPost(ativas, p.quando, agoraMs),
+    redes: ativas.map(([rede, v]) => ({ rede, nome: NOME_REDE[rede] || rede, ...infoStatus(v.status, p.quando, agoraMs), link: v.link || null })),
+  };
+}
+// de onde vêm os seguidores de cada conta (metricas.json e a série do historico.csv)
+function fontesDe(id) {
+  return id === 'nino' ? ['instagram', 'tiktok', 'youtube'].map(r => ({ rede: r, serie: r, grupo: 'redes', chave: r }))
+    : [{ rede: 'tiktok', serie: 'tiktok@' + CONTAS[id].arroba, grupo: 'contas', chave: CONTAS[id].arroba }];
+}
+// crescimento: último ponto menos o ponto de `dias` atrás (ou o mais antigo, se a série é nova)
+function crescimento(pontos, hoje, dias = 7) {
+  const ate = Array.isArray(pontos) ? pontos.filter(p => p.data <= hoje) : [];
+  if (ate.length < 2) return null;
+  const limite = somarDias(hoje, -dias), fim = ate[ate.length - 1];
+  let base = ate[0];
+  for (const p of ate) if (p.data <= limite) base = p;
+  const span = diasEntre(fim.data, base.data);
+  return span > 0 ? { delta: fim.seguidores - base.seguidores, dias: span } : null;
+}
+function resumoContas(e, agoraMs) {
+  const fila = e && e.fila, cfg = fila ? fila.config : {}, hoje = diaBR(agoraMs);
+  const atrasoMax = ((cfg && cfg.atraso_max_horas) || 3) * UMA_HORA;
+  const R = {};
+  for (const [id, c] of Object.entries(CONTAS)) {
+    R[id] = { id, nome: c.nome, curto: c.curto, pendentes: 0, diasFila: 0, filaAte: null, proximo: null, ultimo: null,
+      seguidores: null, porRede: {}, cresc7: null, erros: [], rascunhos: 0 };
+  }
+  for (const p of fila ? fila.posts : []) {
+    const r = R[contaDoPost(p)];
+    if (!r || !isFinite(p.quando)) continue;
+    const ativas = redesAtivas(p, cfg), st = ativas.map(([, v]) => v.status);
+    for (const [rede, v] of ativas) {
+      if (v.status === 'erro' || v.status === 'perdido') r.erros.push({ id: p.id, quando: p.quando, titulo: p.titulo || '(sem título)', rede, status: v.status });
+      if (v.status === 'rascunho_no_tiktok') r.rascunhos++;
+    }
+    if (st.includes('pendente')) {
+      r.pendentes++;
+      if (r.filaAte == null || p.quando > r.filaAte) r.filaAte = p.quando;
+      if (p.quando >= agoraMs - atrasoMax && (!r.proximo || p.quando < r.proximo.quando)) r.proximo = resumoPost(p, cfg, agoraMs);
+    }
+    if (p.quando <= agoraMs && st.some(s => s !== 'pendente') && (!r.ultimo || p.quando > r.ultimo.quando)) r.ultimo = resumoPost(p, cfg, agoraMs);
+  }
+  const hist = (e && e.historico) || {}, m = e && e.metricas;
+  for (const r of Object.values(R)) {
+    if (r.filaAte != null) r.diasFila = Math.max(0, diasEntre(diaBR(r.filaAte), hoje) + 1);
+    let total = null, delta = null, span = 0;
+    for (const f of fontesDe(r.id)) {
+      const atual = m && m[f.grupo][f.chave], pontos = hist[f.serie];
+      const n = atual && atual.seguidores != null ? atual.seguidores : pontos ? pontos[pontos.length - 1].seguidores : null;
+      if (n != null) { r.porRede[f.rede] = n; total = (total || 0) + n; }
+      const c = crescimento(pontos, hoje, 7);
+      if (c) { delta = (delta || 0) + c.delta; span = Math.max(span, c.dias); }
+    }
+    r.seguidores = total;
+    r.cresc7 = delta == null ? null : { delta, dias: span };
+  }
+  return R;
+}
+function postsDeHoje(e, agoraMs) {
+  const fila = e && e.fila;
+  if (!fila) return [];
+  const hoje = diaBR(agoraMs), ordem = Object.keys(CONTAS);
+  return fila.posts.filter(p => isFinite(p.quando) && diaBR(p.quando) === hoje && CONTAS[contaDoPost(p)])
+    .map(p => resumoPost(p, fila.config, agoraMs))
+    .sort((a, b) => a.quando - b.quando || ordem.indexOf(a.conta) - ordem.indexOf(b.conta));
+}
+function proximoPost(e, agoraMs) {
+  return Object.values(resumoContas(e, agoraMs)).map(r => r.proximo).filter(Boolean).sort((a, b) => a.quando - b.quando)[0] || null;
+}
+function ehWorkflow(r, arq, nome) { return !!r && (r.name === nome || (r.path || '').split('@')[0].endsWith('/' + arq)); }
+const ATIVO = ['in_progress', 'queued', 'waiting', 'requested', 'pending'];
+function runsDe(e, arq, nome) {
+  const porId = new Map();
+  for (const r of [...((e && e.runs) || []), ...((e && e.runsRelogio) || [])]) {
+    if (!ehWorkflow(r, arq, nome)) continue;
+    const ja = porId.get(r.id);
+    if (!ja || parseData(r.updated_at) > parseData(ja.updated_at)) porId.set(r.id, r);
+  }
+  return [...porId.values()].sort((a, b) => parseData(b.created_at) - parseData(a.created_at));
+}
+function rodandoAgora(e, arq, nome) { return runsDe(e, arq, nome).some(r => ATIVO.includes(r.status)); }
+// o "Relógio do robô" fica ligado ~6 h e religa sozinho: parado há mais de 4 h é problema
+function estadoRelogio(runs, runsRelogio, agoraMs) {
+  const todos = runsDe({ runs, runsRelogio }, 'relogio.yml', WORKFLOW.relogio);
+  const ativo = todos.find(r => ATIVO.includes(r.status));
+  if (ativo) return { estado: 'ok', desde: parseData(ativo.run_started_at || ativo.created_at), rodando: true };
+  const fim = Math.max(...todos.map(r => parseData(r.updated_at)).filter(n => isFinite(n)));
+  if (!isFinite(fim)) return { estado: 'desconhecido', desde: null, rodando: false };
+  return { estado: agoraMs - fim > 4 * UMA_HORA ? 'parado' : 'ok', desde: fim, rodando: false };
+}
+function videosDeVoz(c) { return Math.floor(((c.limite || 0) - (c.usado || 0)) / (c.por_video || 520)); }
+const ORDEM_ALERTA = ['erro', 'perdido', 'relogio', 'fila', 'creditos', 'metricas'];
+function calcAlertas(e, agoraMs) {
+  const al = [], add = (nivel, codigo, alvo, txt) => al.push({ nivel, codigo, alvo, texto: txt });
+  const lista = xs => xs.slice(0, 2).map(x => curto(x.titulo, 28)).join(', ') + (xs.length > 2 ? '…' : '');
+  if (e && e.fila) {
+    for (const r of Object.values(resumoContas(e, agoraMs))) {
+      const erros = r.erros.filter(x => x.status === 'erro'), perdidos = r.erros.filter(x => x.status === 'perdido');
+      if (erros.length) add('ruim', 'erro', r.id, `${r.nome}: ${plural(erros.length, 'post deu', 'posts deram')} erro (${lista(erros)})`);
+      if (perdidos.length) add('ruim', 'perdido', r.id, `${r.nome}: ${plural(perdidos.length, 'post perdeu', 'posts perderam')} o horário (${lista(perdidos)})`);
+      if (r.diasFila === 0) add('ruim', 'fila', r.id, `${r.nome}: fila vazia, nada para postar`);
+      else if (r.diasFila < 3) add(r.diasFila === 1 ? 'ruim' : 'aviso', 'fila', r.id, `${r.nome}: a fila acaba ${r.diasFila === 1 ? 'hoje' : 'amanhã'}`);
+    }
+  }
+  const c = e && e.creditos;
+  if (c && c.limite != null && c.usado != null && videosDeVoz(c) < 2) {
+    const renova = isFinite(c.renova) ? ` (renova ${dataCurta(c.renova)})` : '';
+    add('ruim', 'creditos', 'produtor', videosDeVoz(c) <= 0 ? `Os créditos de voz acabaram${renova}` : `Créditos de voz para só 1 vídeo${renova}`);
+  }
+  const rel = estadoRelogio(e && e.runs, e && e.runsRelogio, agoraMs);
+  if (rel.estado === 'parado') add('ruim', 'relogio', 'relogio', `O relógio do robô está parado há ${duracao(agoraMs - rel.desde)}`);
+  const m = e && e.metricas;
+  if (m && isFinite(m.atualizado) && agoraMs - m.atualizado > 30 * UMA_HORA) add('aviso', 'metricas', 'analista', `As métricas não atualizam há ${duracao(agoraMs - m.atualizado)}`);
+  return al.sort((a, b) => (a.nivel === b.nivel ? 0 : a.nivel === 'ruim' ? -1 : 1) || ORDEM_ALERTA.indexOf(a.codigo) - ORDEM_ALERTA.indexOf(b.codigo));
+}
+function saude(alertas, conexao) {
+  if (conexao === 'carregando') return { nivel: 'neutro', texto: 'Carregando' };
+  const ruins = alertas.filter(a => a.nivel === 'ruim').length, avisos = alertas.length - ruins;
+  const nivel = ruins ? 'ruim' : avisos || conexao === 'offline' ? 'aviso' : 'ok';
+  const resumo = ruins ? plural(ruins, 'problema', 'problemas') : avisos ? plural(avisos, 'aviso', 'avisos') : 'Tudo certo';
+  return { nivel, texto: conexao === 'offline' ? 'Sem conexão' + (alertas.length ? ', ' + resumo.toLowerCase() : '') : resumo };
+}
+function textoDados(e) {
+  const hora = e.dadosEm ? horaBR(e.dadosEm + DESLOC) : null;
+  if (e.conexao === 'offline') return hora ? 'sem conexão, dados de ' + hora : 'sem conexão';
+  return hora ? 'dados de ' + hora : 'carregando dados…';
+}
+function melhorVideo(m, agoraMs, dias = 7) {
+  let melhor = null;
+  const ver = (lista, rede) => {
+    for (const v of lista || []) {
+      const idade = agoraMs - v.data;
+      if (v.views != null && isFinite(idade) && idade >= 0 && idade <= dias * UM_DIA && (!melhor || v.views > melhor.views)) melhor = { ...v, rede };
+    }
+  };
+  if (m) {
+    for (const [r, x] of Object.entries(m.redes)) ver(x.videos, r);
+    for (const x of Object.values(m.contas)) ver(x.videos, 'tiktok');
+  }
+  return melhor;
+}
+// balões: frases curtas com dado real, por personagem
+function falasDe(id, e, agoraMs) {
+  const R = resumoContas(e, agoraMs), f = [];
+  const fila = e && e.fila, m = e && e.metricas, c = e && e.creditos;
+  if (id === 'carteiro') {
+    const prox = proximoPost(e, agoraMs);
+    if (prox && prox.quando - agoraMs <= 15 * 60e3) f.push(`Saindo às ${horaCurta(prox.quando)}: ${curto(prox.titulo, 26)}`);
+    else if (prox) f.push(`Próximo: ${CONTAS[prox.conta].curto}, ${quandoCurto(prox.quando, agoraMs)}`);
+    const hoje = postsDeHoje(e, agoraMs);
+    if (hoje.length) f.push(`Hoje: ${hoje.filter(p => p.status.tipo === 'ok').length} de ${plural(hoje.length, 'post entregue', 'posts entregues')}`);
+    const erro = Object.values(R).flatMap(r => r.erros).sort((a, b) => b.quando - a.quando)[0];
+    if (erro) f.push(`${erro.status === 'erro' ? 'Deu erro' : 'Perdi o horário'}: ${curto(erro.titulo, 24)}`);
+    if (!f.length) f.push(fila ? 'Nada na fila para entregar' : 'Esperando a fila de posts');
+  } else if (id === 'analista') {
+    if (m) {
+      for (const rede of ['instagram', 'tiktok']) if (R.nino.porRede[rede] != null) f.push(`${NOME_REDE[rede]}: ${plural(R.nino.porRede[rede], 'seguidor', 'seguidores')}`);
+      if (R.nino.cresc7 && R.nino.cresc7.delta) f.push(`Nino: ${sinal(R.nino.cresc7.delta)} em ${plural(R.nino.cresc7.dias, 'dia', 'dias')}`);
+      const v = melhorVideo(m, agoraMs);
+      if (v) f.push(`Mais visto: ${curto(v.titulo, 22)} (${fmtCompacto(v.views)})`);
+      if (isFinite(m.atualizado)) f.push(`Medi ${quandoCurto(m.atualizado, agoraMs)}`);
+    }
+    if (!f.length) f.push('Esperando as métricas');
+  } else if (id === 'pesquisador') {
+    const t = e && e.tendencias && e.tendencias.itens[0];
+    f.push(t ? `Tendência: ${curto(t.tema, 32)}` : 'Pesquisa às 7h47');
+  } else if (id === 'produtor') {
+    if (c && c.limite != null && c.usado != null) {
+      const vid = videosDeVoz(c);
+      f.push(vid <= 0 ? 'A voz acabou' : `Voz para ${plural(vid, 'vídeo', 'vídeos')}`);
+      if (isFinite(c.renova)) f.push(`Créditos renovam em ${dataCurta(c.renova)}`);
+    } else f.push('Esperando os créditos de voz');
+    if (fila) {
+      const menor = Object.values(R).sort((a, b) => a.diasFila - b.diasFila)[0];
+      f.push(menor.diasFila ? `Fila mais curta: ${menor.curto}, ${plural(menor.diasFila, 'dia', 'dias')}` : `${menor.curto} está sem fila`);
+    }
+  } else if (R[id]) {
+    const r = R[id];
+    if (r.seguidores != null) f.push(plural(r.seguidores, 'seguidor', 'seguidores') + (r.cresc7 && r.cresc7.delta ? ` (${sinal(r.cresc7.delta)} em ${r.cresc7.dias} d)` : ''));
+    if (fila) {
+      f.push(r.proximo ? `Próximo: ${quandoCurto(r.proximo.quando, agoraMs)}` : 'Sem post agendado');
+      if (r.diasFila) f.push(`Fila até ${dataCurta(r.filaAte)} (${plural(r.diasFila, 'dia', 'dias')})`);
+    }
+    if (!f.length) f.push('Esperando os dados');
+  }
+  return f.length ? f : ['…'];
+}
+
+// ---------------------------------------------------------------------
+// API do GitHub: 60 consultas/h sem login, por IP. Agenda cada consulta,
+// recua até o reset em 403/429 e divide o resultado entre abas.
+// ---------------------------------------------------------------------
+function planejarApi(resp, agoraMs, intervalo) {
+  const r = resp || {};
+  const ateReset = () => (r.reset > 0 ? Math.max(agoraMs + 60e3, r.reset * 1000 + 5e3) : agoraMs + 15 * 60e3);
+  if (r.status === 403 || r.status === 429) {
+    const p = r.espera > 0 ? agoraMs + r.espera * 1000 : ateReset();
+    return { proxima: p, recuoAte: p };
+  }
+  if ((r.status >= 200 && r.status < 300) || r.status === 304) {
+    if (r.restante != null && r.restante <= 5) { const p = ateReset(); return { proxima: p, recuoAte: p }; }
+    return { proxima: agoraMs + (r.restante != null && r.restante < 15 ? 4 : 1) * intervalo, recuoAte: null };
+  }
+  return { proxima: agoraMs + (r.status ? Math.max(intervalo, 5 * 60e3) : intervalo), recuoAte: null };
+}
+
+const ESTADO = {
+  fila: null, metricas: null, creditos: null, historico: {}, tendencias: null, runs: [], runsRelogio: [], arquivos: null,
+  dadosEm: 0, conexao: 'carregando', apiRecuoAte: 0, versao: 0,
+};
+const OUVINTES = [];
+function aoMudarDados(f) { OUVINTES.push(f); }
+function avisarDados() { ESTADO.versao++; for (const f of OUVINTES) f(ESTADO); }
+
+const CHAVE_CACHE = 'escritorio.v1';
+function lerCache() { try { return objeto(JSON.parse(localStorage.getItem(CHAVE_CACHE))) || {}; } catch (e) { return {}; } }
+function gravarCache(parte) { try { localStorage.setItem(CHAVE_CACHE, JSON.stringify({ ...lerCache(), ...parte })); } catch (e) { /* sem espaço ou bloqueado: segue sem cache */ } }
+
+const ARQ_RAW = { fila: 'agenda/fila.json', metricas: 'dados/metricas.json', creditos: 'dados/creditos.json', historico: 'dados/historico.csv' };
+async function pegarRaw(caminho, comoTexto) {
+  const r = await fetch(RAW + caminho + '?t=' + Date.now(), { cache: 'no-store' });
+  if (!r.ok) throw new Error(caminho + ': ' + r.status);
+  return comoTexto ? r.text() : r.json();
+}
+const temTendencias = () => Array.isArray(ESTADO.arquivos) && ESTADO.arquivos.includes('tendencias.json');
+async function carregarRaw() {
+  const nomes = Object.keys(ARQ_RAW);
+  if (temTendencias()) nomes.push('tendencias');
+  const res = await Promise.allSettled(nomes.map(n => pegarRaw(ARQ_RAW[n] || 'dados/tendencias.json', n === 'historico')));
+  const bruto = {};
+  res.forEach((r, i) => { if (r.status === 'fulfilled') bruto[nomes[i]] = r.value; });
+  if (!Object.keys(bruto).length) { ESTADO.conexao = 'offline'; return; }
+  const novo = estadoDe(bruto);
+  for (const k of Object.keys(bruto)) ESTADO[k] = novo[k];
+  if (!temTendencias()) ESTADO.tendencias = null;
+  ESTADO.dadosEm = Date.now();
+  ESTADO.conexao = 'ok';
+  gravarCache({ raw: { em: ESTADO.dadosEm, fila: ESTADO.fila, metricas: ESTADO.metricas, creditos: ESTADO.creditos, historico: ESTADO.historico, tendencias: ESTADO.tendencias } });
+}
+const CONSULTAS = {
+  runs: { caminho: 'actions/runs?per_page=10', intervalo: 2 * 60e3, campo: 'runs', limpar: limparRuns },
+  relogio: { caminho: 'actions/workflows/relogio.yml/runs?per_page=1', intervalo: 10 * 60e3, campo: 'runsRelogio', limpar: limparRuns },
+  arquivos: { caminho: 'contents/dados', intervalo: 30 * 60e3, campo: 'arquivos', limpar: limparArquivos },
+};
+async function pegarApi(caminho) {
+  let r;
+  try { r = await fetch(API + caminho, { cache: 'no-cache' }); } catch (e) { return { status: 0 }; }
+  const cab = n => numero(r.headers.get(n));
+  const resp = { status: r.status, restante: cab('x-ratelimit-remaining'), reset: cab('x-ratelimit-reset'), espera: cab('retry-after') };
+  if (r.ok) { try { resp.dados = await r.json(); } catch (e) { /* resposta quebrada: fica sem dado */ } }
+  return resp;
+}
+const PROXIMA = { raw: 0, runs: 0, relogio: 0, arquivos: 0 };
+async function consultarApi(nome) {
+  const q = CONSULTAS[nome], t = Date.now(), api = objeto(lerCache().api) || {}, ent = objeto(api[nome]);
+  if (t < (api.recuoAte || 0) || (ent && t - ent.em < q.intervalo * 0.9)) {
+    // outra aba (ou a visita anterior) consultou há pouco, ou estamos esperando o limite: usa o guardado
+    if (ent) ESTADO[q.campo] = q.limpar(ent.dados);
+    PROXIMA[nome] = Math.max(api.recuoAte || 0, (ent ? ent.em : t) + q.intervalo);
+    ESTADO.apiRecuoAte = api.recuoAte > t ? api.recuoAte : 0;
+    return;
+  }
+  const resp = await pegarApi(q.caminho);
+  const plano = planejarApi(resp, Date.now(), q.intervalo);
+  PROXIMA[nome] = plano.proxima;
+  const novo = objeto(lerCache().api) || {};
+  if (resp.status) novo.recuoAte = plano.recuoAte || 0;
+  if (resp.dados !== undefined) {
+    ESTADO[q.campo] = q.limpar(resp.dados);
+    novo[nome] = { em: Date.now(), dados: ESTADO[q.campo] };
+  }
+  gravarCache({ api: novo });
+  ESTADO.apiRecuoAte = novo.recuoAte > Date.now() ? novo.recuoAte : 0;
+}
+let cicloOcupado = false;
+async function cicloDados() {
+  if (cicloOcupado || document.hidden) return;
+  cicloOcupado = true;
+  try {
+    const tinha = temTendencias();
+    for (const nome of Object.keys(CONSULTAS)) if (Date.now() >= PROXIMA[nome]) await consultarApi(nome);
+    if (Date.now() >= PROXIMA.raw || temTendencias() !== tinha) { PROXIMA.raw = Date.now() + 60e3; await carregarRaw(); }
+    avisarDados();
+  } finally { cicloOcupado = false; }
+}
+function iniciarDados() {
+  const c = lerCache(), raw = objeto(c.raw), api = objeto(c.api) || {};
+  if (raw) {
+    const e = estadoDe(raw);
+    for (const k of ['fila', 'metricas', 'creditos', 'historico', 'tendencias']) if (raw[k] != null) ESTADO[k] = e[k];
+    ESTADO.dadosEm = numero(raw.em) || 0;
+    ESTADO.conexao = 'cache';
+  }
+  for (const [nome, q] of Object.entries(CONSULTAS)) { const ent = objeto(api[nome]); if (ent) ESTADO[q.campo] = q.limpar(ent.dados); }
+  avisarDados();
+  cicloDados();
+  setInterval(cicloDados, 5000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) cicloDados(); });
+  addEventListener('online', cicloDados);
+  window.__estado = () => ({
+    conexao: ESTADO.conexao, dados: textoDados(ESTADO), posts: ESTADO.fila ? ESTADO.fila.posts.length : null,
+    runs: ESTADO.runs.length, relogio: estadoRelogio(ESTADO.runs, ESTADO.runsRelogio, agora()).estado, apiRecuoAte: ESTADO.apiRecuoAte,
+    alertas: calcAlertas(ESTADO, agora()).map(a => a.texto), saude: saude(calcAlertas(ESTADO, agora()), ESTADO.conexao).texto,
+  });
+}
+
+// ---------------------------------------------------------------------
+// topo (provisório: a Task 8 desenha a interface completa)
+// ---------------------------------------------------------------------
+function montarTopo(alvo) {
+  const topo = document.createElement('header');
+  topo.className = 'topo';
+  topo.innerHTML = '<h1>Escritório</h1><span class="topo-hora"></span><span class="topo-dados" role="status"></span><span class="topo-saude"></span>';
+  alvo.prepend(topo);
+  const [hora, dados, sd] = ['.topo-hora', '.topo-dados', '.topo-saude'].map(s => topo.querySelector(s));
+  const atualizar = () => {
+    hora.textContent = horaBR(agora());
+    dados.textContent = textoDados(ESTADO);
+    const s = saude(calcAlertas(ESTADO, agora()), ESTADO.conexao);
+    sd.dataset.nivel = s.nivel;
+    sd.textContent = s.texto;
+  };
+  aoMudarDados(atualizar);
+  setInterval(atualizar, 1000);
+  atualizar();
+}
+
+// =====================================================================
 // FOLHA DE REFERÊNCIA (?folha=1): paleta, luz, fonte, painéis, cada sprite
 // em 4× e 1×, silhuetas, animações rodando e a conferência da pixel-art-sprites.
 // =====================================================================
@@ -1804,13 +2340,240 @@ teste('luz: de noite as lâmpadas acendem e fazem poça de luz', () => {
   verdade(LUZ.sol && LUZ.sol.O !== 'O', 'feixe da janela clareia o piso');
 });
 
+// ---------------------------------------------------------------------
+// testes: dados (exemplos no formato dos arquivos reais do repositório)
+// ---------------------------------------------------------------------
+const A_EX = Date.UTC(2026, 11, 10, 15, 0); // qui 10/12/2026, 12h00 em Brasília
+const emBR = (dias, hora, min = 0) => Date.UTC(2026, 11, 10 + dias, hora + 3, min);
+const isoBR = ms => diaBR(ms) + 'T' + horaBR(ms) + ':00-03:00';
+function brutoExemplo() {
+  const post = (id, conta, dias, hora, redes) => {
+    const p = { id, quando: isoBR(emBR(dias, hora)), titulo: 'Vídeo ' + id, legenda: 'Regra nº 1 #historias', redes: {} };
+    if (conta) p.tiktok_conta = conta;
+    for (const [r, s] of Object.entries(redes)) p.redes[r] = { status: s };
+    return p;
+  };
+  const nino = (d, h, s) => post('nino' + d + '-' + h, d % 2 ? 'nino.historia' : '', d, h, { instagram: s, tiktok: s, youtube: 'pausada' });
+  const posts = [nino(-1, 18, 'postado'), nino(0, 9, 'postado'), nino(0, 18, 'pendente')];
+  for (let d = 1; d <= 7; d++) posts.push(nino(d, 18, 'pendente'));
+  posts.push(post('cidade-1', 'cidade.semregra', -1, 12, { tiktok: 'postado' }));
+  for (let d = 1; d <= 3; d++) posts.push(post('cidade' + d, 'cidade.semregra', d, 12, { tiktok: 'pendente' }));
+  posts.push(post('roca0', 'naroca.davo', 0, 9, { tiktok: 'postado' }));
+  for (let d = 1; d <= 4; d++) posts.push(post('roca' + d, 'naroca.davo', d, 9, { tiktok: 'pendente' }));
+  posts.push(post('pai-1', 'opiorpai.darua', -1, 18, { tiktok: 'postado' }));
+  posts.push(post('pai1', 'opiorpai.darua', 1, 18, { tiktok: 'pendente' }));
+  posts.push(post('pai5', 'opiorpai.darua', 5, 18, { youtube: 'pendente' })); // só YouTube, que está pausado: não conta
+  const run = (nome, arq, status, ini, fim, conclusion = null) => ({
+    id: ini, name: nome, path: '.github/workflows/' + arq, status, conclusion, event: 'workflow_dispatch',
+    created_at: new Date(ini).toISOString(), run_started_at: new Date(ini).toISOString(), updated_at: new Date(fim).toISOString(),
+    actor: { login: 'alguem' }, head_commit: { message: 'x', author: { name: 'Alguém', email: 'alguem@exemplo.com' } },
+  });
+  const relogio = run('Relógio do robô', 'relogio.yml', 'in_progress', A_EX - 2 * 3600e3, A_EX - 60e3);
+  return {
+    run,
+    fila: { config: { redes_pausadas: ['youtube'], atraso_max_horas: 3, tiktok_modo: 'zernio' }, posts },
+    metricas: {
+      atualizado: '2026-12-10T10:00-03:00',
+      redes: {
+        instagram: { conta: 'nino.historia', seguidores: 2873, videos: [
+          { titulo: 'Regra nº 13 da minha rua', data: '2026-12-08T15:05:01+0000', views: 19629, likes: 911, link: 'https://www.instagram.com/reel/DgnIibyA_Gr/' }] },
+        tiktok: { conta: 'Nino', seguidores: 479, videos: [
+          { titulo: 'Regra nº 12', data: Math.floor((A_EX - 3 * 864e5) / 1000), views: 3310, link: 'https://www.tiktok.com/@nino.historia/video/1?utm_source=x' }] },
+        youtube: { conta: 'Nino', seguidores: 211, videos: [] },
+      },
+      contas: {
+        'cidade.semregra': { rede: 'tiktok', seguidores: 120, videos: [] },
+        'naroca.davo': { rede: 'tiktok', seguidores: 30, videos: [] },
+        'opiorpai.darua': { rede: 'tiktok', seguidores: 0, videos: [] },
+      },
+    },
+    creditos: { _leia: 'nota interna', limite: 40000, usado: 18106, por_video: 520, renova: '2027-01-09' },
+    historico: 'data,rede,seguidores,views_somadas,videos\n' + [
+      '2026-12-03,instagram,2760,1,1', '2026-12-10,instagram,2873,1,1', '2026-12-03,tiktok,450,1,1', '2026-12-10,tiktok,479,1,1',
+      '2026-12-03,youtube,212,1,1', '2026-12-10,youtube,211,1,1', '2026-12-08,tiktok@naroca.davo,20,0,0', '2026-12-10,tiktok@naroca.davo,30,0,0',
+    ].join('\n'),
+    runs: { total_count: 2, workflow_runs: [run('Postar vídeos', 'postar.yml', 'completed', A_EX - 20 * 60e3, A_EX - 17 * 60e3, 'success'), relogio] },
+    runsRelogio: { total_count: 1, workflow_runs: [relogio] },
+  };
+}
+
+teste('fila: conta vazia e nino.historia viram Nino', () => {
+  igual(contaDoPost({ tiktok_conta: '' }), 'nino');
+  igual(contaDoPost({}), 'nino', 'sem o campo');
+  igual(contaDoPost({ tiktok_conta: 'nino.historia' }), 'nino');
+  igual(contaDoPost({ tiktok_conta: 'cidade.semregra' }), 'cidade');
+  igual(contaDoPost({ tiktok_conta: 'naroca.davo' }), 'roca');
+  igual(contaDoPost({ tiktok_conta: 'opiorpai.darua' }), 'pai');
+  igual(contaDoPost({ tiktok_conta: 'outra.conta' }), null, 'conta que não tem mesa');
+  const e = estadoDe(brutoExemplo());
+  igual(redesAtivas(e.fila.posts[0], e.fila.config).map(([r]) => r), ['instagram', 'tiktok'], 'YouTube pausado sai');
+  igual(resumoContas(e, A_EX).nino.pendentes, 8, 'posts com e sem tiktok_conta somam no Nino');
+});
+
+teste('fila: status desconhecido não quebra', () => {
+  igual(infoStatus('postado', emBR(0, 9), A_EX), { rotulo: 'postado', tipo: 'ok' });
+  igual(infoStatus('pendente', emBR(0, 18), A_EX), { rotulo: 'agendado', tipo: 'info' });
+  igual(infoStatus('pendente', emBR(0, 11), A_EX), { rotulo: 'atrasado', tipo: 'aviso' }, 'mais de 40 min');
+  igual(infoStatus('pendente', emBR(0, 11, 30), A_EX).rotulo, 'agendado', '30 min ainda não é atraso');
+  igual(infoStatus('erro').tipo, 'ruim');
+  igual(infoStatus('perdido'), { rotulo: 'perdeu o horário', tipo: 'ruim' });
+  igual(infoStatus('rascunho_no_tiktok').tipo, 'aviso');
+  igual(infoStatus('xyz_novo', emBR(0, 9), A_EX), { rotulo: 'xyz_novo', tipo: 'neutro' }, 'valor cru, estilo neutro');
+  igual(infoStatus(undefined, NaN, A_EX), { rotulo: 'sem status', tipo: 'neutro' });
+  igual(infoStatus({ a: 1 }, NaN, A_EX).tipo, 'neutro');
+  const b = brutoExemplo();
+  b.fila.posts.push(
+    { id: 'estranho', quando: 'ontem', titulo: 42, redes: { tiktok: { status: 'na_fila_nova' }, instagram: null } },
+    { id: 'sem-redes', quando: isoBR(emBR(0, 15)) },
+    { quando: isoBR(emBR(0, 16)), tiktok_conta: 'conta.desconhecida', redes: { tiktok: { status: 'pendente' } } },
+    null, 'lixo');
+  b.metricas.contas = null;
+  b.fila.config = null;
+  const e = estadoDe(b);
+  igual(Object.keys(resumoContas(e, A_EX)), ['nino', 'cidade', 'roca', 'pai']);
+  const hoje = postsDeHoje(e, A_EX);
+  verdade(hoje.length >= 3 && hoje.every(p => p.titulo && p.status.rotulo && CONTAS[p.conta]), 'agenda de hoje com título e status');
+  verdade(hoje.some(p => p.id === 'sem-redes' && p.status.tipo === 'neutro'), 'post sem redes aparece neutro');
+  verdade(calcAlertas(e, A_EX).every(a => a.texto), 'alertas');
+  const vazio = estadoDe({});
+  igual(resumoContas(vazio, A_EX).nino.diasFila, 0);
+  igual(postsDeHoje(vazio, A_EX), []);
+  igual(calcAlertas(vazio, A_EX), [], 'antes de carregar: nenhum alarme falso');
+  for (const id of ['carteiro', 'analista', 'pesquisador', 'produtor', 'nino', 'cidade', 'roca', 'pai']) {
+    for (const est of [e, vazio]) {
+      const f = falasDe(id, est, A_EX);
+      verdade(Array.isArray(f) && f.length && f.every(t => typeof t === 'string' && t.length > 2), 'falas de ' + id);
+    }
+  }
+});
+
+teste('fila: dias de fila (Pior Pai acaba em 2 dias)', () => {
+  const r = resumoContas(estadoDe(brutoExemplo()), A_EX);
+  igual(r.pai.diasFila, 2, 'Pior Pai: hoje e amanhã');
+  igual(r.pai.pendentes, 1, 'o post só do YouTube pausado não conta');
+  igual(r.pai.proximo && r.pai.proximo.quando, emBR(1, 18), 'próximo do Pior Pai');
+  igual([r.nino.diasFila, r.cidade.diasFila, r.roca.diasFila], [8, 4, 5]);
+  igual(r.nino.proximo.quando, emBR(0, 18), 'próximo do Nino é hoje 18h');
+  igual(r.roca.ultimo && r.roca.ultimo.quando, emBR(0, 9), 'último da Roça');
+  igual(r.roca.ultimo.redes.map(x => x.rotulo), ['postado']);
+  const sem = brutoExemplo();
+  sem.fila.posts = sem.fila.posts.filter(p => p.tiktok_conta !== 'cidade.semregra');
+  const e = estadoDe(sem);
+  igual(resumoContas(e, A_EX).cidade.diasFila, 0, 'conta sem post = fila vazia');
+  const a = calcAlertas(e, A_EX).find(x => x.alvo === 'cidade');
+  igual(a && [a.codigo, a.nivel], ['fila', 'ruim'], 'fila vazia é problema');
+});
+
+teste('relógio: rodando = ok; 5 h sem rodar = parado', () => {
+  const b = brutoExemplo(), H = 3600e3;
+  const r1 = estadoRelogio(estadoDe(b).runs, [], A_EX);
+  igual([r1.estado, r1.rodando], ['ok', true], 'rodando');
+  const parado = limparRuns([b.run('Relógio do robô', 'relogio.yml', 'completed', A_EX - 11 * H, A_EX - 5 * H, 'success')]);
+  const r2 = estadoRelogio([], parado, A_EX);
+  igual([r2.estado, r2.rodando, r2.desde], ['parado', false, A_EX - 5 * H]);
+  const recente = limparRuns([b.run('Relógio do robô', 'relogio.yml', 'completed', A_EX - 8 * H, A_EX - 2 * H, 'cancelled')]);
+  igual(estadoRelogio(null, recente, A_EX).estado, 'ok', 'parou faz 2 h: ainda ok');
+  igual(estadoRelogio(null, null, A_EX).estado, 'desconhecido');
+  const outros = limparRuns(b.runs).filter(r => r.name !== 'Relógio do robô');
+  igual(estadoRelogio(outros, [], A_EX).estado, 'desconhecido', 'outros workflows não contam');
+});
+
+teste('alertas: erro, perdido, fila<3, créditos<2, robô>4h, métricas>30h', () => {
+  const codigos = al => al.map(a => a.codigo + ':' + a.alvo).sort();
+  igual(codigos(calcAlertas(estadoDe(brutoExemplo()), A_EX)), ['fila:pai'], 'só o Pior Pai com fila curta');
+  const b = brutoExemplo(), H = 3600e3;
+  b.fila.posts.find(p => p.id === 'nino-1-18').redes.tiktok.status = 'erro';
+  b.fila.posts.find(p => p.id === 'cidade-1').redes.tiktok.status = 'perdido';
+  b.creditos.usado = 39100; // sobram 900 caracteres: 1 vídeo
+  const rel = b.run('Relógio do robô', 'relogio.yml', 'completed', A_EX - 11 * H, A_EX - 5 * H, 'success');
+  b.runs.workflow_runs = b.runs.workflow_runs.filter(r => r.name !== 'Relógio do robô');
+  b.runsRelogio.workflow_runs = [rel];
+  b.metricas.atualizado = isoBR(A_EX - 31 * H);
+  const al = calcAlertas(estadoDe(b), A_EX);
+  igual(codigos(al), ['creditos:produtor', 'erro:nino', 'fila:pai', 'metricas:analista', 'perdido:cidade', 'relogio:relogio']);
+  verdade(al.every(a => a.texto.length > 10 && (a.nivel === 'ruim' || a.nivel === 'aviso')), 'texto e nível');
+  verdade(al.findIndex(a => a.nivel === 'aviso') > al.findLastIndex(a => a.nivel === 'ruim'), 'problemas antes de avisos');
+  igual(saude(al, 'ok').nivel, 'ruim');
+  igual(saude([], 'ok'), { nivel: 'ok', texto: 'Tudo certo' });
+  igual(saude([], 'offline').nivel, 'aviso', 'sem conexão é aviso');
+});
+
+teste('api: 403 agenda recuo até o reset', () => {
+  const reset = Math.floor(A_EX / 1000) + 1800, I = 120e3;
+  const p = planejarApi({ status: 403, restante: 0, reset }, A_EX, I);
+  verdade(p.proxima >= reset * 1000 && p.proxima <= reset * 1000 + 60e3, 'espera até o reset');
+  igual(p.recuoAte, p.proxima, 'o recuo vale para todas as consultas');
+  igual(planejarApi({ status: 429, espera: 90 }, A_EX, I).proxima, A_EX + 90e3, 'Retry-After');
+  igual(planejarApi({ status: 403 }, A_EX, I).proxima, A_EX + 15 * 60e3, 'sem cabeçalho: 15 min');
+  verdade(planejarApi({ status: 403, restante: 0, reset: reset - 3600 }, A_EX, I).proxima >= A_EX + 60e3, 'reset no passado: 1 min');
+  const ok = planejarApi({ status: 200, restante: 40, reset }, A_EX, I);
+  igual([ok.proxima, ok.recuoAte], [A_EX + I, null], 'normal');
+  verdade(planejarApi({ status: 200, restante: 10, reset }, A_EX, I).proxima >= A_EX + 4 * I, 'desacelera abaixo de 15');
+  verdade(planejarApi({ status: 200, restante: 3, reset }, A_EX, I).recuoAte >= reset * 1000, 'quase no fim: espera o reset');
+  igual(planejarApi({ status: 0 }, A_EX, I), { proxima: A_EX + I, recuoAte: null }, 'sem rede: tenta no intervalo');
+});
+
+teste('histórico: crescimento de 7 dias', () => {
+  const csv = '﻿data,rede,seguidores,views_somadas,videos\r\n2026-12-01,instagram,2700,1,1\r\n2026-12-03,instagram,2750,1,1\r\n' +
+    '2026-12-03,instagram,2760,1,1\r\n2026-12-05,instagram,2800,1,1\r\n\r\n2026-12-10,instagram,2873,1,1\r\nlinha quebrada\r\n' +
+    '2026-12-08,tiktok@naroca.davo,20,0,0\r\n2026-12-10,tiktok@naroca.davo,30,0,0\r\n2026-12-09,tiktok,abc,0,0';
+  const h = lerHistorico(csv);
+  igual(h.instagram.map(p => p.data), ['2026-12-01', '2026-12-03', '2026-12-05', '2026-12-10'], 'um ponto por dia, em ordem');
+  igual(h.instagram[1].seguidores, 2760, 'o último do dia vale');
+  verdade(!h.tiktok, 'linha sem número é ignorada');
+  igual(crescimento(h.instagram, '2026-12-10', 7), { delta: 113, dias: 7 });
+  igual(crescimento(h['tiktok@naroca.davo'], '2026-12-10', 7), { delta: 10, dias: 2 }, 'conta nova: usa o que tem');
+  igual(crescimento(undefined, '2026-12-10', 7), null);
+  igual(lerHistorico(''), {});
+  const r = resumoContas(estadoDe(brutoExemplo()), A_EX);
+  igual(r.nino.seguidores, 2873 + 479 + 211, 'Nino soma Instagram, TikTok e YouTube');
+  igual(r.nino.cresc7, { delta: 113 + 29 - 1, dias: 7 });
+  igual([r.roca.seguidores, r.roca.cresc7], [30, { delta: 10, dias: 2 }]);
+  igual(r.pai.cresc7, null, 'sem histórico');
+});
+
+teste('dados: guarda só o necessário (sem e-mail, sem nota interna)', () => {
+  const e = estadoDe(brutoExemplo());
+  const txt = JSON.stringify(e);
+  verdade(!txt.includes('@exemplo.com') && !txt.includes('alguem') && !txt.includes('nota interna'), 'nada pessoal');
+  verdade(!txt.includes('utm_source'), 'links sem rastreio');
+  igual(estadoDe(JSON.parse(txt)).fila, e.fila, 'limpar de novo não muda nada (cache)');
+  igual(limparMetricas({ redes: { tiktok: { videos: [{ link: 'javascript:alert(1)' }] } } }).redes.tiktok.videos[0].link, null, 'link estranho cai');
+});
+
+teste('falas: balões com dados reais', () => {
+  const e = estadoDe(brutoExemplo());
+  verdade(falasDe('carteiro', e, A_EX).some(t => t.includes('18h')), 'carteiro fala do próximo post');
+  verdade(falasDe('carteiro', e, emBR(0, 17, 50)).some(t => /^Saindo/.test(t)), 'faltando 10 min: saindo');
+  verdade(falasDe('produtor', e, A_EX).some(t => t.includes('42 vídeos')), 'créditos em vídeos');
+  igual(falasDe('pesquisador', e, A_EX), ['Pesquisa às 7h47'], 'sem tendências');
+  e.tendencias = limparTendencias({ tendencias: [{ tema: 'Regras de casa', nota: 7 }, { tema: 'Avó contando causo', nota: 9 }] });
+  verdade(falasDe('pesquisador', e, A_EX)[0].includes('Avó contando causo'), 'a melhor tendência');
+  verdade(falasDe('analista', e, A_EX).some(t => t.includes('2.873')), 'seguidores formatados');
+  verdade(falasDe('pai', e, A_EX).some(t => t.includes('amanhã 18h')), 'próximo do Pior Pai');
+});
+
+teste('dados: texto da conexão ("sem conexão, dados de hh:mm")', () => {
+  igual(textoDados({ conexao: 'offline', dadosEm: emBR(0, 9, 5) }), 'sem conexão, dados de 09:05');
+  igual(textoDados({ conexao: 'ok', dadosEm: emBR(0, 9, 5) }), 'dados de 09:05');
+  igual(textoDados({ conexao: 'cache', dadosEm: emBR(0, 9, 5) }), 'dados de 09:05');
+  igual(textoDados({ conexao: 'offline', dadosEm: 0 }), 'sem conexão');
+  igual(textoDados({ conexao: 'carregando', dadosEm: 0 }), 'carregando dados…');
+});
+
 // =====================================================================
 // INÍCIO
 // =====================================================================
 publicarPaletaCSS();
 if (PARAM.teste) rodarTestes(document.getElementById('app'));
 else if (PARAM.folha) montarFolha(document.getElementById('app'));
-else montarCena(document.getElementById('app'));
+else {
+  const app = document.getElementById('app');
+  app.classList.add('app-cena');
+  montarCena(app);
+  montarTopo(app);
+  iniciarDados();
+}
 }
 </script>
 </body>
