@@ -1173,7 +1173,13 @@
       "comentario": "Na sua casa, quem ia ficar mais roxo: você ou quem dorme do seu lado?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-10T18:05-03:00",
+          "id": "6b1b140a2f8a6781f0ede4aa",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       }
     },
@@ -1244,7 +1250,13 @@
       "comentario": "Ele devia contar pra Cláudia? Sim ou não?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-10T18:05-03:00",
+          "id": "6b1b141b1e3d0f67b635b3b1",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": null
         }
       }
     },
