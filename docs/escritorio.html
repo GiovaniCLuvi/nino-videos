@@ -8,7 +8,9 @@
 <link rel="icon" href="data:,">
 <title>Escritório</title>
 <style>
-body{margin:0;font:16px/1.5 monospace}
+body{margin:0;font:16px/1.5 monospace;background:var(--tinta);color:var(--papel)}
+.palco{position:relative;height:100vh;height:100dvh;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.cena{display:block;image-rendering:crisp-edges;image-rendering:pixelated}
 </style>
 </head>
 <body>
@@ -139,6 +141,8 @@ const LUZ = {
   noite: mapaLuz('K>k d>K m>d g>d l>m w>g b>k B>b o>B O>o c>m 1>b 2>1 3>2 4>k 5>4 6>5 7>k 8>7 9>8 x>n y>x z>y p>P P>B r>R R>k s>P a>m'),
   // perto da lâmpada à noite: quente e quase dia
   acesa: mapaLuz('l>c g>l a>l z>l'),
+  // feixe de sol da janela no piso: um tom acima
+  sol: mapaLuz('k>K K>d d>m m>g g>l l>c c>w b>B B>o o>O O>c 1>2 2>3 3>w 4>5 5>6 7>8 8>9 x>y y>z P>p R>r a>l'),
 };
 
 // =====================================================================
@@ -1076,32 +1080,6 @@ function fundoChaves() {
   for (const [x, y] of [[6, 3], [34, 3], [6, 21], [34, 21]]) ret(jan.x + x, jan.y + y, 26, 16, '.');
   return g.map(l => l.join(''));
 }
-let chavesFundo = null;
-const cacheFundo = new Map();
-function fundo(luz = 'dia') {
-  let cv = cacheFundo.get(luz);
-  if (cv) return cv;
-  chavesFundo = chavesFundo || fundoChaves();
-  const W = MUNDO.W, H = MUNDO.H, mapa = LUZ[luz];
-  cv = document.createElement('canvas');
-  cv.width = W; cv.height = H;
-  const cx = cv.getContext('2d');
-  const img = cx.createImageData(W, H);
-  for (let y = 0; y < H; y++) {
-    const l = chavesFundo[y];
-    for (let x = 0; x < W; x++) {
-      let ch = l[x];
-      if (ch === '.') continue;
-      if (mapa) ch = mapa[ch];
-      const i = (y * W + x) * 4, c = RGB[ch];
-      img.data[i] = c[0]; img.data[i + 1] = c[1]; img.data[i + 2] = c[2]; img.data[i + 3] = 255;
-    }
-  }
-  cx.putImageData(img, 0, 0);
-  cacheFundo.set(luz, cv);
-  return cv;
-}
-
 // ?grade=1: planta com os tiles bloqueados (contorno vermelho) e os pontos (amarelo)
 function desenharGrade(cx) {
   const T = MUNDO.T;
@@ -1115,16 +1093,318 @@ function desenharGrade(cx) {
     cx.fillStyle = COR.Y; cx.fillRect(p.tx * T + 6, p.ty * T + 6, 4, 4);
   }
 }
-function montarPlanta(alvo) {
-  const cv = document.createElement('canvas');
-  cv.width = MUNDO.W; cv.height = MUNDO.H;
-  cv.style.cssText = `width:${MUNDO.W * 3}px;height:${MUNDO.H * 3}px;image-rendering:pixelated;display:block`;
+
+// =====================================================================
+// RENDER: tudo em 1× num buffer 384×224, ampliado por fator inteiro.
+// Céu pela hora de Brasília, luz por troca de cor, objetos ordenados pelo pé.
+// =====================================================================
+const AREA_SEGURA = 352;
+function escala(cssW, cssH, dpr) {
+  const dw = cssW * dpr, dh = cssH * dpr;
+  const s = Math.max(1, Math.min(Math.floor(dw / AREA_SEGURA), Math.floor(dh / MUNDO.H)));
+  const vw = Math.min(MUNDO.W, Math.floor(dw / s));
+  return { s, vw, vx: Math.floor((MUNDO.W - vw) / 2) };
+}
+function fase(h) {
+  return h < 5.5 ? 'madrugada' : h < 10 ? 'manha' : h < 15 ? 'dia' : h < 18 ? 'tarde' : h < 19.25 ? 'por' : 'noite';
+}
+function horaDecimal(ms) { const p = partesBR(ms); return p.hora + p.min / 60 + p.seg / 3600; }
+function luzDaFase(f) {
+  const escuro = f === 'noite' || f === 'madrugada';
+  return { cena: escuro ? 'noite' : f === 'por' ? 'tarde' : 'dia', lampadas: escuro || f === 'por', pocas: escuro,
+    feixe: f === 'manha' || f === 'dia' || f === 'tarde' };
+}
+
+// poças de luz das lâmpadas à noite: elipse achatada com borda em pontilhado ordenado
+const BAYER = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]];
+const FONTES_LUZ = MOVEIS.flatMap(m =>
+  m.tipo === 'luminaria' ? [{ x: m.x + 7, y: m.z - 10, r: 34 }] :
+  m.tipo === 'lamparina' ? [{ x: m.x + 4, y: m.y + 6, r: 22 }] :
+  m.tipo === 'fogao' ? [{ x: m.x + 12, y: m.y + 26, r: 18 }] : []);
+let mascaraAceso = null;
+function mascaraLuz() {
+  if (mascaraAceso) return mascaraAceso;
+  const W = MUNDO.W, H = MUNDO.H, M = new Uint8Array(W * H);
+  for (const f of FONTES_LUZ) {
+    for (let y = Math.max(0, f.y - f.r); y < Math.min(H, f.y + f.r); y++) for (let x = Math.max(0, f.x - f.r); x < Math.min(W, f.x + f.r); x++) {
+      const borda = f.r - Math.hypot(x - f.x, (y - f.y) * 1.35);
+      if (borda > 5 || (borda > 0 && borda * 3.2 > BAYER[y & 3][x & 3])) M[x + y * W] = 1;
+    }
+  }
+  return (mascaraAceso = M);
+}
+function acesoEm(x, y) {
+  x = Math.floor(x); y = Math.floor(y);
+  return x >= 0 && y >= 0 && x < MUNDO.W && y < MUNDO.H && mascaraLuz()[x + y * MUNDO.W] === 1;
+}
+
+// feixe de sol da janela no piso (manhã, dia, tarde): duas colunas de vidro, com a
+// sombra da travessa no meio; inclina para a direita (luz de cima à esquerda)
+const FEIXE = { manha: { alt: 76, incl: 0.62 }, dia: { alt: 46, incl: 0.3 }, tarde: { alt: 68, incl: 0.78 } };
+function noFeixe(x, y, f) {
+  const y0 = PISO * MUNDO.T, dy = y - y0;
+  if (!f || dy < 0 || dy >= f.alt) return false;
+  const barra = Math.floor(f.alt * 0.42);
+  if (dy >= barra && dy < barra + 2) return false;
+  const d = Math.floor(dy * f.incl);
+  return (x >= 36 + d && x < 62 + d) || (x >= 64 + d && x < 90 + d);
+}
+
+// fundo já com a luz aplicada: 'dia', 'tarde', 'noite' e 'noite+' (noite com as poças)
+let chavesFundo = null;
+const cacheFundo = new Map();
+function fundo(luz = 'dia', feixe = null) {
+  const chave = luz + (feixe ? '|' + feixe : '');
+  let cv = cacheFundo.get(chave);
+  if (cv) return cv;
+  chavesFundo = chavesFundo || fundoChaves();
+  const W = MUNDO.W, H = MUNDO.H, f = FEIXE[feixe];
+  const mapa = LUZ[luz === 'noite+' ? 'noite' : luz], M = luz === 'noite+' ? mascaraLuz() : null;
+  cv = document.createElement('canvas');
+  cv.width = W; cv.height = H;
   const cx = cv.getContext('2d');
-  cx.fillStyle = COR.z; cx.fillRect(0, 0, MUNDO.W, PISO * MUNDO.T);
-  cx.drawImage(fundo('dia'), 0, 0);
-  for (const m of MOVEIS.filter(m => !m.parede).sort((a, b) => a.z - b.z)) cx.drawImage(sprite(m.sprite, 0, 'dia'), m.x, m.y);
-  desenharGrade(cx);
-  alvo.replaceChildren(cv);
+  const img = cx.createImageData(W, H);
+  for (let y = 0; y < H; y++) {
+    const l = chavesFundo[y];
+    for (let x = 0; x < W; x++) {
+      let ch = l[x];
+      if (ch === '.') continue;
+      if (M && M[x + y * W]) ch = LUZ.acesa[ch];
+      else if (f && noFeixe(x, y, f)) ch = LUZ.sol[ch];
+      else if (mapa) ch = mapa[ch];
+      const i = (y * W + x) * 4, c = RGB[ch];
+      img.data[i] = c[0]; img.data[i + 1] = c[1]; img.data[i + 2] = c[2]; img.data[i + 3] = 255;
+    }
+  }
+  cx.putImageData(img, 0, 0);
+  cacheFundo.set(chave, cv);
+  return cv;
+}
+
+// ---------------------------------------------------------------------
+// céu da janela (66×44): faixas com pontilhado, sol, lua, estrelas, nuvens
+// e a cidade lá longe. Redesenhado só quando muda (a cada poucos segundos).
+// ---------------------------------------------------------------------
+const CEU_CORES = {
+  madrugada: 'knnx', manha: 'yzl3', dia: 'yyzz', tarde: 'yzzc', por: '45s2Y', noite: 'knnn',
+};
+const ESTRELAS = Array.from({ length: 18 }, (_, i) => [(i * 37 + 11) % 64 + 1, (i * 23 + 5) % 26 + 2, i % 3]);
+function desenharCeu(f, ms, mexe, h) {
+  const W = 66, H = 44, HORIZ = 37, cores = CEU_CORES[f], n = cores.length;
+  const corCeu = (x, y) => {
+    const pos = Math.min(1, y / (HORIZ - 1)) * (n - 1), i = Math.floor(pos), fr = pos - i;
+    return cores[Math.min(n - 1, fr * 16 > BAYER[y & 3][x & 3] ? i + 1 : i)];
+  };
+  const g = Array.from({ length: H }, (_, y) => Array.from({ length: W }, (_, x) => corCeu(x, y)));
+  const disco = (cx, cy, r, k, miolo) => {
+    for (let y = Math.floor(cy - r); y <= cy + r; y++) for (let x = Math.floor(cx - r); x <= cx + r; x++) {
+      const d = Math.hypot(x - cx, y - cy);
+      if (d <= r && y >= 0 && y < H && x >= 0 && x < W) g[y][x] = k === null ? corCeu(x, y) : miolo && d < r - 1.5 ? miolo : k;
+    }
+  };
+  const passo = mexe ? Math.floor(ms / 4000) : 0;
+  if (f === 'noite' || f === 'madrugada') {
+    const pisca = mexe ? Math.floor(ms / 1500) : 0;
+    for (const [x, y, t] of ESTRELAS) g[y][x] = (t + pisca) % 5 === 0 ? 'g' : t === 2 ? 'Y' : 'w';
+    disco(50, 9, 3.4, 'w', 'w'); disco(51.5, 8, 2.6, null);
+  } else if (f === 'por') {
+    disco(18, 18 + (h - 18) * 18, 4.5, 'Y', 'w');
+  } else if (f === 'manha' && h < 8) {
+    disco(48, 40 - (h - 5.5) * 13, 4, 'Y', 'w');
+  }
+  if (f === 'manha' || f === 'dia' || f === 'tarde') {
+    for (const [x0, y0, l] of [[6, 8, 11], [40, 15, 8]]) {
+      const x = (x0 + passo) % (W + 16) - 8;
+      for (let i = 0; i < l; i++) {
+        const cx = x + i, alto = i > 1 && i < l - 2 ? 3 : 2;
+        for (let j = 0; j < alto; j++) if (cx >= 0 && cx < W) g[y0 - j][cx] = 'w';
+        if (cx >= 0 && cx < W) g[y0 + 1][cx] = 'l';
+      }
+    }
+  }
+  // cidade lá longe: prédios de alturas variadas; de noite com janelas acesas
+  const escuro = f === 'noite' || f === 'madrugada';
+  const corPredio = escuro ? 'k' : f === 'por' ? 'R' : f === 'tarde' ? 'm' : 'a';
+  for (let x = 0; x < W; x++) {
+    const alt = 3 + ((Math.floor(x / 5) * 37) % 6);
+    for (let y = HORIZ - alt; y < H; y++) g[y][x] = corPredio;
+    if (escuro && x % 2 === 0 && (x * 7 + alt) % 3 === 0) g[HORIZ - alt + 2][x] = 'Y';
+  }
+  const cv = document.createElement('canvas');
+  cv.width = W; cv.height = H;
+  const cx = cv.getContext('2d');
+  const img = cx.createImageData(W, H);
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    const c = RGB[g[y][x]], i = (y * W + x) * 4;
+    img.data[i] = c[0]; img.data[i + 1] = c[1]; img.data[i + 2] = c[2]; img.data[i + 3] = 255;
+  }
+  cx.putImageData(img, 0, 0);
+  return cv;
+}
+const CEU = { cv: null, chave: '' };
+function ceu(f, ms, mexe, h) {
+  const chave = f + '|' + (mexe ? Math.floor(ms / 1500) : 0) + '|' + Math.floor(h * 30);
+  if (chave !== CEU.chave) { CEU.cv = desenharCeu(f, ms, mexe, h); CEU.chave = chave; }
+  return CEU.cv;
+}
+
+// ---------------------------------------------------------------------
+// animação: qual quadro mostrar no tempo t (ms, um tempo por quadro ou um só)
+// ---------------------------------------------------------------------
+function indiceAnim(anim, t) {
+  const n = anim.quadros.length;
+  const ms = Array.isArray(anim.ms) ? anim.ms : anim.quadros.map(() => anim.ms);
+  const total = ms.reduce((a, b) => a + b, 0);
+  let r = anim.loop ? ((t % total) + total) % total : Math.max(0, Math.min(t, total - 1));
+  let i = 0;
+  while (i < n - 1 && r >= ms[i]) { r -= ms[i]; i++; }
+  return i;
+}
+const ACAO_FIXA = { planta: 'balancar', plantinha: 'balancar', lamparina: 'chama', fogao: 'fogo', servidor: 'piscar', gato: 'dormir',
+  nino: 'parado', cidade: 'parado', roca: 'parado', pai: 'parado' };
+const FIXOS = MOVEIS.filter(m => !m.parede).map((m, i) => ({ ...m, desvio: (i * 977) % 2600 }));
+
+// equipe de robôs: começa em casa; a SIMULAÇÃO (Task 7) faz andar e trabalhar
+const ATORES = Object.keys(PAPEL).map((id, i) => {
+  const p = PONTOS['casa.' + id];
+  return { id, x: p.tx * MUNDO.T + (p.ox || 0), y: p.ty * MUNDO.T, acao: 'parado', dir: p.dir, desde: 0, desvio: i * 431 };
+});
+
+// telinhas (monitor das mesas e a TV do Pai): retângulo da tela em px do mundo
+function telaDe(m) { return m.sprite === 'tv' ? { x: m.x + 2, y: m.y + 6, w: 18, h: 13 } : { x: m.x + 2, y: m.y + 2, w: 18, h: 13 }; }
+
+const CENA = { palco: null, cv: null, cx: null, buf: null, bx: null, s: 1, vw: MUNDO.W, vx: 0, dpr: 1,
+  rodando: false, ultimo: 0, n: 0, ms: 0, portaAberta: false };
+const MQ_REDUZIDO = typeof matchMedia === 'function' ? matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+function movimento() { return !MQ_REDUZIDO.matches; }
+
+function desenharQuadro(t) {
+  const ini = performance.now();
+  const b = CENA.bx, ms = agora(), mexe = movimento(), ta = mexe ? t : 0;
+  const p = partesBR(ms), hd = p.hora + p.min / 60 + p.seg / 3600;
+  const f = fase(hd), L = luzDaFase(f);
+  const mapa = LUZ[L.cena];
+  const cor = k => COR[mapa ? mapa[k] : k];
+  const luzDe = (x, z) => (L.pocas ? (acesoEm(x, z - 3) ? 'acesa' : 'noite') : L.cena);
+  // céu atrás da janela e o fundo por cima (vidros vazados)
+  const jan = MOVEIS.find(m => m.tipo === 'janela');
+  b.drawImage(ceu(f, ms, mexe, hd), jan.x, jan.y);
+  b.drawImage(fundo(L.pocas ? 'noite+' : L.cena, L.feixe ? f : null), 0, 0);
+  // porta aberta (o Carteiro saindo para a internet)
+  if (CENA.portaAberta) {
+    const p = MOVEIS.find(m => m.tipo === 'porta'), pl = MOVEIS.find(m => m.tipo === 'placaInternet');
+    b.drawImage(sprite('porta', 1, L.cena), p.x, p.y);
+    b.drawImage(sprite('placaInternet', 0, 'dia'), pl.x, pl.y);
+    b.fillStyle = COR.Y;
+    textoPx(b, 'INTERNET', pl.x + Math.floor((ARTE.placaInternet.w - largTexto('INTERNET')) / 2), pl.y + 2, 'Y');
+  }
+  // relógio de parede com a hora de Brasília e o dia no calendário
+  const rel = MOVEIS.find(m => m.tipo === 'relogio'), cal = MOVEIS.find(m => m.tipo === 'calendario');
+  const ponteiro = (ang, comp, k) => {
+    b.fillStyle = cor(k);
+    for (let r = 0; r <= comp; r += 0.5) b.fillRect(Math.floor(rel.x + 7.5 + Math.sin(ang) * r), Math.floor(rel.y + 7.5 - Math.cos(ang) * r), 1, 1);
+  };
+  ponteiro((p.hora % 12 + p.min / 60) / 12 * 2 * Math.PI, 3.2, 'k');
+  ponteiro(p.min / 60 * 2 * Math.PI, 5.2, 'K');
+  textoPx(b, String(p.dia), cal.x + Math.floor((ARTE.calendario.w - largTexto(String(p.dia))) / 2), cal.y + 8, mapa ? mapa.k : 'k');
+  // feixe com poeira
+  if (L.feixe && mexe) {
+    b.fillStyle = COR.w;
+    for (let i = 0; i < 12; i++) {
+      const fx = FEIXE[f], y = PISO * MUNDO.T + ((i * 29 + Math.floor(t / 380)) % fx.alt);
+      const x = 40 + ((i * 17) % 48) + Math.floor((y - PISO * MUNDO.T) * fx.incl) + Math.round(Math.sin(t / 2100 + i * 1.7) * 2);
+      if (noFeixe(x, y, fx)) b.fillRect(x, y, 1, 1);
+    }
+  }
+  // objetos e equipe, do fundo para a frente (pé mais alto primeiro)
+  const lista = [];
+  for (const m of FIXOS) lista.push(m);
+  for (const a of ATORES) lista.push({ ator: a, z: a.y + MUNDO.T - 2 });
+  lista.sort((a, c) => a.z - c.z);
+  for (const o of lista) {
+    if (o.ator) {
+      const a = o.ator, anim = ANIM[a.id][a.acao] || ANIM[a.id].parado;
+      const i = indiceAnim(anim, ta - a.desde + a.desvio), dy = anim.dy ? anim.dy[i] : 0;
+      b.drawImage(sprite(anim.sprite, anim.quadros[i], luzDe(a.x + 8, o.z), a.dir === 'esq'), a.x, a.y + MUNDO.T - 26 + dy);
+      continue;
+    }
+    let q = 0;
+    const acao = ACAO_FIXA[o.anim];
+    if (acao && ANIM[o.anim] && ANIM[o.anim][acao]) {
+      const anim = ANIM[o.anim][acao];
+      q = anim.quadros[indiceAnim(anim, ta + o.desvio)];
+    }
+    if (o.tipo === 'luminaria') q = L.lampadas ? 1 : 0;
+    const luz = luzDe(o.x + ARTE[o.sprite].w / 2, o.z);
+    const nome = o.tipo === 'mascote' ? ANIM[o.anim][acao].sprite : o.sprite;
+    b.drawImage(sprite(nome, q, luz), o.x, o.y);
+    if (o.tipo === 'mascote' && o.conta === 'nino') {
+      const pos = ANIM.nino.especial.item.pos[0];
+      b.drawImage(sprite('bola', 0, luz), o.x + pos[0], o.y + pos[1] + 1);
+    }
+    if (o.tipo === 'telinha') {
+      const tl = telaDe(o);
+      b.fillStyle = COR.x;
+      b.fillRect(tl.x, tl.y + Math.floor(ta / 140 + o.desvio) % tl.h, tl.w, 1);
+    }
+    if (o.tipo === 'caneca' || o.tipo === 'cafeteira') {
+      const vx = o.tipo === 'caneca' ? o.x - 1 : o.x + 14, vy = o.tipo === 'caneca' ? o.y - 6 : o.y + 1;
+      b.drawImage(sprite('vapor', indiceAnim(ANIM.vapor.subir, ta + o.desvio), L.cena), vx, vy);
+    }
+    if (o.tipo === 'gato' && mexe) {
+      b.fillStyle = cor('w');
+      const k = Math.floor(t / 900) % 3;
+      for (let j = 0; j <= k; j++) {
+        const zx = o.x + 12 + j * 2, zy = o.y - 2 - j * 4;
+        b.fillRect(zx, zy, 3, 1); b.fillRect(zx + 1, zy + 1, 1, 1); b.fillRect(zx, zy + 2, 3, 1);
+      }
+    }
+  }
+  if (PARAM.grade) desenharGrade(b);
+  // amplia o pedaço visível (área segura sempre inclusa) por fator inteiro
+  CENA.cx.drawImage(CENA.buf, CENA.vx, 0, CENA.vw, MUNDO.H, 0, 0, CENA.vw * CENA.s, MUNDO.H * CENA.s);
+  CENA.n++; CENA.ms += performance.now() - ini;
+}
+
+function ajustarCena() {
+  const r = CENA.palco.getBoundingClientRect(), dpr = window.devicePixelRatio || 1;
+  const e = escala(r.width, r.height, dpr);
+  Object.assign(CENA, e, { dpr });
+  CENA.cv.width = e.vw * e.s; CENA.cv.height = MUNDO.H * e.s;
+  CENA.cv.style.width = e.vw * e.s / dpr + 'px';
+  CENA.cv.style.height = MUNDO.H * e.s / dpr + 'px';
+  CENA.cx = CENA.cv.getContext('2d');
+  CENA.cx.imageSmoothingEnabled = false;
+  desenharQuadro(performance.now());
+}
+function montarCena(alvo) {
+  CENA.palco = document.createElement('div');
+  CENA.palco.className = 'palco';
+  CENA.cv = document.createElement('canvas');
+  CENA.cv.className = 'cena';
+  CENA.cv.setAttribute('role', 'img');
+  CENA.cv.setAttribute('aria-label', 'O escritório em pixel art: a equipe de robôs e os mascotes das contas trabalhando');
+  CENA.palco.append(CENA.cv);
+  alvo.append(CENA.palco);
+  CENA.buf = document.createElement('canvas');
+  CENA.buf.width = MUNDO.W; CENA.buf.height = MUNDO.H;
+  CENA.bx = CENA.buf.getContext('2d');
+  CENA.bx.imageSmoothingEnabled = false;
+  if (typeof ResizeObserver === 'function') new ResizeObserver(() => ajustarCena()).observe(CENA.palco);
+  addEventListener('resize', ajustarCena);
+  ajustarCena();
+  const passo = t => {
+    if (!CENA.rodando) return;
+    if (movimento() || t - CENA.ultimo > 1000) { desenharQuadro(t); CENA.ultimo = t; }
+    requestAnimationFrame(passo);
+  };
+  const ligar = () => {
+    if (document.hidden) { CENA.rodando = false; return; }
+    if (!CENA.rodando) { CENA.rodando = true; requestAnimationFrame(passo); }
+  };
+  document.addEventListener('visibilitychange', ligar);
+  ligar();
+  window.__render = () => ({ quadros: CENA.n, msMedio: CENA.n ? +(CENA.ms / CENA.n).toFixed(3) : 0, s: CENA.s, vw: CENA.vw });
 }
 
 // =====================================================================
@@ -1358,7 +1638,8 @@ teste('paleta: 32 cores únicas com as 4 das contas', () => {
   verdade(!PALETA.some(c => c.hex === '#000000'), 'sem preto puro');
 });
 teste('paleta: mapas de luz cobrem a paleta e não saem dela', () => {
-  for (const nome of ['sombra', 'tarde', 'noite', 'acesa']) {
+  verdade(['sombra', 'tarde', 'noite', 'acesa'].every(n => LUZ[n]), 'mapas básicos');
+  for (const nome of Object.keys(LUZ)) {
     for (const c of PALETA) verdade(LUZ[nome][c.k] && COR[LUZ[nome][c.k]], nome + ': ' + c.k + ' sem destino válido');
   }
   verdade(PALETA.every(c => LUZ.sombra[c.k] !== c.k || c.k === 'k'), 'sombra escurece tudo menos a tinta');
@@ -1497,13 +1778,39 @@ teste('caminho: destino bloqueado dá null', () => {
   igual(caminho(de, de), [{ tx: de.tx, ty: de.ty }], 'já está lá');
 });
 
+// ---------------------------------------------------------------------
+// testes: escala, céu e luz
+// ---------------------------------------------------------------------
+teste('escala: celulares e TV', () => {
+  const e = (w, h, d) => { const r = escala(w, h, d); return [r.s, r.vw]; };
+  igual(e(390, 700, 3), [3, 384], 'iPhone');
+  igual(e(412, 700, 2.625), [3, 360], 'Android dpr 2,625');
+  igual(e(360, 700, 2), [2, 360], 'celular de 360');
+  igual(e(1536, 896, 1), [4, 384], 'TV');
+  igual(e(1440, 400, 1), [1, 384], 'palco baixo');
+  igual(escala(360, 700, 2).vx, 12, 'câmera centralizada');
+  igual(escala(1920, 1080, 1).vx, 0, 'sem corte');
+});
+teste('fase: horários de Brasília', () => {
+  igual(fase(7), 'manha'); igual(fase(12), 'dia'); igual(fase(18.7), 'por'); igual(fase(21), 'noite');
+  igual(fase(3), 'madrugada'); igual(fase(16), 'tarde');
+});
+teste('luz: de noite as lâmpadas acendem e fazem poça de luz', () => {
+  igual(luzDaFase('dia').cena, 'dia'); igual(luzDaFase('noite').cena, 'noite');
+  verdade(luzDaFase('noite').lampadas && luzDaFase('madrugada').lampadas && !luzDaFase('dia').lampadas, 'lâmpadas');
+  const lum = MOVEIS.find(m => m.tipo === 'luminaria' && m.ty === 10);
+  verdade(acesoEm(lum.x + 7, lum.z - 2), 'pé da luminária iluminado');
+  verdade(!acesoEm(100, 215), 'canto longe das lâmpadas no escuro');
+  verdade(LUZ.sol && LUZ.sol.O !== 'O', 'feixe da janela clareia o piso');
+});
+
 // =====================================================================
 // INÍCIO
 // =====================================================================
 publicarPaletaCSS();
 if (PARAM.teste) rodarTestes(document.getElementById('app'));
 else if (PARAM.folha) montarFolha(document.getElementById('app'));
-else if (PARAM.grade) montarPlanta(document.getElementById('app'));
+else montarCena(document.getElementById('app'));
 }
 </script>
 </body>
