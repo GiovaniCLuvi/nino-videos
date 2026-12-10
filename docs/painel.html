@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Painel do projeto</title>
+<style>
+/* VOICE: painel de trabalho, direto, sem enfeite
+   IDEA: a grade de programação de uma emissora: dias, horários e canais
+   PICTURE: a própria agenda, com horários grandes à esquerda
+   COLOUR: fundo claro, tinta escura, uma cor por conta, vermelho só para alerta
+   TYPE: Manrope; LAYOUT: uma coluna no celular, duas no computador */
+:root{color-scheme:light dark;--bg:light-dark(#f6f5f1,#141413);--card:light-dark(#fff,#1f1f1d);--ink:light-dark(#151515,#eeede8);--mut:light-dark(#6b6a66,#a3a29c);--line:light-dark(#e3e1da,#33322f);
+--nino:#e8a33d;--csr:#7b5cd6;--roca:#3f9b54;--pai:#2f7fd1;--ok:#2e9a50;--warn:#d98b00;--bad:#d23b3b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Manrope,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
+.w{max-width:1100px;margin:0 auto;padding:18px max(4vw,14px) 60px}
+h1{font-size:30px;line-height:1.1;margin:4px 0 4px}
+h2{font-size:21px;margin:34px 0 10px}
+.sub{color:var(--mut);font-size:14px}
+button{font:inherit;font-size:15px;min-height:40px;padding:6px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:end;justify-content:space-between}
+.alerts{display:grid;gap:8px;margin-top:16px}
+.al{padding:12px 14px;border-radius:12px;background:var(--card);border-left:6px solid var(--warn);font-size:15px}
+.al.bad{border-color:var(--bad)}.al.ok{border-color:var(--ok)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.acc{border-top:6px solid var(--c)}
+.acc h3{margin:0;font-size:17px}.acc .h{color:var(--mut);font-size:13px}
+.big{font-size:34px;font-weight:800;line-height:1.1;margin-top:8px}
+.big small{font-size:15px;font-weight:600;color:var(--mut)}
+.bar{height:8px;border-radius:5px;background:var(--line);margin:8px 0 6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--c)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.day{margin-top:18px}
+.day h3{font-size:15px;margin:0 0 6px;color:var(--mut);text-transform:none}
+.day.hoje h3{color:var(--ink)}
+.row{display:grid;grid-template-columns:62px minmax(0,1fr);gap:10px;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:10px;margin-bottom:6px}
+.t{font-size:20px;font-weight:800;white-space:nowrap}
+.ti{font-weight:700;line-height:1.3}
+.who{font-size:13px;color:var(--mut)}
+.st{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}
+.b{font-size:12.5px;padding:2px 8px;border-radius:20px;border:1px solid var(--line);white-space:nowrap}
+.b.ok{background:color-mix(in srgb,var(--ok) 16%,transparent);border-color:transparent}
+.b.bad{background:color-mix(in srgb,var(--bad) 20%,transparent);border-color:transparent;font-weight:700}
+.b.warn{background:color-mix(in srgb,var(--warn) 22%,transparent);border-color:transparent}
+.b a{color:inherit}
+.met .n{font-size:30px;font-weight:800}.met .d{font-size:14px;color:var(--mut)}
+.up{color:var(--ok);font-weight:700}.down{color:var(--bad);font-weight:700}
+svg.sp{width:100%;height:46px;display:block;margin-top:6px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td,th{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+td.r,th.r{text-align:right;white-space:nowrap}
+.muted{color:var(--mut)}
+details{margin-top:8px}summary{cursor:pointer;color:var(--mut);font-size:14px}
+@media(min-width:900px){.two{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:start}}
+</style>
+</head>
+<body>
+<div class="w">
+  <div class="top">
+    <div>
+      <h1>Painel do projeto</h1>
+      <div class="sub" id="upd">Carregando a fila e as métricas…</div>
+    </div>
+    <button id="reload">Atualizar</button>
+  </div>
+  <div class="alerts" id="alerts"></div>
+
+  <h2>Quanto vídeo cada conta ainda tem</h2>
+  <div class="grid" id="contas"></div>
+
+  <div class="two">
+    <section>
+      <h2>Agenda de postagens</h2>
+      <div class="chips" id="filtro"></div>
+      <div id="agenda"></div>
+      <button id="passados" style="margin-top:12px">Mostrar o que já foi postado</button>
+    </section>
+    <section>
+      <h2>Métricas do Nino</h2>
+      <div class="sub" id="metupd"></div>
+      <div class="grid" id="met" style="margin-top:8px"></div>
+      <h2>Últimos vídeos</h2>
+      <div id="vids"></div>
+      <h2>Voz e robô</h2>
+      <div class="grid" id="extra"></div>
+    </section>
+  </div>
+  <p class="sub" style="margin-top:40px">Os horários estão em horário de Brasília. O painel lê a fila e as métricas direto do robô; as métricas são puxadas uma vez por dia, de manhã. As contas novas (Cidade Sem Regra, Na roça da vó, O pior pai) ainda não têm métricas automáticas.</p>
+</div>
+<script>
+{
+const RAW='https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/';
+const API='https://api.github.com/repos/GiovaniCLuvi/nino-videos/';
+const CONTAS={
+  'nino':{nome:'Nino',h:'@nino.historia · Instagram e TikTok',c:'var(--nino)'},
+  'cidade.semregra':{nome:'Cidade Sem Regra',h:'@cidade.semregra · TikTok',c:'var(--csr)'},
+  'naroca.davo':{nome:'Na roça da vó',h:'@naroca.davo · TikTok',c:'var(--roca)'},
+  'opiorpai.darua':{nome:'O pior pai da rua',h:'@opiorpai.darua · TikTok',c:'var(--pai)'}
+};
+const REDE={instagram:'Instagram',tiktok:'TikTok',youtube:'YouTube'};
+const ST={postado:['postado','ok'],pendente:['agendado',''],erro:['erro','bad'],perdido:['perdeu o horário','bad'],rascunho_no_tiktok:['rascunho no TikTok','warn'],pausada:['pausado','muted'],so_manual:['só manual','muted'],so_tiktok:['só TikTok','muted']};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const okUrl=u=>/^https:\/\//.test(u||'')?u:'';
+const TZ='America/Sao_Paulo';
+const fDia=new Intl.DateTimeFormat('pt-BR',{timeZone:TZ,weekday:'long',day:'2-digit',month:'2-digit'});
+const fHora=new Intl.DateTimeFormat('pt-BR',{timeZone:TZ,hour:'2-digit',minute:'2-digit'});
+const fKey=new Intl.DateTimeFormat('en-CA',{timeZone:TZ,year:'numeric',month:'2-digit',day:'2-digit'});
+const fCurto=new Intl.DateTimeFormat('pt-BR',{timeZone:TZ,day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
+const num=n=>n==null?'—':Number(n).toLocaleString('pt-BR');
+const $=id=>document.getElementById(id);
+let posts=[],cfg={},filtro='todas',verPassados=false;
+try{filtro=localStorage.getItem('painel-filtro')||'todas'}catch(e){}
+
+function conta(p){return p.tiktok_conta&&p.tiktok_conta!=='nino.historia'?p.tiktok_conta:'nino'}
+function hojeKey(){return fKey.format(new Date())}
+function diasEntre(a,b){return Math.round((new Date(a+'T12:00:00Z')-new Date(b+'T12:00:00Z'))/864e5)}
+
+async function get(path,txt){
+  const r=await fetch(RAW+path+'?t='+Date.now(),{cache:'no-store'});
+  if(!r.ok)throw new Error(path+' '+r.status);
+  return txt?r.text():r.json();
+}
+
+function statusPost(p){
+  // redes ativas: tira as pausadas
+  const pa=cfg.redes_pausadas||[];
+  return Object.entries(p.redes||{}).filter(([r,v])=>!(pa.includes(r)&&v.status!=='postado')&&!['pausada','so_manual','so_tiktok'].includes(v.status));
+}
+
+function render(){
+  const agora=Date.now(),hk=hojeKey();
+  // ---- contas
+  const resumo={};
+  for(const k in CONTAS)resumo[k]={pend:0,ult:null,prox:null,erros:0,ultPost:null};
+  for(const p of posts){
+    const k=conta(p);if(!resumo[k])continue;const R=resumo[k];const t=Date.parse(p.quando);
+    const ativ=statusPost(p);
+    const pend=ativ.some(([r,v])=>v.status==='pendente');
+    if(ativ.some(([r,v])=>v.status==='erro'||v.status==='perdido'))R.erros++;
+    if(ativ.some(([r,v])=>v.status==='postado')&&(!R.ultPost||t>R.ultPost))R.ultPost=t;
+    if(pend){R.pend++;if(!R.ult||t>R.ult)R.ult=t;if(t>=agora-36e5&&(!R.prox||t<R.prox))R.prox=t}
+  }
+  const al=[];
+  $('contas').innerHTML=Object.entries(CONTAS).map(([k,c])=>{
+    const R=resumo[k];
+    let dias=0,txt='Fila vazia',cls='bad';
+    if(R.ult){dias=diasEntre(fKey.format(new Date(R.ult)),hk)+1;txt='até '+fCurto.format(new Date(R.ult)).split(' ')[0].replace(',','')}
+    if(dias>4)cls='ok';else if(dias>=2)cls='warn';
+    if(!R.ult)al.push(['bad',`<b>${c.nome}</b>: a fila está vazia. Nada vai ser postado até entrar vídeo novo.`]);
+    else if(dias<=2)al.push(['bad',`<b>${c.nome}</b>: só tem vídeo até ${esc(fDia.format(new Date(R.ult)))}. Precisa produzir mais.`]);
+    else if(dias<=4)al.push(['',`<b>${c.nome}</b>: a fila acaba ${esc(fDia.format(new Date(R.ult)))} (${dias} dias).`]);
+    if(R.erros)al.push(['bad',`<b>${c.nome}</b>: ${R.erros} post${R.erros>1?'s':''} com erro ou fora do horário. Veja na agenda.`]);
+    const pct=Math.min(100,dias/7*100);
+    return `<div class="card acc" style="--c:${c.c}"><h3>${esc(c.nome)}</h3><div class="h">${esc(c.h)}</div>
+      <div class="big">${dias} <small>${dias===1?'dia':'dias'} de fila</small></div>
+      <div class="bar"><i style="width:${pct}%"></i></div>
+      <div class="sub"><span class="b ${cls}">${esc(txt)}</span> · ${R.pend} agendado${R.pend===1?'':'s'}</div>
+      <div class="sub" style="margin-top:6px">Próximo: ${R.prox?esc(fCurto.format(new Date(R.prox))):'nenhum'}<br>Último postado: ${R.ultPost?esc(fCurto.format(new Date(R.ultPost))):'nenhum ainda'}</div></div>`;
+  }).join('');
+  if((cfg.redes_pausadas||[]).includes('youtube'))al.push(['ok','YouTube está pausado até o Google aprovar a auditoria. O robô não posta lá.']);
+  $('alerts').innerHTML=al.map(([c,t])=>`<div class="al ${c}">${t}</div>`).join('');
+
+  // ---- filtro
+  $('filtro').innerHTML=[['todas','Todas']].concat(Object.entries(CONTAS).map(([k,c])=>[k,c.nome])).map(([k,n])=>`<button data-f="${k}" class="${filtro===k?'on':''}">${esc(n)}</button>`).join('');
+
+  // ---- agenda
+  const lim=agora-(verPassados?14*864e5:0);
+  const lista=posts.filter(p=>(filtro==='todas'||conta(p)===filtro)).filter(p=>{
+    const t=Date.parse(p.quando);const ativ=statusPost(p);
+    const aberto=ativ.some(([r,v])=>v.status!=='postado');
+    return verPassados?t>=lim:(fKey.format(new Date(t))>=hk||aberto&&t>agora-3*864e5);
+  }).sort((a,b)=>Date.parse(a.quando)-Date.parse(b.quando));
+  const porDia={};
+  for(const p of lista){const k=fKey.format(new Date(p.quando));(porDia[k]=porDia[k]||[]).push(p)}
+  const dias=Object.keys(porDia).sort();
+  $('agenda').innerHTML=dias.length?dias.map(d=>{
+    const nome=d===hk?'Hoje, '+fDia.format(new Date(d+'T15:00:00Z')):fDia.format(new Date(d+'T15:00:00Z'));
+    return `<div class="day ${d===hk?'hoje':''}"><h3>${esc(nome[0].toUpperCase()+nome.slice(1))}</h3>${porDia[d].map(p=>{
+      const k=conta(p),c=CONTAS[k]||{nome:k,c:'var(--mut)'};const t=Date.parse(p.quando);
+      const st=Object.entries(p.redes||{}).filter(([r,v])=>!(r==='youtube'&&v.status!=='postado')).map(([r,v])=>{
+        let [lab,cl]=ST[v.status]||[v.status,''];
+        if(v.status==='pendente'&&t<agora-40*6e4){lab='atrasado';cl='warn'}
+        const motivo=v.motivo||v.zernio_erro;
+        const link=okUrl(v.link);
+        const inner=`${esc(REDE[r]||r)}: ${esc(lab)}`;
+        return `<span class="b ${cl}" ${motivo?`title="${esc(motivo)}"`:''}>${link?`<a href="${esc(link)}" target="_blank" rel="noopener">${inner}</a>`:inner}</span>`;
+      }).join('');
+      return `<div class="row" style="--c:${c.c}"><div class="t">${esc(fHora.format(new Date(t)))}</div><div><div class="ti">${esc(p.titulo||p.id)}</div><div class="who">${esc(c.nome)}</div><div class="st">${st}</div></div></div>`;
+    }).join('')}</div>`;
+  }).join(''):'<div class="card">Nada agendado para essa conta.</div>';
+  $('passados').textContent=verPassados?'Mostrar só o que vem pela frente':'Mostrar também as últimas 2 semanas';
+}
+
+function spark(vals){
+  if(vals.length<2)return '';
+  const W=200,H=46,mn=Math.min(...vals),mx=Math.max(...vals),d=mx-mn||1;
+  const pts=vals.map((v,i)=>[(i/(vals.length-1)*W).toFixed(1),(H-4-(v-mn)/d*(H-8)).toFixed(1)]);
+  return `<svg class="sp" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`;
+}
+
+function renderMet(m,hist){
+  const at=m.atualizado?new Date(m.atualizado.replace(/T(\d\d:\d\d)([+-])/,'T$1:00$2')):null;
+  $('metupd').textContent=at&&!isNaN(at)?'Puxadas em '+fCurto.format(at):'';
+  const porRede={};
+  for(const l of hist.trim().split('\n').slice(1)){const [d,r,s,v]=l.split(',');(porRede[r]=porRede[r]||{})[d]={s:+s,v:+v}}
+  $('met').innerHTML=['instagram','tiktok','youtube'].map(r=>{
+    const x=(m.redes||{})[r];if(!x)return '';
+    const h=porRede[r]||{};const ds=Object.keys(h).sort().slice(-21);
+    const seg=x.seguidores;const ref=ds.length>7?h[ds[ds.length-8]].s:(ds.length?h[ds[0]].s:null);
+    const dif=ref!=null?seg-ref:null;
+    const pausa=r==='youtube'&&(cfg.redes_pausadas||[]).includes('youtube');
+    return `<div class="card met"><div class="h"><b>${REDE[r]}</b>${pausa?' · pausado':''}</div><div class="n">${num(seg)}</div><div class="d">seguidores ${dif==null?'':`· <span class="${dif>=0?'up':'down'}">${dif>=0?'+':''}${num(dif)}</span> em 7 dias`}</div>${spark(ds.map(d=>h[d].s))}</div>`;
+  }).join('');
+  const vids=[];
+  for(const r of ['instagram','tiktok']){for(const v of ((m.redes||{})[r]||{}).videos||[]){
+    const t=typeof v.data==='number'?v.data*1000:Date.parse(v.data);vids.push({r,t,v})}}
+  vids.sort((a,b)=>b.t-a.t);
+  const top=vids.slice(0,12);
+  $('vids').innerHTML=top.length?`<div class="card" style="padding:6px 10px"><table><thead><tr><th>Vídeo</th><th class="r">Views</th><th class="r">Curtidas</th></tr></thead><tbody>${top.map(({r,t,v})=>{
+    const ti=String(v.titulo||'').split('\n')[0].replace(/#\S+/g,'').trim().slice(0,60);const l=okUrl(v.link);
+    return `<tr><td>${l?`<a href="${esc(l)}" target="_blank" rel="noopener">${esc(ti)}</a>`:esc(ti)}<div class="muted" style="font-size:12.5px">${REDE[r]} · ${esc(fCurto.format(new Date(t)))}</div></td><td class="r">${num(v.views)}</td><td class="r">${num(v.likes)}</td></tr>`}).join('')}</tbody></table></div>`:'<div class="card">Sem vídeos nas métricas.</div>';
+}
+
+function renderExtra(cr,run){
+  let h='';
+  if(cr){
+    const rest=cr.limite-cr.usado;const vid=Math.floor(rest/(cr.por_video||520));
+    h+=`<div class="card met" style="--c:var(--ok)"><div class="h"><b>Créditos de voz (ElevenLabs)</b></div><div class="n">${num(rest)}</div><div class="d">de ${num(cr.limite)} · dá uns ${vid} vídeos de ~1 min</div><div class="bar"><i style="width:${Math.max(0,rest/cr.limite*100)}%;background:var(--ok)"></i></div><div class="sub">Renova em ${esc(new Date(cr.renova+'T12:00:00Z').toLocaleDateString('pt-BR'))} · lido em ${esc(fCurto.format(new Date(cr.lido_em)))}</div></div>`;
+  }
+  if(run){
+    const t=Date.parse(run.updated_at);const min=Math.round((Date.now()-t)/6e4);
+    const ok=min<90;
+    h+=`<div class="card met"><div class="h"><b>Robô de postagem</b></div><div class="n" style="font-size:22px">${ok?'Funcionando':'Parado?'}</div><div class="d">Última volta há ${min<60?min+' min':Math.round(min/60)+' h'} (${esc(run.name||'')})</div>${ok?'':'<div class="sub" style="margin-top:6px">Ele costuma rodar a cada 15 min. Se passar de 2 h, me avise.</div>'}</div>`;
+  }
+  $('extra').innerHTML=h||'<div class="card muted">Sem dados agora.</div>';
+}
+
+async function carregar(){
+  $('upd').textContent='Carregando…';
+  try{
+    const f=await get('agenda/fila.json');posts=f.posts||[];cfg=f.config||{};
+    render();
+    $('upd').textContent='Atualizado agora, '+fCurto.format(new Date());
+  }catch(e){$('upd').textContent='Não consegui ler a fila agora ('+e.message+'). Tente Atualizar.'}
+  Promise.all([get('dados/metricas.json'),get('dados/historico.csv',true)]).then(([m,h])=>renderMet(m,h)).catch(()=>{$('met').innerHTML='<div class="card muted">Métricas indisponíveis agora.</div>'});
+  const cr=await get('dados/creditos.json').catch(()=>null);
+  const run=await fetch(API+'actions/runs?per_page=1').then(r=>r.ok?r.json():null).then(j=>j&&j.workflow_runs&&j.workflow_runs[0]).catch(()=>null);
+  renderExtra(cr,run);
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.f){filtro=b.dataset.f;try{localStorage.setItem('painel-filtro',filtro)}catch(_){};render()}
+  else if(b.id==='passados'){verPassados=!verPassados;render()}
+  else if(b.id==='reload')carregar();
+});
+carregar();
+setInterval(carregar,5*6e4);
+}
+</script>
+</body>
+</html>
