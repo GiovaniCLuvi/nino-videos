@@ -6,19 +6,138 @@
 <meta name="robots" content="noindex">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600&display=swap" media="print" onload="this.media='all'">
 <title>Escritório</title>
 <style>
-body{margin:0;font:16px/1.5 monospace;background:var(--tinta);color:var(--papel)}
-#app.app-cena{display:flex;flex-direction:column;height:100vh;height:100dvh}
-.topo{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;padding:8px 16px;background:var(--funda);color:var(--papel);border-bottom:2px solid var(--tinta)}
-.topo h1{margin:0;font-size:18px}
-.topo-dados{color:var(--claro)}
-.topo-saude::before{content:'';display:inline-block;width:8px;height:8px;margin-right:6px;background:currentColor}
-.topo-saude[data-nivel=ok]{color:var(--roca-claro)}
-.topo-saude[data-nivel=aviso]{color:var(--luz)}
-.topo-saude[data-nivel=ruim]{color:var(--coral)}
-.palco{position:relative;flex:1;min-height:0;overflow:hidden;display:flex;align-items:center;justify-content:center}
+:root{--contorno:var(--tinta);--fundo:var(--creme);--texto:var(--tinta);--suave:var(--malva);--painel:var(--papel);--linha:var(--claro);--passado:var(--creme);--topo-fundo:var(--tronco);--topo-texto:var(--creme);--topo-suave:var(--madeira-clara);--foco:var(--pai);--ok:var(--roca);--px-painel:var(--px-painel-claro);--px-botao:var(--px-botao-claro);--px-apertado:var(--px-botaoApertado-claro);--px-alerta:var(--px-alerta-claro);--px-aviso:var(--px-aviso-claro)}
+[data-tema=claro]{color-scheme:light}
+[data-tema=escuro]{color-scheme:dark;--contorno:var(--cinza);--fundo:var(--tinta);--texto:var(--papel);--suave:var(--claro);--painel:var(--sombra);--linha:var(--malva);--passado:var(--funda);--topo-fundo:var(--funda);--topo-texto:var(--papel);--topo-suave:var(--claro);--foco:var(--luz);--ok:var(--roca-claro);--px-painel:var(--px-painel-escuro);--px-botao:var(--px-botao-escuro);--px-apertado:var(--px-botaoApertado-escuro);--px-alerta:var(--px-alerta-escuro);--px-aviso:var(--px-aviso-escuro)}
+body{margin:0;font:16px/1.4 'Pixelify Sans',monospace;background:var(--fundo);color:var(--texto)}
+button{font:inherit;color:inherit}
+[hidden]{display:none!important}
+.sr{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+.retrato{display:block;image-rendering:pixelated}
+/* computador: cena à esquerda; equipe e agenda na coluna da direita (largura calculada para a escala inteira) */
+#app.app-cena{display:grid;box-sizing:border-box;height:100vh;height:100dvh;padding:0 12px 12px;column-gap:12px;grid-template-columns:minmax(0,1fr) var(--lado,320px);grid-template-rows:auto auto minmax(0,1fr) auto;grid-template-areas:"topo topo" "faixa faixa" "palco equipe" "palco agenda"}
+.topo{grid-area:topo;margin:0 -12px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;padding:8px 16px;background:var(--topo-fundo);color:var(--topo-texto);border-bottom:4px solid var(--tinta)}
+.topo h1{margin:0;font-size:24px;line-height:1.1;font-weight:600}
+.topo-hora{font-size:20px}
+.topo-dados{color:var(--topo-suave)}
+.topo-saude{display:inline-flex;align-items:center;gap:8px}
+.topo-saude::before{content:'';width:10px;height:10px;border:2px solid var(--tinta);background:var(--cinza)}
+.topo-saude[data-nivel=ok]::before{background:var(--roca-claro)}
+.topo-saude[data-nivel=aviso]::before{background:var(--luz)}
+.topo-saude[data-nivel=ruim]::before{background:var(--vermelho)}
+.topo-botoes{margin-left:auto;display:flex;gap:8px}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:6px;box-sizing:border-box;min-height:40px;padding:0 10px;border:6px solid transparent;border-image:var(--px-botao) 3 fill/6px stretch;image-rendering:pixelated;background:none;color:var(--texto);cursor:pointer;line-height:1;white-space:nowrap}
+.bt:hover{text-decoration:underline}
+.bt[aria-pressed=true],.bt:active{border-image-source:var(--px-apertado)}
+.bt:active{transform:translateY(1px)}
+.faixa{grid-area:faixa;margin-top:12px;display:flex;align-items:center;gap:6px 16px;padding:2px 8px;border:6px solid transparent;border-image:var(--px-alerta) 3 fill/6px stretch;image-rendering:pixelated}
+.faixa[data-nivel=aviso]{border-image-source:var(--px-aviso)}
+.faixa-lista{display:flex;flex-wrap:wrap;gap:2px 28px;list-style:none;margin:0;padding:0;flex:1;min-width:0}
+.alerta{display:inline-flex;align-items:center;gap:8px;min-height:32px;padding:0;background:none;border:0;cursor:pointer;text-align:left}
+.alerta::before{content:'';flex:none;width:10px;height:10px;border:2px solid var(--contorno);background:var(--luz)}
+.alerta[data-nivel=ruim]::before{background:var(--vermelho)}
+.alerta:hover{text-decoration:underline}
+.faixa-mais{display:none}
+.palco{grid-area:palco;margin-top:12px;position:relative;min-width:0;min-height:0;overflow:hidden;display:flex;align-items:center;justify-content:center;border:6px solid transparent;border-image:var(--px-painel) 3/6px stretch;image-rendering:pixelated;background:var(--tinta) padding-box}
 .cena{display:block;image-rendering:crisp-edges;image-rendering:pixelated}
+.cena[data-aponta]{cursor:pointer}
+.baloes{position:absolute;left:0;top:0;pointer-events:none}
+.balao{--b:calc(var(--px,2px)*3);position:absolute;left:0;top:0;width:max-content;white-space:nowrap;padding:0 var(--px,2px) 1px;border:var(--b) solid transparent;border-image:var(--px-balao-claro) 3 fill/var(--b) stretch;image-rendering:pixelated;color:var(--tinta);font-size:16px;line-height:1.25;pointer-events:auto;cursor:pointer}
+.baloes[data-tam=m] .balao{font-size:14px}
+.baloes[data-tam=p] .balao{font-size:12px}
+.balao::after{content:'';position:absolute;left:var(--cauda,50%);bottom:calc(var(--px,2px)*-5);width:calc(var(--px,2px)*7);height:calc(var(--px,2px)*3);margin-left:calc(var(--px,2px)*-3);background:var(--px-cauda) 0 0/100% 100% no-repeat;image-rendering:pixelated}
+.equipe,.agenda{box-sizing:border-box;padding:6px 12px 10px;border:6px solid transparent;border-image:var(--px-painel) 3 fill/6px stretch;image-rendering:pixelated}
+.equipe{grid-area:equipe;margin-top:12px;min-height:0;overflow-y:auto}
+.agenda{--nome:84px;grid-area:agenda;margin-top:12px}
+.equipe h2,.agenda h2{margin:0;font-size:20px;line-height:1.3;font-weight:600}
+.equipe h3{margin:8px 0 0;font-size:15px;font-weight:400;color:var(--suave)}
+.lista{list-style:none;margin:0;padding:0}
+.item{display:grid;grid-template-columns:32px minmax(0,1fr) auto;column-gap:10px;align-items:center;width:100%;padding:3px 4px;background:none;border:0;text-align:left;cursor:pointer;line-height:1.25}
+.item:hover,.item[aria-expanded=true]{background:var(--passado)}
+.item .retrato{grid-row:1/3;width:32px;height:32px}
+.item-nome{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item-linha{grid-column:2;font-size:14px;color:var(--suave);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item:hover .item-linha,.item[aria-expanded=true] .item-linha{color:var(--texto)}
+.item-marca{grid-column:3;grid-row:1/3;image-rendering:pixelated}
+.icone{display:block;image-rendering:pixelated}
+.equipe[data-aberto] .equipe-lista{display:none}
+.cartao-cabeca{display:grid;grid-template-columns:48px minmax(0,1fr) auto;column-gap:12px;align-items:center;margin:4px 0 14px}
+.cartao-cabeca .retrato{grid-column:1;grid-row:1/3;width:48px;height:48px}
+.cartao h2{grid-column:2;grid-row:1;margin:0;font-size:22px;line-height:1.15;font-weight:600}
+.cartao-cabeca p{grid-column:2;grid-row:2;margin:0;color:var(--suave);overflow-wrap:anywhere}
+.cartao-cabeca .fechar{grid-column:3;grid-row:1/3;align-self:start}
+.cartao dl{margin:0}
+.cartao dt{margin:12px 0 2px;font-size:14px;color:var(--suave)}
+.cartao dt:first-child{margin-top:0}
+.cartao dd{margin:0;overflow-wrap:anywhere;text-wrap:pretty}
+.junto{white-space:nowrap}
+.cartao dd small{display:block;font-size:14px;color:var(--suave)}
+.cartao ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.cartao a{color:inherit;text-underline-offset:3px}
+.redes{display:flex;flex-wrap:wrap;gap:2px 14px}
+.st{white-space:nowrap}
+.alertas .st{white-space:normal}
+.st::before,.marco::before,.legenda li::before{content:'';display:inline-block;flex:none;width:10px;height:10px;border:2px solid var(--contorno);background:var(--painel);vertical-align:-1px}
+.st::before{margin-right:6px}
+.st[data-tipo=ok]::before,.marco[data-status=ok]::before,.legenda li[data-status=ok]::before{background:var(--ok)}
+.st[data-tipo=aviso]::before,.marco[data-status=aviso]::before,.legenda li[data-status=aviso]::before{background:var(--luz)}
+.st[data-tipo=ruim]::before,.marco[data-status=ruim]::before,.legenda li[data-status=ruim]::before{background:var(--vermelho)}
+.st[data-tipo=neutro]::before,.marco[data-status=neutro]::before,.legenda li[data-status=neutro]::before{background:var(--cinza)}
+.agenda-corpo{position:relative;margin-top:6px}
+.eixo{position:absolute;left:var(--nome);right:8px;top:0;bottom:22px}
+.passado{position:absolute;left:0;top:0;bottom:0;background:var(--passado)}
+.guia{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--linha)}
+.agora{position:absolute;top:-4px;bottom:-4px;width:2px;margin-left:-1px;background:var(--vermelho)}
+.raias{position:relative;list-style:none;margin:0;padding:0}
+.raia{display:flex;align-items:center;height:28px}
+.raia-nome{flex:none;width:var(--nome);display:flex;align-items:center;gap:6px;white-space:nowrap;overflow:hidden;font-size:15px}
+.cor{flex:none;width:10px;height:10px;border:2px solid var(--contorno)}
+.cor[data-conta=nino]{background:var(--nino)}
+.cor[data-conta=cidade]{background:var(--cidade)}
+.cor[data-conta=roca]{background:var(--roca)}
+.cor[data-conta=pai]{background:var(--pai)}
+.trilho{position:relative;flex:1;align-self:stretch;margin-right:8px}
+.trilho::before{content:'';position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:var(--linha)}
+.trilho.vazia::before{display:none}
+.marco{position:absolute;top:50%;display:flex;align-items:center;gap:4px;padding:0;background:none;border:0;cursor:pointer;font-size:14px;line-height:1;transform:translate(-7px,-50%)}
+.marco.fim{flex-direction:row-reverse;transform:translate(calc(7px - 100%),-50%)}
+.marco:hover span{text-decoration:underline}
+.raia-vazia{position:absolute;left:4px;top:50%;transform:translateY(-50%);padding:0 4px;font-size:14px;color:var(--suave);background:var(--painel)}
+.legenda{display:flex;flex-wrap:wrap;gap:2px 16px;list-style:none;margin:2px 8px 0 var(--nome);padding:0;font-size:13px;color:var(--suave)}
+.legenda li{display:flex;align-items:center;gap:6px}
+.horas{position:relative;height:22px;margin:0 8px 0 var(--nome);font-size:13px;color:var(--suave)}
+.horas span{position:absolute;top:5px;transform:translateX(-50%)}
+.horas span:first-child{transform:none}
+.horas span:last-child{transform:translateX(-100%)}
+/* computador com o cartão aberto: ele ganha a coluna inteira (a agenda volta ao fechar) */
+@media (min-width:760px){
+#app:has(.equipe[data-aberto]) .agenda{display:none}
+.equipe[data-aberto]{grid-row:3/5}
+}
+/* celular: tudo em coluna; o cartão vira gaveta presa embaixo */
+@media (max-width:759px){
+#app.app-cena{display:block;height:auto;padding:0 0 16px}
+.topo{margin:0;gap:2px 12px;padding:8px 12px}
+.topo h1{font-size:20px}
+.topo-hora{font-size:18px}
+.topo-dados{order:9;flex-basis:100%;font-size:14px}
+.topo .bt{min-height:36px;padding:0 6px}
+.bt-texto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.faixa{margin:8px 8px 0}
+.faixa:not([data-aberta]) .faixa-lista li+li{display:none}
+.faixa-mais{display:inline-flex;min-height:36px;font-size:14px}
+.palco{margin-top:8px;border:0;background:none}
+.equipe,.agenda{margin:8px 8px 0}
+.equipe{overflow:visible}
+.equipe[data-aberto] .equipe-lista{display:block}
+.cartao{position:fixed;left:0;right:0;bottom:0;z-index:5;box-sizing:border-box;max-height:72vh;max-height:72dvh;overflow-y:auto;padding:8px 14px 18px;border:6px solid transparent;border-image:var(--px-painel) 3 fill/6px stretch;image-rendering:pixelated}
+}
 </style>
 </head>
 <body>
@@ -193,6 +312,7 @@ function textoPx(ctx, txt, x, y, k) {
 // PAINÉIS 9-SLICE (bordas em pixel da interface, desenhadas aqui)
 // 7×7: cantos de 3 px; o miolo estica. Moldura de madeira no claro, ameixa no escuro.
 // =====================================================================
+const ESTILOS_9 = ['painel', 'botao', 'botaoApertado', 'alerta', 'aviso', 'balao'];
 function NOVE(estilo, tema) {
   const esc = tema === 'escuro';
   const [o, hi, sh, f] = {
@@ -200,6 +320,7 @@ function NOVE(estilo, tema) {
     botao: esc ? 'kgdm' : 'bwOc',
     botaoApertado: esc ? 'kddm' : 'bOOc',
     alerta: esc ? 'Rrrd' : 'Rrrw',
+    aviso: esc ? 'kYOd' : 'bYOw',
   }[estilo] || 'kwww';
   if (estilo === 'balao') return ['..kkk..', '.kwwwk.', 'kwwwwwk', 'kwwwwwk', 'kwwwwwk', '.kwwwk.', '..kkk..'];
   const apertado = estilo === 'botaoApertado';
@@ -231,7 +352,7 @@ function painel9(estilo, tema) {
 // variáveis CSS: --<nome> para cada cor e --px-<estilo>-<tema> para cada 9-slice
 function publicarPaletaCSS() {
   let css = ':root{' + PALETA.map(c => '--' + c.nome + ':' + c.hex).join(';');
-  for (const e of ['painel', 'botao', 'botaoApertado', 'alerta', 'balao'])
+  for (const e of ESTILOS_9)
     for (const t of ['claro', 'escuro']) css += ';--px-' + e + '-' + t + ':url(' + painel9(e, t) + ')';
   const el = document.createElement('style');
   el.id = 'paleta-css';
@@ -1291,6 +1412,9 @@ const CENA = { palco: null, cv: null, cx: null, buf: null, bx: null, s: 1, vw: M
   rodando: false, ultimo: 0, n: 0, ms: 0, tSim: 0 };
 const MQ_REDUZIDO = typeof matchMedia === 'function' ? matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
 function movimento() { return !MQ_REDUZIDO.matches; }
+const MQ_CELULAR = typeof matchMedia === 'function' ? matchMedia('(max-width: 759px)') : { matches: false };
+// seleção mudou com o movimento reduzido (1 quadro por segundo): desenha já
+function redesenhar() { if (CENA.cx && !movimento()) desenharQuadro(performance.now()); }
 
 // pose parada conforme o lado para onde olha (de costas na mesa, de lado na conversa)
 function poseDe(a) {
@@ -1317,6 +1441,11 @@ function bolha(b, x, y) {
   b.fillStyle = COR.d; b.fillRect(x + 1, y, 7, 6); b.fillRect(x, y + 1, 9, 4); b.fillRect(x + 2, y + 6, 1, 1);
   b.fillStyle = COR.w; b.fillRect(x + 1, y + 1, 7, 4);
   b.fillStyle = COR.d; for (const dx of [2, 4, 6]) b.fillRect(x + dx, y + 3, 1, 1);
+}
+// a dupla que está na conversa (os dois nos pontos dela): o "..." do canvas já é a fala deles
+function quemConversa(atores) {
+  const par = atores.filter(a => a.ponto === 'conversa.a' || a.ponto === 'conversa.b');
+  return new Set(par.length === 2 ? par.map(a => a.id) : []);
 }
 function desenharAtor(b, a, z, luzDe, t, mexe, falando) {
   const anim = ANIM[a.id][poseDe(a)] || ANIM[a.id].parado;
@@ -1436,13 +1565,13 @@ function desenharQuadro(t) {
   for (const m of FIXOS) lista.push(m);
   for (const a of SIM.atores) if (!a.fora) lista.push({ ator: a, z: a.y + MUNDO.T - 2 });
   lista.sort((a, c) => a.z - c.z);
-  const emConversa = SIM.atores.filter(a => a.ponto === 'conversa.a' || a.ponto === 'conversa.b').length === 2;
+  const conversa = quemConversa(SIM.atores);
   const prod = SIM.atores.find(a => a.id === 'produtor');
   const gravando = prod.ponto === 'casa.produtor' && prod.acao === 'digitar';
   for (const o of lista) {
     if (o.ator) {
       const a = o.ator, vez = Math.floor(SIM.t / 1600) % 2 === (a.ponto === 'conversa.a' ? 0 : 1);
-      desenharAtor(b, a, o.z, luzDe, t, mexe, emConversa && a.ponto && a.ponto.startsWith('conversa.') && vez);
+      desenharAtor(b, a, o.z, luzDe, t, mexe, conversa.has(a.id) && vez);
       continue;
     }
     const luz = luzDe(o.x + ARTE[o.sprite].w / 2, o.z);
@@ -1479,6 +1608,9 @@ function desenharQuadro(t) {
     }
     if (o.tipo === 'gato' && mexe) zzz(b, o.x + 12, o.y - 2, t, cor('w'));
   }
+  // mira: branca em quem está sob o ponteiro, amarela em quem está aberto no cartão
+  if (SEL.realce && SEL.realce !== SEL.id) { const c = caixaDe(SEL.realce); if (c) desenharMira(b, c, COR.w, 0); }
+  if (SEL.id) { const c = caixaDe(SEL.id); if (c) desenharMira(b, c, COR.Y, mexe ? Math.floor(t / 450) % 2 : 0); }
   // confete por cima de tudo, em cor viva; pisca antes de sumir
   for (const c of SIM.confetes) {
     if (c.vida < 450 && Math.floor(c.vida / 90) % 2) continue;
@@ -1489,17 +1621,40 @@ function desenharQuadro(t) {
   // amplia o pedaço visível (área segura sempre inclusa) por fator inteiro
   CENA.cx.drawImage(CENA.buf, CENA.vx, 0, CENA.vw, MUNDO.H, 0, 0, CENA.vw * CENA.s, MUNDO.H * CENA.s);
   CENA.n++; CENA.ms += performance.now() - ini;
+  if (CENA.aoDesenhar) CENA.aoDesenhar(t);
 }
 
+// coluna da direita com a sobra: a cena fica com a maior escala inteira que cabe
+const LADO = { min: 280, max: 440 };
 function ajustarCena() {
-  const r = CENA.palco.getBoundingClientRect(), dpr = window.devicePixelRatio || 1;
-  const e = escala(r.width, r.height, dpr);
+  const dpr = window.devicePixelRatio || 1, app = CENA.palco.parentElement, cel = MQ_CELULAR.matches;
+  const borda = cel ? 0 : 12;
+  let w, h;
+  if (cel) { w = CENA.palco.clientWidth; h = Math.max(MUNDO.H, innerHeight * 0.6); }
+  else {
+    const cs = getComputedStyle(app);
+    const total = app.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - (parseFloat(cs.columnGap) || 0);
+    h = CENA.palco.clientHeight; // a moldura é do palco: clientHeight já não conta a borda
+    const p = escala(total - LADO.min - borda, h, dpr);
+    const lado = Math.max(LADO.min, Math.min(LADO.max, Math.floor(total - AREA_SEGURA * p.s / dpr - borda)));
+    if (app.style.getPropertyValue('--lado') !== lado + 'px') app.style.setProperty('--lado', lado + 'px');
+    w = total - lado - borda;
+  }
+  const e = escala(w, h, dpr);
   Object.assign(CENA, e, { dpr });
   CENA.cv.width = e.vw * e.s; CENA.cv.height = MUNDO.H * e.s;
   CENA.cv.style.width = e.vw * e.s / dpr + 'px';
   CENA.cv.style.height = MUNDO.H * e.s / dpr + 'px';
   CENA.cx = CENA.cv.getContext('2d');
   CENA.cx.imageSmoothingEnabled = false;
+  if (CENA.camada) { // balões em cima da área desenhada do canvas (dentro da moldura)
+    const c = CENA.cv;
+    Object.assign(CENA.camada.style, { left: c.offsetLeft + c.clientLeft + 'px', top: c.offsetTop + c.clientTop + 'px',
+      width: e.vw * e.s / dpr + 'px', height: MUNDO.H * e.s / dpr + 'px' });
+    const px = e.s / dpr; // o balão usa o mesmo tamanho de pixel da cena
+    CENA.camada.style.setProperty('--px', px + 'px');
+    CENA.camada.dataset.tam = px < 1.5 ? 'p' : px < 2.5 ? 'm' : 'g';
+  }
   desenharQuadro(performance.now());
 }
 function montarCena(alvo) {
@@ -1857,8 +2012,8 @@ function saude(alertas, conexao) {
 }
 function textoDados(e) {
   const hora = e.dadosEm ? horaBR(e.dadosEm + DESLOC) : null;
-  if (e.conexao === 'offline') return hora ? 'sem conexão, dados de ' + hora : 'sem conexão';
-  return hora ? 'dados de ' + hora : 'carregando dados…';
+  if (hora) return 'dados de ' + hora; // "Sem conexão" aparece no indicador de saúde, ao lado
+  return e.conexao === 'offline' ? 'ainda sem dados' : 'carregando dados…';
 }
 function melhorVideo(m, agoraMs, dias = 7) {
   let melhor = null;
@@ -2042,23 +2197,6 @@ function iniciarDados() {
 // ---------------------------------------------------------------------
 // topo (provisório: a Task 8 desenha a interface completa)
 // ---------------------------------------------------------------------
-function montarTopo(alvo) {
-  const topo = document.createElement('header');
-  topo.className = 'topo';
-  topo.innerHTML = '<h1>Escritório</h1><span class="topo-hora"></span><span class="topo-dados" role="status"></span><span class="topo-saude"></span>';
-  alvo.prepend(topo);
-  const [hora, dados, sd] = ['.topo-hora', '.topo-dados', '.topo-saude'].map(s => topo.querySelector(s));
-  const atualizar = () => {
-    hora.textContent = horaBR(agora());
-    dados.textContent = textoDados(ESTADO);
-    const s = saude(calcAlertas(ESTADO, agora()), ESTADO.conexao);
-    sd.dataset.nivel = s.nivel;
-    sd.textContent = s.texto;
-  };
-  aoMudarDados(atualizar);
-  setInterval(atualizar, 1000);
-  atualizar();
-}
 
 // =====================================================================
 // SIMULAÇÃO: a equipe olha os dados reais e decide o que fazer. Cada robô
@@ -2370,6 +2508,7 @@ function soltarConfete(sim, conta) {
       k: cores[i % cores.length], vida: 2300 + sim.rnd() * 900, chao: m.ty * MUNDO.T + 6 + sim.rnd() * 9, q: i % 4, parado: false });
   }
 }
+const AO_EVENTO = []; // a interface ouve os eventos para avisar o leitor de tela
 function evento(tipo, dados = {}, sim = SIM) {
   const conta = dados && CONTAS[dados.conta] ? dados.conta : null;
   if (tipo === 'postado' && conta) {
@@ -2386,6 +2525,7 @@ function evento(tipo, dados = {}, sim = SIM) {
     if (an) { an.chamado = 'medindo:' + Math.round(sim.t); an.decidirEm = 0; }
   }
   sim.ultimo = { tipo, conta, em: sim.t };
+  for (const f of AO_EVENTO) f(tipo, dados, sim);
 }
 // compara a fila com a leitura anterior: post que virou "postado" (ou erro) nas
 // últimas 3 h vira evento. A primeira leitura só registra.
@@ -2452,6 +2592,612 @@ function dadosDaCena(ms) {
 
 const SIM = novaSimulacao();
 const ATORES = SIM.atores;
+
+// =====================================================================
+// INTERFACE: topo, faixa de alertas, equipe (lista e cartões), agenda de
+// hoje, balões sobre o canvas e avisos ao vivo. Tudo o que o canvas
+// mostra também está aqui, em HTML (teclado e leitor de tela).
+// =====================================================================
+const ROBOS = {
+  carteiro: { nome: 'Carteiro', papel: 'posta os vídeos',
+    faz: 'Leva cada vídeo da fila para as redes na hora marcada. A cada 15 minutos confere se tem post para sair.' },
+  analista: { nome: 'Analista', papel: 'mede as redes',
+    faz: 'Todo dia às 7h17 lê os seguidores e as visualizações de cada conta e atualiza o quadro de novos seguidores.' },
+  pesquisador: { nome: 'Pesquisador', papel: 'procura temas',
+    faz: 'Toda manhã às 7h47 procura temas em alta para os próximos vídeos.' },
+  produtor: { nome: 'Produtor', papel: 'cuida das vozes',
+    faz: 'Fica no estúdio de olho nos créditos de voz e na fila de cada conta, para nenhuma ficar sem vídeo.' },
+  relogio: { nome: 'Relógio do robô', papel: 'mantém a equipe acordada',
+    faz: 'Roda umas 6 horas seguidas e religa sozinho. Enquanto roda, chama o Carteiro a cada 15 minutos e o Analista às 7h17.' },
+};
+const DE_CONTA = { nino: 'do Nino', cidade: 'da Cidade', roca: 'da Roça', pai: 'do Pior Pai' };
+const IDS_ROBOS = ['carteiro', 'analista', 'pesquisador', 'produtor', 'relogio'];
+const IDS_EQUIPE = [...Object.keys(CONTAS), ...IDS_ROBOS];
+const SEL = { id: null, realce: null }; // quem está aberto no cartão e quem está sob o ponteiro (o canvas desenha a mira)
+
+function dasHoras(ms) { return (partesBR(ms).hora === 1 ? 'da ' : 'das ') + horaCurta(ms); }
+function fracaoDoDia(ms) { const p = partesBR(ms); return (p.hora * 60 + p.min) / 1440; }
+const pct = x => +(x * 100).toFixed(3) + '%';
+
+// ---------------------------------------------------------------------
+// leitura para a interface (funções puras, testadas)
+// ---------------------------------------------------------------------
+function agendaDeHoje(e, agoraMs) {
+  const hoje = postsDeHoje(e, agoraMs);
+  return {
+    agora: fracaoDoDia(agoraMs),
+    raias: Object.entries(CONTAS).map(([conta, c]) => ({
+      conta, nome: c.curto,
+      posts: hoje.filter(p => p.conta === conta)
+        .map(p => ({ id: p.id, pos: fracaoDoDia(p.quando), hora: horaCurta(p.quando), titulo: p.titulo, status: p.status })),
+    })),
+  };
+}
+
+function sobrepoe(a, b, folga = 4) {
+  return a.x < b.x + b.w + folga && b.x < a.x + a.w + folga && a.y < b.y + b.h + folga && b.y < a.y + a.h + folga;
+}
+// lugar do balão acima da cabeça (an): no centro, à direita ou à esquerda; nunca em cima
+// de um dado (telinha, quadro, relógio, medidor) nem de outro balão. px = tamanho do pixel da cena
+function lugarDoBalao(an, w, h, W, ocupados, lado = 0, px = 2) {
+  const y = Math.round(Math.max(2, an.y - h - 3 * px));
+  const xs = [an.x - w / 2, an.x - 7 * px, an.x - w + 7 * px];
+  for (const i of [lado, ...[0, 1, 2].filter(j => j !== lado)]) {
+    const x = Math.round(Math.max(2, Math.min(W - w - 2, xs[i])));
+    const r = { x, y, w, h, lado: i, cauda: Math.round(Math.max(4 * px, Math.min(w - 4 * px, an.x - x))) };
+    if (!ocupados.some(o => sobrepoe(o, r, 2))) return r;
+  }
+  return null;
+}
+// os mais importantes primeiro; cada um tenta as suas falas (opcoes, já medidas) em ordem
+// até uma caber; texto igual ao de outro balão não entra; quem não cabe fica para a próxima vez
+function escolherBaloes(cands, max, obstaculos, W, px = 2) {
+  const ok = [];
+  for (const c of [...cands].sort((a, b) => b.prio - a.prio)) {
+    if (ok.length >= max) break;
+    for (const o of c.opcoes || [c]) {
+      if (o.texto != null && ok.some(k => k.texto === o.texto)) continue;
+      const r = lugarDoBalao(c.an, o.w, o.h, W, [...obstaculos, ...ok], c.lado || 0, px);
+      if (r) { ok.push({ ...c, ...o, ...r }); break; }
+    }
+  }
+  return ok;
+}
+// o que mostra dado no canvas e não pode ficar coberto por balão (coordenadas do mundo)
+const OBSTACULOS = [
+  ...MOVEIS.filter(m => ['telinha', 'quadro', 'relogio', 'placaNoAr'].includes(m.tipo))
+    .map(m => ({ x: m.x, y: m.y, w: ARTE[m.sprite].w, h: ARTE[m.sprite].h })),
+  (c => ({ x: c.x + 31, y: c.y + 13, w: 30, h: 16 }))(MOVEIS.find(m => m.tipo === 'cabine')), // medidor VOZ/FILA
+];
+// selecionado > urgente > rodízio (a cada vez, o próximo da fila ganha a frente)
+function prioBaloes(ids, vez, sel, urgentes) {
+  const n = ids.length;
+  return ids.map((id, i) => ({ id, prio: id === sel ? 100 : urgentes.has(id) ? 60 : n - ((((i - vez) % n) + n) % n) }));
+}
+
+function detalheConta(id, e, agoraMs) {
+  const c = CONTAS[id], r = resumoContas(e, agoraMs)[id], fila = e && e.fila;
+  const redes = Object.entries(r.porRede);
+  const post = p => p && { quando: quandoCurto(p.quando, agoraMs), titulo: p.titulo, status: p.status, redes: p.redes };
+  const cresc = r.cresc7 && r.cresc7.delta != null
+    ? (r.cresc7.delta === 0 ? 'nenhum novo' : sinal(r.cresc7.delta)) + ' em ' + plural(r.cresc7.dias, 'dia', 'dias') : null;
+  return {
+    id, nome: c.nome, arroba: '@' + c.arroba,
+    seguidores: r.seguidores == null ? null : fmtNum(r.seguidores),
+    porRede: redes.length ? redes.map(([rede, n]) => (NOME_REDE[rede] || rede) + ' ' + fmtNum(n)).join(' · ') : null,
+    cresc, proximo: post(r.proximo), ultimo: post(r.ultimo),
+    fila: !fila ? null : r.pendentes
+      ? `${plural(r.pendentes, 'post', 'posts')}, até ${dataCurta(r.filaAte)} (${plural(r.diasFila, 'dia', 'dias')})` : 'fila vazia',
+    hoje: postsDeHoje(e, agoraMs).filter(p => p.conta === id).map(p => ({ hora: horaCurta(p.quando), titulo: p.titulo, status: p.status })),
+    alertas: calcAlertas(e, agoraMs).filter(a => a.alvo === id),
+  };
+}
+
+// o que o robô está fazendo agora (o mesmo que o canvas mostra)
+function textoAgora(a) {
+  if (!a) return '';
+  const p = a.plano || {}, de = DE_CONTA[p.conta] || '';
+  if (a.fora) return ('Lá fora, levando o vídeo ' + de).trim();
+  if (a.id === 'produtor' && a.ponto === 'casa.produtor' && a.acao === 'digitar') return 'Gravando, com a placa NO AR acesa';
+  switch (p.tipo) {
+    case 'entrega': return ('Entregando o vídeo ' + de).trim();
+    case 'erro': return 'Viu um problema na fila';
+    case 'alerta': return 'Avisando que a voz está acabando';
+    case 'ronda': return 'Fazendo a ronda das métricas';
+    case 'pesquisa': return 'Pesquisando temas em alta';
+    case 'dormir': return 'Dormindo';
+    case 'conferir': return 'Conferindo a fila de posts';
+    case 'cuidar': return ('Olhando a fila ' + de).trim();
+    case 'festa': return 'Comemorando o vídeo que saiu';
+    case 'conversa': return 'Conversando';
+  }
+  const alvo = a.destino || a.ponto || '';
+  if (a.acao === 'dormir') return 'Dormindo';
+  if (a.marca) return a.id === 'produtor' ? 'Avisando que a voz está acabando' : 'Viu um problema na fila';
+  if (a.acao === 'cafe' || alvo === 'cafe') return 'Tomando café';
+  if (a.acao === 'regar' || alvo === 'planta') return 'Regando a planta';
+  if (a.acao === 'alongar') return 'Alongando';
+  if (alvo === 'janela') return 'Olhando pela janela';
+  if (alvo === 'servidor') return 'Vendo o servidor';
+  if (a.acao === 'digitar') return 'Trabalhando na mesa';
+  if (a.acao === 'andar') return 'Andando pelo escritório';
+  return 'Na mesa';
+}
+
+const RESULTADO_RUN = { success: 'deu certo', failure: 'falhou', timed_out: 'demorou demais', startup_failure: 'falhou', cancelled: 'cancelada', skipped: 'pulada' };
+function detalheRobo(id, e, agoraMs, ator) {
+  const R = ROBOS[id];
+  const d = { id, nome: R.nome, papel: R.papel, faz: R.faz, agora: '', dados: [], alertas: calcAlertas(e, agoraMs).filter(a => a.alvo === id) };
+  if (id === 'relogio') {
+    const rel = estadoRelogio(e && e.runs, e && e.runsRelogio, agoraMs);
+    d.agora = rel.rodando ? 'Rodando desde ' + horaCurta(rel.desde)
+      : rel.estado === 'parado' ? 'Parado há ' + duracao(agoraMs - rel.desde)
+      : rel.estado === 'ok' ? 'Descansando desde ' + horaCurta(rel.desde) + '; religa sozinho' : 'Sem notícia do relógio ainda';
+    return d;
+  }
+  d.agora = textoAgora(ator);
+  d.dados = falasDe(id, e, agoraMs).filter(t => t !== '…');
+  if (id === 'carteiro') {
+    const run = runsDe(e, 'postar.yml', WORKFLOW.postar)[0];
+    if (run && ATIVO.includes(run.status)) d.dados.push('Conferindo a fila agora');
+    else if (run && isFinite(parseData(run.updated_at))) {
+      d.dados.push(`Última conferência: ${horaBR(parseData(run.updated_at))}, ${RESULTADO_RUN[run.conclusion] || texto(run.conclusion, 20) || 'sem resultado'}`);
+    }
+  } else if (id === 'analista' && e && e.historico) {
+    const barras = barrasDoHistorico(e.historico, diaBR(agoraMs)).filter(b => Object.keys(b.porConta).length);
+    if (barras.length) {
+      const total = barras.reduce((s, b) => s + b.total, 0), melhor = barras.reduce((m, b) => (b.total > m.total ? b : m));
+      d.dados.push(`Novos seguidores em 14 dias: ${sinal(total)}`);
+      if (melhor.total > 0) d.dados.push(`Melhor dia: ${melhor.data.slice(8, 10)}/${melhor.data.slice(5, 7)} (${sinal(melhor.total)})`);
+    }
+  } else if (id === 'produtor' && e && e.fila) {
+    const R2 = resumoContas(e, agoraMs);
+    d.dados.push('Dias de fila: ' + Object.values(R2).map(r => r.curto + ' ' + r.diasFila).join(' · '));
+  } else if (id === 'pesquisador' && e && e.tendencias) {
+    for (const t of e.tendencias.itens.slice(1, 3)) d.dados.push('Também em alta: ' + curto(t.tema, 40));
+  }
+  return d;
+}
+
+function temaInicial(param, salvo, escuroSistema) {
+  const ok = t => t === 'claro' || t === 'escuro';
+  return ok(param) ? param : ok(salvo) ? salvo : escuroSistema ? 'escuro' : 'claro';
+}
+
+// ---------------------------------------------------------------------
+// clique no canvas: quem está no ponto (robô > mascote > objeto)
+// ---------------------------------------------------------------------
+const DONO_DO_OBJETO = { quadro: 'analista', relogio: 'relogio', estante: 'pesquisador', jornais: 'pesquisador',
+  balcao: 'carteiro', escaninho: 'carteiro', porta: 'carteiro', placaInternet: 'carteiro',
+  cabine: 'produtor', microfone: 'produtor', placaNoAr: 'produtor', claquete: 'produtor' };
+const ZONAS = [
+  ...MOVEIS.map(m => ({ id: DONO_DO_OBJETO[m.tipo] || (m.tipo !== 'mascote' && m.conta) || null, x: m.x, y: m.y, w: ARTE[m.sprite].w, h: ARTE[m.sprite].h }))
+    .filter(z => z.id),
+  ...TAPETES.map(t => ({ id: t.conta || 'produtor', x: t.x, y: t.y, w: t.w, h: t.h })),
+];
+function dentro(px, py, r) { return px >= r.x && px < r.x + r.w && py >= r.y && py < r.y + r.h; }
+function caixaDoAtor(a) { return { x: Math.round(a.x), y: Math.round(a.y), w: 16, h: 24 }; }
+function caixaDoMascote(conta) {
+  const o = FIXOS.find(f => f.tipo === 'mascote' && f.conta === conta);
+  return { x: o.x, y: o.y, w: ARTE[o.sprite].w, h: ARTE[o.sprite].h };
+}
+function caixaDe(id, sim = SIM) {
+  const a = sim.atores.find(x => x.id === id);
+  if (a) return a.fora ? null : caixaDoAtor(a);
+  if (CONTAS[id]) return caixaDoMascote(id);
+  if (id === 'relogio') { const r = MOVEIS.find(m => m.tipo === 'relogio'); return { x: r.x, y: r.y, w: ARTE[r.sprite].w, h: ARTE[r.sprite].h }; }
+  return null;
+}
+function alvoNoPonto(wx, wy, sim = SIM) {
+  for (const a of sim.atores.filter(x => !x.fora).sort((p, q) => q.y - p.y)) if (dentro(wx, wy, caixaDoAtor(a))) return a.id;
+  for (const c of Object.keys(CONTAS)) if (dentro(wx, wy, caixaDoMascote(c))) return c;
+  for (const z of ZONAS) if (dentro(wx, wy, z)) return z.id;
+  return null;
+}
+// cantos de mira em volta de quem está selecionado (amarelo) ou sob o ponteiro (branco)
+function desenharMira(b, c, cor, pulso) {
+  const L = 4, o = 2 + pulso;
+  const x0 = c.x - o, y0 = c.y - o, x1 = c.x + c.w - 1 + o, y1 = c.y + c.h - 1 + o;
+  for (const [tinta, d] of [[COR.k, 1], [cor, 0]]) {
+    b.fillStyle = tinta;
+    b.fillRect(x0 + d, y0 + d, L, 1); b.fillRect(x0 + d, y0 + d, 1, L);
+    b.fillRect(x1 - L + 1 + d, y0 + d, L, 1); b.fillRect(x1 + d, y0 + d, 1, L);
+    b.fillRect(x0 + d, y1 + d, L, 1); b.fillRect(x0 + d, y1 - L + 1 + d, 1, L);
+    b.fillRect(x1 - L + 1 + d, y1 + d, L, 1); b.fillRect(x1 + d, y1 - L + 1 + d, 1, L);
+  }
+}
+
+// ---------------------------------------------------------------------
+// avisos ao vivo (leitor de tela): o que acabou de acontecer, em uma frase
+// ---------------------------------------------------------------------
+function textoEvento(tipo, dados, e, agoraMs) {
+  const conta = dados && CONTAS[dados.conta] ? dados.conta : null, de = conta ? DE_CONTA[conta] : '';
+  if (tipo === 'medindo') return 'O Analista começou a medir as redes';
+  const p = e && e.fila && e.fila.posts.find(x => x.id === (dados && dados.id));
+  if (!p || !isFinite(p.quando)) return (tipo === 'postado' ? 'Saiu um vídeo ' + de : 'Problema num vídeo ' + de).trim();
+  const v = `vídeo ${dasHoras(p.quando)} ${de}`.trim(), t = curto(p.titulo || '(sem título)', 60);
+  if (tipo === 'postado') return `Saiu o ${v}: ${t}`;
+  const st = statusDoPost(redesAtivas(p, e.fila.config), p.quando, agoraMs).rotulo;
+  return st === STATUS.perdido[0] ? `O ${v} perdeu o horário: ${t}` : `Deu erro no ${v}: ${t}`;
+}
+
+// ---------------------------------------------------------------------
+// DOM: criação segura (texto vira nó de texto, nunca HTML)
+// ---------------------------------------------------------------------
+function el(tag, attrs, ...filhos) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v == null || v === false) continue;
+    if (k === 'class') e.className = v;
+    else e.setAttribute(k, v === true ? '' : String(v));
+  }
+  for (const f of filhos.flat(3)) if (f != null && f !== false && f !== '') e.append(f);
+  return e;
+}
+// desenho de pixels (chaves da paleta) para PNG: retratos, cauda do balão, favicon
+function pngDe(linhas) {
+  const cv = document.createElement('canvas');
+  cv.width = linhas[0].length; cv.height = linhas.length;
+  const cx = cv.getContext('2d');
+  linhas.forEach((l, y) => [...l].forEach((ch, x) => { if (ch !== '.') { cx.fillStyle = COR[ch]; cx.fillRect(x, y, 1, 1); } }));
+  return cv.toDataURL('image/png');
+}
+const CAUDA = ['.kwwwk.', '..kwk..', '...k...'];
+const ICONE_TEMA = ['..kkkkk..', '.kwwwkkk.', 'kwwwwkkkk', 'kwwwwkkkk', 'kwwwwkkkk', 'kwwwwkkkk', 'kwwwwkkkk', '.kwwwkkk.', '..kkkkk..'];
+const MARCA_ALERTA = { // o mesmo "!" que aparece em cima dos robôs
+  ruim: ['.RRRRR.', 'RwwrwwR', 'RwwrwwR', 'RwwrwwR', 'RwwwwwR', 'RwwrwwR', '.RRRRR.'],
+  aviso: ['.kkkkk.', 'kYYkYYk', 'kYYkYYk', 'kYYkYYk', 'kYYYYYk', 'kYYkYYk', '.kkkkk.'],
+};
+const RETRATOS = {};
+function retrato(id) {
+  if (RETRATOS[id]) return RETRATOS[id];
+  const nome = id === 'relogio' ? 'relogio' : ANIM[id].parado.sprite, q = id === 'relogio' ? 0 : ANIM[id].parado.quadros[0];
+  const img = sprite(nome, q, 'dia'), cv = document.createElement('canvas');
+  cv.width = 16; cv.height = 16;
+  const cx = cv.getContext('2d');
+  cx.drawImage(img, Math.floor((16 - img.width) / 2), Math.max(0, Math.floor((16 - img.height) / 2)));
+  if (id === 'relogio') { // na cena os ponteiros seguem a hora; no retrato ficam em 10h10
+    const ponteiro = (ang, comp, k) => {
+      cx.fillStyle = COR[k];
+      for (let r = 0; r <= comp; r += 0.5) cx.fillRect(Math.floor(7.5 + Math.sin(ang) * r), Math.floor(7.5 - Math.cos(ang) * r), 1, 1);
+    };
+    ponteiro((10 + 10 / 60) / 12 * 2 * Math.PI, 3.2, 'k');
+    ponteiro(10 / 60 * 2 * Math.PI, 5.2, 'K');
+  }
+  return (RETRATOS[id] = cv.toDataURL('image/png'));
+}
+const PNG_MARCA = {};
+function pngMarca(nivel) { return PNG_MARCA[nivel] || (PNG_MARCA[nivel] = pngDe(MARCA_ALERTA[nivel])); }
+function aplicarTema(t, salvar) {
+  document.documentElement.dataset.tema = t;
+  if (salvar) try { localStorage.setItem('escritorio.tema', t); } catch (e) { /* sem armazenamento: vale só nesta visita */ }
+  for (const b of document.querySelectorAll('[data-acao="tema"]')) b.setAttribute('aria-pressed', String(t === 'escuro'));
+}
+function lerTemaSalvo() { try { return localStorage.getItem('escritorio.tema'); } catch (e) { return null; } }
+function faviconPixel() {
+  const cv = document.createElement('canvas');
+  cv.width = cv.height = 16;
+  const a = ANIM.carteiro.parado;
+  cv.getContext('2d').drawImage(sprite(a.sprite, a.quadros[0], 'dia'), 0, 0);
+  const link = document.querySelector('link[rel="icon"]');
+  if (link) link.href = cv.toDataURL('image/png');
+}
+
+// ---------------------------------------------------------------------
+// montagem: fonte = { estado(), agora(), ator(id) }. Não liga timers:
+// quem monta chama atualizar() quando os dados mudam e tique() a cada segundo.
+// ---------------------------------------------------------------------
+function montarInterface(alvo, fonte) {
+  const limpar = [];
+  const ouvir = (quem, tipo, f) => { quem.addEventListener(tipo, f); limpar.push(() => quem.removeEventListener(tipo, f)); };
+  let origemFoco = null, semRolar = false, assFaixa = null, assAgenda = null, assCartao = null;
+  const cel = () => MQ_CELULAR.matches;
+
+  // topo: título, hora de Brasília, idade dos dados, saúde e botões
+  const hora = el('span', { class: 'topo-hora' }), dados = el('span', { class: 'topo-dados' }), saudeEl = el('span', { class: 'topo-saude' });
+  const temaBt = el('button', { class: 'bt', type: 'button', 'data-acao': 'tema', 'aria-pressed': String(document.documentElement.dataset.tema === 'escuro') },
+    el('img', { class: 'icone', src: pngDe(ICONE_TEMA), alt: '', width: 18, height: 18 }), el('span', { class: 'bt-texto' }, 'Tema escuro'));
+  ouvir(temaBt, 'click', () => aplicarTema(document.documentElement.dataset.tema === 'escuro' ? 'claro' : 'escuro', true));
+  const botoesTopo = el('div', { class: 'topo-botoes' }, temaBt);
+  const topo = el('header', { class: 'topo' }, el('h1', null, 'Escritório'), hora, dados, saudeEl, botoesTopo);
+
+  // faixa de alertas (some quando está tudo certo)
+  const faixaLista = el('ul', { class: 'faixa-lista' });
+  const faixaMais = el('button', { class: 'faixa-mais bt', type: 'button', 'aria-expanded': 'false', hidden: true });
+  const faixa = el('section', { class: 'faixa', 'aria-label': 'Alertas', hidden: true }, faixaLista, faixaMais);
+  ouvir(faixaMais, 'click', () => {
+    const aberta = faixa.toggleAttribute('data-aberta');
+    faixaMais.setAttribute('aria-expanded', String(aberta));
+    desenharFaixa(calcAlertas(fonte.estado() || {}, fonte.agora()), true);
+  });
+
+  // equipe: lista com as 4 contas, os 4 robôs e o relógio; cartão de detalhe
+  const botoes = {};
+  const item = id => {
+    const b = el('button', { class: 'item', type: 'button', 'data-id': id, 'aria-expanded': 'false', 'aria-controls': 'cartao' },
+      el('img', { class: 'retrato', src: retrato(id), alt: '', width: 32, height: 32 }),
+      el('span', { class: 'item-nome' }, CONTAS[id] ? CONTAS[id].curto : ROBOS[id].nome),
+      el('span', { class: 'item-linha' }), el('img', { class: 'item-marca', alt: '', width: 14, height: 14, hidden: true }));
+    ouvir(b, 'click', () => abrir(id, b));
+    for (const [ev, v] of [['mouseenter', id], ['focus', id], ['mouseleave', null], ['blur', null]]) ouvir(b, ev, () => realcar(v));
+    botoes[id] = b;
+    return el('li', null, b);
+  };
+  const lista = el('div', { class: 'equipe-lista' },
+    el('h2', null, 'Equipe'),
+    el('h3', null, 'Contas'), el('ul', { class: 'lista' }, Object.keys(CONTAS).map(item)),
+    el('h3', null, 'Robôs'), el('ul', { class: 'lista' }, IDS_ROBOS.map(item)));
+  const cartao = el('div', { class: 'cartao', id: 'cartao', hidden: true, role: 'region', 'aria-labelledby': 'cartao-titulo' });
+  const equipe = el('aside', { class: 'equipe', 'aria-label': 'Equipe' }, lista, cartao);
+
+  // agenda de hoje: uma raia por conta, de 0h a 24h, com a linha do agora
+  const passado = el('i', { class: 'passado' }), agoraEl = el('i', { class: 'agora' });
+  const eixo = el('div', { class: 'eixo', 'aria-hidden': 'true' }, passado, ['25%', '50%', '75%'].map(l => el('i', { class: 'guia', style: 'left:' + l })), agoraEl);
+  const raias = el('ol', { class: 'raias' });
+  const legenda = el('ul', { class: 'legenda', 'aria-hidden': 'true', hidden: true }); // cada marco já diz o estado no nome acessível
+  const horas = el('div', { class: 'horas', 'aria-hidden': 'true' }, ['0h', '6h', '12h', '18h', '24h'].map((h, i) => el('span', { style: 'left:' + i * 25 + '%' }, h)));
+  const agenda = el('section', { class: 'agenda', 'aria-labelledby': 'agenda-titulo' },
+    el('h2', { id: 'agenda-titulo' }, 'Agenda de hoje'), el('div', { class: 'agenda-corpo' }, eixo, raias, horas), legenda);
+
+  const viva = el('div', { class: 'sr', 'aria-live': 'polite' });
+  alvo.prepend(topo, faixa);
+  alvo.append(equipe, agenda, viva);
+  limpar.push(() => { for (const n of [topo, faixa, agenda, equipe, viva]) n.remove(); });
+
+  function realcar(id) {
+    if (SEL.realce === id) return;
+    SEL.realce = id;
+    redesenhar();
+  }
+  function abrir(id, origem, doCanvas) {
+    if (!IDS_EQUIPE.includes(id)) return;
+    if (SEL.id && botoes[SEL.id]) botoes[SEL.id].setAttribute('aria-expanded', 'false');
+    SEL.id = id;
+    botoes[id].setAttribute('aria-expanded', 'true');
+    origemFoco = origem || botoes[id];
+    semRolar = !!doCanvas;
+    assCartao = null;
+    desenharCartao();
+    cartao.hidden = false;
+    equipe.setAttribute('data-aberto', '');
+    const t = cartao.querySelector('h2');
+    if (t) t.focus({ preventScroll: !cel() && !!doCanvas });
+    if (ui.aoSelecionar) ui.aoSelecionar(id);
+    redesenhar();
+  }
+  function fechar() {
+    if (cartao.hidden) return;
+    cartao.hidden = true;
+    equipe.removeAttribute('data-aberto');
+    if (SEL.id && botoes[SEL.id]) botoes[SEL.id].setAttribute('aria-expanded', 'false');
+    SEL.id = null;
+    const o = origemFoco;
+    origemFoco = null;
+    if (o && o.isConnected) o.focus({ preventScroll: semRolar });
+    if (ui.aoSelecionar) ui.aoSelecionar(null);
+    redesenhar();
+  }
+  ouvir(document, 'keydown', ev => { if (ev.key === 'Escape' && !cartao.hidden) { ev.preventDefault(); fechar(); } });
+
+  const st = s => el('span', { class: 'st', 'data-tipo': s.tipo }, s.rotulo);
+  const rede = r => {
+    const href = r.link ? linkSeguro(r.link) : null;
+    return el(href ? 'a' : 'span', { class: 'st', 'data-tipo': r.tipo, href, target: href && '_blank', rel: href && 'noopener noreferrer' }, r.nome + ': ' + r.rotulo);
+  };
+  // no cartão o nome da conta já está no título: "O pior pai da rua: a fila acaba amanhã" vira "A fila acaba amanhã"
+  const semNome = (t, nome) => t.startsWith(nome + ': ') ? t.charAt(nome.length + 2).toUpperCase() + t.slice(nome.length + 3) : t;
+  const listaAlertas = (al, nome) => el('ul', { class: 'alertas' }, al.map(a => el('li', { class: 'st', 'data-tipo': a.nivel }, semNome(a.texto, nome))));
+
+  function desenharCartao() {
+    const e = fonte.estado() || {}, ms = fonte.agora(), id = SEL.id;
+    if (!id) return;
+    const conta = !!CONTAS[id], d = conta ? detalheConta(id, e, ms) : detalheRobo(id, e, ms, fonte.ator(id));
+    const ass = JSON.stringify({ ...d, agora: null }) + (e.fila ? 1 : 0);
+    const agoraTxt = cartao.querySelector('.cartao-agora');
+    if (ass === assCartao) { if (agoraTxt) agoraTxt.textContent = d.agora; return; }
+    assCartao = ass;
+    const focado = cartao.contains(document.activeElement) ? document.activeElement.dataset.foco || 'titulo' : null;
+    const pares = [];
+    const par = (rotulo, ...valor) => pares.push(el('dt', null, rotulo), el('dd', null, ...valor));
+    if (conta) {
+      par('Seguidores', d.seguidores == null ? 'sem dados ainda' : d.seguidores,
+        d.seguidores != null && d.cresc && el('span', { class: 'junto' }, ' (' + d.cresc + ')'),
+        d.porRede && d.seguidores != null && el('small', null, d.porRede));
+      par('Próximo', d.proximo ? d.proximo.quando + ' · ' + d.proximo.titulo : e.fila ? 'nada agendado' : 'sem dados ainda');
+      if (d.ultimo) par('Último', d.ultimo.quando + ' · ' + d.ultimo.titulo, el('span', { class: 'redes' }, d.ultimo.redes.map(rede)));
+      par('Fila', d.fila || 'sem dados ainda');
+      par('Hoje', d.hoje.length ? el('ul', null, d.hoje.map(p => el('li', null, p.hora + ' · ' + p.titulo, el('span', { class: 'redes' }, st(p.status))))) : e.fila ? 'nada hoje' : 'sem dados ainda');
+    } else {
+      par('O que faz', d.faz);
+      if (d.agora) par('Agora', el('span', { class: 'cartao-agora' }, d.agora));
+      if (d.dados.length) par('Dados', el('ul', null, d.dados.map(t => el('li', null, t))));
+    }
+    if (d.alertas.length) par('Alertas', listaAlertas(d.alertas, d.nome));
+    const fecharBt = el('button', { class: 'bt fechar', type: 'button', 'data-foco': 'fechar' }, 'Fechar');
+    fecharBt.addEventListener('click', fechar);
+    cartao.replaceChildren(
+      el('div', { class: 'cartao-cabeca' },
+        el('img', { class: 'retrato', src: retrato(id), alt: '', width: 48, height: 48 }),
+        el('h2', { id: 'cartao-titulo', tabindex: '-1', 'data-foco': 'titulo' }, d.nome),
+        el('p', null, conta ? d.arroba : d.papel),
+        fecharBt),
+      el('dl', null, pares));
+    if (focado) { const f = cartao.querySelector(`[data-foco="${focado}"]`) || cartao.querySelector('h2'); f.focus({ preventScroll: true }); }
+  }
+
+  function desenharFaixa(al, forcar) {
+    const ass = JSON.stringify(al);
+    if (ass === assFaixa && !forcar) return;
+    assFaixa = ass;
+    faixa.hidden = !al.length;
+    faixa.dataset.nivel = al.some(a => a.nivel === 'ruim') ? 'ruim' : 'aviso';
+    const focado = faixa.contains(document.activeElement) ? document.activeElement.dataset.alvo : null;
+    faixaLista.replaceChildren(...al.map(a => {
+      const b = el('button', { class: 'alerta', type: 'button', 'data-nivel': a.nivel, 'data-alvo': a.alvo },
+        el('span', { class: 'sr' }, a.nivel === 'ruim' ? 'Problema: ' : 'Aviso: '), a.texto);
+      b.addEventListener('click', () => abrir(a.alvo, b));
+      return el('li', null, b);
+    }));
+    faixaMais.hidden = al.length < 2;
+    faixaMais.textContent = faixa.hasAttribute('data-aberta') ? 'Mostrar menos' : `Ver todos (${al.length})`;
+    if (focado) { const f = faixaLista.querySelector(`[data-alvo="${focado}"]`); if (f) f.focus(); }
+  }
+
+  function desenharAgenda(e, ms) {
+    const ag = agendaDeHoje(e, ms);
+    passado.style.width = agoraEl.style.left = pct(ag.agora);
+    const ass = JSON.stringify(ag.raias) + (e.fila ? 1 : 0);
+    if (ass === assAgenda) return;
+    assAgenda = ass;
+    const focado = raias.contains(document.activeElement) ? document.activeElement.dataset.post : null;
+    raias.replaceChildren(...ag.raias.map(r => {
+      const marcos = r.posts.map(p => {
+        const b = el('button', { class: 'marco', type: 'button', 'data-status': p.status.tipo, 'data-post': p.id,
+          'aria-label': `${r.nome}, ${p.hora}: ${p.titulo}, ${p.status.rotulo}` }, el('span', { 'aria-hidden': 'true' }, p.hora));
+        b.style.left = pct(p.pos);
+        if (p.pos > 0.88) b.classList.add('fim'); // perto das 24h o rótulo vai para a esquerda
+        b.addEventListener('click', () => abrir(r.conta, b));
+        return b;
+      });
+      return el('li', { class: 'raia', 'data-conta': r.conta },
+        el('span', { class: 'raia-nome' }, el('i', { class: 'cor', 'data-conta': r.conta }), r.nome),
+        el('div', { class: 'trilho' + (marcos.length ? '' : ' vazia') },
+          marcos.length ? marcos : el('span', { class: 'raia-vazia' }, e.fila ? 'nada hoje' : 'sem dados ainda')));
+    }));
+    const estados = new Map();
+    for (const r of ag.raias) for (const p of r.posts) if (!estados.has(p.status.rotulo)) estados.set(p.status.rotulo, p.status.tipo);
+    legenda.hidden = !estados.size;
+    legenda.replaceChildren(...[...estados].map(([rotulo, tipo]) => el('li', { 'data-status': tipo }, rotulo)));
+    if (focado) { const f = raias.querySelector(`[data-post="${CSS.escape(focado)}"]`); if (f) f.focus(); }
+  }
+
+  function linhasDaLista(e, ms, al) {
+    const R = resumoContas(e, ms);
+    for (const id of IDS_EQUIPE) {
+      let linha;
+      if (CONTAS[id]) {
+        const r = R[id];
+        linha = !e.fila ? (e.conexao === 'carregando' ? 'carregando…' : 'sem dados da fila')
+          : r.proximo ? 'próximo ' + quandoCurto(r.proximo.quando, ms) : 'nada agendado';
+      } else if (id === 'relogio') linha = detalheRobo('relogio', e, ms, null).agora;
+      else linha = textoAgora(fonte.ator(id)) || ROBOS[id].papel;
+      const b = botoes[id], meus = al.filter(a => a.alvo === id), marca = b.querySelector('.item-marca');
+      b.querySelector('.item-linha').textContent = linha;
+      marca.hidden = !meus.length;
+      if (meus.length) marca.src = pngMarca(meus.some(a => a.nivel === 'ruim') ? 'ruim' : 'aviso');
+      b.setAttribute('aria-label', `${b.querySelector('.item-nome').textContent}, ${linha}` +
+        (meus.length ? ', ' + plural(meus.length, 'alerta', 'alertas') : ''));
+    }
+  }
+
+  // a cada segundo: hora, saúde, o que cada robô faz e o "agora" do cartão aberto
+  function tique() {
+    const e = fonte.estado() || {}, ms = fonte.agora(), al = calcAlertas(e, ms);
+    hora.textContent = horaBR(ms);
+    dados.textContent = textoDados(e);
+    const s = saude(al, e.conexao);
+    saudeEl.dataset.nivel = s.nivel;
+    saudeEl.textContent = s.texto;
+    linhasDaLista(e, ms, al);
+    passado.style.width = agoraEl.style.left = pct(fracaoDoDia(ms));
+    if (!cartao.hidden) desenharCartao();
+    return al;
+  }
+  function atualizar() {
+    const e = fonte.estado() || {}, ms = fonte.agora();
+    const al = tique();
+    desenharFaixa(al);
+    desenharAgenda(e, ms);
+  }
+  function avisar(txt) {
+    if (!txt) return;
+    viva.append(el('p', null, txt));
+    while (viva.childElementCount > 4) viva.firstChild.remove();
+  }
+  function destruir() {
+    for (const f of limpar) f();
+    SEL.id = SEL.realce = null;
+  }
+  const ui = { atualizar, tique, avisar, abrir, fechar, destruir, botoes, aoSelecionar: null };
+  atualizar();
+  return ui;
+}
+
+// ---------------------------------------------------------------------
+// balões em HTML por cima do canvas: no máximo 3 (2 no celular), com
+// dados reais; trocam a cada 6 s, inclusive com movimento reduzido.
+// ---------------------------------------------------------------------
+const URGENTE = /^(Saindo|Deu erro|Perdi|A voz acabou|Voz para 1 )/;
+const FALANTES = ['carteiro', 'analista', 'pesquisador', 'produtor', ...Object.keys(CONTAS)];
+function montarBaloes(fonte, abrir) {
+  const camada = el('div', { class: 'baloes', 'aria-hidden': 'true' });
+  CENA.palco.append(camada);
+  CENA.camada = camada;
+  document.documentElement.style.setProperty('--px-cauda', 'url(' + pngDe(CAUDA) + ')');
+  const pool = [];
+  for (let i = 0; i < 6; i++) {
+    const b = el('div', { class: 'balao', hidden: true });
+    b.addEventListener('click', () => { if (b.dataset.id) abrir(b.dataset.id); });
+    camada.append(b);
+    pool.push(b);
+  }
+  let ativos = [], vez = 0;
+  const k = () => CENA.s / CENA.dpr;
+  function ancora(id) {
+    const c = caixaDe(id);
+    if (!c) return null;
+    const x = (c.x + c.w / 2 - CENA.vx) * k();
+    return x < 0 || x > CENA.vw * k() ? null : { x, y: c.y * k() };
+  }
+  const naTela = () => OBSTACULOS.map(o => ({ x: (o.x - CENA.vx) * k(), y: o.y * k(), w: o.w * k(), h: o.h * k() }));
+  // régua invisível: mede cada fala com a mesma fonte e o mesmo tamanho dos balões
+  const regua = el('div', { class: 'balao', 'aria-hidden': 'true' });
+  regua.style.visibility = 'hidden';
+  camada.append(regua);
+  const medir = texto => { regua.textContent = texto; return { texto, w: regua.offsetWidth, h: regua.offsetHeight }; };
+  function girar() {
+    vez++;
+    const e = fonte.estado() || {}, ms = fonte.agora(), max = MQ_CELULAR.matches ? 2 : 3;
+    const urgentes = new Set();
+    for (const a of SIM.atores) if (a.marca || (a.plano && a.plano.tipo === 'entrega')) urgentes.add(a.id);
+    for (const a of calcAlertas(e, ms)) if (a.nivel === 'ruim' && CONTAS[a.alvo]) urgentes.add(a.alvo);
+    const conversa = quemConversa(SIM.atores);
+    const presentes = FALANTES.filter(id => !conversa.has(id) && ancora(id));
+    const maxW = Math.max(180, CENA.vw * k() * 0.32); // balão é sempre uma linha; fala mais longa fica só no cartão
+    const ordem = prioBaloes(presentes, vez, SEL.id, urgentes).sort((a, b) => b.prio - a.prio).slice(0, pool.length);
+    const cands = ordem.map((p, i) => {
+      const falas = falasDe(p.id, e, ms).filter(t => t !== '…'), ini = (vez + i) % Math.max(1, falas.length);
+      // selecionado ou urgente: a fala urgente na frente; os outros começam o rodízio numa fala nova a cada vez
+      const emOrdem = p.prio >= 60 ? [...falas.filter(t => URGENTE.test(t)), ...falas.filter(t => !URGENTE.test(t))]
+        : [...falas.slice(ini), ...falas.slice(0, ini)];
+      return { ...p, an: ancora(p.id), opcoes: emOrdem.map(medir).filter(o => o.w <= maxW) };
+    });
+    ativos = escolherBaloes(cands, max, naTela(), CENA.vw * k(), k()).map((c, i) => {
+      const b = pool[i];
+      b.textContent = c.texto;
+      b.dataset.id = c.id;
+      b.hidden = false;
+      b.style.visibility = 'hidden'; // posicionar() mostra no lugar certo
+      return { ...c, el: b };
+    });
+    for (const b of pool.slice(ativos.length)) { b.hidden = true; delete b.dataset.id; }
+    posicionar();
+  }
+  // a cada quadro: segue quem fala; se andou para cima de um dado ou entrou na conversa, o balão espera escondido
+  function posicionar() {
+    const ocupados = naTela(), conversa = quemConversa(SIM.atores);
+    for (const a of ativos) {
+      const an = !conversa.has(a.id) && ancora(a.id), r = an && lugarDoBalao(an, a.w, a.h, CENA.vw * k(), ocupados, a.lado, k());
+      a.el.style.visibility = r ? 'visible' : 'hidden';
+      if (!r) continue;
+      a.lado = r.lado;
+      ocupados.push(r);
+      a.el.style.transform = `translate(${r.x}px,${r.y}px)`;
+      a.el.style.setProperty('--cauda', r.cauda + 'px');
+    }
+  }
+  return { girar, posicionar, estado: () => ativos.map(a => ({ id: a.id, texto: a.el.textContent, visivel: a.el.style.visibility === 'visible' })) };
+}
 
 // =====================================================================
 // FOLHA DE REFERÊNCIA (?folha=1): paleta, luz, fonte, painéis, cada sprite
@@ -2524,7 +3270,7 @@ function montarFolha(alvo) {
 
   // 9-slice
   const g9 = secao('Painéis 9-slice', 'Gerados em código (7×7, cantos de 3 px). O miolo estica; a borda nunca deforma.');
-  for (const t of ['claro', 'escuro']) for (const e of ['painel', 'botao', 'botaoApertado', 'alerta', 'balao']) {
+  for (const t of ['claro', 'escuro']) for (const e of ESTILOS_9) {
     const d = el('div', { class: 'nove' }, e + ' · ' + t);
     d.style.borderImageSource = 'var(--px-' + e + '-' + t + ')';
     if (t === 'escuro' && e !== 'balao') d.style.color = 'var(--papel)';
@@ -2710,7 +3456,7 @@ teste('fonte: textoPx desenha os pixels do glifo', () => {
   igual([d[0 * 4], d[1 * 4]], [0, parseInt(COR.k.slice(1, 3), 16)], 'cor da tinta');
 });
 teste('painéis 9-slice: 7×7, só cores da paleta, cantos vazados', () => {
-  for (const estilo of ['painel', 'botao', 'botaoApertado', 'alerta', 'balao']) for (const tema of ['claro', 'escuro']) {
+  for (const estilo of ESTILOS_9) for (const tema of ['claro', 'escuro']) {
     const l = NOVE(estilo, tema);
     igual(l.length, 7, estilo + ' altura');
     verdade(l.every(r => r.length === 7 && [...r].every(ch => ch === '.' || COR[ch])), estilo + '/' + tema + ': chave fora da paleta');
@@ -3063,11 +3809,12 @@ teste('falas: balões com dados reais', () => {
   verdade(falasDe('pai', e, A_EX).some(t => t.includes('amanhã 18h')), 'próximo do Pior Pai');
 });
 
-teste('dados: texto da conexão ("sem conexão, dados de hh:mm")', () => {
-  igual(textoDados({ conexao: 'offline', dadosEm: emBR(0, 9, 5) }), 'sem conexão, dados de 09:05');
+teste('dados: hora dos dados (o "Sem conexão" fica só no indicador de saúde, ao lado)', () => {
+  igual(textoDados({ conexao: 'offline', dadosEm: emBR(0, 9, 5) }), 'dados de 09:05');
+  igual(saude([], 'offline').texto, 'Sem conexão');
   igual(textoDados({ conexao: 'ok', dadosEm: emBR(0, 9, 5) }), 'dados de 09:05');
   igual(textoDados({ conexao: 'cache', dadosEm: emBR(0, 9, 5) }), 'dados de 09:05');
-  igual(textoDados({ conexao: 'offline', dadosEm: 0 }), 'sem conexão');
+  igual(textoDados({ conexao: 'offline', dadosEm: 0 }), 'ainda sem dados');
   igual(textoDados({ conexao: 'carregando', dadosEm: 0 }), 'carregando dados…');
 });
 
@@ -3181,23 +3928,260 @@ teste('simulação: de noite dormem na cadeira; movimento reduzido fica em casa'
   verdade(parado.atores.every(a => estaEm(a, 'casa.' + a.id) && !a.rota.length), 'movimento reduzido: todos em casa');
 });
 
+// ---------------------------------------------------------------------
+// testes: interface (agenda, balões, cartões, tema, clique, avisos, DOM)
+// ---------------------------------------------------------------------
+teste('agenda de hoje: 4 raias de 0h a 24h com a linha do agora', () => {
+  const e = estadoDe(brutoExemplo());
+  const ag = agendaDeHoje(e, A_EX);
+  igual(ag.agora, 0.5, 'meio-dia em Brasília = metade do dia');
+  igual(ag.raias.map(r => r.conta), ['nino', 'cidade', 'roca', 'pai']);
+  igual(ag.raias[0].posts.map(p => [p.hora, p.pos, p.status.rotulo]), [['9h', 0.375, 'postado'], ['18h', 0.75, 'agendado']]);
+  igual(ag.raias[1].posts, [], 'Cidade não posta hoje');
+  igual(ag.raias[2].posts.map(p => p.hora), ['9h']);
+  verdade(agendaDeHoje({}, A_EX).raias.every(r => r.posts.length === 0), 'sem fila: raias vazias');
+  igual(agendaDeHoje(e, Date.UTC(2026, 11, 11, 2, 30)).agora, 23.5 / 24, 'agora segue Brasília');
+});
+
+teste('balões: no máximo 3 (2 no celular), sem se cobrir, o mais importante primeiro', () => {
+  const c = (id, x, prio) => ({ id, prio, an: { x, y: 50 }, w: 100, h: 30 });
+  const cands = [c('a', 50, 1), c('b', 100, 2), c('c', 250, 3), c('d', 450, 4), c('e', 650, 100)];
+  igual(escolherBaloes(cands, 3, [], 1000).map(b => b.id), ['e', 'd', 'c']);
+  igual(escolherBaloes(cands, 2, [], 1000).map(b => b.id), ['e', 'd']);
+  igual(escolherBaloes([c('a', 50, 5), c('b', 100, 4), c('c', 170, 3)], 3, [], 1000).map(b => b.id), ['a', 'c'], 'b não acha lugar perto de a');
+});
+teste('balões: desviam das telinhas e do quadro (nunca cobrem um dado)', () => {
+  const tela = { x: 0, y: 40, w: 40, h: 30 };
+  const r = lugarDoBalao({ x: 60, y: 100 }, 80, 30, 400, [tela]);
+  verdade(r && !sobrepoe(r, tela, 2), 'achou lugar sem cobrir a telinha');
+  igual(r.x, 46, 'vai para a direita da cabeça');
+  igual(lugarDoBalao({ x: 60, y: 100 }, 80, 30, 400, []).x, 20, 'sem obstáculo fica centralizado');
+  igual(lugarDoBalao({ x: 60, y: 100 }, 80, 30, 400, [{ x: 0, y: 0, w: 400, h: 100 }]), null, 'sem lugar: fica para a próxima vez');
+  verdade(OBSTACULOS.length >= 6, 'telinhas, quadro, relógio, placa NO AR e medidor são obstáculos');
+});
+teste('balões: cada um fala na sua vez; selecionado e urgente vêm antes', () => {
+  const ids = ['carteiro', 'analista', 'pesquisador', 'produtor', 'nino', 'cidade', 'roca', 'pai'];
+  const falaram = new Set();
+  for (let vez = 0; vez < ids.length; vez++) {
+    const top = prioBaloes(ids, vez, null, new Set()).sort((a, b) => b.prio - a.prio).slice(0, 2);
+    for (const b of top) falaram.add(b.id);
+  }
+  igual(falaram.size, ids.length, 'todos falaram em uma volta');
+  const p = prioBaloes(ids, 0, 'roca', new Set(['produtor'])).sort((a, b) => b.prio - a.prio);
+  igual(p.slice(0, 2).map(b => b.id), ['roca', 'produtor']);
+});
+
+teste('cartão da conta: seguidores, 7 dias, próximo, último, fila, hoje e alertas', () => {
+  const e = estadoDe(brutoExemplo());
+  const d = detalheConta('nino', e, A_EX);
+  igual(d.nome, 'Nino');
+  igual(d.seguidores, '3.563');
+  igual(d.porRede, 'Instagram 2.873 · TikTok 479 · YouTube 211');
+  igual(d.cresc, '+141 em 7 dias');
+  igual(d.proximo.quando, 'hoje 18h');
+  igual(d.proximo.titulo, 'Vídeo nino0-18');
+  igual(d.ultimo.quando, 'hoje 9h');
+  igual(d.ultimo.status.rotulo, 'postado');
+  igual(d.ultimo.redes.map(r => r.nome), ['Instagram', 'TikTok']);
+  igual(d.fila, '8 posts, até 17/12 (8 dias)');
+  igual(d.hoje.map(p => p.hora), ['9h', '18h']);
+  igual(d.alertas, []);
+  const pai = detalheConta('pai', e, A_EX);
+  igual(pai.nome, 'O pior pai da rua');
+  igual(pai.seguidores, '0');
+  verdade(pai.alertas.some(a => a.texto.includes('a fila acaba amanhã')), 'alerta da fila do Pior Pai');
+  const vazio = detalheConta('cidade', {}, A_EX);
+  igual([vazio.fila, vazio.seguidores, vazio.proximo, vazio.hoje], [null, null, null, []], 'sem dados não quebra');
+});
+
+teste('cartão do robô: o que faz, o que está fazendo e os dados dele', () => {
+  const e = estadoDe(brutoExemplo());
+  const c = detalheRobo('carteiro', e, A_EX, { plano: { tipo: 'entrega', conta: 'roca' }, acao: 'andar' });
+  igual(c.nome, 'Carteiro');
+  verdade(c.faz.length > 20, 'descrição do papel');
+  igual(c.agora, 'Entregando o vídeo da Roça');
+  verdade(c.dados.some(t => t.includes('18h')), 'próximo post');
+  verdade(detalheRobo('analista', e, A_EX, null).dados.some(t => t.includes('2.873')), 'seguidores do Instagram');
+  verdade(detalheRobo('produtor', e, A_EX, null).dados.some(t => t.includes('42 vídeos')), 'voz em vídeos');
+  igual(detalheRobo('pesquisador', e, A_EX, null).dados, ['Pesquisa às 7h47']);
+  igual(detalheRobo('relogio', e, A_EX, null).agora, 'Rodando desde 10h');
+  igual(detalheRobo('relogio', {}, A_EX, null).agora, 'Sem notícia do relógio ainda');
+  igual(textoAgora({ acao: 'cafe', ponto: 'cafe', plano: { tipo: 'ocioso' } }), 'Tomando café');
+  igual(textoAgora({ acao: 'dormir', plano: { tipo: 'dormir' } }), 'Dormindo');
+  igual(textoAgora({ acao: 'andar', fora: true, plano: { tipo: 'entrega', conta: 'pai' } }), 'Lá fora, levando o vídeo do Pior Pai');
+});
+
+teste('tema: ?tema= vence o salvo, que vence o do sistema', () => {
+  igual(temaInicial('escuro', 'claro', false), 'escuro');
+  igual(temaInicial(null, 'claro', true), 'claro');
+  igual(temaInicial(null, null, true), 'escuro');
+  igual(temaInicial(null, 'xx', false), 'claro', 'valor salvo estranho é ignorado');
+});
+
+teste('clique no canvas: acha o robô, o mascote ou o objeto', () => {
+  const sim = novaSimulacao(aleatorio(3));
+  const ca = sim.atores.find(a => a.id === 'pesquisador');
+  igual(alvoNoPonto(ca.x + 8, ca.y + 6, sim), 'pesquisador');
+  const m = FIXOS.find(o => o.tipo === 'mascote' && o.conta === 'roca');
+  igual(alvoNoPonto(m.x + 8, m.y + 12, sim), 'roca');
+  const q = MOVEIS.find(o => o.tipo === 'quadro');
+  igual(alvoNoPonto(q.x + 10, q.y + 10, sim), 'analista');
+  const r = MOVEIS.find(o => o.tipo === 'relogio');
+  igual(alvoNoPonto(r.x + 3, r.y + 3, sim), 'relogio');
+  igual(alvoNoPonto(184, 136, sim), null, 'corredor vazio');
+  igual(alvoNoPonto(-5, -5, sim), null, 'fora do mundo');
+});
+
+teste('avisos ao vivo: post que saiu, erro e horário perdido', () => {
+  const e = estadoDe(brutoExemplo());
+  igual(textoEvento('postado', { conta: 'roca', id: 'roca0' }, e, A_EX), 'Saiu o vídeo das 9h da Roça: Vídeo roca0');
+  e.fila.posts.find(p => p.id === 'nino0-18').redes.tiktok.status = 'erro';
+  igual(textoEvento('erro', { conta: 'nino', id: 'nino0-18' }, e, A_EX), 'Deu erro no vídeo das 18h do Nino: Vídeo nino0-18');
+  e.fila.posts.find(p => p.id === 'nino0-18').redes.tiktok.status = 'perdido';
+  igual(textoEvento('erro', { conta: 'nino', id: 'nino0-18' }, e, A_EX), 'O vídeo das 18h do Nino perdeu o horário: Vídeo nino0-18');
+  igual(textoEvento('postado', { conta: 'roca', id: 'nao-existe' }, e, A_EX), 'Saiu um vídeo da Roça');
+});
+
+// montagem do painel num pedaço da página, com dados de exemplo
+function comInterface(e, fn) {
+  const caixa = document.createElement('div');
+  caixa.className = 'app-teste';
+  document.body.append(caixa);
+  const ui = montarInterface(caixa, { estado: () => e, agora: () => A_EX, ator: () => null });
+  try { return fn(caixa, ui); } finally { ui.destruir(); caixa.remove(); }
+}
+teste('interface: equipe inteira em botões; Enter abre o cartão e Esc devolve o foco', () => {
+  comInterface(estadoDe(brutoExemplo()), caixa => {
+    const bts = [...caixa.querySelectorAll('.equipe-lista button')];
+    igual(bts.map(b => b.dataset.id), ['nino', 'cidade', 'roca', 'pai', 'carteiro', 'analista', 'pesquisador', 'produtor', 'relogio']);
+    verdade(bts.every(b => b.textContent.trim().length > 3), 'todo botão tem nome visível');
+    const bt = bts.find(b => b.dataset.id === 'pai');
+    bt.focus(); bt.click();
+    const cartao = caixa.querySelector('.cartao');
+    verdade(!cartao.hidden, 'cartão aberto');
+    verdade(cartao.contains(document.activeElement), 'o foco foi para o cartão');
+    verdade(cartao.textContent.includes('O pior pai da rua'), 'nome da conta no cartão');
+    verdade(cartao.textContent.includes('fila acaba amanhã'), 'alerta da conta no cartão');
+    document.activeElement.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+    verdade(cartao.hidden, 'Esc fecha');
+    verdade(document.activeElement === bt, 'o foco volta para o botão');
+  });
+});
+teste('interface: faixa de alertas só com alerta; o alerta abre o cartão do alvo', () => {
+  comInterface(estadoDe(brutoExemplo()), caixa => {
+    const faixa = caixa.querySelector('.faixa');
+    verdade(!faixa.hidden, 'tem o alerta da fila do Pior Pai');
+    igual(faixa.dataset.nivel, 'aviso', 'só aviso: moldura comum, sem vermelho');
+    const bt = faixa.querySelector('button[data-alvo="pai"]');
+    verdade(bt && bt.textContent.includes('a fila acaba amanhã'), 'texto do alerta');
+    bt.click();
+    verdade(caixa.querySelector('.cartao h2').textContent.includes('O pior pai da rua'), 'abriu o Pior Pai');
+  });
+  comInterface({}, caixa => verdade(caixa.querySelector('.faixa').hidden, 'sem alerta, sem faixa'));
+  const b = brutoExemplo();
+  b.fila.posts.find(p => p.id === 'nino-1-18').redes.tiktok.status = 'erro';
+  comInterface(estadoDe(b), caixa => igual(caixa.querySelector('.faixa').dataset.nivel, 'ruim', 'com problema: moldura vermelha'));
+});
+teste('interface: agenda com 4 raias, marcos de hoje e a linha do agora', () => {
+  comInterface(estadoDe(brutoExemplo()), caixa => {
+    igual(caixa.querySelectorAll('.agenda .raia').length, 4);
+    const marcos = [...caixa.querySelectorAll('.raia[data-conta="nino"] .marco')];
+    igual(marcos.map(m => m.style.left), ['37.5%', '75%']);
+    verdade(marcos[1].getAttribute('aria-label').includes('agendado'), 'status no nome acessível');
+    igual(caixa.querySelector('.agenda .agora').style.left, '50%');
+    verdade(caixa.querySelector('.raia[data-conta="cidade"]').textContent.includes('nada hoje'), 'raia vazia diz que está vazia');
+  });
+});
+teste('interface: aviso ao vivo vai para a região aria-live', () => {
+  comInterface(estadoDe(brutoExemplo()), (caixa, ui) => {
+    ui.avisar('Saiu o vídeo das 9h da Roça');
+    const viva = caixa.querySelector('[aria-live="polite"]');
+    verdade(viva && viva.textContent.includes('Saiu o vídeo das 9h da Roça'), 'aviso na região viva');
+  });
+});
+
+teste('balões: fala que não cabe dá a vez à próxima fala do mesmo personagem', () => {
+  const obst = [{ x: 100, y: 60, w: 30, h: 30 }, { x: 290, y: 60, w: 30, h: 30 }];
+  const c = { id: 'nino', prio: 100, an: { x: 200, y: 100 }, opcoes: [{ texto: 'longa', w: 300, h: 30 }, { texto: 'curta', w: 60, h: 30 }] };
+  igual(escolherBaloes([c], 3, obst, 400).map(b => [b.id, b.texto, b.x]), [['nino', 'curta', 170]]);
+});
+teste('balões: nunca dois balões com o mesmo texto ao mesmo tempo', () => {
+  const c = (id, x, prio, ...textos) => ({ id, prio, an: { x, y: 50 }, opcoes: textos.map(texto => ({ texto, w: 100, h: 30 })) });
+  const r = escolherBaloes([c('cidade', 100, 5, '0 seguidores'), c('pai', 400, 4, '0 seguidores', 'Fila até 11/12')], 3, [], 1000);
+  igual(r.map(b => b.id + ': ' + b.texto), ['cidade: 0 seguidores', 'pai: Fila até 11/12']);
+});
+teste('balões: quem está na conversa já fala pelo "..." e não ganha balão', () => {
+  igual([...quemConversa([{ id: 'a', ponto: 'conversa.a' }, { id: 'b', ponto: 'conversa.b' }, { id: 'c', ponto: 'casa.c' }])], ['a', 'b']);
+  igual([...quemConversa([{ id: 'a', ponto: 'conversa.a' }, { id: 'c', ponto: 'casa.c' }])], [], 'sozinho não é conversa');
+});
+teste('interface: cartão da conta junta seguidores e crescimento; Fechar na cabeça do cartão', () => {
+  comInterface(estadoDe(brutoExemplo()), (caixa, ui) => {
+    ui.abrir('nino');
+    const cartao = caixa.querySelector('.cartao'), dts = [...cartao.querySelectorAll('dt')].map(d => d.textContent);
+    igual(dts.slice(0, 2), ['Seguidores', 'Próximo']);
+    verdade(cartao.querySelector('dd').textContent.includes('+141 em 7 dias'), 'crescimento junto do total');
+    verdade(!!cartao.querySelector('.cartao-cabeca .fechar'), 'Fechar na cabeça');
+    ui.abrir('pai');
+    igual([...cartao.querySelectorAll('.alertas li')].map(li => li.textContent), ['A fila acaba amanhã'], 'o alerta não repete o nome da conta');
+  });
+});
+teste('interface: legenda da agenda só com os estados que aparecem hoje', () => {
+  comInterface(estadoDe(brutoExemplo()), caixa => {
+    igual([...caixa.querySelectorAll('.agenda .legenda li')].map(li => [li.dataset.status, li.textContent]), [['ok', 'postado'], ['info', 'agendado']]);
+  });
+  comInterface({}, caixa => verdade(caixa.querySelector('.agenda .legenda').hidden, 'sem post hoje, sem legenda'));
+});
+
 // =====================================================================
 // INÍCIO
 // =====================================================================
 publicarPaletaCSS();
-if (PARAM.teste) rodarTestes(document.getElementById('app'));
-else if (PARAM.folha) montarFolha(document.getElementById('app'));
+if (PARAM.teste) { aplicarTema('escuro'); rodarTestes(document.getElementById('app')); }
+else if (PARAM.folha) { aplicarTema('escuro'); montarFolha(document.getElementById('app')); }
 else {
   const app = document.getElementById('app');
   app.classList.add('app-cena');
+  const sistemaEscuro = typeof matchMedia === 'function' && matchMedia('(prefers-color-scheme: dark)').matches;
+  aplicarTema(temaInicial(PARAM.tema, lerTemaSalvo(), sistemaEscuro));
+  faviconPixel();
   montarCena(app);
-  montarTopo(app);
-  aoMudarDados(e => detectarEventos(SIM, e, agora()));
+  const fonte = { estado: () => ESTADO, agora, ator: id => SIM.atores.find(a => a.id === id) || null };
+  const ui = montarInterface(app, fonte);
+  const bal = montarBaloes(fonte, id => ui.abrir(id, null, true));
+  ui.aoSelecionar = () => bal.girar();
+  CENA.aoDesenhar = () => bal.posicionar();
+  // clique no canvas abre o cartão de quem está ali; o ponteiro em cima mostra a mira branca
+  const quem = ev => alvoNoPonto(CENA.vx + ev.offsetX * CENA.dpr / CENA.s, ev.offsetY * CENA.dpr / CENA.s);
+  CENA.cv.addEventListener('click', ev => { const id = quem(ev); if (id) ui.abrir(id, null, true); });
+  CENA.cv.addEventListener('pointermove', ev => {
+    const id = ev.pointerType === 'mouse' ? quem(ev) : null;
+    CENA.cv.toggleAttribute('data-aponta', !!id);
+    if (SEL.realce !== id) { SEL.realce = id; redesenhar(); }
+  });
+  CENA.cv.addEventListener('pointerleave', () => { CENA.cv.removeAttribute('data-aponta'); SEL.realce = null; redesenhar(); });
+  let conexao = ESTADO.conexao;
+  aoMudarDados(e => {
+    detectarEventos(SIM, e, agora());
+    ui.atualizar();
+    bal.girar();
+    if (e.conexao !== conexao) {
+      if (e.conexao === 'offline') ui.avisar('Sem conexão. ' + (e.dadosEm ? 'Mostrando os dados de ' + horaBR(e.dadosEm + DESLOC) + '.' : 'Ainda sem dados.'));
+      else if (conexao === 'offline') ui.avisar('A conexão voltou.');
+      conexao = e.conexao;
+    }
+  });
+  AO_EVENTO.push((tipo, dados, sim) => { if (sim === SIM) ui.avisar(textoEvento(tipo, dados, ESTADO, agora())); });
+  setInterval(() => ui.tique(), 1000);
+  setInterval(() => bal.girar(), 6000);
+  ajustarCena(); // a interface mudou o espaço do palco
+  bal.girar();
   window.__sim = {
     evento: (tipo, dados) => evento(tipo, dados, SIM),
     atores: () => SIM.atores.map(a => ({ id: a.id, x: a.x, y: a.y, acao: a.acao, plano: a.plano && a.plano.tipo, item: a.item, marca: a.marca, fora: a.fora })),
     confetes: () => SIM.confetes.length, porta: () => SIM.portaAberta,
   };
+  window.__ui = { abrir: id => ui.abrir(id, null, true), fechar: () => ui.fechar(), sel: () => SEL.id, baloes: () => bal.estado(),
+    escala: () => ({ s: CENA.s, vw: CENA.vw, dpr: CENA.dpr, lado: getComputedStyle(app).getPropertyValue('--lado') }) };
   iniciarDados();
 }
 }
