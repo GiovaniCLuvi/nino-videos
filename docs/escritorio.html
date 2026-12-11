@@ -2197,6 +2197,7 @@ async function carregarRaw() {
   const novo = estadoDe(bruto);
   for (const k of Object.keys(bruto)) ESTADO[k] = novo[k];
   if (!temTendencias()) ESTADO.tendencias = null;
+  try { ESTADO.funcionarios = objeto(await pegarRaw('dados/funcionarios.json')); } catch (e) { /* ainda não existe: segue sem */ }
   ESTADO.dadosEm = Date.now();
   ESTADO.conexao = 'ok';
   gravarCache({ raw: { em: ESTADO.dadosEm, fila: ESTADO.fila, metricas: ESTADO.metricas, creditos: ESTADO.creditos, historico: ESTADO.historico, tendencias: ESTADO.tendencias } });
@@ -2741,11 +2742,11 @@ const ROBOS = {
   carteiro: { nome: 'Carteiro', papel: 'posta os vídeos',
     faz: 'Leva cada vídeo da fila para as redes na hora marcada. A cada 15 minutos confere se tem post para sair.' },
   analista: { nome: 'Analista', papel: 'mede as redes',
-    faz: 'Todo dia às 7h17 lê os seguidores e as visualizações de cada conta e atualiza o quadro de novos seguidores.' },
+    faz: 'Todo dia às 7h17 lê os seguidores e as visualizações de cada conta. Toda segunda às 10h37 diz o que funcionou na semana e muda as regras do Roteirista.' },
   pesquisador: { nome: 'Pesquisador', papel: 'procura temas',
     faz: 'Toda manhã às 7h47 procura temas em alta para os próximos vídeos.' },
-  produtor: { nome: 'Produtor', papel: 'cuida das vozes',
-    faz: 'Fica no estúdio de olho nos créditos de voz e na fila de cada conta, para nenhuma ficar sem vídeo.' },
+  produtor: { nome: 'Guardião da fila', papel: 'produz e agenda',
+    faz: 'Todo dia às 9h13 confere a fila de cada conta e, quando sobram menos de 3 dias, produz, revisa e agenda os próximos vídeos. Trabalha com o Roteirista (8h21), o Revisor e o Contador de créditos.' },
   relogio: { nome: 'Relógio do robô', papel: 'mantém a equipe acordada',
     faz: 'Roda umas 6 horas seguidas e religa sozinho. Enquanto roda, chama o Carteiro a cada 15 minutos e o Analista às 7h17.' },
 };
@@ -2892,6 +2893,19 @@ function detalheRobo(id, e, agoraMs, ator) {
   } else if (id === 'produtor' && e && e.fila) {
     const R2 = resumoContas(e, agoraMs);
     d.dados.push('Dias de fila: ' + Object.values(R2).map(r => r.curto + ' ' + r.diasFila).join(' · '));
+  }
+  const F = e && objeto(e.funcionarios);
+  if (F && objeto(F.agentes)) {
+    const AG = { produtor: ['guardiao', 'roteirista', 'revisor', 'contador'], analista: ['analista'] }[id] || [];
+    for (const k of AG) {
+      const g = objeto(F.agentes[k]);
+      if (!g) continue;
+      const quando = g.ultima && isFinite(parseData(g.ultima)) ? ' (' + horaBR(parseData(g.ultima)) + ')' : '';
+      d.dados.push(texto(g.nome, 30) + quando + ': ' + curto(texto(g.resumo, 200) || '', 90));
+      if (g.alerta) d.dados.push('⚠ ' + curto(texto(g.alerta, 200), 90));
+    }
+    const C = objeto(F.creditos);
+    if (id === 'produtor' && C && isFinite(C.videos_que_cabem)) d.dados.push(`Voz: ${C.restante} créditos, cabem ${C.videos_que_cabem} vídeos até ${texto(C.renova, 12)}`);
   } else if (id === 'pesquisador' && e && e.tendencias) {
     for (const t of e.tendencias.itens.slice(1, 6)) d.dados.push((t.conta ? CONTAS[t.conta].curto + ': ' : 'Também em alta: ') + curto(t.tema, 40));
   }

@@ -1,0 +1,82 @@
+{
+ "_leia": "Gerado por robo/funcionarios.py. Lido pelo Escritório virtual e pelo painel.",
+ "atualizado": "2026-12-11T13:55-03:00",
+ "fila": {
+  "nino": {
+   "nome": "Nino (A rua do Nino)",
+   "posts_pendentes": 7,
+   "dias_cobertos": 7,
+   "ultimo_dia": "2026-12-17",
+   "precisa_produzir": 0,
+   "urgente": false
+  },
+  "cidade.semregra": {
+   "nome": "Cidade Sem Regra",
+   "posts_pendentes": 4,
+   "dias_cobertos": 4,
+   "ultimo_dia": "2026-12-14",
+   "precisa_produzir": 0,
+   "urgente": false
+  },
+  "opiorpai.darua": {
+   "nome": "O Pior Pai da Rua",
+   "posts_pendentes": 1,
+   "dias_cobertos": 1,
+   "ultimo_dia": "2026-12-11",
+   "precisa_produzir": 2,
+   "urgente": true
+  },
+  "naroca.davo": {
+   "nome": "Na Roça da Vó",
+   "posts_pendentes": 2,
+   "dias_cobertos": 2,
+   "ultimo_dia": "2026-12-12",
+   "precisa_produzir": 1,
+   "urgente": false
+  }
+ },
+ "creditos": {
+  "limite": 40000,
+  "usado": 18106,
+  "restante": 21894,
+  "por_video": 520,
+  "videos_que_cabem": 42,
+  "renova": "2027-01-09",
+  "dias_ate_renovar": 29,
+  "orcamento_por_dia": 755,
+  "nivel": "atencao",
+  "lido_em": "2026-12-10T12:52:00-03:00"
+ },
+ "agentes": {
+  "guardiao": {
+   "nome": "Guardião da fila",
+   "ultima": null,
+   "resumo": "Ainda não rodou",
+   "alerta": null
+  },
+  "roteirista": {
+   "nome": "Roteirista",
+   "ultima": null,
+   "resumo": "Ainda não rodou",
+   "alerta": null
+  },
+  "analista": {
+   "nome": "Analista",
+   "ultima": null,
+   "resumo": "Ainda não rodou",
+   "alerta": null
+  },
+  "revisor": {
+   "nome": "Revisor",
+   "ultima": null,
+   "resumo": "Ainda não rodou",
+   "alerta": null
+  },
+  "contador": {
+   "nome": "Contador de créditos",
+   "ultima": null,
+   "resumo": "Ainda não rodou",
+   "alerta": null
+  }
+ }
+}
