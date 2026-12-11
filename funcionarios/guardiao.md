@@ -10,12 +10,12 @@
 ## Antes de tudo (5 minutos)
 1. `cd` no repositório nino-videos, no branch da sessão, e traga o main: `git fetch origin main && git merge --no-edit origin/main` (sem force push; se houver conflito em arquivo de dados, fique com a versão do main).
 2. Leia `funcionarios/conhecimento.md`, `funcionarios/aprendizados.md` e `funcionarios/contas.json`. Não leia código de vídeos antigos.
-3. **Contador primeiro**: siga `funcionarios/contador.md` (1 chamada `account_get_usage`). O orçamento do dia manda em quantos vídeos dá para fazer.
+3. **Contador primeiro**: siga `funcionarios/contador.md` (1 chamada `account_get_usage`) e avise a dona se restarem 5.000 créditos ou menos.
 4. `python3 robo/funcionarios.py status` mostra quantos dias cada conta tem e quantos produzir.
 
 ## Ordem de produção
 - Urgentes primeiro (`dias_cobertos` 0 ou 1), depois por prioridade (`contas.json`: Nino 1, Cidade 2, formatos novos 3).
-- Por rodada: no máximo `lote_maximo_por_conta` vídeos por conta e nunca passar do orçamento de voz do dia que o Contador deu. Se o orçamento não cobre tudo, faça 1 por conta urgente e avise.
+- Por rodada: no máximo `lote_maximo_por_conta` vídeos por conta. **Todas as contas saem todo dia** (regra da dona, 11/12): nunca deixe uma conta sem vídeo para economizar crédito. Se o Contador avisar que faltam 5.000 créditos ou menos, continue produzindo e avise a dona.
 - Horários livres: `python3 robo/funcionarios.py proximos <conta> <n>`.
 
 ## Como produzir cada vídeo
@@ -42,3 +42,10 @@ Siga `funcionarios/revisor.md`. Vídeo reprovado não entra na fila: conserte (s
 
 ## Relato (curto, em português)
 Uma mensagem só: o que foi agendado (conta, título, dia e hora), créditos gastos e restantes, avisos do Revisor, e o que ficou de fora e por quê.
+
+## Armadilhas já vistas (11/12)
+- `expr=cansado` quebra alguns personagens no motor: use `sono`.
+- A cena `pergunta` desenha o Nino: nas outras contas use `> so <PERSONAGEM> <cenário> fala="pergunta"`.
+- O `words.json` do Scribe vem como `{"words": [...]}`: para o `alinhar.py` da Roça, passe só a lista.
+- `R0N.py --folha` precisa de um `tempos.json` de rascunho (crie um com tempos estimados antes de pagar a voz).
+- Espere o `-leve.mp4` terminar (o render segue alguns segundos depois do "Pronto") antes de rodar o Revisor.
