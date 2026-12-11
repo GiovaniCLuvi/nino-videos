@@ -1871,10 +1871,12 @@ function limparTendencias(t) {
   const itens = (Array.isArray(lista) ? lista : []).map(x => {
     if (typeof x === 'string') return { tema: texto(x, 60), nota: null };
     const i = objeto(x);
-    return i && { tema: texto(i.tema ?? i.titulo ?? i.nome ?? i.assunto ?? i.ideia, 60), nota: numero(i.nota ?? i.score ?? i.pontos ?? i.potencial) };
+    const conta = i && texto(i.conta, 30).toLowerCase().replace(/^@/, '');
+    return i && { tema: texto(i.tema ?? i.titulo ?? i.nome ?? i.assunto ?? i.ideia, 60), nota: numero(i.nota ?? i.score ?? i.pontos ?? i.potencial),
+      conta: CONTAS[conta] ? conta : CONTA_POR_ARROBA[conta] || null };
   }).filter(x => x && x.tema);
   itens.sort((a, b) => (b.nota ?? -1e9) - (a.nota ?? -1e9));
-  return { em: o ? parseData(o.atualizado ?? o.data ?? o.em) : NaN, itens: itens.slice(0, 5) };
+  return { em: o ? parseData(o.atualizado ?? o.data ?? o.em) : NaN, itens: itens.slice(0, 6) };
 }
 function limparRuns(d) {
   const lista = Array.isArray(d) ? d : objeto(d) && Array.isArray(d.workflow_runs) ? d.workflow_runs : [];
@@ -2891,7 +2893,7 @@ function detalheRobo(id, e, agoraMs, ator) {
     const R2 = resumoContas(e, agoraMs);
     d.dados.push('Dias de fila: ' + Object.values(R2).map(r => r.curto + ' ' + r.diasFila).join(' · '));
   } else if (id === 'pesquisador' && e && e.tendencias) {
-    for (const t of e.tendencias.itens.slice(1, 3)) d.dados.push('Também em alta: ' + curto(t.tema, 40));
+    for (const t of e.tendencias.itens.slice(1, 6)) d.dados.push((t.conta ? CONTAS[t.conta].curto + ': ' : 'Também em alta: ') + curto(t.tema, 40));
   }
   return d;
 }
