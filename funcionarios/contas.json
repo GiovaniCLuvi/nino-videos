@@ -34,7 +34,7 @@
       "motor": "motor",
       "voz": {"nome": "Will - Natural Brazilian Narrator", "id": "ScDpkFnyxvW1fpg3ryCk", "modelo": "eleven_v4"},
       "elenco": ["DAVI", "ROGERIO", "CLAUDIA", "BIA", "MENINO", "PROFESSORA", "TONHAO"],
-      "duracao_s": [70, 95],
+      "duracao_s": [61, 95],
       "prioridade": 3,
       "formato": "Novela em capítulos 'Acordei como o pior pai': narrador adulto acorda no corpo do pior pai da rua e tenta consertar a família. Fim de cada episódio com pergunta SIM/NÃO do enredo e 'ep. N+1 amanhã'."
     },
@@ -46,7 +46,7 @@
       "horario": "21:00",
       "motor": "sombra",
       "voz": {"nome": "Lucas Farias - Deep & Calm Narrator", "id": "cbaZLMqOjXT0XcuvXw4T", "modelo": "eleven_v4"},
-      "duracao_s": [60, 95],
+      "duracao_s": [61, 95],
       "prioridade": 3,
       "formato": "Causo de terror rural em silhueta (teatro de sombras), contado pela avó/neto; histórias em 3 partes; fim de parte com gancho para a próxima; final pergunta sobre regras estranhas da família."
     }

@@ -24,7 +24,7 @@ As skills são o método; **as regras de `funcionarios/conhecimento.md` e `funci
 ## Lista de checagem de cada roteiro (todas obrigatórias)
 - [ ] Frase 1 = regra absurda/situação estranha + alguém em risco; quadro 1 com rosto em close + texto curto + o efeito já visível.
 - [ ] Algo novo a cada 3-6 s; passos ligados por "só que / então / foi aí que".
-- [ ] Duração alvo da conta (Nino 61-75 s ≈ 150-185 palavras; Cidade 80-100 s ≈ 200-250 palavras; Pai 70-95 s; Roça 60-95 s).
+- [ ] Duração alvo da conta (Nino 61-75 s ≈ 150-185 palavras; Cidade 80-100 s ≈ 200-250 palavras; Pai e Roça 61-95 s).
 - [ ] Final: pergunta fácil para adultos ligada ao dilema + ternura/esperança (nunca a moral dita); mesma pergunta em `legenda` e `comentario`.
 - [ ] Zero isca de engajamento (lista no conhecimento §1). Convite seguro só no Nino.
 - [ ] No máximo 1 tema de perda/choro a cada 4-5 vídeos da conta; parente, cenário, clima e tipo de final diferentes do anterior.
