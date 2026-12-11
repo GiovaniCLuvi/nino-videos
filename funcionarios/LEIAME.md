@@ -15,3 +15,8 @@ Horários de Brasília. As três rodadas são tarefas agendadas do Claude (na th
 - Banco de roteiros: `banco/<conta>/` (usados em `banco/<conta>/usados/`).
 - Estado para o Escritório virtual e o painel: `dados/funcionarios.json`, gerado por `python3 robo/funcionarios.py`.
 - A Pesquisa (7h47) continua na tarefa de tendências que já existia.
+
+## Git (vale para todos)
+- Trabalhe no branch da sessão. No começo: `git fetch origin main && git merge --no-edit origin/main`. Nunca force push.
+- No fim: push, PR e merge você mesmo (a dona autorizou em 11/12/2026) com `gh api -X PUT repos/GiovaniCLuvi/nino-videos/pulls/<n>/merge -f merge_method=merge` (merge comum, não squash, para o branch continuar em dia com o main).
+- O robô de métricas também grava no main todo dia: em conflito de `dados/*.json`, fique com a versão do main e rode `python3 robo/funcionarios.py gravar` de novo.
