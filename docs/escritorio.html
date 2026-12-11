@@ -54,11 +54,16 @@ button{font:inherit;color:inherit}
 .balao::after{content:'';position:absolute;left:var(--cauda,50%);bottom:calc(var(--px,2px)*-5);width:calc(var(--px,2px)*7);height:calc(var(--px,2px)*3);margin-left:calc(var(--px,2px)*-3);background:var(--px-cauda) 0 0/100% 100% no-repeat;image-rendering:pixelated}
 .equipe,.agenda{box-sizing:border-box;padding:6px 12px 10px;border:6px solid transparent;border-image:var(--px-painel) 3 fill/6px stretch;image-rendering:pixelated}
 .equipe{grid-area:equipe;margin-top:12px;min-height:0;overflow-y:auto}
+/* barra de rolagem na paleta: a nativa do sistema é cinza e fica fora das 32 cores */
+::-webkit-scrollbar{width:12px;height:12px;background:var(--painel)}
+::-webkit-scrollbar-thumb{background:var(--contorno);border:3px solid var(--painel)}
+::-webkit-scrollbar-corner{background:var(--painel)}
+@supports not selector(::-webkit-scrollbar){html{scrollbar-color:var(--contorno) var(--painel)}}
 .agenda{--nome:84px;grid-area:agenda;margin-top:12px}
 .equipe h2,.agenda h2{margin:0;font-size:20px;line-height:1.3;font-weight:600}
 .equipe h3{margin:8px 0 0;font-size:15px;font-weight:400;color:var(--suave)}
 .lista{list-style:none;margin:0;padding:0}
-.item{display:grid;grid-template-columns:32px minmax(0,1fr) auto;column-gap:10px;align-items:center;width:100%;padding:3px 4px;background:none;border:0;text-align:left;cursor:pointer;line-height:1.25}
+.item{display:grid;grid-template-columns:32px minmax(0,1fr) auto;column-gap:10px;align-items:center;width:100%;padding:2px 4px;background:none;border:0;text-align:left;cursor:pointer;line-height:1.25}
 .item:hover,.item[aria-expanded=true]{background:var(--passado)}
 .item .retrato{grid-row:1/3;width:32px;height:32px}
 .item-nome{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -109,7 +114,7 @@ button{font:inherit;color:inherit}
 .marco.fim{flex-direction:row-reverse;transform:translate(calc(7px - 100%),-50%)}
 .marco:hover span{text-decoration:underline}
 .raia-vazia{position:absolute;left:4px;top:50%;transform:translateY(-50%);padding:0 4px;font-size:14px;color:var(--suave);background:var(--painel)}
-.legenda{display:flex;flex-wrap:wrap;gap:2px 16px;list-style:none;margin:2px 8px 0 var(--nome);padding:0;font-size:13px;color:var(--suave)}
+.legenda{display:flex;flex-wrap:wrap;gap:2px 12px;list-style:none;margin:2px 8px 0 0;padding:0;font-size:13px;color:var(--suave)}
 .legenda li{display:flex;align-items:center;gap:6px}
 .horas{position:relative;height:22px;margin:0 8px 0 var(--nome);font-size:13px;color:var(--suave)}
 .horas span{position:absolute;top:5px;transform:translateX(-50%)}
@@ -175,6 +180,9 @@ html[data-tv] body{display:flex;align-items:center}
 [data-tv] .cartao ul{gap:calc(4px*var(--tvc,1))}
 [data-tv] .baloes[data-tam] .balao{font-size:calc(22px*var(--tvk,1))}
 .rodizio{display:none}
+.falha{box-sizing:border-box;width:min(34rem,calc(100% - 32px));margin:15vh auto 0;padding:16px 24px 24px;background:var(--painel);border:6px solid transparent;border-image:var(--px-painel) 3 fill/6px stretch;image-rendering:pixelated}
+.falha h1{margin:0 0 8px;font-size:28px}
+.falha a{color:inherit;text-decoration-thickness:2px;text-underline-offset:4px}
 [data-tv] .equipe[data-aberto] .rodizio{display:flex;gap:calc(8px*var(--tvk,1));list-style:none;margin:auto 0 0;padding:var(--tvm,16px) 0 0}
 [data-tv] .rodizio li{flex:1;display:flex;flex-direction:column;align-items:center;gap:calc(4px*var(--tvk,1));padding:calc(6px*var(--tvk,1)) 0;border:var(--tvb,9px) solid transparent;font-size:calc(18px*var(--tvk,1));color:var(--suave);white-space:nowrap}
 [data-tv] .rodizio li[data-atual]{border-image:var(--px-apertado) 3 fill/var(--tvb,9px) stretch;color:var(--texto)}
@@ -247,6 +255,16 @@ function deslocamentoHora(txt, realMs) {
 }
 const DESLOC = deslocamentoHora(PARAM.hora, Date.now());
 function agora() { return Date.now() + DESLOC; }
+
+// cada parte da tela roda protegida: se uma quebra (dado estranho, bug), as outras seguem;
+// o console recebe um aviso por parte, uma vez só
+const QUEBRADAS = new Set();
+function falhou(secao, err) {
+  if (QUEBRADAS.has(secao)) return;
+  QUEBRADAS.add(secao);
+  console.warn('Escritório: a parte "' + secao + '" falhou e ficou de fora.', err);
+}
+function seguro(secao, fn) { try { return fn(); } catch (err) { falhou(secao, err); return undefined; } }
 
 // =====================================================================
 // PALETA: 32 cores fechadas. Tudo (canvas e HTML) sai daqui.
@@ -392,13 +410,15 @@ function painel9(estilo, tema) {
 
 // variáveis CSS: --<nome> para cada cor e --px-<estilo>-<tema> para cada 9-slice
 function publicarPaletaCSS() {
-  let css = ':root{' + PALETA.map(c => '--' + c.nome + ':' + c.hex).join(';');
-  for (const e of ESTILOS_9)
-    for (const t of ['claro', 'escuro']) css += ';--px-' + e + '-' + t + ':url(' + painel9(e, t) + ')';
-  const el = document.createElement('style');
+  const el = document.createElement('style'), cores = PALETA.map(c => '--' + c.nome + ':' + c.hex).join(';');
   el.id = 'paleta-css';
-  el.textContent = css + '}';
+  // as cores entram antes dos 9-slices: se o canvas falhar, a mensagem de falha ainda sai com as cores certas
+  el.textContent = ':root{' + cores + '}';
   document.head.appendChild(el);
+  let px = '';
+  for (const e of ESTILOS_9)
+    for (const t of ['claro', 'escuro']) px += ';--px-' + e + '-' + t + ':url(' + painel9(e, t) + ')';
+  el.textContent = ':root{' + cores + px + '}';
 }
 
 // =====================================================================
@@ -1726,7 +1746,7 @@ function montarCena(alvo) {
   ajustarCena();
   const passo = t => {
     if (!CENA.rodando) return;
-    if (movimento() || t - CENA.ultimo > 1000) { desenharQuadro(t); CENA.ultimo = t; }
+    seguro('cena', () => { if (movimento() || t - CENA.ultimo > 1000) { desenharQuadro(t); CENA.ultimo = t; } });
     requestAnimationFrame(passo);
   };
   const ligar = () => {
@@ -1780,7 +1800,7 @@ function quandoCurto(ms, agoraMs) {
 }
 function duracao(ms) {
   const min = Math.round(ms / 60e3);
-  return min < 60 ? plural(min, 'minuto', 'minutos') : min < 48 * 60 ? Math.round(min / 60) + ' h' : plural(Math.round(min / 1440), 'dia', 'dias');
+  return min < 60 ? plural(min, 'minuto', 'minutos') : min < 48 * 60 ? Math.round(min / 60) + '\u00a0h' : plural(Math.round(min / 1440), 'dia', 'dias');
 }
 
 // ---------------------------------------------------------------------
@@ -2062,6 +2082,7 @@ function saude(alertas, conexao) {
   return { nivel, texto: conexao === 'offline' ? 'Sem conexão' + (alertas.length ? ', ' + resumo.toLowerCase() : '') : resumo };
 }
 function textoDados(e) {
+  if (e.demo) return 'dados de demonstração';
   const hora = e.dadosEm ? horaBR(e.dadosEm + DESLOC) : null;
   if (hora) return 'dados de ' + hora; // "Sem conexão" aparece no indicador de saúde, ao lado
   return e.conexao === 'offline' ? 'ainda sem dados' : 'carregando dados…';
@@ -2151,7 +2172,7 @@ const ESTADO = {
 };
 const OUVINTES = [];
 function aoMudarDados(f) { OUVINTES.push(f); }
-function avisarDados() { ESTADO.versao++; for (const f of OUVINTES) f(ESTADO); }
+function avisarDados() { ESTADO.versao++; for (const f of OUVINTES) seguro('dados', () => f(ESTADO)); }
 
 const CHAVE_CACHE = 'escritorio.v1';
 function lerCache() { try { return objeto(JSON.parse(localStorage.getItem(CHAVE_CACHE))) || {}; } catch (e) { return {}; } }
@@ -2222,7 +2243,7 @@ async function cicloDados() {
     for (const nome of Object.keys(CONSULTAS)) if (Date.now() >= PROXIMA[nome]) await consultarApi(nome);
     if (Date.now() >= PROXIMA.raw || temTendencias() !== tinha) { PROXIMA.raw = Date.now() + 60e3; await carregarRaw(); }
     avisarDados();
-  } finally { cicloOcupado = false; }
+  } catch (err) { falhou('leitura dos dados', err); } finally { cicloOcupado = false; }
 }
 function iniciarDados() {
   const c = lerCache(), raw = objeto(c.raw), api = objeto(c.api) || {};
@@ -2238,6 +2259,9 @@ function iniciarDados() {
   setInterval(cicloDados, 5000);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) cicloDados(); });
   addEventListener('online', cicloDados);
+  exporEstado();
+}
+function exporEstado() {
   window.__estado = () => ({
     conexao: ESTADO.conexao, dados: textoDados(ESTADO), posts: ESTADO.fila ? ESTADO.fila.posts.length : null,
     runs: ESTADO.runs.length, relogio: estadoRelogio(ESTADO.runs, ESTADO.runsRelogio, agora()).estado, apiRecuoAte: ESTADO.apiRecuoAte,
@@ -2246,8 +2270,70 @@ function iniciarDados() {
 }
 
 // ---------------------------------------------------------------------
-// topo (provisório: a Task 8 desenha a interface completa)
+// DEMO (?demo=1): todos os estados de uma vez, sem rede e sem tocar no cache.
+// O post do Nino sai em 3 min (com o "Postar vídeos" rodando) e vira "postado"
+// 25 s depois. Cidade com erro; Roça perdeu o horário e não tem métricas; Pior
+// Pai com 2 dias de fila e nada publicado; relógio parado há 5 h; voz para
+// 1 vídeo; Analista medindo; tendência do dia. Tudo inventado (o topo avisa).
 // ---------------------------------------------------------------------
+const DEMO_SAI_MS = 25e3;
+function dadosDemo(agoraMs, depois = 0) {
+  const saiu = depois >= DEMO_SAI_MS, hoje = diaBR(agoraMs), iso = ms => new Date(ms).toISOString();
+  const as = (dias, hora, min = 0) => Date.parse(somarDias(hoje, dias) + 'T' + dois(hora) + ':' + dois(min) + ':00-03:00');
+  const post = (id, conta, quando, titulo, redes) => ({ id: 'demo-' + id, quando: iso(quando), titulo, tiktok_conta: CONTAS[conta].arroba,
+    redes: Object.fromEntries(Object.entries(redes).map(([r, st]) => [r, { status: st }])) });
+  const nino = st => ({ instagram: st, tiktok: st, youtube: 'pausada' });
+  const posts = [
+    post('nino-ontem', 'nino', as(-1, 18), 'Regra nº 19: o vizinho sempre sabe', nino('postado')),
+    post('nino-agora', 'nino', agoraMs + 3 * 60e3, 'Regra nº 20: nunca confie no gato', nino(saiu ? 'postado' : 'pendente')),
+    post('cidade-erro', 'cidade', agoraMs - 3 * UMA_HORA, 'A placa que ninguém lê', { tiktok: 'erro' }),
+    post('roca-perdido', 'roca', agoraMs - 5 * UMA_HORA, 'O pé de jabuticaba', { tiktok: 'perdido' }),
+    post('pai-1', 'pai', as(1, 18), 'Acordei como o pior pai, ep. 3', { tiktok: 'pendente' }),
+  ];
+  for (let d = 1; d <= 7; d++) posts.push(post('nino-' + d, 'nino', as(d, 18), 'Regra nº ' + (20 + d), nino('pendente')));
+  for (let d = 1; d <= 5; d++) posts.push(post('cidade-' + d, 'cidade', as(d, 12), 'Cidade, parte ' + d, { tiktok: 'pendente' }));
+  for (let d = 1; d <= 4; d++) posts.push(post('roca-' + d, 'roca', as(d, 9), 'Na roça, parte ' + d, { tiktok: 'pendente' }));
+  const run = (id, nome, arq, status, ini, fim, conclusion = null) => ({ id, name: nome, path: '.github/workflows/' + arq, status, conclusion,
+    event: 'schedule', created_at: iso(ini), run_started_at: iso(ini), updated_at: iso(fim) });
+  const relogio = run(3, WORKFLOW.relogio, 'relogio.yml', 'completed', agoraMs - 5 * UMA_HORA - 20 * 60e3, agoraMs - 5 * UMA_HORA, 'success');
+  const postar = saiu ? run(1, WORKFLOW.postar, 'postar.yml', 'completed', agoraMs - 60e3, agoraMs + depois, 'success')
+    : run(1, WORKFLOW.postar, 'postar.yml', 'in_progress', agoraMs - 60e3, agoraMs);
+  const metricas = run(2, WORKFLOW.metricas, 'metricas.yml', 'in_progress', agoraMs - 2 * 60e3, agoraMs);
+  // seguidores dos últimos 14 dias: o último ponto é hoje; cada dia ganha um pouco (o quadro mostra as barras)
+  const ganhos = [6, 9, 4, 12, 7, 15, 8, 5, 11, 18, 9, 14, 10, 13];
+  const serie = (fim, div) => ganhos.map((_, i) => ({
+    data: somarDias(hoje, i - 13), seguidores: fim - ganhos.slice(i + 1).reduce((t, g) => t + Math.floor(g / div), 0), views: null, videos: null }));
+  return {
+    fila: { config: { redes_pausadas: ['youtube'], atraso_max_horas: 3 }, posts },
+    metricas: {
+      atualizado: iso(agoraMs - 2 * UMA_HORA),
+      redes: {
+        instagram: { seguidores: 3120, videos: [{ titulo: 'Regra nº 18: a calçada é de todos', data: iso(as(-2, 18)), views: 24100, likes: 1300 }] },
+        tiktok: { seguidores: 860, videos: [{ titulo: 'Regra nº 17: o portão range', data: iso(as(-3, 18)), views: 5200 }] },
+        youtube: { seguidores: 240, videos: [] },
+      },
+      contas: { 'cidade.semregra': { seguidores: 152, videos: [] }, 'opiorpai.darua': { seguidores: 12, videos: [] } },
+    },
+    creditos: { limite: 40000, usado: 39400, por_video: 520, renova: somarDias(hoje, 12) },
+    historico: { instagram: serie(3120, 1), tiktok: serie(860, 2), youtube: serie(240, 6), 'tiktok@cidade.semregra': serie(152, 4), 'tiktok@opiorpai.darua': serie(12, 9) },
+    tendencias: { atualizado: iso(as(0, 7, 47)), itens: [{ tema: 'Lendas urbanas do bairro', nota: 92 }, { tema: 'Receitas de vó', nota: 81 }, { tema: 'Regras de condomínio', nota: 77 }] },
+    runs: { workflow_runs: [postar, metricas, relogio] },
+    runsRelogio: { workflow_runs: [relogio] },
+  };
+}
+function iniciarDemo() {
+  const inicio = Date.now(), t0 = agora();
+  const aplicar = () => {
+    Object.assign(ESTADO, estadoDe(dadosDemo(t0, Date.now() - inicio)), {
+      arquivos: ['creditos.json', 'historico.csv', 'metricas.json', 'tendencias.json'], dadosEm: Date.now(), conexao: 'ok', demo: true,
+    });
+    avisarDados();
+  };
+  aplicar();
+  setInterval(aplicar, 5000);
+  exporEstado();
+}
+
 
 // =====================================================================
 // SIMULAÇÃO: a equipe olha os dados reais e decide o que fazer. Cada robô
@@ -2576,7 +2662,7 @@ function evento(tipo, dados = {}, sim = SIM) {
     if (an) { an.chamado = 'medindo:' + Math.round(sim.t); an.decidirEm = 0; }
   }
   sim.ultimo = { tipo, conta, em: sim.t };
-  for (const f of AO_EVENTO) f(tipo, dados, sim);
+  for (const f of AO_EVENTO) seguro('evento', () => f(tipo, dados, sim));
 }
 // compara a fila com a leitura anterior: post que virou "postado" (ou erro) nas
 // últimas 3 h vira evento. A primeira leitura só registra.
@@ -2753,7 +2839,7 @@ function textoAgora(a) {
   switch (p.tipo) {
     case 'entrega': return ('Entregando o vídeo ' + de).trim();
     case 'erro': return 'Viu um problema na fila';
-    case 'alerta': return 'Avisando que a voz está acabando';
+    case 'alerta': return 'Avisando: a voz está no fim';
     case 'ronda': return 'Fazendo a ronda das métricas';
     case 'pesquisa': return 'Pesquisando temas em alta';
     case 'dormir': return 'Dormindo';
@@ -2764,7 +2850,7 @@ function textoAgora(a) {
   }
   const alvo = a.destino || a.ponto || '';
   if (a.acao === 'dormir') return 'Dormindo';
-  if (a.marca) return a.id === 'produtor' ? 'Avisando que a voz está acabando' : 'Viu um problema na fila';
+  if (a.marca) return a.id === 'produtor' ? 'Avisando: a voz está no fim' : 'Viu um problema na fila';
   if (a.acao === 'cafe' || alvo === 'cafe') return 'Tomando café';
   if (a.acao === 'regar' || alvo === 'planta') return 'Regando a planta';
   if (a.acao === 'alongar') return 'Alongando';
@@ -3018,7 +3104,7 @@ function montarInterface(alvo, fonte) {
     origemFoco = origem || botoes[id];
     semRolar = !!doCanvas;
     assCartao = null;
-    desenharCartao();
+    seguro('cartão', desenharCartao);
     cartao.hidden = false;
     equipe.setAttribute('data-aberto', '');
     marcarRodizio();
@@ -3168,22 +3254,24 @@ function montarInterface(alvo, fonte) {
 
   // a cada segundo: hora, saúde, o que cada robô faz e o "agora" do cartão aberto
   function tique() {
-    const e = fonte.estado() || {}, ms = fonte.agora(), al = calcAlertas(e, ms);
-    hora.textContent = horaBR(ms);
-    dados.textContent = textoDados(e);
-    const s = saude(al, e.conexao);
-    saudeEl.dataset.nivel = s.nivel;
-    saudeEl.textContent = s.texto;
-    linhasDaLista(e, ms, al);
-    passado.style.width = agoraEl.style.left = pct(fracaoDoDia(ms));
-    if (!cartao.hidden) desenharCartao();
+    const e = fonte.estado() || {}, ms = fonte.agora(), al = seguro('alertas', () => calcAlertas(e, ms)) || [];
+    seguro('topo', () => {
+      hora.textContent = horaBR(ms);
+      dados.textContent = textoDados(e);
+      const s = saude(al, e.conexao);
+      saudeEl.dataset.nivel = s.nivel;
+      saudeEl.textContent = s.texto;
+    });
+    seguro('equipe', () => linhasDaLista(e, ms, al));
+    seguro('agenda', () => { passado.style.width = agoraEl.style.left = pct(fracaoDoDia(ms)); });
+    if (!cartao.hidden) seguro('cartão', desenharCartao);
     return al;
   }
   function atualizar() {
     const e = fonte.estado() || {}, ms = fonte.agora();
     const al = tique();
-    desenharFaixa(al);
-    desenharAgenda(e, ms);
+    seguro('alertas', () => desenharFaixa(al));
+    seguro('agenda', () => desenharAgenda(e, ms));
   }
   function avisar(txt) {
     if (!txt) return;
@@ -4362,6 +4450,82 @@ teste('TV: o cartão encolhe as letras até caber inteiro na coluna (ninguém ro
     } finally { raiz.removeAttribute('data-tv'); }
   });
 });
+teste('demo: todos os estados de uma vez, sem rede', () => {
+  const e = estadoDe(dadosDemo(A_EX)), r = resumoContas(e, A_EX);
+  igual(calcAlertas(e, A_EX).map(a => a.codigo + ':' + a.alvo), ['erro:cidade', 'perdido:roca', 'relogio:relogio', 'creditos:produtor', 'fila:pai']);
+  igual(Math.round((r.nino.proximo.quando - A_EX) / 60e3), 3, 'o post do Nino sai em 3 min');
+  igual([rodandoAgora(e, 'postar.yml', WORKFLOW.postar), rodandoAgora(e, 'metricas.yml', WORKFLOW.metricas)], [true, true], 'Postar vídeos e Métricas rodando');
+  igual(r.pai.diasFila, 2, 'Pior Pai com 2 dias de fila');
+  igual(videosDeVoz(e.creditos), 1, 'voz para 1 vídeo');
+  igual(Math.round((A_EX - estadoRelogio(e.runs, e.runsRelogio, A_EX).desde) / UMA_HORA), 5, 'relógio parado há 5 h');
+  verdade(/^Tendência: /.test(falasDe('pesquisador', e, A_EX)[0]), 'tendência do dia');
+  igual([detalheConta('roca', e, A_EX).seguidores, detalheConta('pai', e, A_EX).ultimo], [null, null], 'Roça sem métricas; Pior Pai sem post publicado');
+  verdade(detalheConta('nino', e, A_EX).cresc !== null, 'o Nino tem crescimento na semana (quadro com barras)');
+});
+teste('demo: 25 s depois o post do Nino sai, e a troca vira evento de postado', () => {
+  const sim = novaSimulacao(aleatorio(7)), vistos = [];
+  const ouvinte = (tipo, dados, s) => { if (s === sim) vistos.push(tipo + ':' + dados.conta); };
+  AO_EVENTO.push(ouvinte);
+  try {
+    detectarEventos(sim, estadoDe(dadosDemo(A_EX, 0)), A_EX);
+    detectarEventos(sim, estadoDe(dadosDemo(A_EX, 20e3)), A_EX + 20e3);
+    igual(vistos, [], 'antes dos 25 s nada muda');
+    detectarEventos(sim, estadoDe(dadosDemo(A_EX, 25e3)), A_EX + 25e3);
+    igual(vistos, ['postado:nino']);
+    igual(rodandoAgora(estadoDe(dadosDemo(A_EX, 25e3)), 'postar.yml', WORKFLOW.postar), false, 'o Postar vídeos terminou');
+  } finally { AO_EVENTO.splice(AO_EVENTO.indexOf(ouvinte), 1); }
+});
+teste('demo: o topo diz que os dados são de demonstração', () => {
+  igual(textoDados({ demo: true, dadosEm: A_EX, conexao: 'ok' }), 'dados de demonstração');
+});
+teste('seguro: a seção que quebra não derruba as outras e avisa uma vez só', () => {
+  const avisos = [], w = console.warn;
+  console.warn = (...a) => avisos.push(String(a[0]));
+  try {
+    igual(seguro('teste-a', () => 7), 7);
+    igual(seguro('teste-b', () => { throw new Error('x'); }), undefined);
+    seguro('teste-b', () => { throw new Error('y'); });
+    igual(avisos.length, 1, 'um aviso por seção');
+  } finally { console.warn = w; QUEBRADAS.delete('teste-b'); }
+});
+teste('robustez: um dado quebrado derruba só a sua parte da tela', () => {
+  const avisos = [], w = console.warn;
+  console.warn = (...a) => avisos.push(String(a[0]));
+  const e = estadoDe(brutoExemplo());
+  Object.defineProperty(e.fila, 'posts', { get() { throw new Error('fila quebrada'); } });
+  try {
+    comInterface(e, caixa => {
+      verdade(/^\d\d:\d\d$/.test(caixa.querySelector('.topo-hora').textContent), 'o relógio do topo continua');
+      verdade(caixa.querySelectorAll('.item').length === 9, 'a lista da equipe continua');
+    });
+    verdade(avisos.length > 0, 'avisou no console');
+  } finally { console.warn = w; QUEBRADAS.clear(); }
+});
+teste('robustez: fila.json sem posts e metricas.json sem contas', () => {
+  const b = brutoExemplo();
+  delete b.fila.posts;
+  delete b.metricas.contas;
+  const e = estadoDe(b);
+  igual([e.fila.posts.length, Object.keys(e.metricas.contas).length], [0, 0]);
+  igual(calcAlertas(e, A_EX).filter(a => a.codigo === 'fila').map(a => a.alvo), ['nino', 'cidade', 'roca', 'pai'], 'as 4 filas vazias viram problema');
+  for (const id of ['carteiro', 'analista', 'pesquisador', 'produtor', ...Object.keys(CONTAS)]) verdade(falasDe(id, e, A_EX).length > 0, 'fala de ' + id);
+  const sim = novaSimulacao(aleatorio(3));
+  for (const a of sim.atores) verdade(!!decidir(a, e, A_EX), 'plano de ' + a.id);
+  igual(detalheConta('cidade', e, A_EX).seguidores, null, 'sem contas nas métricas: sem seguidores');
+  comInterface(e, (caixa, ui) => {
+    for (const id of Object.keys(CONTAS)) { ui.abrir(id, null, true, false); verdade(!!caixa.querySelector('.cartao dl'), 'cartão de ' + id); }
+  });
+});
+teste('falha geral: mensagem em pt-BR no lugar da tela em branco', () => {
+  const caixa = el('div', { class: 'app-cena' }), erros = [], e0 = console.error;
+  console.error = (...a) => erros.push(a[0]);
+  try { mostrarFalha(caixa, new Error('quebrou')); } finally { console.error = e0; }
+  verdade(/Não deu para montar o escritório/.test(caixa.textContent), caixa.textContent);
+  igual([caixa.className, erros.length], ['', 1]);
+});
+teste('duração: o número e o "h" não se separam na quebra de linha', () => {
+  igual([duracao(5 * UMA_HORA), duracao(30 * 60e3), duracao(3 * UM_DIA)], ['5 h', '30 minutos', '3 dias']);
+});
 teste('som: desligado por padrão; sem ligar, nem cria o áudio', () => {
   let criados = 0, notas = 0;
   class AudioFalso {
@@ -4400,9 +4564,22 @@ teste('interface: a troca automática da TV abre o cartão sem roubar o foco', (
   });
 });
 
+// a montagem quebrou: mensagem em pt-BR no lugar da tela em branco (o erro fica no console)
+function mostrarFalha(app, err) {
+  console.error('Escritório: não deu para montar a tela.', err);
+  seguro('tema', () => aplicarTema(temaInicial(PARAM.tema, lerTemaSalvo(), matchMedia('(prefers-color-scheme: dark)').matches)));
+  app.className = '';
+  app.replaceChildren(el('div', { class: 'falha', role: 'alert' },
+    el('h1', null, 'Escritório'),
+    el('p', null, 'Não deu para montar o escritório neste navegador. Recarregue a página; se continuar, os números estão no painel.'),
+    el('a', { href: 'painel.html' }, 'Abrir o painel')));
+}
+
 // =====================================================================
 // INÍCIO
 // =====================================================================
+// se a montagem quebra (canvas indisponível, navegador sem algum recurso), aparece uma mensagem no lugar da tela em branco
+try {
 publicarPaletaCSS();
 if (PARAM.teste) { aplicarTema('escuro'); rodarTestes(document.getElementById('app')); }
 else if (PARAM.folha) { aplicarTema('escuro'); montarFolha(document.getElementById('app')); }
@@ -4439,7 +4616,7 @@ else {
   ui.bt.som.addEventListener('click', () => { som.ligar(!som.ligado); salvarSom(som.ligado); mostrarSom(); som.tocar('liga'); });
   for (const tipo of ['pointerdown', 'keydown']) document.addEventListener(tipo, () => som.destravar(), true);
   AO_EVENTO.push((tipo, dados, sim) => { if (sim === SIM && tipo === 'postado') som.tocar('postado'); });
-  CENA.aoDesenhar = () => bal.posicionar();
+  CENA.aoDesenhar = () => seguro('balões', () => bal.posicionar());
   // clique no canvas abre o cartão de quem está ali; o ponteiro em cima mostra a mira branca
   const quem = ev => alvoNoPonto(CENA.vx + ev.offsetX * CENA.dpr / CENA.s, ev.offsetY * CENA.dpr / CENA.s);
   CENA.cv.addEventListener('click', ev => { const id = quem(ev); if (id) ui.abrir(id, null, true); });
@@ -4451,9 +4628,9 @@ else {
   CENA.cv.addEventListener('pointerleave', () => { CENA.cv.removeAttribute('data-aponta'); SEL.realce = null; redesenhar(); });
   let conexao = ESTADO.conexao;
   aoMudarDados(e => {
-    detectarEventos(SIM, e, agora());
+    seguro('eventos', () => detectarEventos(SIM, e, agora()));
     ui.atualizar();
-    bal.girar();
+    seguro('balões', () => bal.girar());
     if (e.conexao !== conexao) {
       if (e.conexao === 'offline') ui.avisar('Sem conexão. ' + (e.dadosEm ? 'Mostrando os dados de ' + horaBR(e.dadosEm + DESLOC) + '.' : 'Ainda sem dados.'));
       else if (conexao === 'offline') ui.avisar('A conexão voltou.');
@@ -4462,9 +4639,9 @@ else {
   });
   AO_EVENTO.push((tipo, dados, sim) => { if (sim === SIM) ui.avisar(textoEvento(tipo, dados, ESTADO, agora())); });
   setInterval(() => ui.tique(), 1000);
-  setInterval(() => bal.girar(), 6000);
+  setInterval(() => seguro('balões', () => bal.girar()), 6000);
   ajustarCena(); // a interface mudou o espaço do palco
-  bal.girar();
+  seguro('balões', () => bal.girar());
   window.__sim = {
     evento: (tipo, dados) => evento(tipo, dados, SIM),
     atores: () => SIM.atores.map(a => ({ id: a.id, x: a.x, y: a.y, acao: a.acao, plano: a.plano && a.plano.tipo, item: a.item, marca: a.marca, fora: a.fora })),
@@ -4475,8 +4652,9 @@ else {
   // pela URL não dá para pedir tela cheia (o navegador exige um clique); em tela pequena o ?tv=1 não vale
   if (PARAM.tv && cabeTV(innerWidth, innerHeight)) tv.ligar(true, { telaCheia: false });
   window.__tv = { ligado: () => tv.ligado, alternar: () => tv.alternar(), som: () => som.ligado };
-  iniciarDados();
+  if (PARAM.demo) iniciarDemo(); else iniciarDados();
 }
+} catch (err) { mostrarFalha(document.getElementById('app'), err); }
 }
 </script>
 </body>
