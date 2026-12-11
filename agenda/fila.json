@@ -1437,6 +1437,36 @@
           "status": "pendente"
         }
       }
+    },
+    {
+      "id": "p03-acordei-como-o-pior-pai-ep3",
+      "quando": "2026-12-12T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/P03-acordei-como-o-pior-pai-ep3.mp4",
+      "titulo": "Acordei como o pior pai, ep. 3",
+      "legenda": "Contei tudo pra Cláudia. E aí chegou uma carta com a minha letra 📺 Ep. 3\n\nNo lugar dele: ia atrás do Rogério ou protegia a Bia primeiro? Por quê?\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "Ia atrás do Rogério ou protegia a Bia primeiro? Por quê?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
+    },
+    {
+      "id": "roca-r04",
+      "quando": "2026-12-13T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R04-na-roca-da-vo-o-assobio-parte1.mp4",
+      "titulo": "O assobio, parte 1",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "legenda": "Na roça da vó, ninguém assobiava depois que escurecia 🌙🎶 O assobio, parte 1\n\nNa sua casa também não podia assobiar de noite?\n\n#causos #terror #roça #historiadeterror #animação",
+      "comentario": "Na sua casa também não podia assobiar de noite?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por robo/funcionarios.py. Lido pelo Escritório virtual e pelo painel.",
- "atualizado": "2026-12-11T13:55-03:00",
+ "atualizado": "2026-12-11T14:04-03:00",
  "fila": {
   "nino": {
    "nome": "Nino (A rua do Nino)",
@@ -20,38 +20,38 @@
   },
   "opiorpai.darua": {
    "nome": "O Pior Pai da Rua",
-   "posts_pendentes": 1,
-   "dias_cobertos": 1,
-   "ultimo_dia": "2026-12-11",
-   "precisa_produzir": 2,
-   "urgente": true
-  },
-  "naroca.davo": {
-   "nome": "Na Roça da Vó",
    "posts_pendentes": 2,
    "dias_cobertos": 2,
    "ultimo_dia": "2026-12-12",
    "precisa_produzir": 1,
    "urgente": false
+  },
+  "naroca.davo": {
+   "nome": "Na Roça da Vó",
+   "posts_pendentes": 3,
+   "dias_cobertos": 3,
+   "ultimo_dia": "2026-12-13",
+   "precisa_produzir": 0,
+   "urgente": false
   }
  },
  "creditos": {
   "limite": 40000,
-  "usado": 18106,
-  "restante": 21894,
-  "por_video": 520,
-  "videos_que_cabem": 42,
+  "usado": 19856,
+  "restante": 20144,
+  "por_video": 800,
+  "videos_que_cabem": 25,
   "renova": "2027-01-09",
   "dias_ate_renovar": 29,
-  "orcamento_por_dia": 755,
+  "orcamento_por_dia": 695,
   "nivel": "atencao",
-  "lido_em": "2026-12-10T12:52:00-03:00"
+  "lido_em": "2026-12-11T14:05:00-03:00"
  },
  "agentes": {
   "guardiao": {
    "nome": "Guardião da fila",
-   "ultima": null,
-   "resumo": "Ainda não rodou",
+   "ultima": "2026-12-11T14:04-03:00",
+   "resumo": "Agendou Pior Pai ep. 3 (12/12 18h) e Roça O assobio parte 1 (13/12 21h)",
    "alerta": null
   },
   "roteirista": {
@@ -68,15 +68,15 @@
   },
   "revisor": {
    "nome": "Revisor",
-   "ultima": null,
-   "resumo": "Ainda não rodou",
+   "ultima": "2026-12-11T14:04-03:00",
+   "resumo": "2 aprovados (P03 68 s, R04 71 s), 0 reprovados",
    "alerta": null
   },
   "contador": {
    "nome": "Contador de créditos",
-   "ultima": null,
-   "resumo": "Ainda não rodou",
-   "alerta": null
+   "ultima": "2026-12-11T14:04-03:00",
+   "resumo": "20.144 créditos de voz, cabem ~25 vídeos até 09/01 (P03 569, R04 514)",
+   "alerta": "Crédito não dá 1 vídeo por dia para as 4 contas até 09/01: Nino todo dia, as outras em dias alternados"
   }
  }
 }

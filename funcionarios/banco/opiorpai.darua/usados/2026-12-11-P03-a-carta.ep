@@ -1,0 +1,56 @@
+# Guardião 11/12/2026. Pior Pai ep. 3 (continua o P02: dívida do Tonhão).
+id: P03
+saida: P03-acordei-como-o-pior-pai-ep3.mp4
+voz: Will
+musica: tenso@0 curioso@2 pad_quente@5 leve@10 quente@14 tenso@15 pad_triste@18
+titulo: Acordei como o pior pai, ep. 3
+legenda: Contei tudo pra Cláudia. E aí chegou uma carta com a minha letra 📺 Ep. 3
+legenda:
+legenda: No lugar dele: ia atrás do Rogério ou protegia a Bia primeiro? Por quê?
+legenda:
+legenda: #novela #historia #animação #pai #plottwist
+comentario: Ia atrás do Rogério ou protegia a Bia primeiro? Por quê?
+quando: 2026-12-12T18:00:00-03:00
+redes: tiktok
+tiktok_conta: opiorpai.darua
+---
+Eu acordei no corpo do pior pai da rua, e tinha um cobrador de oitocentos reais no meu portão.
+  > dois ROGERIO TONHAO casa_porta a.expr=medo b.expr=bravo b.anim=cruza placa="DÍVIDA: R$ 800" placa_y=1700 som=impacto:-30@0.2
+O Tonhão estalou os dedos e disse: "Até sexta, Rogério."
+  > so TONHAO casa_porta expr=bravo anim=aponta fala="ATÉ SEXTA." som=passos:-34~1.0
+Naquela noite, eu fiz o que o Rogério nunca fez.
+  > lugar duas_casas_noite som=noite_grilos:-36
+Sentei na mesa com a Cláudia e contei tudo.
+  > mesa cozinha_noite CLAUDIA ROGERIO expr=serio
+Da dívida, do bar, dos doze reais na carteira.
+  > objeto carteira s=4 placa="R$ 12" placa_y=1700 som=chaves:-32
+Ela não gritou. Ela riu, um riso cansado.
+  > so CLAUDIA cozinha_noite expr=sono anim=suspira som=suspiro:-32
+"Doze anos casada, e é a primeira vez que você me conta alguma coisa."
+  > so CLAUDIA cozinha_noite expr=triste fala="PRIMEIRA VEZ."
+Aí ela abriu o armário e tirou uma lata velha.
+  > so CLAUDIA cozinha_noite segura=bolsinha segura_s=0.8 expr=serio som=gaveta_fecha:-32
+Dentro, as economias da costura: quinhentos e quarenta reais.
+  > objeto bolsinha s=4 placa="R$ 540" placa_y=1700 som=brilho:-30
+Faltavam duzentos e sessenta.
+  > texto "FALTAM/R$ 260" cor=preto som=relogio_tique:-32
+Então eu fiz uma coisa que o Rogério jamais faria: fui trabalhar.
+  > anda ROGERIO rua de=d expr=feliz som=manha_rua:-36
+Carreguei caixa na feira a semana inteira, das cinco da manhã até o meio-dia.
+  > so ROGERIO feira_madrugada segura=caixote_laranjas expr=sono fx=suor
+Na sexta, paguei o Tonhão até o último centavo.
+  > dois ROGERIO TONHAO bar_esquina a.expr=serio b.expr=surpreso fala_b="Tá doente, Rogério?" som=registro:-30
+A Bia viu tudo do outro lado da rua.
+  > so BIA rua expr=surpreso
+E pela primeira vez, ela segurou a minha mão no caminho de casa.
+  > dois BIA ROGERIO rua a.expr=feliz b.expr=feliz fx=coracoes som=violao_acorde:-34
+Só que, quando a gente chegou, tinha uma carta no portão.
+  > objeto carta s=4 som=pagina:-30
+Sem remetente, e com a minha letra. A letra do Davi.
+  > objeto carta s=5 placa="LETRA DO DAVI" placa_y=1700 som=impacto:-30
+"Para de mexer na minha família. Assinado: Rogério."
+  > texto "PARA DE MEXER/NA MINHA FAMÍLIA." l2="ASSINADO: ROGÉRIO" cor=preto som=trovao:-32
+O Rogério de verdade tá no meu corpo. E ele sabe onde eu moro.
+  > lugar duas_casas_noite som=vento:-34
+E você, no meu lugar: ia atrás dele, ou protegia a Bia primeiro? Por quê?
+  > so ROGERIO rua_noite expr=pensativo anim=ombros fala="Ia atrás dele ou/protegia a Bia?" fala_tam=50
