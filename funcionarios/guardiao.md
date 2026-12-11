@@ -8,7 +8,7 @@
 - `superpowers:verification-before-completion` antes de dizer que terminou: o vídeo existe, passou no Revisor, está no main e na fila.
 
 ## Antes de tudo (5 minutos)
-1. `cd` no repositório nino-videos atualizado com o main (`git fetch origin main && git checkout -B <seu-branch> origin/main`).
+1. `cd` no repositório nino-videos, no branch da sessão, e traga o main: `git fetch origin main && git merge --no-edit origin/main` (sem force push; se houver conflito em arquivo de dados, fique com a versão do main).
 2. Leia `funcionarios/conhecimento.md`, `funcionarios/aprendizados.md` e `funcionarios/contas.json`. Não leia código de vídeos antigos.
 3. **Contador primeiro**: siga `funcionarios/contador.md` (1 chamada `account_get_usage`). O orçamento do dia manda em quantos vídeos dá para fazer.
 4. `python3 robo/funcionarios.py status` mostra quantos dias cada conta tem e quantos produzir.
@@ -36,7 +36,7 @@ Siga `funcionarios/revisor.md`. Vídeo reprovado não entra na fila: conserte (s
 ## Publicar no main (a dona autorizou o Guardião a agendar sozinho)
 1. Vídeos: Nino/Cidade/Pai em `videos/motor/` (o `motor.py fila` já copia), Roça em `formatos/videos/`. Use a versão `-leve` se o arquivo passar de 50 MB.
 2. `python3 robo/funcionarios.py registrar guardiao "<resumo>"` e commit (vídeos + `agenda/fila.json` + `dados/funcionarios.json` + banco movido).
-3. Push no seu branch, abra o PR (título "Guardião: N vídeos agendados") e **faça o merge você mesmo** (`gh api -X PUT repos/GiovaniCLuvi/nino-videos/pulls/<n>/merge -f merge_method=squash`). Se o merge for recusado, poste na thread pedindo o merge com o link, porque o vídeo só posta depois disso.
+3. Push no seu branch, abra o PR (título "Guardião: N vídeos agendados") e **faça o merge você mesmo** (`gh api -X PUT repos/GiovaniCLuvi/nino-videos/pulls/<n>/merge -f merge_method=merge`). Se o merge for recusado, poste na thread pedindo o merge com o link, porque o vídeo só posta depois disso.
 4. Confira no main (`gh api repos/GiovaniCLuvi/nino-videos/contents/agenda/fila.json`) que os posts novos estão lá.
 5. Atualize `dados/creditos.json` (`usado` do Contador) no mesmo commit.
 
