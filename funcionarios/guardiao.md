@@ -42,3 +42,10 @@ Siga `funcionarios/revisor.md`. Vídeo reprovado não entra na fila: conserte (s
 
 ## Relato (curto, em português)
 Uma mensagem só: o que foi agendado (conta, título, dia e hora), créditos gastos e restantes, avisos do Revisor, e o que ficou de fora e por quê.
+
+## Armadilhas já vistas (11/12)
+- `expr=cansado` quebra alguns personagens no motor: use `sono`.
+- A cena `pergunta` desenha o Nino: nas outras contas use `> so <PERSONAGEM> <cenário> fala="pergunta"`.
+- O `words.json` do Scribe vem como `{"words": [...]}`: para o `alinhar.py` da Roça, passe só a lista.
+- `R0N.py --folha` precisa de um `tempos.json` de rascunho (crie um com tempos estimados antes de pagar a voz).
+- Espere o `-leve.mp4` terminar (o render segue alguns segundos depois do "Pronto") antes de rodar o Revisor.
