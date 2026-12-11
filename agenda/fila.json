@@ -1193,7 +1193,13 @@
       "comentario": "Se o seu casamento tivesse validade, você renovava?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-11T18:05-03:00",
+          "id": "6b1c6585c0e6f60310168f3d",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       }
     },
@@ -1292,7 +1298,13 @@
       "comentario": "Contava pra Cláudia ou resolvia sozinho com o Tonhão?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-11T18:05-03:00",
+          "id": "6b1c6595ce45408bdb617010",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": null
         }
       }
     },
@@ -1335,10 +1347,20 @@
       "comentario": "Na sua casa, quem sempre fica com o último pedaço?",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-11T18:06-03:00",
+          "id": "18110973989354559",
+          "link": "https://www.instagram.com/reel/Dg0p4LRhvY0/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-11T18:06-03:00",
+          "id": "6b1c65dccfa003f780b21eb4",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
