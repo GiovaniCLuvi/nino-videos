@@ -113,10 +113,11 @@ def resumo_creditos(ref=None):
     videos = restante // por_video if por_video else 0
     contas_ativas = len((ler("funcionarios/contas.json", {}) or {}).get("contas", {})) or 4
     por_dia = round(restante / dias) if dias else None
+    # regra da dona (11/12/2026): todas as contas todo dia; avisar com 5.000 créditos ou menos
     nivel = "ok"
-    if dias and videos < dias * contas_ativas * 0.5:
-        nivel = "atencao"
-    if videos < 6 or (limite and restante < 0.1 * limite):
+    if dias and videos < dias * contas_ativas:
+        nivel = "atencao"  # não chega à renovação no ritmo atual (só informativo)
+    if restante <= 5000:
         nivel = "critico"
     return {
         "limite": limite, "usado": usado, "restante": restante, "por_video": por_video,

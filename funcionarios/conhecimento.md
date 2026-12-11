@@ -47,7 +47,7 @@ Quando uma regra daqui cair por causa dos números, o Analista risca (`~~assim~~
 ## 6. Dinheiro e créditos
 - ElevenLabs (conta do conector, 40 mil créditos por mês, renova dia 9). Nino ~520-1.000 créditos por vídeo; formatos novos ~1.000-1.500. **Nunca gerar voz duas vezes**: conferir a folha de rascunho antes de pagar a voz, `generations_count` 1, nunca repetir a chamada para "tentar de novo".
 - Não gastar o crédito do Google da dona sem ela pedir. Nada de VPS com GPU.
-- Prioridade quando o crédito apertar: Nino > a conta nova com mais seguidores por mil views > as outras.
+- Regra da dona (11/12): todas as contas saem todo dia, nunca alternar por crédito. Com 5.000 créditos ou menos, avisar a dona, que paga outro plano.
 
 ## 7. Jeito de trabalhar com a dona
 - Ela escreve em português; responder em português, curto, em partes (fica ansiosa com silêncio longo).
