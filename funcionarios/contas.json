@@ -1,0 +1,54 @@
+{
+  "_leia": "Configuração das 4 contas para os funcionários (Guardião, Roteirista, Revisor, Contador, Analista). Edite aqui, não no código.",
+  "minimo_dias_fila": 3,
+  "lote_maximo_por_conta": 3,
+  "contas": {
+    "nino": {
+      "nome": "Nino (A rua do Nino)",
+      "tiktok_conta": null,
+      "redes": ["instagram", "tiktok"],
+      "horario": "18:00",
+      "motor": "motor",
+      "voz": {"nome": "Jonas", "id": "wTABSOIKENuRDeLiHYDF", "modelo": "eleven_v4", "obrigatoria": true},
+      "duracao_s": [61, 75],
+      "prioridade": 1,
+      "formato": "A rua do Nino: 'Na minha rua, ...' + Regra nº X, família, final com pergunta fácil para adultos + ternura, convite seguro."
+    },
+    "cidade.semregra": {
+      "nome": "Cidade Sem Regra",
+      "tiktok_conta": "cidade.semregra",
+      "redes": ["tiktok"],
+      "horario": "18:00",
+      "motor": "motor",
+      "voz": {"nome": "Rafael Valente CSR", "id": "dX7gRq1dIvLTgUaWpEFn", "alternativa": {"nome": "Ana Dias CSR", "id": "MZxV5lN3cv7hi1376O0m"}, "modelo": "eleven_v4"},
+      "duracao_s": [80, 100],
+      "prioridade": 2,
+      "formato": "'Nessa cidade,' + regra absurda + tema adulto (casal, ciúme, dinheiro, família) + virada + pergunta para adultos. A cada 3º vídeo, série em que o público decide."
+    },
+    "opiorpai.darua": {
+      "nome": "O Pior Pai da Rua",
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": ["tiktok"],
+      "horario": "18:00",
+      "motor": "motor",
+      "voz": {"nome": "Will - Natural Brazilian Narrator", "id": "ScDpkFnyxvW1fpg3ryCk", "modelo": "eleven_v4"},
+      "elenco": ["DAVI", "ROGERIO", "CLAUDIA", "BIA", "MENINO", "PROFESSORA", "TONHAO"],
+      "duracao_s": [70, 95],
+      "prioridade": 3,
+      "formato": "Novela em capítulos 'Acordei como o pior pai': narrador adulto acorda no corpo do pior pai da rua e tenta consertar a família. Fim de cada episódio com pergunta SIM/NÃO do enredo e 'ep. N+1 amanhã'."
+    },
+    "naroca.davo": {
+      "nome": "Na Roça da Vó",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": ["tiktok"],
+      "horario": "21:00",
+      "motor": "sombra",
+      "voz": {"nome": "Lucas Farias - Deep & Calm Narrator", "id": "cbaZLMqOjXT0XcuvXw4T", "modelo": "eleven_v4"},
+      "duracao_s": [60, 95],
+      "prioridade": 3,
+      "formato": "Causo de terror rural em silhueta (teatro de sombras), contado pela avó/neto; histórias em 3 partes; fim de parte com gancho para a próxima; final pergunta sobre regras estranhas da família."
+    }
+  }
+}
