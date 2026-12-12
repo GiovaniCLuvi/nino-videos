@@ -1,0 +1,78 @@
+# Teste do motor (10/12/2026). Regra nº 51. Nao esta na fila.
+id: N52
+saida: N52-as-flores-do-meu-pai.mp4
+regra: 51
+voz: Jonas
+musica: leve@0 curioso@7 tenso@11 leve@13 tenso@18 pad_quente@20 quente@21 leve@27
+pecas: flores
+titulo: As flores do meu pai
+legenda: Regra nº 51: quem conta mentira ganha uma flor na cabeça. A cabeça do meu pai parece um jardim 🌼
+legenda:
+legenda: Qual mentira os seus pais te contavam que hoje você entende?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #nino
+comentario: Qual mentira os seus pais te contavam que hoje você entende?
+quando: 2026-12-18T18:00:00-03:00
+redes: instagram tiktok
+---
+Na minha rua, quem conta mentira ganha uma flor na cabeça.
+  > so NINO rua expr=riso anim=aponta_cima cabeca=margarida_cabeca placa="MENTIU = FLOR" placa_y=1700 som=pop:-30@0.3
+Uma flor pra cada mentira.
+  > so LEO rua expr=vergonha cabeca=buque_cabeca:3 placa="1 MENTIRA = 1 FLOR" placa_y=1700 som=letra_plin
+O Léo disse que tinha escovado os dentes.
+  > so LEO corredor_casa expr=riso segura=escova segura_s=0.9 anim=sim
+Saiu uma margarida.
+  > so LEO corredor_casa zoom=2.2 expr=surpreso cabeca=margarida_cabeca ono="PLIM!" som=pop:-28@0.2
+A dona Cida jurou que o bolo dela era sem açúcar.
+  > so CIDA cozinha_cida expr=riso segura=bolo segura_s=0.8
+Saiu um girassol enorme.
+  > so CIDA cozinha_cida zoom=2.0 expr=vergonha anim=maos_rosto cabeca=girassol_cabeca ono="PLIM!" som=pop:-28@0.2
+Por isso, aqui na rua, ninguém mente.
+  > grupo rua LARA LEO NINO CIDA expr=riso NINO.anim=ombros placa="NINGUÉM MENTE" som=risadinha:-34
+Só que lá em casa tem um mistério.
+  > lugar duas_casas_noite placa="MISTÉRIO" placa_cor=roxo som=whoosh:-32
+O meu pai tem a cabeça cheia de flores.
+  > so PAI sala_estar expr=feliz cabeca=buque9 olhar=0,0 som=brilho:-32
+Parece um jardim.
+  > so PAI sala_estar zoom=2.6 expr=riso cabeca=buque9 fx=brilhos som=canarinho:-36
+E ele nunca me contou que mentiras são essas.
+  > dois NINO PAI sala_estar a.expr=pensativo b.expr=feliz b.cabeca=buque9 b.anim=ombros
+Então eu comecei a vigiar.
+  > so NINO corredor_casa_noite expr=serio segura=lupa olhar=0.8,0 noite=0.3 som=passos:-34~1.0
+Ontem ele chegou do trabalho morrendo de cansado.
+  > anda PAI sala_noite de=d expr=cansado cabeca=buque_cabeca:6 anim=suspira som=porta_abre:-30@0.05
+Eu pedi pra jogar bola.
+  > dois NINO PAI sala_noite a.segura=bola a.segura_s=1.0 a.expr=riso b.expr=cansado b.cabeca=buque_cabeca:6
+"Pai, você tá cansado?"
+  > dois NINO PAI sala_noite a.segura=bola a.segura_s=1.0 fala_a="Pai, você tá cansado?" b.expr=cansado b.cabeca=buque_cabeca:6
+"Eu? Nem um pouco!"
+  > dois NINO PAI sala_noite a.segura=bola a.segura_s=1.0 b.expr=riso b.anim=bracos_cima b.cabeca=buque_cabeca:7 fala_b="Eu? Nem um pouco!" som=pop:-29@0.5
+No jantar, ele me deu o bife maior.
+  > mesa sala_jantar MAE NINO PAI toalha=verde PAI.cabeca=buque_cabeca:7 NINO.expr=riso som=colher_panela:-34
+"Eu nem tô com fome, filho."
+  > so PAI sala_jantar expr=feliz cabeca=buque_cabeca:8 fala="Eu nem tô com fome, filho." ono="PLIM!" ono_y=420 som=pop:-28@0.6
+De noite, eu tive medo do escuro.
+  > so NINO_PIJ quarto_noite expr=medo anim=treme noite=0.4 som=relogio_tique:-36~1.2
+Ele deitou do meu lado e disse que não tinha medo de nada.
+  > dois NINO_PIJ PAI quarto_noite noite=0.3 a.expr=medo b.expr=calmo b.cabeca=buque9 fala_b="Eu? Medo? Nunca." som=pop:-28@0.7
+Aí eu entendi.
+  > so NINO_PIJ quarto_noite expr=surpreso noite=0.3 fx=luz som=magia_sobe:-32
+Cada flor do meu pai é uma mentira que ele contou pra cuidar de mim.
+  > so PAI quarto_noite zoom=2.2 expr=calmo cabeca=buque9 noite=0.2 fx=coracoes som=coracao:-31
+  >@0.55 objeto flores_mao cor=rosa s=5 placa="PRA CUIDAR DE MIM" placa_y=1700
+Hoje de manhã, eu também menti pra ele.
+  > so NINO quarto_dia expr=vergonha anim=maos_peito som=manha_rua:-38~1.5
+Eu disse que o desenho era pra escola.
+  > so NINO quarto_dia expr=riso segura=desenho_familia placa="PRA ESCOLA" placa_y=1700 placa_cor=branco
+Era pra ele.
+  > dois NINO PAI sala_estar a.segura=desenho_familia a.expr=riso b.expr=surpreso b.cabeca=buque9 fx=coracoes som=coracao:-31
+E nasceu uma flor na minha cabeça também.
+  > so NINO sala_estar zoom=2.2 expr=riso cabeca=margarida_cabeca fx=brilhos ono="PLIM!" ono_y=420 som=pop:-28@0.2
+Agora a gente combina.
+  > dois NINO PAI sala_estar a.expr=riso a.anim=abraco_d a.cabeca=margarida_cabeca b.expr=riso b.anim=abraco_e b.cabeca=buque9 som=risadas_criancas:-36~1.2
+Qual mentira os seus pais te contavam que hoje você entende?
+  > pergunta "Qual mentira os seus/pais te contavam que/hoje você entende?" sala_estar
+Segue pra ver a próxima regra da minha rua.
+  > so NINO rua expr=riso anim=acena cabeca=margarida_cabeca placa="PRÓXIMA REGRA EM BREVE" placa_tam=62 som=pop:-30

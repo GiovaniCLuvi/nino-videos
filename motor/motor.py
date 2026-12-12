@@ -1,0 +1,479 @@
+"""MOTOR: um comando por video. Le um roteiro .ep (texto simples) e monta o video com a biblioteca.
+Uso (sempre a partir de qualquer pasta):
+  python3 motor.py texto  roteiros/X.ep      -> grava producao/ID/texto_narracao.txt e imprime o texto para a voz
+  python3 motor.py prep   roteiros/X.ep      -> narracao_bruta.mp3 + words.json -> tempos.json (confere n. de frases)
+  python3 motor.py folha  roteiros/X.ep      -> folha de conferencia (1 quadro por cena) em producao/ID/folha_*.jpg
+  python3 motor.py render roteiros/X.ep      -> video final (som incluso) em /mnt/project-files/videos/novos/<saida>
+  python3 motor.py fila   roteiros/X.ep REPO -> copia o mp4 para REPO/videos/motor/ e adiciona o post em REPO/agenda/fila.json
+  python3 motor.py checar roteiros/X.ep      -> so valida o roteiro (nomes de cenario, personagem, peca, som)
+Formato do roteiro: ver COMO-USAR.md. Catalogo de nomes: CATALOGO.md (python3 catalogo.py atualiza)."""
+import importlib, inspect, json, math, re, shlex, shutil, subprocess, sys
+from pathlib import Path
+
+EST = Path("/mnt/project-files/fabrica/estudio")
+MOT = EST / "motor"
+for p in (EST, EST / "videos", EST / "videos" / "rua_dez", MOT, MOT / "pecas"):
+    sys.path.insert(0, str(p))
+PROD = Path("/mnt/project-files/producao")
+BIB_SOM = Path("/mnt/project-files/som/biblioteca")
+
+# ------------------------------------------------------------------ leitura do roteiro
+def ler(arq):
+    cab, frases, extras = {}, [], {}
+    corpo = False
+    for bruta in Path(arq).read_text(encoding="utf-8").splitlines():
+        ln = bruta.rstrip()
+        if not ln.strip() or ln.lstrip().startswith("#"):
+            continue
+        if ln.strip() == "---":
+            corpo = True; continue
+        if not corpo:
+            k, _, v = ln.partition(":")
+            k, v = k.strip(), v.strip()
+            if k in ("pers", "legenda"):
+                cab.setdefault(k, []).append(v)
+            else:
+                cab[k] = v
+            continue
+        s = ln.strip()
+        if s.startswith(">"):
+            m = re.match(r">\s*@([\d.]+)\s+(.*)", s)
+            ini, cmd = (float(m.group(1)), m.group(2)) if m else (None, s[1:].strip())
+            frases[-1]["cenas"].append((ini, cmd))
+        else:
+            frases.append(dict(texto=s, cenas=[]))
+    for f in frases:
+        if not f["cenas"]:
+            raise SystemExit(f"Frase sem cena (> ...): {f['texto']}")
+    return cab, frases
+
+
+def opcoes(cmd):
+    toks = shlex.split(cmd)
+    pos, kw = [], {}
+    for t in toks:
+        if "=" in t and not t.startswith('"'):
+            k, _, v = t.partition("="); kw[k] = v
+        else:
+            pos.append(t)
+    return pos, kw
+
+# ------------------------------------------------------------------ biblioteca (pecas, personagens)
+_IDX = None
+
+
+def indice():
+    global _IDX
+    if _IDX is None:
+        arq = MOT / "catalogo.json"
+        _IDX = json.loads(arq.read_text()) if arq.exists() else {"pecas": {}, "pers": {}}
+    return _IDX
+
+
+def _mod(nome):
+    return importlib.import_module(nome)
+
+
+def peca(nome):
+    """Desenho f(cr, t). 'modulo.funcao' ou nome do catalogo. 'nome:texto' passa txt= quando a peca aceita."""
+    nome, _, arg = nome.partition(":")
+    if "." in nome:
+        m, f = nome.rsplit(".", 1)
+    else:
+        m = indice()["pecas"].get(nome)
+        if not m:
+            raise KeyError(f"peca desconhecida: {nome} (veja CATALOGO.md ou desenhe em motor/pecas/)")
+        f = nome
+    fn = getattr(_mod(m), f)
+    if arg:
+        return lambda cr, t=0.0: fn(cr, t, arg)
+    return fn
+
+
+PERS_EXTRA = {}
+
+
+def pers(nome):
+    if nome in PERS_EXTRA:
+        return PERS_EXTRA[nome]
+    import kit
+    if hasattr(kit, nome) and isinstance(getattr(kit, nome), dict):
+        return getattr(kit, nome)
+    import elenco as E, bonecos_e as B
+    for m in (E, B):
+        if isinstance(getattr(m, nome, None), dict):
+            return getattr(m, nome)
+    m = indice()["pers"].get(nome)
+    if m:
+        return getattr(_mod(m), nome)
+    raise KeyError(f"personagem desconhecido: {nome}")
+
+
+def def_pers(linha):
+    """pers: NOME = BASE campo=valor ...  (BASE opcional: copia um personagem existente)"""
+    import bonecos_e as B
+    nome, _, resto = linha.partition("=")
+    pos, kw = opcoes(resto)
+    kw = {k: (v == "sim" if v in ("sim", "nao") else (float(v) if re.fullmatch(r"[\d.]+", v) else v)) for k, v in kw.items()}
+    novo = dict(pers(pos[0])) if pos else B.look()
+    for k, v in kw.items():
+        novo[k] = B.hexc(v) if isinstance(v, str) and v.startswith("#") else v
+    PERS_EXTRA[nome.strip()] = novo
+
+# ------------------------------------------------------------------ montagem das cenas
+CORES = None
+
+
+def cor(v):
+    global CORES
+    import kit
+    CORES = CORES or dict(amarelo=kit.AMARELO, verm=kit.VERM, branco=kit.BRANCO, verde=kit.VERDE, azul=kit.AZUL, rosa=kit.ROSA,
+                          roxo=kit.hexc("#7B3FA0"), preto=kit.hexc("#151530"), creme=kit.hexc("#F3E3C3"), ceu=kit.hexc("#BFE6F7"))
+    return kit.hexc(v) if v.startswith("#") else CORES[v]
+
+
+def _num(v, padrao=None):
+    return padrao if v is None else float(v)
+
+
+def _par(v):
+    a, b = v.split(","); return (float(a), float(b))
+
+
+def kw_ator(kw, pref=""):
+    """Opcoes de um ator: expr anim olhar s vira segura entra sai fala costas sentado."""
+    g = lambda k: kw.get(pref + k)
+    out = {}
+    if g("expr"): out["expr"] = g("expr")
+    if g("anim"): out["anim"] = tuple(g("anim").split(","))
+    if g("olhar"): out["olhar"] = _par(g("olhar"))
+    if g("s"): out["s"] = float(g("s"))
+    if g("vira"): out["vira"] = int(g("vira"))
+    if g("entra"): out["entra"] = (g("entra"), 1.1)
+    if g("sai"): out["sai"] = (g("sai"), 0.6)
+    if g("costas") == "sim": out["costas"] = True
+    if g("sentado") == "sim": out["sentado"] = True
+    if g("segura"):
+        import kit
+        out.update(kit.segura_(peca(g("segura")), float(g("segura_s") or 0.45)))
+    return out
+
+
+def efeitos_comuns(kw, cam_mundo=True):
+    """placa ono fx item -> (fx_tela, fx_mundo)."""
+    import kit, cena as C
+    from n32_props import onomato
+    f = []
+    if kw.get("placa"):
+        f.append(kit.pl(kw["placa"].replace("/", "\n"), y=int(kw.get("placa_y", 470)), tam=int(kw.get("placa_tam", 76)),
+                        ini=float(kw.get("placa_ini", 0.15)), cor=cor(kw.get("placa_cor", "amarelo")),
+                        ct=kit.BRANCO if kw.get("placa_cor") in ("verm", "roxo", "preto", "azul") else kit.B.LINHA))
+    if kw.get("ono"):
+        f.append(onomato(kw["ono"], 540, int(kw.get("ono_y", 640)), tam=int(kw.get("ono_tam", 100)), ini=0.15,
+                         cor=cor(kw.get("ono_cor", "branco"))))
+    for nome in filter(None, kw.get("fx", "").split(",")):
+        f.append({"confete": lambda: C.confete(30), "coracoes": lambda: C.coracoes(760, 760, 3, ini=0.3),
+                  "brilhos": lambda: C.brilhos(540, 800, 160), "impacto": lambda: C.impacto(540, 900),
+                  "escurece": lambda: C.escurece(0.5), "zzz": lambda: C.zzz(700, 700), "suor": lambda: C.gotas_suor(650, 820),
+                  "luz": lambda: C.luz_quente(540, 700), "anel": lambda: kit.anel(540, 900, 160, 0.3)}[nome]())
+    mundo = []
+    for it in filter(None, kw.get("item", "").split(";")):
+        nome, _, pos = it.partition("@")
+        x, y, *s = [float(v) for v in pos.split(",")]
+        mundo.append(kit.em(peca(nome), x, y, s[0] if s else 0.8))
+    return f, mundo
+
+
+def cabecas(pares):
+    """cabeca=peca: desenha a peca presa no topo da cabeca do ator (chapeu, flor, coroa...)."""
+    out = []
+    for at, nome in pares:
+        if not nome:
+            continue
+        d = peca(nome)
+        def f(cr, t, dd, at=at, d=d):
+            x, y = at.cabeca(t, dd); s = at.s if not callable(at.s) else at.s(t, dd)
+            cr.save(); cr.translate(x, y - 112 * s); cr.scale(s, s); d(cr, t); cr.restore()
+        out.append(f)
+    return out
+
+
+def noite_de(kw):
+    v = kw.get("noite")
+    if v is None: return 0.0
+    if v == "cai":
+        import kit
+        return lambda t, d: 0.5 * kit.ATE(t, d)
+    return float(v)
+
+
+def uma_cena(cmd):
+    import kit, cena as C
+    from nino_kit import fundo_cor, calendario
+    pos, kw = opcoes(cmd)
+    tipo = pos[0]
+    fxt, mundo = efeitos_comuns(kw)
+    nt = noite_de(kw)
+    if tipo == "continua":
+        return None
+    if tipo == "so":                                   # so PERS fundo
+        L, fundo = pers(pos[1]), pos[2]
+        a = dict(expr="feliz", olhar=(0, 0)); a.update(kw_ator(kw)); s = a.pop("s", 1.0)
+        x = int(kw.get("x", 540))
+        if kw.get("fala"): a["fala"] = True
+        at = kit.ator(L, x, kit.YR, s, **a)
+        cam = kit.cam_cab(L, x, kit.YR, s, float(kw.get("zoom", 1.8)), ys=1000)
+        f = cabecas([(at, kw.get("cabeca"))]) + mundo + fxt
+        if kw.get("fala"):
+            f.append(kit.diz(at, cam, kw["fala"].replace("/", "\n"), tam=int(kw.get("fala_tam", 50)), ini=0.03))
+        return kit.cena(fundo, [at], cam=cam, fx=f, noite=nt)
+    if tipo == "dois":                                 # dois A B fundo
+        La, Lb, fundo = pers(pos[1]), pers(pos[2]), pos[3]
+        ka = dict(expr="feliz", olhar=(1, -0.1), vira=1); ka.update(kw_ator(kw, "a."))
+        kb = dict(expr="feliz", olhar=(1, -0.1), vira=-1); kb.update(kw_ator(kw, "b."))
+        sa, sb = ka.pop("s", 1.0), kb.pop("s", 1.0)
+        if kw.get("fala_a"): ka["fala"] = True
+        if kw.get("fala_b"): kb["fala"] = True
+        A = kit.ator(La, 380, kit.YR, sa, **ka); Bt = kit.ator(Lb, 740, kit.YR, sb, **kb)
+        f = cabecas([(A, kw.get("a.cabeca")), (Bt, kw.get("b.cabeca"))]) + mundo + fxt
+        tam = int(kw.get("fala_tam", 46))
+        if kw.get("fala_a"):
+            f.append(kit.diz(A, kit.DOIS, kw["fala_a"].replace("/", "\n"), tam=tam, ini=0.03, outros=(Bt,)))
+        if kw.get("fala_b"):
+            f.append(kit.diz(Bt, kit.DOIS, kw["fala_b"].replace("/", "\n"), tam=tam, ini=0.03, outros=(A,)))
+        return kit.cena(fundo, [A, Bt], cam=kit.DOIS, fx=f, noite=nt)
+    if tipo in ("grupo", "mesa"):                      # grupo fundo A B C ...
+        fundo, nomes = pos[1], pos[2:]
+        n = len(nomes)
+        xs = [540] if n == 1 else [int(120 + k * (840 / (n - 1))) for k in range(n)] if n > 2 else [380, 740]
+        atores = []
+        for k, nm in enumerate(nomes):
+            v = 1 if xs[k] < 540 else -1
+            a = dict(expr=kw.get("expr", "feliz"), olhar=(0.6 * v, -0.1), vira=v)
+            a.update(kw_ator(kw, nm + "."))
+            s = a.pop("s", 0.85 if pers(nm).get("adulto") is False and "s" not in a else 1.0)
+            atores.append(kit.ator(pers(nm), xs[k], kit.YR, s, **a))
+        f = cabecas([(at, kw.get(nm + ".cabeca")) for at, nm in zip(atores, nomes)]) + list(fxt)
+        if tipo == "mesa":
+            f = [kit.mesa_frente(-100, 1600, 1280, toalha=cor(kw.get("toalha", "rosa")))] + mundo + f
+        else:
+            f = mundo + f
+        fala_de = kw.get("quem_fala")
+        if fala_de and kw.get("fala"):
+            i = nomes.index(fala_de); atores[i].kw["fala"] = True
+            f.append(kit.diz(atores[i], kit.LARGA, kw["fala"].replace("/", "\n"), tam=int(kw.get("fala_tam", 44)), ini=0.03,
+                             outros=[a for a in atores if a is not atores[i]]))
+        cam = (550, 1220, 1.0, 1.04) if n > 4 else kit.LARGA
+        return kit.cena(fundo, atores, cam=cam, fx=f, noite=nt)
+    if tipo == "anda":                                 # anda PERS fundo [de=e|d]
+        L, fundo = pers(pos[1]), pos[2]
+        a = dict(expr="feliz"); a.update(kw_ator(kw)); s = a.pop("s", 1.0)
+        lado = kw.get("de", "e")
+        a.setdefault("vira", 1 if lado == "e" else -1)
+        at = kit.ator(L, 540, kit.YR, s, entra=(lado, 1.2), **a)
+        return kit.cena(fundo, [at], cam=(540, 1250, 1.05, 1.08), fx=cabecas([(at, kw.get("cabeca"))]) + mundo + fxt, noite=nt)
+    if tipo == "lugar":                                # lugar fundo  (so o cenario, camera lenta)
+        return kit.cena(pos[1], [], cam=(540, 1100, 1.0, 1.08), fx=mundo + fxt, noite=nt)
+    if tipo == "objeto":                               # objeto peca
+        return kit.objeto(peca(pos[1]), fundo=cor(kw.get("cor", "creme")), s=float(kw.get("s", 1.6)), fx=fxt + mundo,
+                          rot=float(kw.get("rot", 0)))
+    if tipo == "texto":                                # texto "LINHA/LINHA" [l2="..."]
+        l1 = pos[1].split("/")
+        l2 = kw["l2"].split("/") if kw.get("l2") else None
+        return kit.final_tela(l1, l2, cor=cor(kw.get("cor", "preto")))
+    if tipo == "calendario":                           # calendario SEG,TER,QUA
+        return kit.cena(None, [], fx=[fundo_cor(cor(kw.get("cor", "ceu"))), calendario(pos[1].split(","), 540, 860)] + fxt)
+    if tipo == "pergunta":                             # pergunta "txt" fundo
+        L = pers(kw["pers"]) if kw.get("pers") else None
+        return kit.pergunta(pos[1].replace("/", "\n"), pos[2], L=L, noite=nt, tam=int(kw.get("fala_tam", 48)))
+    if tipo == "credito":                              # credito "A LAURA" fundo
+        return kit.credito(pos[1], pos[2])
+    if tipo == "proxima":                              # proxima "TXT" fundo
+        return kit.proxima(pos[1], pos[2], noite=nt)
+    raise SystemExit(f"tipo de cena desconhecido: {tipo}")
+
+
+def montar(cab, frases):
+    import kit
+    for linha in cab.get("pers", []):
+        def_pers(linha)
+    for m in filter(None, cab.get("pecas", "").split(",")):
+        _mod(m.strip())
+    cenas = []
+    for f in frases:
+        partes = [(ini, uma_cena(c)) for ini, c in f["cenas"]]
+        if len(partes) == 1:
+            cenas.append(partes[0][1])
+        else:
+            n = len(partes)
+            cenas.append(kit.montagem([(ini if ini is not None else k / n, c) for k, (ini, c) in enumerate(partes)]))
+    return cenas
+
+# ------------------------------------------------------------------ som
+def sons(frases):
+    """som=nome[:ganho][@fracao][~dur] em qualquer cena da frase."""
+    ef = []
+    for i, f in enumerate(frases):
+        for _, c in f["cenas"]:
+            _, kw = opcoes(c)
+            for s in filter(None, kw.get("som", "").split(",")):
+                m = re.match(r"([\w]+)(?::(-?\d+))?(?:@([\d.]+))?(?:~([\d.]+))?$", s)
+                nome, g, off, dur = m.group(1), int(m.group(2) or -32), float(m.group(3) or 0.15), m.group(4)
+                ef.append((i, off, nome, g) + ((float(dur),) if dur else ()))
+    return ef
+
+
+def trilha(cab, n):
+    """musica: leve@0 curioso@8 pad_triste@13 quente@22  (indice da frase onde comeca)"""
+    itens = [(c.split("@")[0], int(c.split("@")[1])) for c in cab.get("musica", "leve@0").split()]
+    return [(a, itens[k + 1][1] if k + 1 < len(itens) else n, cl) for k, (cl, a) in enumerate(itens)]
+
+
+def ambientes(cab):
+    out = []
+    for a in cab.get("ambiente", "").split():
+        nome, _, r = a.partition("@"); i, _, j = r.partition("-")
+        out.append((nome, int(i), int(j), -42))
+    return out
+
+# ------------------------------------------------------------------ video
+def video(arq):
+    import base
+    import nino_kit as K
+    cab, frases = ler(arq)
+    cenas = montar(cab, frases)
+    extra = K.regra_card(int(cab["regra"]), ate=2.6) if cab.get("regra") else None
+    return cab, frases, base.Video(cab["id"], cenas, cab["saida"], extras_quadro=extra)
+
+
+def cmd_texto(arq):
+    cab, frases = ler(arq)
+    txt = " ".join(f["texto"] for f in frases)
+    p = PROD / cab["id"]; p.mkdir(parents=True, exist_ok=True)
+    (p / "texto_narracao.txt").write_text(txt, encoding="utf-8")
+    print(f"{len(frases)} frases, {len(txt)} caracteres, voz {cab.get('voz', '?')}\n")
+    print(txt)
+
+
+def cmd_prep(arq):
+    import audio
+    cab, frases = ler(arq)
+    p = PROD / cab["id"]
+    w = json.loads((p / "words.json").read_text())
+    w = w["words"] if isinstance(w, dict) else w
+    w = [x for x in w if x.get("type", "word") == "word"]
+    # forca a pontuacao do roteiro (o Scribe as vezes troca . por ,): marca fim de frase pela contagem de palavras
+    n_por = [len(f["texto"].split()) for f in frases]
+    if sum(n_por) == len(w):
+        k = 0
+        for f, n in zip(frases, n_por):
+            alvo = f["texto"].split()
+            for j in range(n):
+                txt = alvo[j]
+                if j < n - 1:   # so a ultima palavra da linha fecha frase
+                    txt = re.sub(r'[.!?…]+(["”]?)$', r",\1", txt).replace(":", ",") if re.search(r'[.!?…:]["”]?$', txt) else txt
+                elif not re.search(r'[.!?…]["”]?$', txt):
+                    txt += "."
+                w[k + j]["text"] = txt
+            k += n
+    else:
+        print(f"AVISO: roteiro tem {sum(n_por)} palavras e a voz {len(w)}; usando a pontuacao do Scribe")
+    (p / "palavras.json").write_text(json.dumps({"words": w}, ensure_ascii=False))
+    j = audio.preparar(p)
+    ok = len(j["frases"]) == len(frases)
+    print("frases:", len(j["frases"]), "roteiro:", len(frases), "OK" if ok else "DIFERENTE - ajuste o roteiro ou o words.json")
+    if not ok:
+        for i, f in enumerate(j["frases"]):
+            print(f"{i:2d} {f['texto']}")
+        sys.exit(1)
+
+
+def cmd_checar(arq):
+    cab, frases = ler(arq)
+    for linha in cab.get("pers", []):
+        def_pers(linha)
+    erros = []
+    fundos = {p.stem for p in (EST / "fundos").glob("*.png")}
+    for i, f in enumerate(frases):
+        for _, c in f["cenas"]:
+            try:
+                pos, kw = opcoes(c)
+                uma_cena(c)
+                for s in filter(None, kw.get("som", "").split(",")):
+                    nome = re.match(r"\w+", s).group(0)
+                    if not (BIB_SOM / f"{nome}.mp3").exists():
+                        erros.append(f"frase {i}: som {nome} nao existe")
+                fpos = {"so": 2, "dois": 3, "grupo": 1, "mesa": 1, "anda": 2, "lugar": 1, "pergunta": 2, "credito": 2, "proxima": 2}.get(pos[0])
+                if fpos and pos[fpos] not in fundos:
+                    erros.append(f"frase {i}: cenario {pos[fpos]} nao existe")
+            except Exception as e:
+                erros.append(f"frase {i}: {type(e).__name__}: {e}")
+    print("\n".join(erros) if erros else f"Roteiro OK: {len(frases)} frases")
+    return not erros
+
+
+def cmd_render(arq):
+    import base
+    sys.path.insert(0, str(EST / "videos" / "rua_dez"))
+    from somkit import mixar_com
+    cab, frases, V = video(arq)
+    n = len(frases)
+    mix = lambda v: mixar_com(v, trilha(cab, n), sons(frases), ambientes=ambientes(cab))
+    sys.argv = [sys.argv[0]] + [a for a in sys.argv[3:]]
+    base.rodar(V, mix)
+    final = Path("/mnt/project-files/videos/novos") / cab["saida"]
+    leve = final.with_name(final.stem + "-leve.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(final), "-c:v", "libx264", "-crf", "22", "-maxrate", "2500k", "-bufsize", "5000k",
+                    "-preset", "medium", "-c:a", "copy", "-movflags", "+faststart", str(leve)], check=True)
+    print("Leve (para postar):", leve, round(leve.stat().st_size / 1e6, 1), "MB")
+
+
+def rascunho_tempos(cab, frases):
+    """Sem narracao ainda: tempos falsos (0,36 s por palavra) so para ver a folha antes de gastar credito."""
+    p = PROD / cab["id"]; p.mkdir(parents=True, exist_ok=True)
+    if (p / "tempos.json").exists():
+        return
+    t, fr, pal = 0.0, [], []
+    for f in frases:
+        d = max(1.2, 0.36 * len(f["texto"].split()))
+        fr.append(dict(texto=f["texto"], ini=t, fim=t + d, corte=t)); pal.append((f["texto"].split()[0], t, t + 0.3)); t += d
+    (p / "tempos.json").write_text(json.dumps(dict(total=t, palavras=pal, frases=fr, rascunho=True), ensure_ascii=False))
+
+
+def cmd_folha(arq):
+    cab, frases = ler(arq)
+    rascunho_tempos(cab, frases)
+    cab, frases, V = video(arq)
+    print(*V.folha(), sep="\n")
+
+
+def cmd_fila(arq, repo):
+    cab, frases = ler(arq)
+    repo = Path(repo)
+    leve = Path("/mnt/project-files/videos/novos") / (Path(cab["saida"]).stem + "-leve.mp4")
+    dest = repo / "videos" / "motor" / cab["saida"]
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copy(leve, dest)
+    fila = repo / "agenda" / "fila.json"
+    F = json.loads(fila.read_text())
+    pid = cab.get("post_id") or (cab["id"].lower() + "-" + Path(cab["saida"]).stem.split("-", 1)[-1])
+    if any(p["id"] == pid for p in F["posts"]):
+        raise SystemExit(f"post {pid} ja esta na fila")
+    post = dict(id=pid, quando=cab["quando"], video=f"https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/{cab['saida']}",
+                titulo=cab["titulo"], legenda="\n".join(cab.get("legenda", [])).replace("\\n", "\n"),
+                comentario=cab.get("comentario", ""), redes={r: {"status": "pendente"} for r in cab.get("redes", "instagram tiktok").split()})
+    if cab.get("tiktok_conta"):
+        post["tiktok_conta"] = cab["tiktok_conta"]
+    F["posts"].append(post)
+    fila.write_text(json.dumps(F, ensure_ascii=False, indent=1) + "\n")
+    print("Na fila:", pid, cab["quando"], "->", dest)
+
+
+if __name__ == "__main__":
+    acao, arq = sys.argv[1], sys.argv[2]
+    if not Path(arq).exists():
+        arq = str(MOT / "roteiros" / arq)
+    if acao == "fila":
+        cmd_fila(arq, sys.argv[3])
+    else:
+        {"texto": cmd_texto, "prep": cmd_prep, "checar": cmd_checar, "render": cmd_render, "folha": cmd_folha}[acao](arq)
