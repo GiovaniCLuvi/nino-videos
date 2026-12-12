@@ -1213,7 +1213,13 @@
       "comentario": "Você teria coragem de ligar esse aplicativo?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-12T18:04-03:00",
+          "id": "6b1db6e059b58705460de28a",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       }
     },
@@ -1379,10 +1385,20 @@
       "comentario": "Qual foi a visita que mais demorou pra ir embora da sua casa?",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-12T18:06-03:00",
+          "id": "18096259826233977",
+          "link": "https://www.instagram.com/reel/Dg3Om9yxxDx/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-12T18:06-03:00",
+          "id": "6b1db73f227a8561ea8d4e33",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
@@ -1475,7 +1491,13 @@
       "comentario": "Ia atrás do Rogério ou protegia a Bia primeiro? Por quê?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-12T18:06-03:00",
+          "id": "6b1db74f14580016405e478b",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": null
         }
       },
       "tiktok_conta": "opiorpai.darua",
