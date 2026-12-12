@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por robo/funcionarios.py. Lido pelo Escritório virtual e pelo painel.",
- "atualizado": "2026-12-12T07:20-03:00",
+ "atualizado": "2026-12-12T14:11-03:00",
  "fila": {
   "nino": {
    "nome": "Nino (A rua do Nino)",
@@ -20,38 +20,38 @@
   },
   "opiorpai.darua": {
    "nome": "O Pior Pai da Rua",
-   "posts_pendentes": 1,
-   "dias_cobertos": 1,
-   "ultimo_dia": "2026-12-12",
-   "precisa_produzir": 2,
-   "urgente": true
-  },
-  "naroca.davo": {
-   "nome": "Na Roça da Vó",
    "posts_pendentes": 2,
    "dias_cobertos": 2,
    "ultimo_dia": "2026-12-13",
    "precisa_produzir": 1,
    "urgente": false
+  },
+  "naroca.davo": {
+   "nome": "Na Roça da Vó",
+   "posts_pendentes": 3,
+   "dias_cobertos": 3,
+   "ultimo_dia": "2026-12-14",
+   "precisa_produzir": 0,
+   "urgente": false
   }
  },
  "creditos": {
   "limite": 40000,
-  "usado": 19856,
-  "restante": 20144,
+  "usado": 25565,
+  "restante": 14435,
   "por_video": 800,
-  "videos_que_cabem": 25,
+  "videos_que_cabem": 18,
   "renova": "2027-01-09",
   "dias_ate_renovar": 28,
-  "orcamento_por_dia": 719,
+  "orcamento_por_dia": 516,
   "nivel": "atencao",
-  "lido_em": "2026-12-11T14:05:00-03:00"
+  "lido_em": "2026-12-12T14:10:00-03:00"
  },
  "agentes": {
   "guardiao": {
    "nome": "Guardião da fila",
-   "ultima": "2026-12-11T14:04-03:00",
-   "resumo": "Agendou Pior Pai ep. 3 (12/12 18h) e Roça O assobio parte 1 (13/12 21h)",
+   "ultima": "2026-12-12T14:11-03:00",
+   "resumo": "Agendou Pior Pai ep. 4 (13/12 18h) e Roça O assobio parte 2 (14/12 21h)",
    "alerta": null
   },
   "roteirista": {
@@ -68,15 +68,15 @@
   },
   "revisor": {
    "nome": "Revisor",
-   "ultima": "2026-12-11T14:04-03:00",
-   "resumo": "2 aprovados (P03 68 s, R04 71 s), 0 reprovados",
+   "ultima": "2026-12-12T14:11-03:00",
+   "resumo": "2 aprovados (P04 64 s, R05 66 s); aviso: imagem parada 3 s no início do R05",
    "alerta": null
   },
   "contador": {
    "nome": "Contador de créditos",
-   "ultima": "2026-12-11T14:04-03:00",
-   "resumo": "20.144 créditos de voz, cabem ~25 vídeos até 09/01 (P03 569, R04 514)",
-   "alerta": "Crédito não dá 1 vídeo por dia para as 4 contas até 09/01: Nino todo dia, as outras em dias alternados"
+   "ultima": "2026-12-12T14:11-03:00",
+   "resumo": "14.435 créditos (P04 560, R05 472). Aviso à dona quando chegar a 5.000",
+   "alerta": null
   }
  }
 }

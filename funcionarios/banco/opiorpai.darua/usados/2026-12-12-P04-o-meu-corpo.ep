@@ -1,0 +1,53 @@
+# Guardião 12/12/2026. Pior Pai ep. 4 (continua o P03: carta do Rogério de verdade).
+id: P04
+saida: P04-acordei-como-o-pior-pai-ep4.mp4
+voz: Will
+pers: DAVIH = pele=#C68A5E cabelo=#2B1B12 tipo=curto camisa=#3A6EA5 calca=#2E2E3A adulto=sim barba=#2B1B12 perna=longa
+musica: tenso@0 curioso@3 leve@6 tenso@9 pad_triste@14 tenso@17
+titulo: Acordei como o pior pai, ep. 4
+legenda: Fui atrás do meu próprio corpo. E ele abriu a porta 📺 Ep. 4
+legenda:
+legenda: Você aceitava a troca de volta, sabendo que a Bia ia ficar com o pai antigo? Por quê?
+legenda:
+legenda: #novela #historia #animação #pai #plottwist
+comentario: Aceitava a troca de volta, sabendo que a Bia ia ficar com o pai antigo? Por quê?
+quando: 2026-12-13T18:00:00-03:00
+redes: tiktok
+tiktok_conta: opiorpai.darua
+---
+O pior pai da rua recebeu uma carta escrita com a minha letra, e quem assinou foi ele mesmo.
+  > so ROGERIO casa_porta expr=medo segura=carta segura_s=0.8 placa="ASSINADO: ROGÉRIO" placa_y=1700 som=pagina:-30@0.2
+Primeiro, eu protegi a Bia.
+  > dois ROGERIO BIA quarto_bia a.expr=serio b.expr=surpreso
+Pedi pra Cláudia levar as crianças pra casa da vó dela por uns dias.
+  > mesa cozinha_dia CLAUDIA ROGERIO BIA expr=serio
+Ela me olhou estranho. O Rogério nunca tinha se preocupado com ninguém.
+  > so CLAUDIA cozinha_dia expr=pensativo
+Depois, peguei um ônibus até o meu antigo prédio.
+  > lugar onibus som=caminhao:-34
+Apartamento trinta e dois. O meu apartamento.
+  > lugar escada placa="APTO 32" placa_y=1700 som=passos:-34~1.2
+Bati na porta, e quem abriu fui eu.
+  > dois ROGERIO DAVIH casa_porta a.expr=surpreso b.expr=riso som=porta_abre:-30
+O meu rosto, a minha roupa, o meu relógio. Mas aquele sorriso torto era do Rogério.
+  > so DAVIH casa_porta zoom=1.8 expr=riso placa="NÃO SOU EU" placa_y=1700 som=impacto:-30
+Ele me deixou entrar como se fosse visita.
+  > dois DAVIH ROGERIO sala_estar a.expr=riso b.expr=serio
+Na mesa, tinha uma garrafa aberta e três contas do meu cartão.
+  > objeto contas s=4 placa="CARTÃO ESTOURADO" placa_y=1700 som=registro:-30
+Em uma semana, ele tinha feito com a minha vida o que fazia com a dele.
+  > so ROGERIO sala_estar expr=bravo anim=maos_rosto
+Aí ele falou baixinho: "Eu sei como destrocar."
+  > so DAVIH sala_estar expr=serio fala="EU SEI COMO DESTROCAR." som=cochicho:-32
+"É só a gente dormir na mesma noite, no mesmo lugar onde tudo começou."
+  > lugar rua_noite placa="A MESMA NOITE" placa_y=1700 som=vento:-34
+Eu podia ter a minha vida de volta. Amanhã.
+  > so ROGERIO sala_estar expr=pensativo
+Só que aí eu lembrei da Bia segurando a minha mão no caminho de casa.
+  > dois BIA ROGERIO rua a.expr=feliz b.expr=feliz fx=coracoes som=violao_acorde:-36
+Se eu voltasse, ela ganhava de volta o pai que ela tinha medo de acordar.
+  > so BIA quarto_bia_noite expr=triste
+E ele sorriu, porque sabia exatamente o que eu tava pensando.
+  > so DAVIH sala_estar zoom=1.8 expr=riso som=risadinha:-32
+E você, no meu lugar: aceitava a troca, sabendo que a Bia ia ficar com o pai antigo? Por quê?
+  > so ROGERIO rua_noite expr=pensativo anim=ombros fala="Aceitava a troca?" fala_tam=50

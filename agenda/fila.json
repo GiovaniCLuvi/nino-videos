@@ -1495,6 +1495,36 @@
           "status": "pendente"
         }
       }
+    },
+    {
+      "id": "p04-acordei-como-o-pior-pai-ep4",
+      "quando": "2026-12-13T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/P04-acordei-como-o-pior-pai-ep4.mp4",
+      "titulo": "Acordei como o pior pai, ep. 4",
+      "legenda": "Fui atrás do meu próprio corpo. E ele abriu a porta 📺 Ep. 4\n\nVocê aceitava a troca de volta, sabendo que a Bia ia ficar com o pai antigo? Por quê?\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "Aceitava a troca de volta, sabendo que a Bia ia ficar com o pai antigo? Por quê?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
+    },
+    {
+      "id": "roca-r05",
+      "quando": "2026-12-14T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R05-na-roca-da-vo-o-assobio-parte2.mp4",
+      "titulo": "O assobio, parte 2",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "legenda": "Alguém bateu na janela com a voz do Tiago. Só que o Tiago tava do meu lado 🪟🖐️ O assobio, parte 2\n\nVocê abriria a janela?\n\n#causos #terror #roça #historiadeterror #animação",
+      "comentario": "Você abriria a janela?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
     }
   ]
 }
