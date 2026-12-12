@@ -1319,7 +1319,13 @@
       "comentario": "Você teria coragem de ir até a varanda?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-11T21:04-03:00",
+          "id": "6b1c8f9a5f3c37dbf1b527d1",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "naroca.davo",
+          "link": null
         }
       }
     },
