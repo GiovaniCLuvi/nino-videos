@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por robo/funcionarios.py. Lido pelo Escritório virtual e pelo painel.",
- "atualizado": "2026-12-13T07:20-03:00",
+ "atualizado": "2026-12-13T08:23-03:00",
  "fila": {
   "nino": {
    "nome": "Nino (A rua do Nino)",
@@ -56,8 +56,8 @@
   },
   "roteirista": {
    "nome": "Roteirista",
-   "ultima": null,
-   "resumo": "Ainda não rodou",
+   "ultima": "2026-12-13T08:23-03:00",
+   "resumo": "Escreveu C06 A camisa do rival (Cidade), P05 A noite da troca (Pior Pai) e R06 O assobio parte 3 (Roça)",
    "alerta": null
   },
   "analista": {
