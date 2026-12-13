@@ -1,0 +1,53 @@
+# Roteirista 13/12/2026. Pior Pai ep. 5 (continua o P04: proposta de destrocar).
+id: P05
+saida: P05-acordei-como-o-pior-pai-ep5.mp4
+voz: Will
+pers: DAVIH = pele=#C68A5E cabelo=#2B1B12 tipo=curto camisa=#3A6EA5 calca=#2E2E3A adulto=sim barba=#2B1B12 perna=longa
+musica: tenso@0 curioso@3 pad_quente@7 tenso@11 quente@15 tenso@17
+titulo: Acordei como o pior pai, ep. 5
+legenda: A noite da troca chegou. E a Bia descobriu tudo 📺 Ep. 5
+legenda:
+legenda: Contar a verdade pra uma filha de 12 anos: certo ou errado? Por quê?
+legenda:
+legenda: #novela #historia #animação #pai #plottwist
+comentario: Contar a verdade pra Bia: certo ou errado? Por quê?
+quando:
+redes: tiktok
+tiktok_conta: opiorpai.darua
+---
+O pior pai da rua me ofereceu a minha vida de volta. Era só dormir no mesmo lugar, na mesma noite.
+  > dois ROGERIO DAVIH sala_estar a.expr=serio b.expr=riso placa="SEXTA, MEIA-NOITE" placa_y=1700 som=relogio_tique:-30@0.2
+O lugar era o bar do Tonhão, onde tudo começou.
+  > lugar bar_esquina som=bar_amb:-34
+Eu passei a semana inteira sem dormir direito.
+  > so ROGERIO quarto_pai expr=sono fx=zzz
+Na quinta, fui buscar a Bia na casa da vó, e ela me esperava no portão.
+  > dois BIA ROGERIO casa_porta a.expr=serio b.expr=surpreso
+Ela segurava a carta. A carta do Rogério, com a minha letra.
+  > so BIA casa_porta segura=carta segura_s=0.8 expr=bravo som=pagina:-30
+"Quem é você?", ela perguntou. "O meu pai nunca escreveu pra ninguém."
+  > so BIA casa_porta expr=bravo fala="QUEM É VOCÊ?"
+Eu podia mentir. O Rogério mentiria.
+  > so ROGERIO casa_porta expr=pensativo
+Mas eu sentei na calçada e contei tudo. Do dia em que eu acordei no corpo do pai dela.
+  > dois ROGERIO BIA rua a.expr=triste b.expr=surpreso
+Ela ficou um tempão calada, olhando pro chão.
+  > so BIA rua expr=pensativo som=vento:-36
+Aí perguntou a única coisa que importava: "Se você for embora, ele volta?"
+  > so BIA rua zoom=1.8 expr=triste fala="ELE VOLTA?"
+Eu não consegui responder.
+  > so ROGERIO rua expr=triste anim=maos_rosto
+Sexta, meia-noite. Eu e o meu corpo, frente a frente no bar fechado.
+  > dois ROGERIO DAVIH bar_esquina noite=0.4 a.expr=serio b.expr=riso som=relogio_tique:-30
+Ele deitou no banco e fechou os olhos, rindo.
+  > so DAVIH bar_esquina noite=0.4 expr=riso
+Eu ia deitar também, quando ouvi a porta do bar.
+  > lugar bar_esquina noite=0.4 som=porta_abre:-28
+Era a Bia. De pijama, descalça, tremendo de frio.
+  > so BIA bar_esquina noite=0.4 expr=choro anim=treme
+"Se você dormir, eu nunca mais te vejo. Fica."
+  > so BIA bar_esquina noite=0.4 expr=choro fala="FICA."
+E o Rogério, no meu corpo, abriu um olho e disse: "Então eu fico com a sua vida pra sempre."
+  > so DAVIH bar_esquina zoom=1.8 noite=0.4 expr=riso fala="PRA SEMPRE." som=impacto:-30
+E você: ficava pela Bia, ou pegava a sua vida de volta? Por quê?
+  > so ROGERIO rua_noite expr=pensativo anim=ombros fala="Ficava pela Bia?" fala_tam=50

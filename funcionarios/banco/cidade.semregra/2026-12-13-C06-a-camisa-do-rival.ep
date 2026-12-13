@@ -1,0 +1,54 @@
+# Roteirista 13/12/2026. Cidade Sem Regra C06 (tendência: Flamengo x Palmeiras).
+id: C06
+saida: C06-a-camisa-do-rival.mp4
+voz: Rafael Valente CSR
+musica: curioso@0 leve@4 tenso@11 pad_triste@15 quente@19 tenso@22
+titulo: A camisa do rival
+legenda: Nessa cidade, quando o seu time perde, você veste a camisa do time de quem você ama ⚽💔
+legenda:
+legenda: Você namoraria alguém do time rival? Por quê?
+legenda:
+legenda: #nessacidade #historia #animação #futebol #plottwist
+comentario: Você namoraria alguém do time rival? Por quê?
+quando:
+redes: tiktok
+tiktok_conta: cidade.semregra
+---
+Nessa cidade, quando o seu time perde pro time de quem você ama, você veste a camisa do rival por uma semana inteira.
+  > so MARIDO sala_estar expr=choro segura=bone_time segura_s=0.9 placa="7 DIAS DE CAMISA RIVAL" placa_y=1700 som=vaia:-30@0.2
+Pra trabalhar, pra ir na padaria, até pra dormir.
+  > anda MARIDO padaria de=d expr=vergonha som=risadinha:-32
+Eu e a Paula somos casados há nove anos. Eu sou do vermelho, ela é do verde.
+  > dois MARIDO ESPOSA sala_estar a.expr=riso b.expr=riso placa="VERMELHO x VERDE" placa_y=1700
+Domingo teve clássico. Perdemos de três a zero.
+  > objeto tv_jogo s=4 placa="0 x 3" placa_y=1700 som=torcida:-30
+A Paula nem gritou o gol. Só levantou, foi no armário e me entregou a camisa verde, dobradinha.
+  > so ESPOSA sala_estar expr=riso segura=bone_time segura_s=0.8 som=gaveta_fecha:-32
+Segunda, o chefe tirou foto. Terça, o porteiro aplaudiu.
+  > grupo sala_festa CHEFE COLEGA MARIDO expr=riso MARIDO.expr=vergonha som=camera:-30
+Quarta, eu cheguei em casa pronto pra brigar.
+  > anda MARIDO sala_noite de=d expr=bravo som=bate_porta:-30
+E achei a Paula no sofá, com uma caixa velha no colo.
+  > so ESPOSA sala_noite expr=pensativo segura=caixa_velha segura_s=0.8
+Dentro tinha seis camisas vermelhas. Todas dobradinhas.
+  > texto "6 CAMISAS/VERMELHAS" cor=preto som=letra_plin:-30
+Uma de cada clássico que o time dela perdeu desde o namoro.
+  > so ESPOSA sala_noite expr=triste anim=suspira
+Seis semanas de vermelho que eu nunca vi, porque ela vestia por baixo da roupa.
+  > so ESPOSA sala_noite zoom=1.8 expr=vergonha placa="POR BAIXO DA ROUPA" placa_y=1700 som=coracao:-32
+"Eu não queria que você me visse perdendo", ela disse.
+  > so ESPOSA sala_noite expr=triste fala="EU NÃO QUERIA QUE VOCÊ VISSE."
+Nove anos, e eu achando que ganhar era o mais importante.
+  > so MARIDO sala_noite expr=triste anim=maos_rosto
+Na quinta, eu fiz uma coisa que ninguém nessa cidade tinha feito.
+  > lugar rua_noite som=vento:-36
+Vesti a verde por cima e a vermelha por baixo, e fui assim pro estádio, sentar na torcida dela.
+  > grupo ginasio MARIDO ESPOSA VIZ1 VIZ2 expr=feliz MARIDO.expr=riso fx=confete som=torcida:-30
+A cidade inteira achou que eu tinha enlouquecido.
+  > grupo rua VIZ1 VIZ2 VIZ3 expr=surpreso som=vizinhos_oh:-30
+A Paula chorou no primeiro gol. E não foi pelo gol.
+  > dois ESPOSA MARIDO ginasio a.expr=choro b.expr=feliz fx=coracoes som=violao_acorde:-34
+Só que no domingo seguinte tem clássico de novo. E dessa vez, quem perder, perde mais que a camisa.
+  > texto "DOMINGO QUE VEM:/CLÁSSICO" l2="E A APOSTA É OUTRA" cor=preto som=impacto:-30
+Você namoraria alguém do time rival? Por quê?
+  > so ESPOSA sala_estar expr=riso anim=ombros fala="Você namoraria/alguém do rival?" fala_tam=50
