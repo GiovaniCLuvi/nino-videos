@@ -1346,7 +1346,13 @@
       "comentario": "Qual era a regra estranha da sua família?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-12T21:05-03:00",
+          "id": "6b1de12cc17cba56f09b8fdb",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "naroca.davo",
+          "link": null
         }
       }
     },
