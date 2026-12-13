@@ -1233,7 +1233,13 @@
       "comentario": "Na sua família, quem ia ficar com tudo?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-13T18:05-03:00",
+          "id": "6b1f08a25dcb6217d80ed707",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       }
     },
@@ -1417,10 +1423,20 @@
       "comentario": "Do que o seu pai brincava quando era criança?",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-13T18:06-03:00",
+          "id": "17959867404318455",
+          "link": "https://www.instagram.com/reel/Dg5zf7tBV3Y/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-13T18:07-03:00",
+          "id": "6b1f08f24d3e02794b4f9144",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
@@ -1533,7 +1549,13 @@
       "comentario": "Aceitava a troca de volta, sabendo que a Bia ia ficar com o pai antigo? Por quê?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-13T18:07-03:00",
+          "id": "6b1f09033acfaa32f460bd0b",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": null
         }
       },
       "tiktok_conta": "opiorpai.darua",
