@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por robo/funcionarios.py. Lido pelo Escritório virtual e pelo painel.",
- "atualizado": "2026-12-13T08:23-03:00",
+ "atualizado": "2026-12-13T09:25-03:00",
  "fila": {
   "nino": {
    "nome": "Nino (A rua do Nino)",
@@ -12,46 +12,46 @@
   },
   "cidade.semregra": {
    "nome": "Cidade Sem Regra",
+   "posts_pendentes": 3,
+   "dias_cobertos": 3,
+   "ultimo_dia": "2026-12-15",
+   "precisa_produzir": 0,
+   "urgente": false
+  },
+  "opiorpai.darua": {
+   "nome": "O Pior Pai da Rua",
    "posts_pendentes": 2,
    "dias_cobertos": 2,
    "ultimo_dia": "2026-12-14",
    "precisa_produzir": 1,
    "urgente": false
   },
-  "opiorpai.darua": {
-   "nome": "O Pior Pai da Rua",
-   "posts_pendentes": 1,
-   "dias_cobertos": 1,
-   "ultimo_dia": "2026-12-13",
-   "precisa_produzir": 2,
-   "urgente": true
-  },
   "naroca.davo": {
    "nome": "Na Roça da Vó",
-   "posts_pendentes": 2,
-   "dias_cobertos": 2,
-   "ultimo_dia": "2026-12-14",
-   "precisa_produzir": 1,
+   "posts_pendentes": 3,
+   "dias_cobertos": 3,
+   "ultimo_dia": "2026-12-15",
+   "precisa_produzir": 0,
    "urgente": false
   }
  },
  "creditos": {
   "limite": 40000,
-  "usado": 25565,
-  "restante": 14435,
+  "usado": 35961,
+  "restante": 4039,
   "por_video": 800,
-  "videos_que_cabem": 18,
+  "videos_que_cabem": 5,
   "renova": "2027-01-09",
   "dias_ate_renovar": 27,
-  "orcamento_por_dia": 535,
-  "nivel": "atencao",
-  "lido_em": "2026-12-12T14:10:00-03:00"
+  "orcamento_por_dia": 150,
+  "nivel": "critico",
+  "lido_em": "2026-12-13T09:25:00-03:00"
  },
  "agentes": {
   "guardiao": {
    "nome": "Guardião da fila",
-   "ultima": "2026-12-12T14:11-03:00",
-   "resumo": "Agendou Pior Pai ep. 4 (13/12 18h) e Roça O assobio parte 2 (14/12 21h)",
+   "ultima": "2026-12-13T09:25-03:00",
+   "resumo": "13/12: P05 -> 14/12 18h (Pior Pai), C06 -> 15/12 18h (Cidade), R06 -> 15/12 21h (Roça). Pior Pai precisa de 1 para 15/12.",
    "alerta": null
   },
   "roteirista": {
@@ -68,15 +68,15 @@
   },
   "revisor": {
    "nome": "Revisor",
-   "ultima": "2026-12-12T14:11-03:00",
-   "resumo": "2 aprovados (P04 64 s, R05 66 s); aviso: imagem parada 3 s no início do R05",
+   "ultima": "2026-12-13T09:24-03:00",
+   "resumo": "13/12: P05 (66.9 s), C06 (71.2 s), R06 (72.6 s) aprovados, ~-21 LUFS.",
    "alerta": null
   },
   "contador": {
    "nome": "Contador de créditos",
-   "ultima": "2026-12-12T14:11-03:00",
-   "resumo": "14.435 créditos (P04 560, R05 472). Aviso à dona quando chegar a 5.000",
-   "alerta": null
+   "ultima": "2026-12-13T09:25-03:00",
+   "resumo": "13/12: 4.039 créditos restantes (35.961/40.000).",
+   "alerta": "Abaixo de 5.000 créditos: dona avisada em 13/12. Próximos avisos em 2.500 e 1.000."
   }
  }
 }
