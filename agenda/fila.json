@@ -1553,6 +1553,50 @@
           "status": "pendente"
         }
       }
+    },
+    {
+      "id": "p05-acordei-como-o-pior-pai-ep5",
+      "quando": "2026-12-14T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/P05-acordei-como-o-pior-pai-ep5.mp4",
+      "titulo": "Acordei como o pior pai, ep. 5",
+      "legenda": "A noite da troca chegou. E a Bia descobriu tudo 📺 Ep. 5\n\nContar a verdade pra uma filha de 12 anos: certo ou errado? Por quê?\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "Contar a verdade pra Bia: certo ou errado? Por quê?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
+    },
+    {
+      "id": "c06-a-camisa-do-rival",
+      "quando": "2026-12-15T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/C06-a-camisa-do-rival.mp4",
+      "titulo": "A camisa do rival",
+      "legenda": "Nessa cidade, quando o seu time perde, você veste a camisa do time de quem você ama ⚽💔\n\nVocê namoraria alguém do time rival? Por quê?\n\n#nessacidade #historia #animação #futebol #plottwist",
+      "comentario": "Você namoraria alguém do time rival? Por quê?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "cidade.semregra"
+    },
+    {
+      "id": "roca-r06",
+      "quando": "2026-12-15T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R06-na-roca-da-vo-o-assobio-parte3.mp4",
+      "titulo": "Na roça da vó: O assobio (parte 3, final)",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "legenda": "O assobio que chamou alguém... e o jeito que a vó mandou embora. Parte 3, o final 🌙\n\nNa sua família tinha alguma regra que ninguém explicava, mas todo mundo obedecia?\n\n#terror #roça #causo #historiadeterror #vó",
+      "comentario": "Na sua família tinha alguma regra que ninguém explicava? Conta aqui 👇",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
     }
   ]
 }

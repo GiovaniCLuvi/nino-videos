@@ -21,7 +21,7 @@
       "horario": "18:00",
       "motor": "motor",
       "voz": {"nome": "Rafael Valente CSR", "id": "dX7gRq1dIvLTgUaWpEFn", "alternativa": {"nome": "Ana Dias CSR", "id": "MZxV5lN3cv7hi1376O0m"}, "modelo": "eleven_v4"},
-      "duracao_s": [80, 100],
+      "duracao_s": [61, 100],
       "prioridade": 2,
       "formato": "'Nessa cidade,' + regra absurda + tema adulto (casal, ciúme, dinheiro, família) + virada + pergunta para adultos. A cada 3º vídeo, série em que o público decide."
     },
