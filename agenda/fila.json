@@ -1625,6 +1625,66 @@
           "status": "pendente"
         }
       }
+    },
+    {
+      "id": "p06-acordei-como-o-pior-pai-ep6",
+      "quando": "2026-12-15T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/P06-acordei-como-o-pior-pai-ep6.mp4",
+      "titulo": "Acordei como o pior pai, ep. 6",
+      "legenda": "Eu fiquei acordado pela Bia. Só que a troca tem prazo ⏳ Ep. 6\n\nVocê contaria pra Cláudia ou guardava segredo? Por quê?\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "Você contaria pra Cláudia ou guardava segredo?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
+    },
+    {
+      "id": "c07-a-troca-de-celular",
+      "quando": "2026-12-16T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/C07-a-troca-de-celular.mp4",
+      "titulo": "A troca de celular",
+      "legenda": "Nessa cidade, uma vez por ano, todo casal troca de celular por 24 horas 📱💔\n\nVocê trocava o celular ou terminava antes?\n\n#nessacidade #historia #animação #casal #plottwist",
+      "comentario": "Você trocava o celular ou terminava antes?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "cidade.semregra"
+    },
+    {
+      "id": "n52-as-flores-do-meu-pai",
+      "quando": "2026-12-18T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/N52-as-flores-do-meu-pai.mp4",
+      "titulo": "As flores do meu pai",
+      "legenda": "Regra nº 51: quem conta mentira ganha uma flor na cabeça. A cabeça do meu pai parece um jardim 🌼\n\nQual mentira os seus pais te contavam que hoje você entende?\n\nMe conta a regra mais estranha da sua casa. As melhores viram episódio 🏠\n\n#aruadonino #historias #animacao #familia #nino",
+      "comentario": "Qual mentira os seus pais te contavam que hoje você entende?",
+      "redes": {
+        "instagram": {
+          "status": "pendente"
+        },
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "roca-r07",
+      "quando": "2026-12-16T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R07-na-roca-da-vo-a-cadeira-do-vo-parte1.mp4",
+      "titulo": "Na roça da vó: A cadeira do vô (parte 1)",
+      "legenda": "Ninguém senta na cadeira de balanço do vô. Meu primo sentou 🌙 Parte 1\n\nVocê deixaria alguém sentar nessa cadeira?\n\n#terror #roça #causo #historiadeterror #vó",
+      "comentario": "Você deixaria alguém sentar nessa cadeira?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
     }
   ]
 }
