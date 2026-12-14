@@ -1455,10 +1455,11 @@
       "comentario": "Quem te levou no seu primeiro dia de escola?",
       "redes": {
         "instagram": {
-          "status": "erro",
-          "tentativas": 1,
-          "motivo": "Instagram recusou o vídeo: {'id': '18001205297860811', 'status': 'Error: Media upload has failed with error code 2207077', 'status_code': 'ERROR'}",
-          "em": "2026-12-14T18:06-03:00"
+          "status": "postado",
+          "em": "2026-12-14T18:21-03:00",
+          "id": "18027337889722516",
+          "link": "https://www.instagram.com/reel/Dg8aAqPJJGU/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
           "status": "postado",
