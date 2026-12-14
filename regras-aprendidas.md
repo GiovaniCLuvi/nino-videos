@@ -128,3 +128,21 @@ Nunca trocar **recompensa por seguir, curtir ou comentar**. Instagram rebaixa o 
 ## Histórico
 
 - **26/11/2026**: arquivo criado com as conclusões das 4 pesquisas (mais de 230 fontes).
+
+---
+
+## 14/12/2026: regras mais absurdas + laços abertos (pedido da dona, a partir da Regra nº 54)
+
+Dica que ela mandou: TikTok @theseomethod "how to make a video go viral" (54 s, 766 mil views, 38 mil salvamentos). A técnica é **abrir e fechar laços**: cada frase responde a dúvida da frase anterior e já abre uma nova ("espera, o quê?"). Exemplo do vídeo: "meu irmão sumiu dois dias" → "acharam o carro no aeroporto" → "ele comprou passagem só de ida pra Vegas" → "pra casar com uma moça que conheceu naquela semana" → "quem é essa moça?". A pessoa não consegue sair porque sempre tem uma pergunta pendurada. [forte: dado do próprio vídeo + bate com a nossa retenção]
+
+Pedido da dona: as regras do Nino estão "fofas demais". Ela quer regras que façam o espectador pensar **"que porra é essa"** no primeiro segundo. [política da dona]
+
+Como aplicar no Nino:
+1. **A regra tem que ser impossível ou sem sentido, não só curiosa.** Fraco: "toda criança ganha um 13º". Forte: "na minha rua, quem faz aniversário troca de idade com o vizinho", "toda casa tem um avô a mais que ninguém lembra de onde veio", "quem espirra três vezes perde um dente e ganha uma lembrança de outra pessoa", "as sombras saem pra trabalhar às 6 e voltam cansadas".
+2. **Frase 1 = a regra seca + a consequência mais estranha**, sem explicar. O porquê só vem no meio ou no fim.
+3. **Uma escada de "espera, o quê?"**: a cada 3 a 6 s, uma resposta que abre outra pergunta. Nunca duas frases seguidas que só descrevem.
+4. **A virada final tem que ser ainda mais absurda que a regra**, e mesmo assim fazer sentido de família (o coração continua: pai, mãe, avó, irmão).
+5. Continua valendo: família no centro, pergunta fácil no final ligada ao dilema, zero isca de engajamento, 61 a 75 s.
+6. Teste: se a primeira frase não daria pra contar no grupo da família com "olha que absurdo", reescreva.
+
+Os vídeos já agendados (Regras 51 a 53) ficam como estão. Medir: views nas primeiras 24 h e % que passa dos 3 s, Regras 54+ contra 44 a 53.

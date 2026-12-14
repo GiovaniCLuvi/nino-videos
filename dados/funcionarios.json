@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por robo/funcionarios.py. Lido pelo Escritório virtual e pelo painel.",
- "atualizado": "2026-12-14T07:23-03:00",
+ "atualizado": "2026-12-14T09:13-03:00",
  "fila": {
   "nino": {
    "nome": "Nino (A rua do Nino)",
@@ -50,8 +50,8 @@
  "agentes": {
   "guardiao": {
    "nome": "Guardião da fila",
-   "ultima": "2026-12-14T06:35-03:00",
-   "resumo": "14/12: 4 contas cobertas todo dia até 20/12 (PRs 56-58)",
+   "ultima": "2026-12-14T09:13-03:00",
+   "resumo": "rede de segurança: fila ok",
    "alerta": null
   },
   "roteirista": {
