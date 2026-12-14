@@ -1536,7 +1536,13 @@
       "comentario": "Na sua casa também não podia assobiar de noite?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-13T21:04-03:00",
+          "id": "6b1f3283a43b8ab8599d422c",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "naroca.davo",
+          "link": null
         }
       }
     },
