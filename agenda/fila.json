@@ -1253,7 +1253,13 @@
       "comentario": "Quantas casas teria a sua Rua dos Ex?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-14T18:05-03:00",
+          "id": "6b205a1e5a8666d4f9a51cc5",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       }
     },
@@ -1449,10 +1455,19 @@
       "comentario": "Quem te levou no seu primeiro dia de escola?",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "erro",
+          "tentativas": 1,
+          "motivo": "Instagram recusou o vídeo: {'id': '18001205297860811', 'status': 'Error: Media upload has failed with error code 2207077', 'status_code': 'ERROR'}",
+          "em": "2026-12-14T18:06-03:00"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-14T18:06-03:00",
+          "id": "6b205a3c0f75871ce97cb46e",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
@@ -1591,7 +1606,13 @@
       "comentario": "Contar a verdade pra Bia: certo ou errado? Por quê?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-14T18:06-03:00",
+          "id": "6b205a4dd072c7afeebde425",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": null
         }
       },
       "tiktok_conta": "opiorpai.darua",
