@@ -1685,6 +1685,94 @@
           "status": "pendente"
         }
       }
+    },
+    {
+      "id": "p07-acordei-como-o-pior-pai-ep7",
+      "quando": "2026-12-16T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/P07-acordei-como-o-pior-pai-ep7.mp4",
+      "titulo": "Acordei como o pior pai, ep. 7",
+      "legenda": "Eu contei pra Cláudia que não sou o marido dela. E ela fez um teste 💔 Ep. 7\n\nVocê abria a porta ou fingia que não tinha ninguém em casa?\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "Abria a porta ou fingia que não tinha ninguém?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
+    },
+    {
+      "id": "c08-o-aniversario-esquecido",
+      "quando": "2026-12-17T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/C08-o-aniversario-esquecido.mp4",
+      "titulo": "O aniversário esquecido",
+      "legenda": "Nessa cidade, quem esquece o aniversário de namoro tem que contar um segredo em voz alta 🎂🤐\n\nVocê contava o segredo ou pedia pra terminar?\n\n#nessacidade #historia #animação #casal #plottwist",
+      "comentario": "Contava o segredo ou terminava?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "cidade.semregra"
+    },
+    {
+      "id": "roca-r08",
+      "quando": "2026-12-17T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R08-na-roca-da-vo-a-cadeira-do-vo-parte2.mp4",
+      "titulo": "Na roça da vó: A cadeira do vô (parte 2)",
+      "legenda": "O meu primo começou a falar com a voz do vô morto. E cavou embaixo da mangueira 🌙 Parte 2\n\nO que você acha que o vô guardou?\n\n#terror #roça #causo #historiadeterror #vó",
+      "comentario": "O que você acha que o vô guardou na lata?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "p08-acordei-como-o-pior-pai-ep8",
+      "quando": "2026-12-17T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/P08-acordei-como-o-pior-pai-ep8.mp4",
+      "titulo": "Acordei como o pior pai, ep. 8",
+      "legenda": "O pior pai da rua pediu pra eu ensinar ele a ser pai da Bia. Em seis dias 📓 Ep. 8\n\nVocê ensinava ele, sabendo do preço? Sim ou não?\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "Você ensinava ele, sabendo do preço? Sim ou não?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
+    },
+    {
+      "id": "c09-o-prato-da-sogra",
+      "quando": "2026-12-18T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/C09-o-prato-da-sogra.mp4",
+      "titulo": "O prato da sogra",
+      "legenda": "Nessa cidade, o casamento só vale se a sogra limpar o prato no almoço de domingo 🍝👀\n\nVocê comia tudo calado ou falava a verdade pra sogra?\n\n#nessacidade #historia #animação #casal #sogra",
+      "comentario": "Comia tudo calado ou falava a verdade?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "cidade.semregra"
+    },
+    {
+      "id": "roca-r09",
+      "quando": "2026-12-18T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R09-na-roca-da-vo-a-cadeira-do-vo-parte3.mp4",
+      "titulo": "Na roça da vó: A cadeira do vô (parte 3, final)",
+      "legenda": "Dentro da lata tinha 52 cartas. Uma pra cada ano de casamento 💌 Parte 3, final\n\nNa sua família, alguém deixou guardada uma coisa que só apareceu depois que partiu?\n\n#terror #roça #causo #historiadeterror #vó",
+      "comentario": "Alguém da sua família deixou algo guardado que só apareceu depois?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
     }
   ]
 }
