@@ -1,63 +1,63 @@
 {
  "_leia": "Gerado por robo/funcionarios.py. Lido pelo Escritório virtual e pelo painel.",
- "atualizado": "2026-12-13T22:57-03:00",
+ "atualizado": "2026-12-14T06:35-03:00",
  "fila": {
   "nino": {
    "nome": "Nino (A rua do Nino)",
-   "posts_pendentes": 4,
-   "dias_cobertos": 0,
-   "ultimo_dia": "2026-12-17",
-   "precisa_produzir": 3,
-   "urgente": true
+   "posts_pendentes": 7,
+   "dias_cobertos": 7,
+   "ultimo_dia": "2026-12-20",
+   "precisa_produzir": 0,
+   "urgente": false
   },
   "cidade.semregra": {
    "nome": "Cidade Sem Regra",
-   "posts_pendentes": 2,
-   "dias_cobertos": 0,
-   "ultimo_dia": "2026-12-15",
-   "precisa_produzir": 3,
-   "urgente": true
+   "posts_pendentes": 7,
+   "dias_cobertos": 7,
+   "ultimo_dia": "2026-12-20",
+   "precisa_produzir": 0,
+   "urgente": false
   },
   "opiorpai.darua": {
    "nome": "O Pior Pai da Rua",
-   "posts_pendentes": 1,
-   "dias_cobertos": 0,
-   "ultimo_dia": "2026-12-14",
-   "precisa_produzir": 3,
-   "urgente": true
+   "posts_pendentes": 7,
+   "dias_cobertos": 7,
+   "ultimo_dia": "2026-12-20",
+   "precisa_produzir": 0,
+   "urgente": false
   },
   "naroca.davo": {
    "nome": "Na Roça da Vó",
-   "posts_pendentes": 2,
-   "dias_cobertos": 0,
-   "ultimo_dia": "2026-12-15",
-   "precisa_produzir": 3,
-   "urgente": true
+   "posts_pendentes": 7,
+   "dias_cobertos": 7,
+   "ultimo_dia": "2026-12-20",
+   "precisa_produzir": 0,
+   "urgente": false
   }
  },
  "creditos": {
   "limite": 40000,
-  "usado": 35961,
-  "restante": 4039,
+  "usado": 10282,
+  "restante": 29718,
   "por_video": 800,
-  "videos_que_cabem": 5,
-  "renova": "2027-01-09",
-  "dias_ate_renovar": 27,
-  "orcamento_por_dia": 150,
-  "nivel": "critico",
-  "lido_em": "2026-12-13T09:25:00-03:00"
+  "videos_que_cabem": 37,
+  "renova": "2027-01-14",
+  "dias_ate_renovar": 31,
+  "orcamento_por_dia": 959,
+  "nivel": "atencao",
+  "lido_em": "2026-12-14T07:45:00-03:00"
  },
  "agentes": {
   "guardiao": {
    "nome": "Guardião da fila",
-   "ultima": "2026-12-13T09:25-03:00",
-   "resumo": "13/12: P05 -> 14/12 18h (Pior Pai), C06 -> 15/12 18h (Cidade), R06 -> 15/12 21h (Roça). Pior Pai precisa de 1 para 15/12.",
+   "ultima": "2026-12-14T06:35-03:00",
+   "resumo": "14/12: 4 contas cobertas todo dia até 20/12 (PRs 56-58)",
    "alerta": null
   },
   "roteirista": {
    "nome": "Roteirista",
-   "ultima": "2026-12-13T08:23-03:00",
-   "resumo": "Escreveu C06 A camisa do rival (Cidade), P05 A noite da troca (Pior Pai) e R06 O assobio parte 3 (Roça)",
+   "ultima": "2026-12-14T06:35-03:00",
+   "resumo": "14/12: 20 roteiros novos (Pior Pai 6-11 fim da temporada, Cidade C07-C11 casal com A ou B, Roça 2 causos, Nino Regras 51-53)",
    "alerta": null
   },
   "analista": {
@@ -68,15 +68,15 @@
   },
   "revisor": {
    "nome": "Revisor",
-   "ultima": "2026-12-13T09:24-03:00",
-   "resumo": "13/12: P05 (66.9 s), C06 (71.2 s), R06 (72.6 s) aprovados, ~-21 LUFS.",
+   "ultima": "2026-12-14T06:35-03:00",
+   "resumo": "14/12: 21 vídeos aprovados (62-84 s, cerca de -21 LUFS)",
    "alerta": null
   },
   "contador": {
    "nome": "Contador de créditos",
-   "ultima": "2026-12-13T09:25-03:00",
-   "resumo": "13/12: 4.039 créditos restantes (35.961/40.000).",
-   "alerta": "Abaixo de 5.000 créditos: dona avisada em 13/12. Próximos avisos em 2.500 e 1.000."
+   "ultima": "2026-12-14T06:35-03:00",
+   "resumo": "14/12: 10.282 de 40.000 créditos usados; sobram 29.718 até 14/01",
+   "alerta": null
   }
  }
 }
