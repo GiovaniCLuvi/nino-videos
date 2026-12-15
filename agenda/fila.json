@@ -1594,7 +1594,13 @@
       "comentario": "Você abriria a janela?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-14T21:06-03:00",
+          "id": "6b20848fcce1a3347d431256",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "naroca.davo",
+          "link": null
         }
       }
     },
