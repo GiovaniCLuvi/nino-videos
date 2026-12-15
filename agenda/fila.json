@@ -1481,10 +1481,20 @@
       "comentario": "Onde os seus avós se conheceram?",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-15T18:06-03:00",
+          "id": "17868102570695632",
+          "link": "https://www.instagram.com/reel/Dg-9DTDuxv5/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-15T18:06-03:00",
+          "id": "6b21abd803513379369db290",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         }
       }
     },
@@ -1634,7 +1644,13 @@
       "comentario": "Você namoraria alguém do time rival? Por quê?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-15T18:07-03:00",
+          "id": "6b21abf3cfb107095c3632b4",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       },
       "tiktok_conta": "cidade.semregra"
@@ -1663,7 +1679,13 @@
       "comentario": "Você contaria pra Cláudia ou guardava segredo?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-15T18:07-03:00",
+          "id": "6b21ac0474b7ea666c05ed54",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": null
         }
       },
       "tiktok_conta": "opiorpai.darua",
