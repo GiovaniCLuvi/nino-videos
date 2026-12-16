@@ -60,9 +60,12 @@ def simular_comentarios(dm_permitida=True):
         if url.endswith("/replies"):
             enviados.append(("pub", url.split("/")[-2], kw["data"]["message"]))
             return Resp(200, {"id": "r"})
+        if url.startswith("https://giovanicluvi.github.io"):
+            return Resp(200, {})
         return Resp(404, {"error": {"message": "?"}})
 
     C.chamar = falso
+    C._LINKS.clear()
     C.acesso = lambda: ("https://graph.facebook.com/v23.0", "TK", "123")
     C.registrar_agente = lambda *a, **k: None
     gravar = C.gravar_json

@@ -74,6 +74,19 @@ def dm_privada(G, tk, uid, cid, texto):
     return ("sem_permissao" if eh_falta_permissao(r) or eh_falta_permissao(r2) else "falhou"), erro_meta(r2)
 
 
+_LINKS = {}
+
+
+def link_no_ar(url):
+    """Não manda link quebrado: a página do brinde precisa abrir (ex.: antes do merge na main)."""
+    if url not in _LINKS:
+        try:
+            _LINKS[url] = chamar("GET", url, timeout=20).status_code < 400
+        except Exception:
+            _LINKS[url] = False
+    return _LINKS[url]
+
+
 def responder_publico(G, tk, cid, texto):
     r = chamar("POST", f"{G}/{cid}/replies", data={"message": texto, "access_token": tk})
     return ("ok", "") if r.ok else ("sem_permissao" if eh_falta_permissao(r) else "falhou", erro_meta(r))
@@ -127,7 +140,9 @@ def rodar():
             item = cfg["palavras"][palavra]
             texto = item["dm"].replace("{link}", item["link"])
             dm, erro = ("desligada", "")
-            if cc.get("dm_privada", True):
+            if not link_no_ar(item["link"]):
+                dm, erro = "link_fora_do_ar", "o link do brinde não abre: " + item["link"]
+            elif cc.get("dm_privada", True):
                 dm, erro = dm_privada(G, tk, uid, c["id"], texto)
             reg["dm"] = dm
             if dm == "ok":
