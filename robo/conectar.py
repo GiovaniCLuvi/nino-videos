@@ -16,7 +16,10 @@ if __name__ == "__main__":
     else:
         cofre[rede] = REDES[rede].trocar_codigo(codigo, REDIRECT)
         chaves = [rede]
+    gravar_cofre(cofre)  # guarda antes de testar: o teste não pode fazer perder o acesso novo
     for ch in chaves:
-        m = REDES[rede].metricas(cofre, ch) if rede == "instagram" else REDES[rede].metricas(cofre)  # testa o acesso
-        print(f"Conectado: {ch} -> conta {m.get('conta')} ({m.get('seguidores')} seguidores)")
-    gravar_cofre(cofre)
+        if rede == "instagram":
+            print(f"Conectado: {ch} -> conta {instagram.conta_rapida(cofre, ch)}")
+        else:
+            m = REDES[rede].metricas(cofre)  # testa o acesso
+            print(f"Conectado: {ch} -> conta {m.get('conta')} ({m.get('seguidores')} seguidores)")
