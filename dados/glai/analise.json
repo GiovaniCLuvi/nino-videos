@@ -1,0 +1,22 @@
+{
+ "estado": "ok",
+ "seguidores": null,
+ "crescimento_7d": null,
+ "crescimento_30d": null,
+ "historico": [],
+ "posts": 0,
+ "melhores": [],
+ "piores": [],
+ "grupos": {
+  "formato": {},
+  "pilar": {},
+  "cta": {}
+ },
+ "recomendacoes": [
+  "Ainda poucos posts com dados (0). Com 6 ou mais eu começo a comparar formatos."
+ ],
+ "comentarios_total": 0,
+ "_leia": "Análise diária do @glai.ia (gerada por glai/agentes/analista.py).",
+ "atualizado": "2026-12-16T19:41-03:00",
+ "metricas_de": "2026-12-16T16:57-03:00"
+}

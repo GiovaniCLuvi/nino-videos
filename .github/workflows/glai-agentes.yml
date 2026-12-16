@@ -1,0 +1,63 @@
+name: Agentes da Glai
+# Agentes do @glai.ia (glai/agentes/). Arquivo NOVO: não muda nenhum fluxo do robô do Nino.
+# Rápido (a cada 15 min): respondedor de comentários + palavra→DM, respondedor de DM, revisor da agenda.
+# Diário (7h40 de Brasília, depois das "Métricas do dia"): pesquisador, analista e revisão completa.
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+    - cron: "40 10 * * *"
+  workflow_dispatch:
+    inputs:
+      tarefa:
+        description: "rapido, diario ou tudo"
+        default: "tudo"
+permissions:
+  contents: write
+concurrency:
+  group: glai-agentes
+  cancel-in-progress: false
+jobs:
+  agentes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DIARIO: ${{ github.event.schedule == '40 10 * * *' || inputs.tarefa == 'diario' || inputs.tarefa == 'tudo' }}
+      RAPIDO: ${{ github.event.schedule == '7,22,37,52 * * * *' || inputs.tarefa == 'rapido' || inputs.tarefa == 'tudo' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests cryptography
+      - name: Respondedor de comentários (palavra → DM)
+        if: env.RAPIDO == 'true'
+        continue-on-error: true
+        run: python glai/agentes/comentarios.py
+        env:
+          COFRE_CHAVE: ${{ secrets.COFRE_CHAVE }}
+      - name: Respondedor de DM
+        if: env.RAPIDO == 'true'
+        continue-on-error: true
+        run: python glai/agentes/dm.py
+        env:
+          COFRE_CHAVE: ${{ secrets.COFRE_CHAVE }}
+      - name: Pesquisador de notícias e ideias
+        if: env.DIARIO == 'true'
+        continue-on-error: true
+        run: python glai/agentes/pesquisador.py
+      - name: Analista de métricas
+        if: env.DIARIO == 'true'
+        continue-on-error: true
+        run: python glai/agentes/analista.py
+      - name: Revisor da agenda
+        continue-on-error: true
+        run: python glai/agentes/revisor_agenda.py ${{ env.DIARIO == 'true' && '--completo' || '' }}
+      - name: Guardar o que os agentes produziram
+        run: |
+          git config user.name "agentes-glai"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/glai
+          if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
+          git commit -q -m "Agentes da Glai: dados atualizados"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep 7; done
+          echo "::error::Não consegui salvar os dados da Glai"; exit 1

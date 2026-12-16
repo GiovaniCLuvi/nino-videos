@@ -1,0 +1,22 @@
+{
+ "_leia": "Estado dos agentes da Glai. Gerado por glai/agentes/*.py; lido por docs/escritorio-glai.html.",
+ "agentes": {
+  "revisor": {
+   "estado": "ok",
+   "resumo": "Agenda ok: 11 dia(s) de fila, próximo: A Glai em 1 minuto",
+   "em": "2026-12-16T19:41-03:00",
+   "dias_de_fila": 11
+  },
+  "analista": {
+   "estado": "ok",
+   "resumo": "Métricas da Glai ainda não chegaram (saem às 7h17)",
+   "em": "2026-12-16T19:41-03:00"
+  },
+  "dm": {
+   "estado": "pausado",
+   "resumo": "Esperando a Meta liberar a permissão de mensagens (ver LEIAME)",
+   "em": "2026-12-16T19:41-03:00"
+  }
+ },
+ "atualizado": "2026-12-16T19:41-03:00"
+}

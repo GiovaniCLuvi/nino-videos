@@ -1,0 +1,15 @@
+{
+ "dias_de_fila": 11,
+ "ultimo_dia": "2026-12-26",
+ "pendentes": 9,
+ "postados": 0,
+ "erros": 0,
+ "proximo": {
+  "titulo": "A Glai em 1 minuto",
+  "quando": "2026-12-17T12:00:00-03:00",
+  "id": "glai-001-glai-em-1-minuto"
+ },
+ "alertas": [],
+ "_leia": "Revisão da agenda da Glai (glai/agentes/revisor_agenda.py).",
+ "atualizado": "2026-12-16T19:41-03:00"
+}
