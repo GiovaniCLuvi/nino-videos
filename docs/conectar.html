@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Conectar redes do Nino</title>
+<title>Conectar redes</title>
 <style>
 :root{--bg:#fafaf7;--fg:#1d1d1b;--muted:#6b6b66;--card:#fff;--line:#e4e2dc;--acc:#2f6fdb}
 @media (prefers-color-scheme:dark){:root{--bg:#161615;--fg:#eeeee9;--muted:#a3a39c;--card:#20201e;--line:#34342f;--acc:#7aa7ff}}
@@ -41,10 +41,10 @@ if (q.get("code")) {
 } else if (q.get("error") || q.get("error_description")) {
   m.innerHTML = `<h1>Não deu certo</h1><p>${esc(q.get("error_description")||q.get("error"))}</p><a class="b" href="${REDIRECT}">Tentar de novo</a>`;
 } else {
-  m.innerHTML = `<h1>Conectar redes do Nino</h1><p>Toque numa rede, entre na conta do Nino e aceite. Depois esta página mostra um código.</p><div id="l">Carregando…</div>`;
+  m.innerHTML = `<h1>Conectar redes</h1><p>Toque numa rede, entre na conta e aceite. No Instagram, marque a Página de cada conta que o robô vai postar (Nino, Glai...). Depois esta página mostra um código.</p><div id="l">Carregando…</div>`;
   fetch("apps.json", {cache:"no-store"}).then(r => r.json()).then(ids => { IDS = ids;
     document.getElementById("l").innerHTML = ["instagram","youtube","tiktok"].map(rede => ids[rede]
-      ? `<a class="b" href="${url(rede, ids[rede])}">${NOME[rede]}<small>Conectar a conta do Nino</small></a>`
+      ? `<a class="b" href="${url(rede, ids[rede])}">${NOME[rede]}<small>Conectar ${rede==="instagram"?"Nino, Glai ou outra conta":"a conta do Nino"}</small></a>`
       : `<div class="b">${NOME[rede]}<small>Ainda falta criar o app desta rede</small></div>`).join("");
   });
 }

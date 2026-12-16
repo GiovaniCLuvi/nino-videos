@@ -10,8 +10,8 @@ REDES = {"youtube": youtube, "instagram": instagram, "tiktok": tiktok}
 if __name__ == "__main__":
     cofre = ler_cofre()
     mudou = False
-    if "instagram" in cofre:
-        mudou |= instagram.renovar(cofre)
+    for ch in [k for k in cofre if k.split("@")[0] == "instagram"]:
+        mudou |= instagram.renovar(cofre, ch)
     if "tiktok" in cofre:
         mudou |= tiktok.renovar(cofre)
     saida = {"atualizado": agora().isoformat(timespec="minutes"), "redes": {}}
@@ -24,6 +24,14 @@ if __name__ == "__main__":
         except Exception as e:
             traceback.print_exc()
             saida["redes"][nome] = {"erro": str(e)[:300]}
+    # Outras contas de Instagram (ex.: Glai), cada uma em "contas_instagram"
+    saida["contas_instagram"] = {}
+    for ch in [k for k in cofre if k.startswith("instagram@")]:
+        try:
+            saida["contas_instagram"][ch.split("@", 1)[1]] = instagram.metricas(cofre, ch)
+        except Exception as e:
+            traceback.print_exc()
+            saida["contas_instagram"][ch.split("@", 1)[1]] = {"erro": str(e)[:300]}
     try:
         saida["contas"] = zernio.metricas_contas()  # contas novas (TikTok via Zernio)
     except Exception as e:
@@ -51,6 +59,13 @@ if __name__ == "__main__":
             if user.startswith("_") or r.get("seguidores") is None:
                 continue
             w.writerow([agora().date().isoformat(), "tiktok@" + user, r["seguidores"],
+                        sum(v.get("views", 0) or 0 for v in r.get("videos", [])), len(r.get("videos", []))])
+    with open(hist, "a", newline="") as f:
+        w = csv.writer(f)
+        for user, r in saida.get("contas_instagram", {}).items():
+            if "erro" in r:
+                continue
+            w.writerow([agora().date().isoformat(), "instagram@" + user, r.get("seguidores", 0),
                         sum(v.get("views", 0) or 0 for v in r.get("videos", [])), len(r.get("videos", []))])
     # Política da API do YouTube: dados do YouTube guardados no máximo 30 dias.
     import datetime as _dt
