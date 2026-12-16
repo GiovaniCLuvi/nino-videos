@@ -84,6 +84,14 @@ def guardar_contas(cofre, contas):
     return feitas
 
 
+def conta_rapida(cofre, chave="instagram"):
+    """Teste leve do acesso: só nome e seguidores (as métricas completas demoram minutos)."""
+    ig = cofre[chave]
+    eu = checar(requests.get(f"{_g(ig)}/{ig['user_id']}", params={
+        "fields": "username,followers_count", "access_token": ig["token"]}, timeout=60)).json()
+    return f"@{eu.get('username')} ({eu.get('followers_count', 0)} seguidores)"
+
+
 def renovar(cofre, chave="instagram"):
     """O token dura 60 dias; renovamos a cada 7 para nunca vencer."""
     from datetime import datetime
