@@ -89,7 +89,7 @@ def brinde_video():
 {prompt(PROMPT_VIDEO_MP4)}
 
 <div class="cx"><b>Dica que muda tudo:</b> o vídeo que prende é o que diz em 2 segundos por que a pessoa deve continuar assistindo. Gasta mais tempo na frase do gancho do que em qualquer outra parte.</div>
-<p class="nota">Foi assim que eu fiz o Reel "23h47" do @glai.ia (aquele é uma simulação de atendimento, feita do mesmo jeito).</p>
+<p class="nota">O Reel "23h47" do @glai.ia (uma simulação de atendimento) foi feito assim: animação escrita pelo Claude e transformada em vídeo.</p>
 {oferta_kit()}
 """
     return pagina("O prompt do vídeo animado feito com Claude · Glai", "Passo a passo e prompt pra criar vídeo animado com o Claude, sem saber programar.", corpo)
