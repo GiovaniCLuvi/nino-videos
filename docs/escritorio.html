@@ -8,13 +8,13 @@
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Pixelify+Sans:wght@600&display=swap" media="print" onload="this.media='all'">
 <title>Escritório</title>
 <style>
 :root{--contorno:var(--tinta);--fundo:var(--creme);--texto:var(--tinta);--suave:var(--malva);--painel:var(--papel);--linha:var(--claro);--passado:var(--creme);--topo-fundo:var(--tronco);--topo-texto:var(--creme);--topo-suave:var(--madeira-clara);--foco:var(--pai);--ok:var(--roca);--px-painel:var(--px-painel-claro);--px-botao:var(--px-botao-claro);--px-apertado:var(--px-botaoApertado-claro);--px-alerta:var(--px-alerta-claro);--px-aviso:var(--px-aviso-claro)}
 [data-tema=claro]{color-scheme:light}
 [data-tema=escuro]{color-scheme:dark;--contorno:var(--cinza);--fundo:var(--tinta);--texto:var(--papel);--suave:var(--claro);--painel:var(--sombra);--linha:var(--malva);--passado:var(--funda);--topo-fundo:var(--funda);--topo-texto:var(--papel);--topo-suave:var(--claro);--foco:var(--luz);--ok:var(--roca-claro);--px-painel:var(--px-painel-escuro);--px-botao:var(--px-botao-escuro);--px-apertado:var(--px-botaoApertado-escuro);--px-alerta:var(--px-alerta-escuro);--px-aviso:var(--px-aviso-escuro)}
-body{margin:0;font:16px/1.4 'Pixelify Sans',monospace;background:var(--fundo);color:var(--texto)}
+body{margin:0;font:16px/1.4 'Atkinson Hyperlegible Next',system-ui,sans-serif;font-variant-numeric:tabular-nums lining-nums;background:var(--fundo);color:var(--texto)}
 button{font:inherit;color:inherit}
 [hidden]{display:none!important}
 .sr{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -23,7 +23,7 @@ button{font:inherit;color:inherit}
 /* computador: cena à esquerda; equipe e agenda na coluna da direita (largura calculada para a escala inteira) */
 #app.app-cena{display:grid;box-sizing:border-box;height:100vh;height:100dvh;padding:0 12px 12px;column-gap:12px;grid-template-columns:minmax(0,1fr) var(--lado,320px);grid-template-rows:auto auto minmax(0,1fr) auto;grid-template-areas:"topo topo" "faixa faixa" "palco equipe" "palco agenda"}
 .topo{grid-area:topo;margin:0 -12px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;padding:8px 16px;background:var(--topo-fundo);color:var(--topo-texto);border-bottom:4px solid var(--tinta)}
-.topo h1{margin:0;font-size:24px;line-height:1.1;font-weight:600}
+.topo h1{margin:0;font-size:24px;line-height:1.1;font-weight:600;font-family:'Pixelify Sans',monospace}
 .topo-hora{font-size:20px}
 .topo-dados{color:var(--topo-suave)}
 .topo-saude{display:inline-flex;align-items:center;gap:8px}
@@ -342,8 +342,8 @@ const FONTE = Object.fromEntries((
   'Q:.#./#.#/#.#/##./.## R:##./#.#/##./#.#/#.# S:.##/#../.#./..#/##. T:###/.#./.#./.#./.#. ' +
   'U:#.#/#.#/#.#/#.#/### V:#.#/#.#/#.#/#.#/.#. W:#.#/#.#/###/###/#.# X:#.#/#.#/.#./#.#/#.# ' +
   'Y:#.#/#.#/.#./.#./.#. Z:###/..#/.#./#../### ' +
-  '0:###/#.#/#.#/#.#/### 1:.#./##./.#./.#./### 2:##./..#/.#./#../### 3:##./..#/.#./..#/##. ' +
-  '4:#.#/#.#/###/..#/..# 5:###/#../##./..#/##. 6:.##/#../###/#.#/### 7:###/..#/.#./.#./.#. ' +
+  '0:###/#.#/#.#/#.#/### 1:.#./##./.#./.#./### 2:###/..#/###/#../### 3:###/..#/.##/..#/### ' +
+  '4:#.#/#.#/###/..#/..# 5:###/#../###/..#/### 6:.##/#../###/#.#/### 7:###/..#/.#./.#./.#. ' +
   '8:###/#.#/###/#.#/### 9:###/#.#/###/..#/##. ' +
   '.:././././# ,:./././#/# ::./#/./#/. +:.../.#./###/.#./... -:.../.../###/.../... ' +
   '!:#/#/#/./# ?:##./..#/.#./.../.#. /:..#/..#/.#./#../#.. %:#.#/..#/.#./#../#.# ' +
