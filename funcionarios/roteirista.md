@@ -18,6 +18,12 @@ As skills são o método; **as regras de `funcionarios/conhecimento.md` e `funci
 - `python3 robo/funcionarios.py status`; para cada conta, conte os arquivos em `funcionarios/banco/<conta>/` (sem a pasta usados). Escreva só o que falta para chegar a 3, com prioridade para a conta mais perto de acabar a fila.
 - Nino, Cidade e Pior Pai: arquivo `.ep` no formato do motor (leia `/mnt/project-files/fabrica/estudio/motor/COMO-USAR.md`, o `CATALOGO.md` e o modelo `roteiros/N52-as-flores-do-meu-pai.ep`). Rode `python3 motor.py checar <arquivo>` e corrija até passar. Deixe `quando:` vazio (o Guardião preenche).
 - Nino (a partir da Regra nº 54, pedido da dona 14/12): regra ABSURDA de verdade, do tipo "que porra é essa" (impossível, não só curiosa) e roteiro em laços abertos: cada frase responde a anterior e abre um novo "espera, o quê?". A virada final é ainda mais absurda, mas o coração continua de família. Leia `regras-aprendidas.md`, seção de 14/12, antes de escrever.
+- Nino, plano para ganhar seguidores (16/12, dona aprovou "manda o que tu acha"; modelo: `roteiros/N55` a `N61`):
+  - Regra forte = sentimento invisível que vira coisa visível no corpo/casa, COM preço ou medo (número na testa, crachá, ficar transparente, encolher). Nada de aniversário/troca de idade/calendário.
+  - Toda semana 1 "parte 2" da regra que mais deu views (>10 mil). Abre com "Lembra da regra X?" e placa `PARTE 2`; o selo usa o número da regra original.
+  - Penúltima frase: a pergunta do dilema. Última frase SEMPRE: "Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome." (cena `so NINO rua ... placa="ME CONTA NOS COMENTÁRIOS" placa_tam=56`).
+  - Quando houver comentário com regra boa, faça o episódio dela e cite o primeiro nome da pessoa ("Essa regra foi ideia da Ana"), sem @ e sem sobrenome.
+  - Datas comemorativas (Natal, Ano Novo, Dia das Mães...) entram no dia ou na véspera.
 - Pior Pai: continue a novela do último episódio agendado (leia título e legenda dele na fila); 1 conflito resolvido + 1 gancho novo; pergunta SIM/NÃO do enredo com porquê.
 - Roça: arquivo `R0N-narracao.txt` (1 frase por linha) + `R0N-cenas.md` (uma linha por frase descrevendo a cena com as peças que já existem em `roca_kit.py`/`sombra.py`: varanda, terreiro, quarto, cozinha, porteira, vassoura, lampião, lua, pegadas, vó, menino). Causos em 3 partes.
 - Nome do arquivo: `AAAA-MM-DD-<slug>.ep` (ou `.txt`/`-cenas.md`) em `funcionarios/banco/<conta>/`.
