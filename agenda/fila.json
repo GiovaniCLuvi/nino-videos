@@ -2279,6 +2279,123 @@
           "status": "pendente"
         }
       }
+    },
+    {
+      "id": "glai-reel-01-pov-22h",
+      "quando": "2026-12-17T19:00:00-03:00",
+      "instagram_conta": "glai.ia",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/r01-pov-22h.mp4",
+      "titulo": "POV 22h",
+      "legenda": "São 22h e o celular não para: preço, horário, \"faz barba também?\". E o cliente que não recebe resposta vai pra outro lugar.\n\nResponder cliente não precisa ser trabalho seu. Dá pra ter um atendente de IA no WhatsApp.\n\nMarca aquele amigo que responde cliente na hora da janta 😅\n\n#barbearia #barbeiro #whatsappbusiness #empreendedorismo #inteligenciaartificial",
+      "redes": {
+        "instagram": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "glai-reel-02-3-perguntas",
+      "quando": "2026-12-18T19:00:00-03:00",
+      "instagram_conta": "glai.ia",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/r02-3-perguntas.mp4",
+      "titulo": "3 perguntas de todo dia",
+      "legenda": "Quanto custa? Tem horário? Onde fica? Se você responde isso 20 vezes por dia, isso pode ser automático.\n\nQual pergunta seu cliente mais repete? Conta aqui 👇\n\n#whatsappbusiness #atendimento #pequenosnegocios #empreendedorismo #inteligenciaartificial",
+      "redes": {
+        "instagram": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "glai-reel-03-o-que-e-gpt",
+      "quando": "2026-12-19T19:00:00-03:00",
+      "instagram_conta": "glai.ia",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/r03-o-que-e-gpt.mp4",
+      "titulo": "O que significa GPT",
+      "legenda": "Todo mundo fala de GPT, mas pouca gente sabe o que a sigla quer dizer. G de Generative, P de Pre-trained, T de Transformer.\n\nVocê sabia? Conta aqui 👇\n\n#chatgpt #inteligenciaartificial #curiosidades #tecnologia #ia",
+      "redes": {
+        "instagram": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "glai-reel-04-mensagem-ausencia",
+      "quando": "2026-12-20T19:00:00-03:00",
+      "instagram_conta": "glai.ia",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/r04-mensagem-ausencia.mp4",
+      "titulo": "Mensagem de ausência",
+      "legenda": "1 minuto, grátis, e o cliente para de achar que foi ignorado. Configurações > Ferramentas comerciais > Mensagem de ausência.\n\nSalva e manda pra quem tem WhatsApp Business 📲\n\n#whatsappbusiness #dicasdewhatsapp #atendimento #pequenosnegocios #empreendedorismo",
+      "redes": {
+        "instagram": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "glai-reel-05-token",
+      "quando": "2026-12-21T19:00:00-03:00",
+      "instagram_conta": "glai.ia",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/r05-token.mp4",
+      "titulo": "A IA lê tokens",
+      "legenda": "A IA não lê palavras, lê tokens: pedaços de palavra. É por isso que você vê \"1 milhão de tokens\" em todo lançamento.\n\nSegue a @glai.ia pra entender IA sem enrolação.\n\n#inteligenciaartificial #chatgpt #claude #curiosidades #tecnologia",
+      "redes": {
+        "instagram": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "glai-reel-06-prompt-ruim-bom",
+      "quando": "2026-12-22T19:00:00-03:00",
+      "instagram_conta": "glai.ia",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/r06-prompt-ruim-bom.mp4",
+      "titulo": "Pedido fraco x pedido bom",
+      "legenda": "Mesmo pedido, resultado bem diferente. Diga o que você quer, pra quem e em que tom.\n\nTesta hoje e me conta se mudou 👇\n\n#inteligenciaartificial #chatgpt #claude #prompt #empreendedorismo",
+      "redes": {
+        "instagram": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "glai-reel-07-verao",
+      "quando": "2026-12-23T19:00:00-03:00",
+      "instagram_conta": "glai.ia",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/r07-verao.mp4",
+      "titulo": "Verão: quem responde primeiro",
+      "legenda": "Temporada é quando mais entra cliente e quando mais se perde. Quem responde primeiro leva.\n\nSeu WhatsApp tá pronto pro verão?\n\n#verao #whatsappbusiness #atendimento #pequenosnegocios #empreendedorismo",
+      "redes": {
+        "instagram": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "glai-reel-08-mensagem-natal",
+      "quando": "2026-12-24T19:00:00-03:00",
+      "instagram_conta": "glai.ia",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/r08-mensagem-natal.mp4",
+      "titulo": "Mensagem de Natal pro cliente",
+      "legenda": "Com o nome, sem promoção, só obrigado. Uma mensagem simples de Natal que o cliente lembra.\n\nCopia e manda hoje 🎄 Boas festas da Glai!\n\n#natal #fidelizacao #whatsappbusiness #pequenosnegocios #empreendedorismo",
+      "redes": {
+        "instagram": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "glai-reel-09-ia-nao-sabe",
+      "quando": "2026-12-26T19:00:00-03:00",
+      "instagram_conta": "glai.ia",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/r09-ia-nao-sabe.mp4",
+      "titulo": "Frase que deixa a IA mais honesta",
+      "legenda": "Uma frase no fim do pedido e a IA passa a admitir quando não sabe, em vez de inventar. Não resolve tudo, mas ajuda muito.\n\nSalva pra usar 👇\n\n#inteligenciaartificial #chatgpt #claude #gemini #dicas",
+      "redes": {
+        "instagram": {
+          "status": "pendente"
+        }
+      }
     }
   ]
 }
