@@ -48,6 +48,7 @@ def _trocar_fb(codigo, redirect):
         "fields": "id,name,access_token,instagram_business_account{id,username}", "access_token": longo["access_token"]},
         timeout=60)).json().get("data", [])
     contas = []
+    print(f"A Meta liberou {len(pags)} Página(s):", ", ".join(f"{p['name']} ({'com' if p.get('instagram_business_account') else 'SEM'} Instagram)" for p in pags))
     for p in pags:
         ig = p.get("instagram_business_account")
         if ig:
