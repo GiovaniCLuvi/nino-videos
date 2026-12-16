@@ -58,7 +58,8 @@ def main():
                 continue
             modo_tt = post.get("tiktok_modo", cfg.get("tiktok_modo"))      # post pode pedir "rascunho" (ex.: video com produto do TikTok Shop)
             via_zernio = rede == "tiktok" and modo_tt == "zernio"
-            if rede not in cofre and not via_zernio:
+            chave = instagram.chave_conta(post.get("instagram_conta")) if rede == "instagram" else rede
+            if chave not in cofre and not via_zernio:
                 if st.get("motivo") != "rede ainda não conectada":
                     st["motivo"] = "rede ainda não conectada"
                     mudou_fila = True
@@ -84,10 +85,10 @@ def main():
                         print("   Zernio falhou, plano B: rascunho no TikTok")
                         cfg_rede = {**cfg, "tiktok_modo": "rascunho"}
                         st["zernio_erro"] = str(ez)[:300]
-                if arquivo is None and rede != "instagram":
+                if arquivo is None and rede != "instagram" and post.get("video"):
                     arquivo = baixar(post["video"], os.path.join(tempfile.gettempdir(), "video.mp4"))
                 if rede == "instagram":
-                    instagram.renovar(cofre)
+                    instagram.renovar(cofre, chave)
                 res = REDES[rede].postar(cofre, post, arquivo, cfg_rede)
                 st.clear()
                 st.update(status="postado", em=agora().isoformat(timespec="minutes"), **res)

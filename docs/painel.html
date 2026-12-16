@@ -115,7 +115,7 @@ const $=id=>document.getElementById(id);
 let posts=[],cfg={},filtro='todas',verPassados=false;
 try{filtro=localStorage.getItem('painel-filtro')||'todas'}catch(e){}
 
-function conta(p){return p.tiktok_conta&&p.tiktok_conta!=='nino.historia'?p.tiktok_conta:'nino'}
+function conta(p){if(p.instagram_conta)return p.instagram_conta.replace(/^@/,'').toLowerCase();return p.tiktok_conta&&p.tiktok_conta!=='nino.historia'?p.tiktok_conta:'nino'}
 function hojeKey(){return fKey.format(new Date())}
 function diasEntre(a,b){return Math.round((new Date(a+'T12:00:00Z')-new Date(b+'T12:00:00Z'))/864e5)}
 

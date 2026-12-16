@@ -37,6 +37,7 @@ def _modo_app():
 
 
 def _trocar_fb(codigo, redirect):
+    """Devolve TODAS as contas de Instagram ligadas às Páginas que a pessoa autorizou (lista)."""
     curto = checar(requests.get(f"{G_FB}/oauth/access_token", params={
         "client_id": app_id("instagram"), "client_secret": segredo("IG_APP_SECRET"),
         "redirect_uri": redirect, "code": codigo}, timeout=60)).json()
@@ -46,19 +47,47 @@ def _trocar_fb(codigo, redirect):
     pags = checar(requests.get(f"{G_FB}/me/accounts", params={
         "fields": "id,name,access_token,instagram_business_account{id,username}", "access_token": longo["access_token"]},
         timeout=60)).json().get("data", [])
+    contas = []
     for p in pags:
         ig = p.get("instagram_business_account")
         if ig:
             print(f"Página {p['name']} -> Instagram @{ig.get('username')}")
-            return {"modo": "facebook", "token": p["access_token"], "user_id": ig["id"],
-                    "pagina": p["name"], "renovado": agora().isoformat()}
-    raise RuntimeError("Nenhuma Página com Instagram ligado foi autorizada. Ligue o Instagram do Nino na Página e conecte de novo.")
+            contas.append({"modo": "facebook", "token": p["access_token"], "user_id": ig["id"],
+                           "username": (ig.get("username") or "").lower(), "pagina": p["name"],
+                           "renovado": agora().isoformat()})
+    if not contas:
+        raise RuntimeError("Nenhuma Página com Instagram ligado foi autorizada. Ligue o Instagram (conta profissional) "
+                           "a uma Página do Facebook e conecte de novo, marcando essa Página.")
+    return contas
 
 
-def renovar(cofre):
+def chave_conta(conta=None):
+    """Nome no cofre: 'instagram' = Nino; 'instagram@usuario' = outra conta (ex.: a da Glai)."""
+    conta = (conta or "").strip().lstrip("@").lower()
+    return f"instagram@{conta}" if conta else "instagram"
+
+
+def guardar_contas(cofre, contas):
+    """Põe no cofre cada conta autorizada sem nunca trocar a do Nino por outra."""
+    if isinstance(contas, dict):
+        contas = [contas]
+    nino = cofre.get("instagram", {})
+    feitas = []
+    for c in contas:
+        if not nino or c["user_id"] == nino.get("user_id"):
+            chave = "instagram"
+            nino = c
+        else:
+            chave = chave_conta(c.get("username") or c["user_id"])
+        cofre[chave] = c
+        feitas.append(chave)
+    return feitas
+
+
+def renovar(cofre, chave="instagram"):
     """O token dura 60 dias; renovamos a cada 7 para nunca vencer."""
     from datetime import datetime
-    ig = cofre["instagram"]
+    ig = cofre[chave]
     if ig.get("modo") == "facebook":
         return False  # token de Página não vence
     if (agora() - datetime.fromisoformat(ig["renovado"])).days < 7:
@@ -86,27 +115,59 @@ def _ja_postado(G, uid, tk, legenda):
     return None
 
 
+def _container(G, uid, tk, dados):
+    c = checar(requests.post(f"{G}/{uid}/media", data={**dados, "access_token": tk}, timeout=120)).json()
+    return c["id"]
+
+
+def _esperar(G, cid, tk):
+    for _ in range(60):  # até 10 minutos processando
+        s = checar(requests.get(f"{G}/{cid}", params={"fields": "status_code,status", "access_token": tk}, timeout=60)).json()
+        if s.get("status_code") in ("FINISHED", "PUBLISHED"):
+            return
+        if s.get("status_code") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram recusou a mídia: {s}")
+        time.sleep(10)
+    raise RuntimeError("Instagram demorou demais para processar a mídia.")
+
+
+def _midias(post):
+    """Lista de mídias do post: 'midias' (carrossel/foto) ou só 'video' (Reel)."""
+    if post.get("midias"):
+        return post["midias"]
+    if post.get("imagem"):
+        return [post["imagem"]]
+    return [post["video"]]
+
+
+def _eh_video(url):
+    return url.split("?")[0].lower().endswith((".mp4", ".mov"))
+
+
 def postar(cofre, post, arquivo, cfg):
-    ig = cofre["instagram"]
+    ig = cofre[chave_conta(post.get("instagram_conta"))]
     tk, uid = ig["token"], ig["user_id"]
     G = _g(ig)
     # Trava contra post duplicado: se a mesma legenda já saiu nas últimas 24 h, não posta de novo.
     ja = _ja_postado(G, uid, tk, post["legenda"])
     if ja:
         return ja
-    c = checar(requests.post(f"{G}/{uid}/media", data={
-        "media_type": "REELS", "video_url": post["video"], "caption": post["legenda"],
-        "share_to_feed": "true", "access_token": tk}, timeout=120)).json()
-    cid = c["id"]
-    for _ in range(60):  # até 10 minutos processando
-        time.sleep(10)
-        s = checar(requests.get(f"{G}/{cid}", params={"fields": "status_code,status", "access_token": tk}, timeout=60)).json()
-        if s.get("status_code") == "FINISHED":
-            break
-        if s.get("status_code") in ("ERROR", "EXPIRED"):
-            raise RuntimeError(f"Instagram recusou o vídeo: {s}")
-    else:
-        raise RuntimeError("Instagram demorou demais para processar o vídeo.")
+    midias = _midias(post)
+    if len(midias) == 1 and _eh_video(midias[0]):          # Reel
+        cid = _container(G, uid, tk, {"media_type": "REELS", "video_url": midias[0], "caption": post["legenda"],
+                                      "share_to_feed": "true"})
+    elif len(midias) == 1:                                  # foto única
+        cid = _container(G, uid, tk, {"image_url": midias[0], "caption": post["legenda"]})
+    else:                                                   # carrossel (2 a 10 fotos/vídeos)
+        filhos = []
+        for u in midias[:10]:
+            d = {"is_carousel_item": "true"}
+            d.update({"media_type": "VIDEO", "video_url": u} if _eh_video(u) else {"image_url": u})
+            f = _container(G, uid, tk, d)
+            _esperar(G, f, tk)
+            filhos.append(f)
+        cid = _container(G, uid, tk, {"media_type": "CAROUSEL", "children": ",".join(filhos), "caption": post["legenda"]})
+    _esperar(G, cid, tk)
     m = checar(requests.post(f"{G}/{uid}/media_publish", data={"creation_id": cid, "access_token": tk}, timeout=120)).json()
     mid = m["id"]
     info = requests.get(f"{G}/{mid}", params={"fields": "permalink", "access_token": tk}, timeout=60).json()
@@ -157,8 +218,8 @@ def _seguidores_por_dia(G, uid, tk):
     return [{"data": v["end_time"][:10], "novos": v.get("value", 0)} for v in vals]
 
 
-def metricas(cofre):
-    ig = cofre["instagram"]
+def metricas(cofre, chave="instagram"):
+    ig = cofre[chave]
     tk, G, uid = ig["token"], _g(ig), ig["user_id"]
     eu = checar(requests.get(f"{G}/{uid}", params={"fields": "username,followers_count,media_count", "access_token": tk}, timeout=60)).json()
     lista = checar(requests.get(f"{G}/{uid}/media", params={
