@@ -1666,7 +1666,13 @@
       "comentario": "Na sua família tinha alguma regra que ninguém explicava? Conta aqui 👇",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-15T21:07-03:00",
+          "id": "6b21d61b706b1f97d71fe6a5",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "naroca.davo",
+          "link": null
         }
       }
     },
