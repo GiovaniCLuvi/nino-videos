@@ -3057,7 +3057,9 @@ function montarInterface(alvo, fonte) {
   const botaoTopo = (acao, icone, texto) => el('button', { class: 'bt', type: 'button', 'data-acao': acao, 'aria-pressed': 'false' },
     el('img', { class: 'icone', src: pngDe(icone), alt: '', width: 18, height: 18 }), el('span', { class: 'bt-texto' }, texto));
   const somBt = botaoTopo('som', ICONE_MUDO, 'Som'), tvBt = botaoTopo('tv', ICONE_TV, 'Modo TV');
-  const botoesTopo = el('div', { class: 'topo-botoes' }, somBt, tvBt, temaBt);
+  // escada pro 1º andar (escritório da Glai, docs/escritorio-glai.html)
+  const glaiBt = el('a', { class: 'bt', href: 'escritorio-glai.html', title: 'Subir a escada pro escritório da Glai' }, el('span', { class: 'bt-texto' }, 'Subir pra Glai'));
+  const botoesTopo = el('div', { class: 'topo-botoes' }, glaiBt, somBt, tvBt, temaBt);
   const topo = el('header', { class: 'topo' }, el('h1', null, 'Escritório'), hora, dados, saudeEl, botoesTopo);
 
   // faixa de alertas (some quando está tudo certo)
