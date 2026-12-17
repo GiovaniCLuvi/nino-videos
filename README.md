@@ -16,3 +16,13 @@ Vídeos do Nino e o **robô de postagem** próprio (sem Metricool, sem limite de
 
 `COFRE_CHAVE`, `IG_APP_ID`, `IG_APP_SECRET`, `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `TT_CLIENT_KEY`, `TT_CLIENT_SECRET`.
 Nenhuma senha fica no código. Os acessos ficam em `robo/cofre.json`, criptografados com a `COFRE_CHAVE`.
+
+## Professor Pixel (2º andar)
+
+`docs/professor/` → https://giovanicluvi.github.io/nino-videos/professor/ (escada no escritório da Glai).
+App de estudo: sobe PDF, áudio/vídeo da aula, foto ou texto; a IA monta aula refeita em blocos (pré-pergunta, explicação com quadro, checagem com confiança), resumo, cartões com revisão espaçada (FSRS) e banco de questões pra prova surpresa intercalada.
+
+- Tudo roda no navegador; progresso no IndexedDB (backup em Ajustes). Sem servidor.
+- IA: em Ajustes, escolhe Gemini (grátis, lê PDF e áudio), Claude ou OpenAI e cola a chave. A chave fica só no navegador, nunca no repositório. Sem chave: modo copiar e colar no Claude.
+- Código: `app.js` (telas), `ia.js` (o `ProfessorService`, prompts e provedores), `srs.js` (FSRS), `dados.js` (estado), `quadro.js` (lousa SVG), `sprite.js` (professor em pixel), `demo.js` (aula de exemplo). PDF lido com pdf.js em `vendor/`.
+- Testes: `node --test professor-testes/`. Teste do fluxo sem IA: abrir com `?mock=1`.

@@ -1,0 +1,12 @@
+{
+  "name": "Professor Pixel",
+  "short_name": "Professor",
+  "description": "Seu professor particular: aula refeita, cartões espaçados e prova surpresa a partir do material da aula.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "lang": "pt-BR",
+  "icons": [{ "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
