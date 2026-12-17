@@ -1,0 +1,50 @@
+# Parte 2 de C07 "A troca de celular" (17/12, pedido do Gio).
+id: C13
+saida: C13-a-troca-depois-do-casamento.mp4
+voz: Rafael Valente CSR
+musica: curioso@0 tenso@3 tenso@8 pad_quente@12 tenso@15
+titulo: A troca depois do casamento (Parte 2)
+legenda: Parte 2: nessa cidade, casado troca de celular todo mês 📱💍 E dessa vez eu achei o Plano B dela
+legenda:
+legenda: Você ficava ou fugia?
+legenda:
+legenda: #nessacidade #historia #animação #casal #parte2 #plottwist
+comentario: Você ficava e dava a senha, ou fugia da cidade?
+quando: 2026-12-19T12:00:00-03:00
+redes: tiktok
+tiktok_conta: cidade.semregra
+pers: JULIA = ESPOSA tipo=longo cabelo=#3B2416 camisa=#E85D9A vestido=sim
+---
+Nessa cidade, casado troca de celular todo mês. Essa é a parte dois.
+  > dois MARIDO JULIA sala_estar a.segura=celular b.segura=celular a.expr=riso b.expr=riso placa="1ª TROCA DE CASADOS" placa_y=1700 placa_tam=56 som=notificacao:-30
+Eu e a Júlia casamos, e chegou a nossa primeira troca.
+  > dois MARIDO JULIA igreja a.expr=riso b.expr=riso fx=confete
+Eu tava tranquilo. Eu já conhecia a pasta de fotos.
+  > so MARIDO sala_estar expr=calmo segura=celular
+Só que agora tinha uma pasta nova, com o nome "Plano B".
+  > texto "PASTA:" l2="PLANO B" cor=preto som=impacto:-30
+Dentro tinha um apartamento alugado em outra cidade, uma mala pronta e passagens de ônibus.
+  > objeto mala s=5 som=saco_arrasta:-34
+  >@0.5 objeto onibus_ic s=5
+Tudo comprado três meses atrás.
+  > so MARIDO sala_noite zoom=1.7 expr=medo som=coracao:-28
+Eu não dormi. Fiquei olhando a Júlia dormir, tentando entender.
+  > so MARIDO quarto_noite expr=triste
+Eu queria perguntar. Mas a lei é clara: quem pergunta antes da troca acabar, perde a casa.
+  > texto "PERGUNTOU ANTES?" l2="PERDEU A CASA" cor=preto som=carimbo:-30
+De manhã, chegou uma mensagem da mãe dela no celular que tava comigo.
+  > so MARIDO cozinha_dia expr=surpreso segura=celular som=notificacao:-28
+"Filha, ele ainda não sabe?"
+  > texto "FILHA, ELE AINDA" l2="NÃO SABE?" cor=verm som=impacto:-30
+Eu fui até a Júlia tremendo, com o celular na mão.
+  > anda MARIDO cozinha_dia de=d expr=medo
+E aí eu olhei as passagens de novo. Não eram duas. Eram três.
+  > texto "3 PASSAGENS" l2="?" cor=preto som=papel_amassa:-32
+Uma com o meu nome, uma com o dela, e uma escrito "bebê".
+  > so JULIA cozinha_dia expr=choro segura=teste_gravidez fx=coracoes
+O Plano B era fugir da cidade antes do bebê nascer.
+  > dois MARIDO JULIA cozinha_dia a.expr=surpreso b.expr=serio
+Porque aqui, quando nasce um filho, ele ganha a senha do celular dos pais. Pra sempre.
+  > texto "NASCEU UM FILHO?" l2="ELE GANHA A SENHA" cor=preto som=carimbo:-30
+Ou a gente fica e entrega a senha, ou foge e nunca mais volta. O que você fazia?
+  > dois MARIDO JULIA sala_estar a.expr=pensativo b.expr=pensativo a.segura=mala fala="Ficava ou fugia?" fala_tam=50

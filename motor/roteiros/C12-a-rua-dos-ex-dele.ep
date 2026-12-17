@@ -1,0 +1,51 @@
+# Parte 2 de C05 "Ex na mesma rua" (17/12, pedido do Gio). Narradora mulher.
+id: C12
+saida: C12-a-rua-dos-ex-dele.mp4
+voz: Ana Dias CSR
+musica: curioso@0 leve@4 tenso@11 tenso@15
+titulo: A rua dos ex dele (Parte 2)
+legenda: Parte 2: nessa cidade, quem casa vai morar do lado de todos os ex do marido 🏠😳
+legenda:
+legenda: Você abria a porta da casa treze?
+legenda:
+legenda: #nessacidade #historia #animação #ex #parte2 #plottwist
+comentario: Você abria a porta da casa treze?
+quando: 2026-12-18T12:00:00-03:00
+redes: tiktok
+tiktok_conta: cidade.semregra
+---
+Nessa cidade, quem casa vai morar do lado de todos os ex do marido. Essa é a parte dois.
+  > lugar rua placa="RUA DOS EX DELE" placa_tam=62 som=caminhao:-30
+Na primeira noite eu contei as casas. Eram doze.
+  > lugar rua_noite placa="12 CASAS" placa_y=1700 som=relogio_tique:-34
+Doze ex. O Daniel tinha me jurado que eram duas.
+  > dois ELA DANIEL sala_noite a.expr=bravo b.expr=vergonha a.anim=maos_cintura fala_b="Eu arredondei..." som=vizinhos_oh:-34
+E todas saíram na calçada pra ver a esposa nova.
+  > grupo rua VIZINHA VIZ1 VIZ2 VIZ3 expr=serio
+A primeira me trouxe um bolo. A segunda, um caderninho.
+  > so VIZINHA rua expr=feliz segura=bolo
+  >@0.5 objeto caderninho s=5 som=pagina:-32
+O mesmo caderninho que o Daniel usou na minha rua.
+  > so ELA rua zoom=1.6 expr=surpreso
+Cheio de anotações sobre ele, escritas por doze mulheres diferentes.
+  > texto "12 LETRAS" l2="DIFERENTES" cor=preto som=risco_caneta:-32
+Ele ronca. Esquece aniversário. Chora em filme de cachorro.
+  > so DANIEL sala_noite expr=choro anim=chora som=ronco:-34
+Eu achei que era vingança. Mas a última página tinha uma frase só.
+  > so ELA sala_noite expr=pensativo segura=caderninho
+"Ele aprende. Ensina com paciência."
+  > texto "ELE APRENDE." l2="ENSINA COM PACIÊNCIA" cor=rosa som=brilho:-32
+Elas não queriam me assustar. Queriam me ajudar.
+  > grupo rua VIZINHA VIZ1 VIZ2 VIZ3 ELA expr=riso ELA.anim=maos_peito fx=coracoes
+Agora toda sexta tem café na calçada, e eu sou a décima terceira cadeira.
+  > mesa quintal_rua VIZINHA VIZ1 ELA VIZ2 toalha=rosa som=cafe:-34
+Só que no fim da rua tinha uma casa com a luz acesa e a janela sempre fechada.
+  > lugar duas_casas_noite placa="CASA 13" placa_y=1700 som=noite_grilos:-34
+O Daniel ficou branco e disse que ali não morava ninguém.
+  > so DANIEL rua_noite zoom=1.7 expr=medo anim=nega
+Ontem chegou uma carta daquela casa. Pra mim.
+  > so ELA sala_estar expr=medo segura=envelope som=campainha:-30
+Dentro, uma frase só: "Ele já te contou por que a gente terminou?"
+  > texto "ELE TE CONTOU POR QUE" l2="A GENTE TERMINOU?" cor=verm som=impacto:-30
+Ele não contou. E agora eu preciso saber. Você abria a porta da casa treze?
+  > so ELA rua_noite expr=pensativo fala="Abria ou não abria?" fala_tam=50
