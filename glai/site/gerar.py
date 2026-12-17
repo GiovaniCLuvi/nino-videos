@@ -27,6 +27,15 @@ def oferta_kit(raiz="../"):
 </div>"""
 
 
+def oferta_videos(raiz="../"):
+    return f"""<div class="cx" style="margin-top:48px">
+<div class="kick" style="margin-top:0">Quer fazer isso toda semana?</div>
+<h3 style="margin-top:8px">Fábrica de Vídeos com Claude</h3>
+<p>O método completo: 13 prompts prontos, 10 roteiros de 20 segundos, o modelo que faz 7 vídeos numa tarde e o MP4 sem gravar a tela. PDF na hora.</p>
+<a class="bt" href="{raiz}videos/">Ver o guia</a>
+</div>"""
+
+
 # ---------------------------------------------------------------- brinde: prompt do vídeo
 PROMPT_VIDEO = """Crie uma animação em HTML, CSS e JavaScript puro (um arquivo só, sem bibliotecas externas) para virar um vídeo vertical de Instagram/TikTok.
 
@@ -90,7 +99,7 @@ def brinde_video():
 
 <div class="cx"><b>Dica que muda tudo:</b> o vídeo que prende é o que diz em 2 segundos por que a pessoa deve continuar assistindo. Gasta mais tempo na frase do gancho do que em qualquer outra parte.</div>
 <p class="nota">O Reel "23h47" do @glai.ia (uma simulação de atendimento) foi feito assim: animação escrita pelo Claude e transformada em vídeo.</p>
-{oferta_kit()}
+{oferta_videos()}
 """
     return pagina("O prompt do vídeo animado feito com Claude · Glai", "Passo a passo e prompt pra criar vídeo animado com o Claude, sem saber programar.", corpo)
 
@@ -242,12 +251,83 @@ def kit():
                   "60 prompts, 25 mensagens prontas de WhatsApp e plano de 7 dias pra usar IA no teu negócio. PDF na hora.", corpo)
 
 
+# ---------------------------------------------------------------- página de venda do guia de vídeos
+AMOSTRA_VIDEOS = [
+    ("Roteiro com tempo", """Escreva o roteiro de um Reel animado de [20] segundos sobre: [ideia].
+Regras:
+- Gancho de 0 a 2 s, desenvolvimento em 3 a 5 cenas, fechamento com [chamada pra ação] nos últimos 4 s.
+- No máximo 8 palavras por tela.
+- Cada tela fica no ar pelo menos 1,5 s e 1 s a cada 3 palavras.
+Me entregue uma tabela: cena, de que segundo a que segundo, texto exato na tela, o que se mexe.
+Antes da tabela, me dê 5 opções de gancho e diga qual você escolheria e por quê."""),
+    ("Conversa de WhatsApp", """Cena de conversa estilo WhatsApp (sem logo e sem marca do WhatsApp): balões chegando um por um, com o indicador "digitando..." por 1 s antes de cada resposta. Balão do cliente à esquerda em [cor], resposta à direita em [cor]. Hora pequena em cada balão. Mensagens:
+[cliente, 23:47] [texto]
+[resposta, 23:47] [texto]"""),
+]
+
+
+def videos():
+    amostra = "".join(f"<h3>{t}</h3>{prompt(p)}" for t, p in AMOSTRA_VIDEOS)
+    corpo = f"""
+<div class="kick">Guia · PDF na hora</div>
+<h1>Fábrica de Vídeos com Claude: Reels animados <em>sem câmera e sem editor</em></h1>
+<p class="sub">O método que eu uso nos Reels do @glai.ia. Tu escreve a ideia, o Claude faz a animação, tu publica. Sem aparecer e sem saber programar.</p>
+<a class="bt" data-checkout="checkout_videos" data-sem href="{DM}">Quero o guia · <span data-preco="preco_videos">R$ 47</span></a>
+<p class="nota">Pagamento por Pix ou cartão. O PDF chega no teu e-mail logo depois.</p>
+
+<h2>Se isso é a tua rotina, o guia é pra ti</h2>
+<ul class="lista">
+<li>Tu sabe que Reels é o que mais aparece, mas não quer (ou não pode) aparecer em vídeo.</li>
+<li>Abre o CapCut, perde uma hora num vídeo de 15 segundos e desiste.</li>
+<li>Já pediu "faz um vídeo pra mim" pra uma IA e recebeu nada que desse pra postar.</li>
+<li>Faz conteúdo pra cliente e precisa entregar vídeo toda semana.</li>
+</ul>
+
+<h2>O que tem dentro</h2>
+<ul class="lista">
+<li><b>O método em 5 passos:</b> ideia, roteiro, animação, vídeo e publicação.</li>
+<li><b>13 prompts prontos:</b> ideias, roteiro com tempo, a animação, ajuste fino, paleta, 5 tipos de cena (conversa de WhatsApp, antes e depois, número grande, lista e fechamento) e legenda.</li>
+<li><b>10 roteiros de 20 segundos</b> com o tempo de cada tela: cena reconhecível, antes e depois, 3 erros, notícia, passo a passo, mito ou verdade, POV e outros.</li>
+<li><b>3 jeitos de virar vídeo:</b> gravar a tela do celular, do computador, ou gerar o MP4 perfeito com o Claude Code.</li>
+<li><b>A fábrica:</b> o modelo reutilizável que faz 7 vídeos numa tarde trocando só o texto.</li>
+<li><b>Checklist de publicação</b> e tabela de erros comuns com o que pedir ao Claude pra corrigir.</li>
+</ul>
+<p>A animação funciona com a conta grátis do Claude. O MP4 sem gravar a tela usa o Claude Code, que precisa de plano pago. PDF de 22 páginas, feito pra ler no celular.</p>
+
+<h2>Prova grátis: 2 dos 13 prompts</h2>
+{amostra}
+
+<h2>Quanto custa</h2>
+<div class="cx" style="text-align:center">
+<div class="preco" data-preco="preco_videos">R$ 47</div>
+<p class="nota">pagamento único, sem mensalidade</p>
+<a class="bt" data-checkout="checkout_videos" data-sem href="{DM}">Quero o guia</a>
+<p class="nota" style="margin-bottom:0"><b>Garantia de 7 dias:</b> se não servir pra ti, pede o reembolso dentro de 7 dias e recebe o valor de volta.</p>
+</div>
+
+<h2>Quem fez</h2>
+<p>Eu sou o Gio, da <b>Glai</b>. Os Reels do @glai.ia são feitos com este método: nenhum foi gravado nem editado em programa de vídeo.</p>
+
+<h2>Perguntas</h2>
+<details><summary>Preciso saber programar?</summary><p>Não. O Claude escreve o código; tu cola os prompts e diz o que quer mudar.</p></details>
+<details><summary>Preciso pagar o Claude?</summary><p>Pra fazer a animação e gravar a tela, não. Pra gerar o MP4 direto, sem gravar a tela, sim: o Claude Code precisa de plano pago.</p></details>
+<details><summary>Funciona no celular?</summary><p>Dá pra fazer tudo no app do Claude e gravar a tela do celular. O caminho do MP4 perfeito é no computador.</p></details>
+<details><summary>Serve pro meu nicho?</summary><p>Os roteiros têm [colchetes] pra trocar pelo teu tema. Serve pra qualquer perfil que ensina, informa ou vende algo.</p></details>
+<details><summary>E se eu não gostar?</summary><p>Garantia de 7 dias: pede o reembolso pela plataforma de pagamento e recebe o valor de volta.</p></details>
+<div class="fixo"><a class="bt" data-checkout="checkout_videos" data-sem href="{DM}">Quero o guia · <span data-preco="preco_videos">R$ 47</span></a></div>
+{CHECKOUT_JS % "../"}
+"""
+    return pagina("Fábrica de Vídeos com Claude · Reels animados sem câmera · Glai",
+                  "13 prompts, 10 roteiros e o método pra fazer Reels animados com o Claude, sem câmera e sem editor. PDF na hora.", corpo)
+
+
 # ---------------------------------------------------------------- link da bio
 def hub():
     corpo = f"""
 <h1>IA sem enrolação <em>pro teu negócio</em></h1>
 <p class="sub">Notícias, dicas práticas e o que muda pro dono de negócio. E, quando tu quiser, um atendente de IA no teu WhatsApp.</p>
 <a class="bt" href="kit/" style="display:block;text-align:center">Kit IA no Balcão · 60 prompts</a>
+<a class="bt" href="videos/" style="display:block;text-align:center">Fábrica de Vídeos com Claude</a>
 <h2>Brindes grátis</h2>
 <a class="bt sec" href="brinde/10-prompts.html" style="display:block">10 prompts pro dono de negócio</a>
 <a class="bt sec" href="brinde/checklist-whatsapp.html" style="display:block">Checklist do WhatsApp Business</a>
@@ -270,6 +350,7 @@ def gravar(rel, conteudo):
 if __name__ == "__main__":
     gravar("index.html", hub())
     gravar("kit/index.html", kit())
+    gravar("videos/index.html", videos())
     gravar("brinde/prompt-video.html", brinde_video())
     gravar("brinde/checklist-whatsapp.html", brinde_whats())
     gravar("brinde/cliente-sumido.html", brinde_cliente())
@@ -277,4 +358,5 @@ if __name__ == "__main__":
     cfg = DOCS / "config.json"
     if not cfg.exists():
         cfg.write_text(json.dumps({"_leia": "Cole aqui o link do checkout quando criar o produto (Cakto, Kiwify, Hotmart...). Vazio = botão abre o direct do @glai.ia.",
-                                   "checkout_kit": "", "preco_kit": "R$ 27"}, ensure_ascii=False, indent=1) + "\n")
+                                   "checkout_kit": "", "preco_kit": "R$ 27",
+                                   "checkout_videos": "", "preco_videos": "R$ 47"}, ensure_ascii=False, indent=1) + "\n")
