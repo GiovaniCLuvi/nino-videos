@@ -134,11 +134,59 @@ def simular_pesquisador():
     shutil.rmtree(tmp)
 
 
+def simular_radar():
+    import radar as R
+    tmp = _isolar()
+    R.CIFRADO, R.RESUMO = tmp / "radar.enc", tmp / "radar.json"
+    perfis = {
+        "barbearia.do.ze": (200, {"business_discovery": {"username": "barbearia.do.ze", "name": "Barbearia do Zé",
+                                  "biography": "Agende pelo WhatsApp 📍 Rua 300", "website": "https://wa.me/55"}}),
+        "maria.silva": (400, {"error": {"code": 110, "message": "Invalid user id"}}),
+        "studio.ana": (200, {"business_discovery": {"username": "studio.ana", "name": "Ana", "biography": "Fotos e vídeos"}}),
+    }
+
+    def chamar(m, u, **kw):
+        f = kw.get("params", {}).get("fields", "")
+        if u.endswith("/media"):
+            return Resp(200, {"data": [{"id": "m1"}]})
+        if u.endswith("/comments"):
+            return Resp(200, {"data": [{"username": "barbearia.do.ze", "text": "KIT", "timestamp": "2026-12-20T10:00:00+0000"},
+                                       {"username": "maria.silva", "text": "amei", "timestamp": "2026-12-20T11:00:00+0000"},
+                                       {"username": "studio.ana", "text": "comenta video", "timestamp": "2026-12-20T12:00:00+0000"},
+                                       {"username": "glai.ia", "text": "obrigado", "timestamp": "2026-12-20T12:00:00+0000"}]})
+        if "conversations" in u:
+            return Resp(400, {"error": {"code": 10, "message": "permission"}})
+        nome = f.split("username(")[1].split(")")[0]
+        return Resp(*perfis[nome])
+
+    R.rodar(chamar=chamar, acesso_fn=lambda: ("g", "t", "1"))
+    lista = R.abrir()["perfis"]
+    igual("radar: 3 pessoas (a própria Glai fica de fora)", sorted(lista), ["barbearia.do.ze", "maria.silva", "studio.ana"])
+    igual("radar: barbearia é negócio", lista["barbearia.do.ze"]["rotulo"], "negócio")
+    igual("radar: ramo da barbearia", lista["barbearia.do.ze"]["ramo"], "barbearia")
+    igual("radar: palavra KIT anotada", lista["barbearia.do.ze"]["palavras"], ["KIT"])
+    igual("radar: conta pessoal é pessoa", lista["maria.silva"]["rotulo"], "pessoa")
+    igual("radar: studio comercial é talvez ou negócio", lista["studio.ana"]["rotulo"] in ("talvez", "negócio"), True)
+    pub = json.loads(R.RESUMO.read_text())
+    igual("radar: resumo público sem nomes", "barbearia.do.ze" in json.dumps(pub) or "maria" in json.dumps(pub), False)
+    igual("radar: arquivo cifrado sem nomes", "barbearia" in R.CIFRADO.read_text(), False)
+    antes = R.CIFRADO.read_text()
+    R.rodar(chamar=chamar, acesso_fn=lambda: ("g", "t", "1"))
+    igual("radar: sem mudança não regrava o cifrado", R.CIFRADO.read_text(), antes)
+    shutil.rmtree(tmp)
+
+
+def testar_radar():
+    os.environ.setdefault("COFRE_CHAVE", "teste-teste-teste")
+    simular_radar()
+    print("\n" + ("TUDO OK" if not FALHAS else f"{len(FALHAS)} FALHA(S)"))
+
+
 if __name__ == "__main__":
     os.environ.setdefault("COFRE_CHAVE", "teste-teste-teste")
     simular_comentarios(True)
     simular_comentarios(False)
-    for extra in ("simular_revisor", "simular_pesquisador"):
+    for extra in ("simular_revisor", "simular_pesquisador", "simular_radar"):
         if hasattr(sys.modules[__name__], extra):
             getattr(sys.modules[__name__], extra)()
     print("\n" + ("TUDO OK" if not FALHAS else f"{len(FALHAS)} FALHA(S)"))
