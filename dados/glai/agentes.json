@@ -3,9 +3,9 @@
  "agentes": {
   "revisor": {
    "estado": "ok",
-   "resumo": "Agenda ok: 11 dia(s) de fila, próximo: A Glai em 1 minuto",
-   "em": "2026-12-16T19:41-03:00",
-   "dias_de_fila": 11
+   "resumo": "Agenda ok: 10 dia(s) de fila, próximo: A Glai em 1 minuto",
+   "em": "2026-12-17T04:20-03:00",
+   "dias_de_fila": 10
   },
   "analista": {
    "estado": "ok",
@@ -16,7 +16,20 @@
    "estado": "pausado",
    "resumo": "Esperando a Meta liberar a permissão de mensagens (ver LEIAME)",
    "em": "2026-12-16T19:41-03:00"
+  },
+  "respondedor": {
+   "estado": "ok",
+   "resumo": "Nenhum comentário novo com palavra-chave",
+   "em": "2026-12-17T04:20-03:00",
+   "pendentes": 0,
+   "dm_ok": 0
+  },
+  "pesquisador": {
+   "estado": "trabalhou",
+   "resumo": "Melhor do dia: Como remover o Muse do celular e desconectar o agente do WhatsApp, Ins",
+   "em": "2026-12-17T04:20-03:00",
+   "noticias": 12
   }
  },
- "atualizado": "2026-12-16T19:41-03:00"
+ "atualizado": "2026-12-17T04:20-03:00"
 }

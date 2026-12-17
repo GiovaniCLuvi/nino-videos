@@ -1,0 +1,17 @@
+{
+ "totais": {
+  "comentarios": 0,
+  "com_palavra": 0,
+  "dm_ok": 0,
+  "dm_falhou": 0,
+  "publica_ok": 0
+ },
+ "por_palavra": {},
+ "pendentes": [],
+ "atualizado": "2026-12-17T04:20-03:00",
+ "ultima_rodada": {
+  "respondidos": 0,
+  "avisos": []
+ },
+ "_leia": "Resumo do respondedor de comentários da Glai (sem dados de quem comentou)."
+}
