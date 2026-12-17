@@ -2408,6 +2408,50 @@
         }
       },
       "cta": "PROMPTS"
+    },
+    {
+      "id": "glai-010-kit-ia-no-balcao",
+      "quando": "2026-12-21T15:00:00-03:00",
+      "instagram_conta": "glai.ia",
+      "midias": [
+        "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/010-01.jpg",
+        "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/010-02.jpg",
+        "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/010-03.jpg",
+        "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/010-04.jpg",
+        "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/010-05.jpg",
+        "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/010-06.jpg",
+        "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/010-07.jpg"
+      ],
+      "titulo": "Kit IA no Balcão",
+      "legenda": "Não precisa saber de tecnologia pra usar IA no atendimento. Precisa saber pedir.\n\nMontei o Kit IA no Balcão: 60 prompts prontos, 25 mensagens de WhatsApp pra copiar e um plano de 7 dias, um passo de 15 minutos por dia. R$ 27, PDF na hora.\n\nComenta KIT que eu te mando o link no direct 📩\n\n#inteligenciaartificial #whatsappbusiness #pequenosnegocios #empreendedorismo #atendimento",
+      "redes": {
+        "instagram": {
+          "status": "pendente"
+        }
+      },
+      "cta": "KIT"
+    },
+    {
+      "id": "glai-011-fabrica-de-videos",
+      "quando": "2026-12-23T15:00:00-03:00",
+      "instagram_conta": "glai.ia",
+      "midias": [
+        "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/011-01.jpg",
+        "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/011-02.jpg",
+        "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/011-03.jpg",
+        "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/011-04.jpg",
+        "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/011-05.jpg",
+        "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/011-06.jpg",
+        "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/glai/011-07.jpg"
+      ],
+      "titulo": "Fábrica de Vídeos com Claude",
+      "legenda": "Sem câmera, sem editor, sem aparecer. Os Reels da Glai são animações escritas pelo Claude e transformadas em vídeo.\n\nJuntei o método inteiro num guia: 13 prompts, 10 roteiros de 20 segundos e o passo a passo pra virar MP4. R$ 47, PDF na hora.\n\nComenta VIDEO que eu te mando o link no direct 📩\n\n#claude #inteligenciaartificial #reels #criadordeconteudo #marketingdigital",
+      "redes": {
+        "instagram": {
+          "status": "pendente"
+        }
+      },
+      "cta": "VIDEO"
     }
   ]
 }
