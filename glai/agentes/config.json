@@ -1,0 +1,103 @@
+{
+ "_leia": "Configuração dos agentes da Glai. Pode editar à vontade (é só texto). Ver glai/agentes/LEIAME.md.",
+ "site": "https://giovanicluvi.github.io/nino-videos/glai/",
+ "comentarios": {
+  "ativo": true,
+  "dias": 7,
+  "_dias": "A Meta só deixa mandar DM privada pra comentário de até 7 dias.",
+  "dm_privada": true,
+  "resposta_publica": true,
+  "max_por_rodada": 25
+ },
+ "dm": {
+  "ativo": false,
+  "_ativo": "Liga só depois que a permissão de mensagens (instagram_manage_messages) estiver aprovada. Ver LEIAME.",
+  "janela_horas": 24
+ },
+ "palavras": {
+  "PROMPT": {
+   "o_que": "Prompt do vídeo animado feito com Claude",
+   "link": "https://giovanicluvi.github.io/nino-videos/glai/brinde/prompt-video.html",
+   "dm": "Opa! Aqui está o prompt que eu usei pra fazer o vídeo animado com o Claude, passo a passo:\n{link}\n\nSe travar em alguma parte, me responde aqui que eu te ajudo.",
+   "publicas": [
+    "Te mandei no direct! Confere lá 📩",
+    "Mandei no teu direct, vê lá 👀",
+    "Enviado no direct ✅"
+   ]
+  },
+  "WHATS": {
+   "o_que": "Checklist das 5 configurações do WhatsApp Business",
+   "link": "https://giovanicluvi.github.io/nino-videos/glai/brinde/checklist-whatsapp.html",
+   "dm": "Aqui está o checklist do WhatsApp Business, com os textos prontos pra copiar:\n{link}\n\nDá pra fazer tudo em 10 minutos.",
+   "publicas": [
+    "Te mandei o checklist no direct 📩",
+    "Enviado no direct ✅",
+    "Olha teu direct 👀"
+   ]
+  },
+  "CLIENTE": {
+   "o_que": "Mensagens prontas pra trazer cliente sumido de volta",
+   "link": "https://giovanicluvi.github.io/nino-videos/glai/brinde/cliente-sumido.html",
+   "dm": "Aqui estão as mensagens prontas pra chamar cliente sumido sem parecer cobrança:\n{link}\n\nTroca o nome e manda hoje mesmo.",
+   "publicas": [
+    "Mandei as mensagens no teu direct 📩",
+    "Enviado no direct ✅",
+    "Confere o direct 👀"
+   ]
+  },
+  "PROMPTS": {
+   "o_que": "10 prompts pro dono de negócio",
+   "link": "https://giovanicluvi.github.io/nino-videos/glai/brinde/10-prompts.html",
+   "dm": "Aqui estão 10 prompts prontos pra usar no Claude, ChatGPT ou Gemini no seu negócio:\n{link}",
+   "publicas": [
+    "Te mandei no direct 📩",
+    "Enviado ✅ olha o direct",
+    "Direct atualizado 👀"
+   ]
+  },
+  "KIT": {
+   "o_que": "Página do Kit IA no Balcão",
+   "link": "https://giovanicluvi.github.io/nino-videos/glai/kit/",
+   "dm": "Aqui está o Kit IA no Balcão: 60 prompts, 25 mensagens prontas de WhatsApp e o passo a passo do atendimento:\n{link}",
+   "publicas": [
+    "Te mandei o link no direct 📩",
+    "Enviado no direct ✅"
+   ]
+  },
+  "BALCAO": {
+   "o_que": "Quem leu o kit e quer falar do atendente de IA (lead quente)",
+   "link": "https://ig.me/m/glai.ia",
+   "dm": "Opa, que bom que o kit chegou até aqui! Me conta: qual é o teu negócio e mais ou menos quantas mensagens vocês recebem por dia no WhatsApp? Aí eu te explico como um atendente de IA funcionaria no teu caso.",
+   "publicas": [
+    "Te chamei no direct 📩"
+   ]
+  }
+ },
+ "_sinonimos": "Palavras que também valem (ex.: alguém escreve ZAP em vez de WHATS).",
+ "sinonimos": {
+  "ZAP": "WHATS",
+  "WHATSAPP": "WHATS",
+  "CLIENTES": "CLIENTE",
+  "PROMT": "PROMPT",
+  "PRONPT": "PROMPT"
+ },
+ "faq_dm": [
+  {
+   "se": [
+    "QUANTO CUSTA",
+    "PRECO",
+    "VALOR",
+    "ORCAMENTO"
+   ],
+   "resposta": "Oi! Depende do tamanho do atendimento do teu negócio. Me conta: qual é o negócio e quantas mensagens vocês recebem por dia, mais ou menos? Aí eu te passo certinho."
+  },
+  {
+   "se": [
+    "COMO FUNCIONA",
+    "O QUE VOCES FAZEM",
+    "O QUE E A GLAI"
+   ],
+   "resposta": "A Glai cria atendentes de IA pro WhatsApp de negócios locais: responde na hora, tira dúvida de preço e horário e agenda. Quando precisa de gente, passa pra você. Qual é o teu negócio?"
+  }
+ ]
+}

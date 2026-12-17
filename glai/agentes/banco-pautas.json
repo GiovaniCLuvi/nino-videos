@@ -1,0 +1,29 @@
+{
+ "_leia": "Pautas que não envelhecem, pro dia sem notícia forte. O pesquisador sugere 3 por dia, girando. Regra: nada de número inventado; simulação marcada como simulação.",
+ "pautas": [
+  {"titulo": "5 respostas rápidas que todo WhatsApp Business devia ter", "pilar": "dica", "formato": "carrossel", "cta": "WHATS", "paleta": "whatsapp", "gancho": "Tu responde a mesma pergunta 20 vezes por dia? Salva essas 5."},
+  {"titulo": "Mensagem de ausência que não parece robô", "pilar": "dica", "formato": "carrossel", "cta": "WHATS", "paleta": "whatsapp", "gancho": "\"No momento não podemos atender\" espanta cliente. Usa esta no lugar."},
+  {"titulo": "Como pedir avaliação no Google sem ser chato", "pilar": "dica", "formato": "carrossel", "cta": "CLIENTE", "paleta": "google", "gancho": "3 mensagens prontas pra pedir avaliação depois do atendimento."},
+  {"titulo": "O prompt que escreve a legenda do teu post em 1 minuto", "pilar": "ia-pratica", "formato": "carrossel", "cta": "PROMPTS", "paleta": "claude", "gancho": "Copia, cola, troca 3 palavras. Pronto."},
+  {"titulo": "Claude, ChatGPT ou Gemini: qual usar pra quê", "pilar": "ia-pratica", "formato": "carrossel", "cta": "PROMPTS", "paleta": "neutra", "gancho": "Não é qual é melhor. É qual é melhor pra cada tarefa."},
+  {"titulo": "Como a IA lê uma foto de cardápio e monta tua tabela de preços", "pilar": "ia-pratica", "formato": "reel", "cta": "PROMPTS", "paleta": "claude", "gancho": "Tira foto, manda, recebe a planilha."},
+  {"titulo": "Cliente que pergunta preço e some: 4 respostas que seguram a conversa", "pilar": "dica", "formato": "carrossel", "cta": "CLIENTE", "paleta": "glai", "gancho": "\"Quanto custa?\" não é pra responder só com o número."},
+  {"titulo": "Etiquetas do WhatsApp Business: o CRM de graça que ninguém usa", "pilar": "dica", "formato": "carrossel", "cta": "WHATS", "paleta": "whatsapp", "gancho": "Novo cliente, orçamento, pagou, sumiu. 4 etiquetas e acabou a bagunça."},
+  {"titulo": "O que é um atendente de IA (sem palavra difícil)", "pilar": "glai", "formato": "carrossel", "cta": "KIT", "paleta": "glai", "gancho": "Não é chatbot de menu \"digite 1\". Explico em 6 slides."},
+  {"titulo": "23h47: o cliente que tu perde dormindo", "pilar": "glai", "formato": "reel", "cta": "KIT", "paleta": "glai", "gancho": "Simulação: mensagem chega fora do horário e é respondida na hora."},
+  {"titulo": "Como a IA alucina (e 3 jeitos de se proteger)", "pilar": "curiosidade", "formato": "carrossel", "cta": "PROMPTS", "paleta": "neutra", "gancho": "Ela não mente. Ela completa a frase. Entenda."},
+  {"titulo": "Golpe do WhatsApp clonado com voz de IA: como se proteger", "pilar": "curiosidade", "formato": "carrossel", "cta": "WHATS", "paleta": "alerta", "gancho": "A voz parece do teu filho. Não é. 4 cuidados."},
+  {"titulo": "Prompt pra responder avaliação negativa com educação", "pilar": "ia-pratica", "formato": "carrossel", "cta": "PROMPTS", "paleta": "claude", "gancho": "Cliente reclamou no Google? Antes de responder no calor, usa isso."},
+  {"titulo": "Catálogo do WhatsApp: monta em 10 minutos", "pilar": "dica", "formato": "carrossel", "cta": "WHATS", "paleta": "whatsapp", "gancho": "O cliente não quer pedir foto do produto. Ele quer ver."},
+  {"titulo": "Como eu fiz um vídeo animado só pedindo pro Claude", "pilar": "bastidor", "formato": "reel", "cta": "PROMPT", "paleta": "claude", "gancho": "Sem After Effects, sem câmera. Comenta PROMPT que te mando."},
+  {"titulo": "Robô que posta no Instagram sozinho (de graça)", "pilar": "bastidor", "formato": "reel", "cta": "PROMPT", "paleta": "neutra", "gancho": "Montei com o Claude e o GitHub. Mostro o escritório dos robôs."},
+  {"titulo": "3 mensagens pra confirmar horário e reduzir falta", "pilar": "dica", "formato": "carrossel", "cta": "CLIENTE", "paleta": "glai", "gancho": "Cliente que falta é cadeira vazia. Confirma assim."},
+  {"titulo": "O que muda quando o atendimento responde em 1 minuto", "pilar": "glai", "formato": "carrossel", "cta": "KIT", "paleta": "glai", "gancho": "Quem responde primeiro costuma levar. Por quê."},
+  {"titulo": "Mito ou verdade: a IA vai substituir o atendente?", "pilar": "curiosidade", "formato": "carrossel", "cta": "PROMPTS", "paleta": "neutra", "gancho": "Spoiler: ela pega o repetitivo. Tu fica com o que importa."},
+  {"titulo": "5 tarefas chatas que a IA faz por ti hoje", "pilar": "ia-pratica", "formato": "carrossel", "cta": "PROMPTS", "paleta": "claude", "gancho": "Orçamento, legenda, resposta, planilha, contrato simples."},
+  {"titulo": "Como escrever a bio do Instagram do teu negócio", "pilar": "dica", "formato": "carrossel", "cta": "PROMPTS", "paleta": "meta", "gancho": "Quem tu atende, onde, e o que a pessoa faz agora. 3 linhas."},
+  {"titulo": "Status do WhatsApp vende: o que postar na semana", "pilar": "dica", "formato": "carrossel", "cta": "WHATS", "paleta": "whatsapp", "gancho": "Segunda bastidor, quarta prova, sexta oferta."},
+  {"titulo": "Teste: tu sabe usar IA? 5 perguntas", "pilar": "curiosidade", "formato": "carrossel", "cta": "PROMPTS", "paleta": "neutra", "gancho": "Responde de cabeça e confere no último slide."},
+  {"titulo": "Pós-venda pelo WhatsApp: a mensagem de 3 dias depois", "pilar": "dica", "formato": "carrossel", "cta": "CLIENTE", "paleta": "glai", "gancho": "Cliente satisfeito volta. Cliente lembrado volta antes."}
+ ]
+}
