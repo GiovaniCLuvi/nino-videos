@@ -8,10 +8,16 @@
  },
  "por_palavra": {},
  "pendentes": [],
- "atualizado": "2026-12-17T04:20-03:00",
+ "atualizado": "2026-12-17T12:55-03:00",
  "ultima_rodada": {
   "respondidos": 0,
-  "avisos": []
+  "avisos": [
+   "A Meta conta comentários que a API não entrega (app em modo de desenvolvimento só mostra quem tem papel no app)"
+  ],
+  "posts": 7,
+  "posts_com_comentario": 1,
+  "comentarios_segundo_a_meta": 1,
+  "comentarios_entregues": 0
  },
  "_leia": "Resumo do respondedor de comentários da Glai (sem dados de quem comentou)."
 }
