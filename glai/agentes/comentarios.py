@@ -106,13 +106,18 @@ def rodar():
     por_palavra = resumo.setdefault("por_palavra", {})
     pendentes = resumo.setdefault("pendentes", [])
     limite = agora() - timedelta(days=cc.get("dias", 7))
-    primeira_vez = not estado.get("iniciado")
     feitos, avisos = 0, []
 
-    for p in listar_posts(G, tk, uid):
+    posts = listar_posts(G, tk, uid)
+    diag = {"posts": len(posts), "posts_com_comentario": 0, "comentarios_segundo_a_meta": 0, "comentarios_entregues": 0}
+    for p in posts:
         if not p.get("comments_count"):
             continue
+        diag["posts_com_comentario"] += 1
+        diag["comentarios_segundo_a_meta"] += p.get("comments_count", 0)
         coms, r = listar_comentarios(G, tk, p["id"])
+        if coms is not None:
+            diag["comentarios_entregues"] += len(coms)
         if coms is None:
             avisos.append("comentários: " + erro_meta(r))
             if eh_falta_permissao(r):
@@ -133,8 +138,9 @@ def rodar():
                 tot["com_palavra"] += 1
                 por_palavra[palavra] = por_palavra.get(palavra, 0) + 1
             # comentário antigo, já respondido à mão ou da primeira rodada: só registra
-            if ja_respondido or quando < limite or primeira_vez or not palavra:
-                reg["acao"] = "ja_respondido" if ja_respondido else ("antigo" if quando < limite or primeira_vez else "sem_palavra")
+            # a primeira rodada também responde palavra-chave dos últimos 7 dias (a Meta deixa até 7 dias)
+            if ja_respondido or quando < limite or not palavra:
+                reg["acao"] = "ja_respondido" if ja_respondido else ("antigo" if quando < limite else "sem_palavra")
                 vistos[h] = reg
                 continue
             item = cfg["palavras"][palavra]
@@ -169,7 +175,9 @@ def rodar():
     estado["iniciado"] = estado.get("iniciado") or iso()
     resumo["pendentes"] = [x for x in pendentes if (data(x.get("em", "")) or agora()) > agora() - timedelta(days=7)][-30:]
     resumo["atualizado"] = iso()
-    resumo["ultima_rodada"] = {"respondidos": feitos, "avisos": sorted(set(avisos))[:5]}
+    if diag["comentarios_segundo_a_meta"] > diag["comentarios_entregues"]:
+        avisos.append("A Meta conta comentários que a API não entrega (app em modo de desenvolvimento só mostra quem tem papel no app)")
+    resumo["ultima_rodada"] = {"respondidos": feitos, "avisos": sorted(set(avisos))[:5], **diag}
     resumo["_leia"] = "Resumo do respondedor de comentários da Glai (sem dados de quem comentou)."
     gravar_se_mudou(ESTADO, estado)
     gravar_se_mudou(RESUMO, resumo)
@@ -180,6 +188,7 @@ def rodar():
         frase = "A Meta recusou a DM: falta permissão de mensagens (ver LEIAME)"
     registrar_agente("respondedor", estado_ag, frase, pendentes=len(resumo["pendentes"]), dm_ok=tot["dm_ok"])
     print(frase)
+    print("  diagnóstico:", diag)
     for a in sorted(set(avisos))[:5]:
         print("  aviso:", a)
 
