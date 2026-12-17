@@ -71,6 +71,15 @@
    "publicas": [
     "Te chamei no direct 📩"
    ]
+  },
+  "VIDEO": {
+   "o_que": "Página do guia Fábrica de Vídeos com Claude",
+   "link": "https://giovanicluvi.github.io/nino-videos/glai/videos/",
+   "dm": "Aqui está o guia Fábrica de Vídeos com Claude: 13 prompts, 10 roteiros e o método pra fazer Reels animados sem câmera:\n{link}",
+   "publicas": [
+    "Te mandei o link no direct 📩",
+    "Enviado no direct ✅"
+   ]
   }
  },
  "_sinonimos": "Palavras que também valem (ex.: alguém escreve ZAP em vez de WHATS).",
@@ -79,7 +88,9 @@
   "WHATSAPP": "WHATS",
   "CLIENTES": "CLIENTE",
   "PROMT": "PROMPT",
-  "PRONPT": "PROMPT"
+  "PRONPT": "PROMPT",
+  "VIDEOS": "VIDEO",
+  "FABRICA": "VIDEO"
  },
  "faq_dm": [
   {

@@ -8,7 +8,7 @@ O escritório em pixel-art que mostra todos eles: `docs/escritorio-glai.html` (1
 
 | Agente | Arquivo | Quando | O que faz | Grava |
 |---|---|---|---|---|
-| Respondedor de comentários | `comentarios.py` | a cada 15 min | Comentário com palavra-chave (PROMPT, WHATS, CLIENTE, PROMPTS, KIT, BALCAO) recebe o link por DM privada (Private Replies: 1 por comentário, até 7 dias) e uma resposta pública. Se a Meta recusar, responde em público "me chama no direct com a palavra" e marca como pendente. Não manda link de página que não abre. | `dados/glai/comentarios.json` |
+| Respondedor de comentários | `comentarios.py` | a cada 15 min | Comentário com palavra-chave (PROMPT, WHATS, CLIENTE, PROMPTS, KIT, VIDEO, BALCAO) recebe o link por DM privada (Private Replies: 1 por comentário, até 7 dias) e uma resposta pública. Se a Meta recusar, responde em público "me chama no direct com a palavra" e marca como pendente. Não manda link de página que não abre. | `dados/glai/comentarios.json` |
 | Atendente do direct | `dm.py` | a cada 15 min | **Desligado** até a permissão de mensagens sair. Responde quem escreveu no direct com palavra-chave ou pergunta comum (preço, como funciona). O resto fica pro Gio. | `dados/glai/dm.json` |
 | Revisor da agenda | `revisor_agenda.py` | 15 min (rápido) e 7h40 (abre os links) | Confere os posts da Glai: JPEG, legenda, hashtags, horário, id repetido, fila acabando e **toda chamada "comenta X" com X configurado**. | `dados/glai/agenda.json` |
 | Pesquisador | `pesquisador.py` | 7h40 | Lê feeds RSS (Google Notícias, OpenAI, Google, Tecnoblog, Canaltech, Olhar Digital), dá nota por tema e sugere a pauta do dia, com fonte. Banco de pautas que não envelhecem: `banco-pautas.json`. | `dados/glai/ideias.json` |
