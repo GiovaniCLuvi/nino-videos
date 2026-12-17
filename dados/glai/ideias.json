@@ -1,7 +1,7 @@
 {
  "_leia": "Ideias do dia para o @glai.ia (pesquisador automático, sem IA paga). O Produtor escreve o post a partir daqui.",
  "data": "2026-12-17",
- "atualizado": "2026-12-17T04:20-03:00",
+ "atualizado": "2026-12-17T04:56-03:00",
  "sugestao_do_dia": {
   "tipo": "noticia",
   "titulo": "Como remover o Muse do celular e desconectar o agente do WhatsApp, Instagram e Facebook",
@@ -86,21 +86,6 @@
    "gancho": "Gemini Titanium vs Claude Opus 5.5: Cibernético ou Generalista?. Explicado em 7 slides, sem enrolação."
   },
   {
-   "titulo": "Anthropic, OpenAI, Meta Destruindo Recrutamento Russo Usando Ferramentas de IA",
-   "fonte": "blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYUhCcExmcnQtNzFLa2RLY1RIcXZFeDJjbmpQNDRxekNEYkRXbkNXQUdlalFpR0NjMmdCQkdqaFpmT3NuX2ZFNUZId1pfNmstODNHT2pFcVFEcUpCNjl5VUJiTThZSExFRDhhbmxtSzdLYTd3X2VQb0FXTFVNMGJGZ2FkTTJuMEFUeGlKdw?oc=5",
-   "publicado": "2026-12-15T15:43-03:00",
-   "nota": 13,
-   "temas": [
-    "meta",
-    "claude",
-    "openai"
-   ],
-   "paleta": "meta",
-   "cta": "PROMPTS",
-   "gancho": "Anthropic, OpenAI, Meta Destruindo Recrutamento Russo Usando Ferramentas de IA. Explicado em 7 slides, sem enrolação."
-  },
-  {
    "titulo": "WhatsApp: agentes de IA podem ampliar vendas, avalia executivo",
    "fonte": "Mobile Bit",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ01rVUFTRVZMUFhLRFdkZU92eTlRQVdQYlRQUXd5NnprdlNwdUpGNjF1THZmWWRBU1VOb3dhSkdDanJKTVdwZkVYZkdEZEhHX1JCRnUyUjJ5TkJucUc0a3lUQmFuS1hwTVpCeVpRb3ZncjZXUVcxWkVsZGoxTEV1YXNR?oc=5",
@@ -183,6 +168,20 @@
    "paleta": "claude",
    "cta": "PROMPT",
    "gancho": "IA: saiba como conectar conta do Nubank ao ChatGPT e ao Claude. Explicado em 7 slides, sem enrolação."
+  },
+  {
+   "titulo": "Criadores do ChatGPT e do Claude compram refúgios por US$ 20 milhões para o caso de um apocalipse da IA",
+   "fonte": "mobidevices.com",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Way1CazRENTg1RzA5VU9MS3A1Q0szeElKSmMtZ0c5TmlyRWhBMmR5eS1kalNtbzdicVQxV3hSekdZLVdhSTJzd1hSTmtDMXpLQ1JyRzR3NmVNNDJoanFLbFIzckxQaTFsYVYzMFdFREtNMGNjWWl6X0dn?oc=5",
+   "publicado": "2026-12-16T12:59-03:00",
+   "nota": 12,
+   "temas": [
+    "claude",
+    "openai"
+   ],
+   "paleta": "claude",
+   "cta": "PROMPT",
+   "gancho": "Criadores do ChatGPT e do Claude compram refúgios por US$ 20 milhões para o caso de um apocalipse da IA. Explicado em 7 slides, sem enrolação."
   }
  ],
  "pautas_evergreen": [
