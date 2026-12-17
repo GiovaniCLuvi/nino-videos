@@ -1,22 +1,151 @@
 {
  "estado": "ok",
- "seguidores": null,
- "crescimento_7d": null,
- "crescimento_30d": null,
- "historico": [],
- "posts": 0,
- "melhores": [],
- "piores": [],
+ "seguidores": 4,
+ "crescimento_7d": 0,
+ "crescimento_30d": 0,
+ "historico": [
+  [
+   "2026-12-17",
+   4
+  ],
+  [
+   "2026-12-17",
+   4
+  ]
+ ],
+ "posts": 7,
+ "melhores": [
+  {
+   "titulo": "Você colocou um agente de IA no WhatsApp e ele \nnão tá conve",
+   "data": "2026-06-17T22:16:57+0000",
+   "link": "https://www.instagram.com/p/DZtBUvwkalj/",
+   "formato": "carrossel",
+   "pilar": "",
+   "cta": "",
+   "alcance": 22,
+   "views": 37,
+   "curtidas": 2,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "seguidores_ganhos": null,
+   "taxa_salvar": 0.0,
+   "taxa_enviar": 0.0,
+   "taxa_curtir": 0.0909,
+   "nota": 0.0909
+  },
+  {
+   "titulo": "Você não precisa estar online pra atender seus clientes.\nEnq",
+   "data": "2026-07-25T22:36:49+0000",
+   "link": "https://www.instagram.com/p/DbO5zQzxg_X/",
+   "formato": "carrossel",
+   "pilar": "",
+   "cta": "",
+   "alcance": 17,
+   "views": 23,
+   "curtidas": 1,
+   "comentarios": 1,
+   "salvos": 0,
+   "envios": 0,
+   "seguidores_ganhos": null,
+   "taxa_salvar": 0.0,
+   "taxa_enviar": 0.0,
+   "taxa_curtir": 0.0588,
+   "nota": 0.0588
+  },
+  {
+   "titulo": "Quantos clientes te mandaram mensagem ontem à noite e não re",
+   "data": "2026-07-25T22:36:25+0000",
+   "link": "https://www.instagram.com/p/DbO5wShxJuY/",
+   "formato": "carrossel",
+   "pilar": "",
+   "cta": "",
+   "alcance": 18,
+   "views": 32,
+   "curtidas": 1,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "seguidores_ganhos": null,
+   "taxa_salvar": 0.0,
+   "taxa_enviar": 0.0,
+   "taxa_curtir": 0.0556,
+   "nota": 0.0556
+  }
+ ],
+ "piores": [
+  {
+   "titulo": "A Glai em 1 minuto",
+   "data": "2026-12-17T15:06:44+0000",
+   "link": "https://www.instagram.com/p/DhDdjh9D2-V/",
+   "formato": "carrossel",
+   "pilar": "",
+   "cta": "",
+   "alcance": 2,
+   "views": 7,
+   "curtidas": 0,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "seguidores_ganhos": null,
+   "taxa_salvar": 0.0,
+   "taxa_enviar": 0.0,
+   "taxa_curtir": 0.0,
+   "nota": 0
+  },
+  {
+   "titulo": "Sua lista de tarefas tá maior que o dia? 👇\n\nTodo dono de neg",
+   "data": "2026-06-17T22:15:23+0000",
+   "link": "https://www.instagram.com/p/DZtBJFRx7m5/",
+   "formato": "carrossel",
+   "pilar": "",
+   "cta": "",
+   "alcance": 171,
+   "views": 262,
+   "curtidas": 3,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 1,
+   "seguidores_ganhos": null,
+   "taxa_salvar": 0.0,
+   "taxa_enviar": 0.0058,
+   "taxa_curtir": 0.0175,
+   "nota": 0.0349
+  },
+  {
+   "titulo": "Você acredita em algum desses mitos? 👇\n\nA maioria dos donos ",
+   "data": "2026-06-17T21:39:52+0000",
+   "link": "https://www.instagram.com/p/DZs9FO1EVYD/",
+   "formato": "carrossel",
+   "pilar": "",
+   "cta": "",
+   "alcance": 18,
+   "views": 36,
+   "curtidas": 1,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "seguidores_ganhos": null,
+   "taxa_salvar": 0.0,
+   "taxa_enviar": 0.0,
+   "taxa_curtir": 0.0556,
+   "nota": 0.0556
+  }
+ ],
  "grupos": {
-  "formato": {},
+  "formato": {
+   "carrossel": {
+    "posts": 7,
+    "alcance_medio": 38,
+    "nota_media": 0.0502
+   }
+  },
   "pilar": {},
   "cta": {}
  },
- "recomendacoes": [
-  "Ainda poucos posts com dados (0). Com 6 ou mais eu começo a comparar formatos."
- ],
- "comentarios_total": 0,
+ "recomendacoes": [],
+ "comentarios_total": 1,
  "_leia": "Análise diária do @glai.ia (gerada por glai/agentes/analista.py).",
- "atualizado": "2026-12-17T04:56-03:00",
- "metricas_de": "2026-12-16T16:57-03:00"
+ "atualizado": "2026-12-17T13:54-03:00",
+ "metricas_de": "2026-12-17T13:36-03:00"
 }
