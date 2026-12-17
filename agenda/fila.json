@@ -5,9 +5,7 @@
     "youtube_privacidade": "public",
     "tiktok_modo": "zernio",
     "tiktok_privacidade": "SELF_ONLY",
-    "redes_pausadas": [
-      "youtube"
-    ],
+    "redes_pausadas": [],
     "tiktok_conta_zernio": "nino.historia"
   },
   "posts": [
@@ -1537,6 +1535,9 @@
         },
         "tiktok": {
           "status": "pendente"
+        },
+        "youtube": {
+          "status": "pendente"
         }
       }
     },
@@ -1740,6 +1741,9 @@
         },
         "tiktok": {
           "status": "pendente"
+        },
+        "youtube": {
+          "status": "pendente"
         }
       }
     },
@@ -1916,6 +1920,9 @@
         },
         "tiktok": {
           "status": "pendente"
+        },
+        "youtube": {
+          "status": "pendente"
         }
       }
     },
@@ -1990,6 +1997,9 @@
         },
         "tiktok": {
           "status": "pendente"
+        },
+        "youtube": {
+          "status": "pendente"
         }
       }
     },
@@ -2005,6 +2015,9 @@
           "status": "pendente"
         },
         "tiktok": {
+          "status": "pendente"
+        },
+        "youtube": {
           "status": "pendente"
         }
       }
@@ -2022,6 +2035,9 @@
         },
         "tiktok": {
           "status": "pendente"
+        },
+        "youtube": {
+          "status": "pendente"
         }
       }
     },
@@ -2037,6 +2053,9 @@
           "status": "pendente"
         },
         "tiktok": {
+          "status": "pendente"
+        },
+        "youtube": {
           "status": "pendente"
         }
       }
@@ -2054,6 +2073,9 @@
         },
         "tiktok": {
           "status": "pendente"
+        },
+        "youtube": {
+          "status": "pendente"
         }
       }
     },
@@ -2069,6 +2091,9 @@
           "status": "pendente"
         },
         "tiktok": {
+          "status": "pendente"
+        },
+        "youtube": {
           "status": "pendente"
         }
       }
@@ -2086,6 +2111,9 @@
         },
         "tiktok": {
           "status": "pendente"
+        },
+        "youtube": {
+          "status": "pendente"
         }
       }
     },
@@ -2101,6 +2129,9 @@
           "status": "pendente"
         },
         "tiktok": {
+          "status": "pendente"
+        },
+        "youtube": {
           "status": "pendente"
         }
       }
