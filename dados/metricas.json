@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-16T16:57-03:00",
+  "atualizado": "2026-12-17T07:19-03:00",
   "redes": {
     "youtube": {
       "conta": "Nino",
@@ -28,13 +28,13 @@
           "privacidade": "public",
           "link": "https://youtube.com/shorts/nVu5kOB3FeE",
           "views": 28425,
-          "likes": 1023,
+          "likes": 1021,
           "comentarios": 3,
           "tempo_medio_s": 119,
           "assistido_pct": 76.8,
           "seguidores_ganhos": 109,
           "compartilhamentos": 6,
-          "tempo_total_s": 2684760
+          "tempo_total_s": 2685120
         },
         {
           "id": "6FWJxDmXIQE",
@@ -42,14 +42,14 @@
           "data": "2026-11-20T21:05:13Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/6FWJxDmXIQE",
-          "views": 37039,
+          "views": 37041,
           "likes": 788,
           "comentarios": 3,
           "tempo_medio_s": 124,
           "assistido_pct": 76.2,
           "seguidores_ganhos": 78,
           "compartilhamentos": 3,
-          "tempo_total_s": 3594540
+          "tempo_total_s": 3595500
         },
         {
           "id": "q2qjrq00ETo",
@@ -108,10 +108,6 @@
         }
       ],
       "seguidores_por_dia": [
-        {
-          "data": "2026-11-17",
-          "novos": 8
-        },
         {
           "data": "2026-11-18",
           "novos": 0
@@ -211,44 +207,64 @@
         {
           "data": "2026-12-13",
           "novos": 0
+        },
+        {
+          "data": "2026-12-14",
+          "novos": -1
         }
       ]
     },
     "instagram": {
       "conta": "nino.historia",
-      "seguidores": 2913,
+      "seguidores": 2920,
       "videos": [
+        {
+          "id": "18045991301660744",
+          "titulo": "Regra nº 49: o sininho da porta toca quando alguém sente sau",
+          "data": "2026-12-16T21:08:35+0000",
+          "link": "https://www.instagram.com/reel/DhBiFGEhhBO/",
+          "likes": 79,
+          "comentarios": 1,
+          "views": 1364,
+          "alcance": 1198,
+          "salvos": 0,
+          "compartilhamentos": 0,
+          "interacoes": 80,
+          "pularam_pct": 38.3,
+          "tempo_medio_s": 25.3,
+          "tempo_total_s": 30306.2
+        },
         {
           "id": "17868102570695632",
           "titulo": "Regra nº 48: no domingo, cada um escolhe o passeio. A vó sem",
           "data": "2026-12-15T21:06:22+0000",
           "link": "https://www.instagram.com/reel/Dg-9DTDuxv5/",
-          "likes": 260,
+          "likes": 276,
           "comentarios": 1,
-          "views": 4358,
-          "alcance": 3583,
+          "views": 4786,
+          "alcance": 4025,
           "salvos": 6,
           "compartilhamentos": 2,
-          "interacoes": 275,
-          "pularam_pct": 23.9,
-          "tempo_medio_s": 37.2,
-          "tempo_total_s": 138532.1
+          "interacoes": 291,
+          "pularam_pct": 24,
+          "tempo_medio_s": 37.3,
+          "tempo_total_s": 152866.2
         },
         {
           "id": "18027337889722516",
           "titulo": "Regra nº 47: cada aluno pode faltar um dia por ano. Eu guard",
           "data": "2026-12-14T21:21:43+0000",
           "link": "https://www.instagram.com/reel/Dg8aAqPJJGU/",
-          "likes": 532,
+          "likes": 539,
           "comentarios": 13,
-          "views": 10933,
-          "alcance": 8644,
+          "views": 11140,
+          "alcance": 8760,
           "salvos": 34,
           "compartilhamentos": 1,
-          "interacoes": 597,
-          "pularam_pct": 19.3,
-          "tempo_medio_s": 45.1,
-          "tempo_total_s": 402106.2
+          "interacoes": 605,
+          "pularam_pct": 19.4,
+          "tempo_medio_s": 45.0,
+          "tempo_total_s": 409634.9
         },
         {
           "id": "17959867404318455",
@@ -257,78 +273,78 @@
           "link": "https://www.instagram.com/reel/Dg5zf7tBV3Y/",
           "likes": 60,
           "comentarios": 1,
-          "views": 1761,
-          "alcance": 1507,
+          "views": 1766,
+          "alcance": 1512,
           "salvos": 1,
           "compartilhamentos": 0,
           "interacoes": 62,
           "pularam_pct": 32.3,
           "tempo_medio_s": 26.3,
-          "tempo_total_s": 40769.3
+          "tempo_total_s": 40850.2
         },
         {
           "id": "18096259826233977",
           "titulo": "Regra nº 45: quem chega de visita ganha crachá. O meu primo ",
           "data": "2026-12-12T21:05:57+0000",
           "link": "https://www.instagram.com/reel/Dg3Om9yxxDx/",
-          "likes": 511,
+          "likes": 514,
           "comentarios": 3,
-          "views": 10312,
-          "alcance": 8705,
+          "views": 10425,
+          "alcance": 8803,
           "salvos": 14,
           "compartilhamentos": 2,
-          "interacoes": 540,
-          "pularam_pct": 23.5,
+          "interacoes": 543,
+          "pularam_pct": 23.4,
           "tempo_medio_s": 37.6,
-          "tempo_total_s": 336175.3
+          "tempo_total_s": 340047.5
         },
         {
           "id": "18110973989354559",
           "titulo": "Regra nº 44: o último pedaço de pudim só some quando todo mu",
           "data": "2026-12-11T21:06:26+0000",
           "link": "https://www.instagram.com/reel/Dg0p4LRhvY0/",
-          "likes": 110,
+          "likes": 112,
           "comentarios": 1,
-          "views": 2121,
-          "alcance": 1723,
+          "views": 2150,
+          "alcance": 1751,
           "salvos": 4,
           "compartilhamentos": 1,
-          "interacoes": 117,
-          "pularam_pct": 25.3,
+          "interacoes": 119,
+          "pularam_pct": 25.2,
           "tempo_medio_s": 34.8,
-          "tempo_total_s": 62602.9
+          "tempo_total_s": 63345.6
         },
         {
           "id": "18190739326420290",
           "titulo": "Regra nº 13 da minha rua 🎂 #historias #animacao #pai #reflex",
           "data": "2026-12-06T15:05:01+0000",
           "link": "https://www.instagram.com/reel/DgnIibyA_Gr/",
-          "likes": 943,
+          "likes": 944,
           "comentarios": 1,
-          "views": 20414,
-          "alcance": 17026,
+          "views": 20431,
+          "alcance": 17105,
           "salvos": 39,
           "compartilhamentos": 9,
-          "interacoes": 1020,
-          "pularam_pct": 19.2,
+          "interacoes": 1021,
+          "pularam_pct": 19.3,
           "tempo_medio_s": 44.4,
-          "tempo_total_s": 779355.9
+          "tempo_total_s": 779992.2
         },
         {
           "id": "18002607717050840",
           "titulo": "Regra nº 23 da minha rua 🦋 #historias #animacao #pai #famili",
           "data": "2026-12-06T00:05:03+0000",
           "link": "https://www.instagram.com/reel/DglhiOvyzgK/",
-          "likes": 353,
+          "likes": 354,
           "comentarios": 2,
-          "views": 6380,
-          "alcance": 5368,
+          "views": 6393,
+          "alcance": 5373,
           "salvos": 14,
           "compartilhamentos": 3,
-          "interacoes": 377,
+          "interacoes": 378,
           "pularam_pct": 24.4,
           "tempo_medio_s": 38.9,
-          "tempo_total_s": 215645.5
+          "tempo_total_s": 215790.7
         },
         {
           "id": "17895583998686932",
@@ -337,14 +353,14 @@
           "link": "https://www.instagram.com/reel/DglM6fHhxr_/",
           "likes": 371,
           "comentarios": 11,
-          "views": 10250,
-          "alcance": 8265,
+          "views": 10255,
+          "alcance": 8270,
           "salvos": 12,
           "compartilhamentos": 0,
           "interacoes": 400,
           "pularam_pct": 21.3,
           "tempo_medio_s": 40.8,
-          "tempo_total_s": 348624.6
+          "tempo_total_s": 348867.9
         },
         {
           "id": "18095944409226487",
@@ -353,14 +369,14 @@
           "link": "https://www.instagram.com/reel/Dgkjt-YBnuS/",
           "likes": 91,
           "comentarios": 1,
-          "views": 2143,
-          "alcance": 1698,
+          "views": 2146,
+          "alcance": 1702,
           "salvos": 4,
           "compartilhamentos": 7,
           "interacoes": 104,
           "pularam_pct": 28.5,
           "tempo_medio_s": 35.0,
-          "tempo_total_s": 64238.3
+          "tempo_total_s": 64318.4
         },
         {
           "id": "18114431069271020",
@@ -369,14 +385,14 @@
           "link": "https://www.instagram.com/reel/Dgi8yh_NAgH/",
           "likes": 202,
           "comentarios": 1,
-          "views": 3924,
-          "alcance": 3278,
+          "views": 3928,
+          "alcance": 3280,
           "salvos": 10,
           "compartilhamentos": 1,
           "interacoes": 215,
           "pularam_pct": 23.5,
           "tempo_medio_s": 39.2,
-          "tempo_total_s": 131382.9
+          "tempo_total_s": 131468.0
         },
         {
           "id": "17984732679134257",
@@ -385,14 +401,14 @@
           "link": "https://www.instagram.com/reel/DgioLU9SK3Q/",
           "likes": 111,
           "comentarios": 1,
-          "views": 2313,
-          "alcance": 1962,
+          "views": 2315,
+          "alcance": 1963,
           "salvos": 2,
           "compartilhamentos": 0,
           "interacoes": 116,
           "pularam_pct": 23.9,
           "tempo_medio_s": 32.8,
-          "tempo_total_s": 65191.7
+          "tempo_total_s": 65223.3
         },
         {
           "id": "17895647493688117",
@@ -401,14 +417,14 @@
           "link": "https://www.instagram.com/reel/Dgh-9owTC7B/",
           "likes": 552,
           "comentarios": 4,
-          "views": 12258,
+          "views": 12271,
           "alcance": 10382,
           "salvos": 21,
           "compartilhamentos": 1,
           "interacoes": 587,
           "pularam_pct": 18.5,
           "tempo_medio_s": 39.9,
-          "tempo_total_s": 424701.8
+          "tempo_total_s": 425169.7
         },
         {
           "id": "18016544171995129",
@@ -417,14 +433,14 @@
           "link": "https://www.instagram.com/reel/DggX-9Mtosv/",
           "likes": 102,
           "comentarios": 1,
-          "views": 2780,
+          "views": 2789,
           "alcance": 2319,
           "salvos": 0,
           "compartilhamentos": 0,
           "interacoes": 104,
           "pularam_pct": 24.2,
           "tempo_medio_s": 33.8,
-          "tempo_total_s": 80580.8
+          "tempo_total_s": 80684.2
         },
         {
           "id": "18192912595411592",
@@ -433,14 +449,14 @@
           "link": "https://www.instagram.com/reel/DggDWyruxy5/",
           "likes": 333,
           "comentarios": 4,
-          "views": 6995,
-          "alcance": 5798,
+          "views": 6997,
+          "alcance": 5801,
           "salvos": 9,
           "compartilhamentos": 6,
           "interacoes": 359,
           "pularam_pct": 20.7,
           "tempo_medio_s": 43.1,
-          "tempo_total_s": 252700.1
+          "tempo_total_s": 252905.0
         },
         {
           "id": "18130247383683552",
@@ -449,14 +465,14 @@
           "link": "https://www.instagram.com/reel/DgfaIDNIsfv/",
           "likes": 132,
           "comentarios": 2,
-          "views": 4636,
-          "alcance": 3538,
+          "views": 4637,
+          "alcance": 3543,
           "salvos": 7,
           "compartilhamentos": 3,
           "interacoes": 148,
           "pularam_pct": 21.8,
           "tempo_medio_s": 40.2,
-          "tempo_total_s": 146073.0
+          "tempo_total_s": 146073.8
         },
         {
           "id": "18132067276877631",
@@ -465,30 +481,30 @@
           "link": "https://www.instagram.com/reel/DgdzHervQ2C/",
           "likes": 222,
           "comentarios": 2,
-          "views": 3477,
+          "views": 3479,
           "alcance": 2984,
           "salvos": 4,
           "compartilhamentos": 13,
           "interacoes": 248,
           "pularam_pct": 22.3,
           "tempo_medio_s": 34.5,
-          "tempo_total_s": 103260.7
+          "tempo_total_s": 103330.2
         },
         {
           "id": "17966186892253459",
           "titulo": "Regra nº 31 da minha rua 🧱 #historias #animacao #irmaos #fam",
           "data": "2026-12-02T21:05:20+0000",
           "link": "https://www.instagram.com/reel/DgdeloYBFxu/",
-          "likes": 219,
+          "likes": 218,
           "comentarios": 2,
-          "views": 4403,
-          "alcance": 3687,
+          "views": 4407,
+          "alcance": 3688,
           "salvos": 9,
           "compartilhamentos": 2,
-          "interacoes": 239,
+          "interacoes": 238,
           "pularam_pct": 18.4,
           "tempo_medio_s": 43.5,
-          "tempo_total_s": 162219.7
+          "tempo_total_s": 162369.5
         },
         {
           "id": "18004084401012461",
@@ -529,14 +545,14 @@
           "link": "https://www.instagram.com/reel/Dga5ssktYEB/",
           "likes": 575,
           "comentarios": 1,
-          "views": 12415,
-          "alcance": 10762,
+          "views": 12447,
+          "alcance": 10797,
           "salvos": 22,
           "compartilhamentos": 6,
           "interacoes": 617,
           "pularam_pct": 19.6,
           "tempo_medio_s": 41.2,
-          "tempo_total_s": 449023.3
+          "tempo_total_s": 450649.6
         },
         {
           "id": "17897203359437528",
@@ -561,14 +577,14 @@
           "link": "https://www.instagram.com/reel/DgYprTeKkhr/",
           "likes": 341,
           "comentarios": 1,
-          "views": 6255,
-          "alcance": 5278,
+          "views": 6256,
+          "alcance": 5281,
           "salvos": 14,
           "compartilhamentos": 2,
           "interacoes": 362,
           "pularam_pct": 23.4,
           "tempo_medio_s": 39.7,
-          "tempo_total_s": 213425.5
+          "tempo_total_s": 213481.8
         },
         {
           "id": "17907810159603697",
@@ -577,14 +593,14 @@
           "link": "https://www.instagram.com/reel/DgYU621BrD6/",
           "likes": 115,
           "comentarios": 2,
-          "views": 2923,
+          "views": 2924,
           "alcance": 2360,
           "salvos": 4,
           "compartilhamentos": 0,
           "interacoes": 123,
           "pularam_pct": 22,
           "tempo_medio_s": 39.3,
-          "tempo_total_s": 97619.5
+          "tempo_total_s": 97622.6
         },
         {
           "id": "17981397213141224",
@@ -609,27 +625,27 @@
           "link": "https://www.instagram.com/reel/DgWEwOXA-oV/",
           "likes": 99,
           "comentarios": 2,
-          "views": 2828,
-          "alcance": 2357,
+          "views": 2831,
+          "alcance": 2360,
           "salvos": 4,
           "compartilhamentos": 4,
           "interacoes": 110,
           "pularam_pct": 27.9,
           "tempo_medio_s": 30.1,
-          "tempo_total_s": 72067.9
+          "tempo_total_s": 72146.9
         },
         {
           "id": "17997082143058340",
           "titulo": "Ninguém aprende a andar de bicicleta sozinho. A gente aprend",
           "data": "2026-11-29T21:05:08+0000",
           "link": "https://www.instagram.com/reel/DgVwMEksAhM/",
-          "likes": 158,
+          "likes": 157,
           "comentarios": 5,
           "views": 4380,
           "alcance": 3702,
           "salvos": 8,
           "compartilhamentos": 5,
-          "interacoes": 178,
+          "interacoes": 177,
           "pularam_pct": 26.8,
           "tempo_medio_s": 28.0,
           "tempo_total_s": 104937.3
@@ -641,14 +657,14 @@
           "link": "https://www.instagram.com/reel/DgVG4S0hd_5/",
           "likes": 716,
           "comentarios": 2,
-          "views": 10339,
-          "alcance": 8836,
+          "views": 10352,
+          "alcance": 8848,
           "salvos": 22,
           "compartilhamentos": 2,
           "interacoes": 759,
           "pularam_pct": 23.5,
-          "tempo_medio_s": 39.7,
-          "tempo_total_s": 352958.6
+          "tempo_medio_s": 39.6,
+          "tempo_total_s": 353318.0
         },
         {
           "id": "18056858906811848",
@@ -657,30 +673,30 @@
           "link": "https://www.instagram.com/reel/DgTf39ehEzf/",
           "likes": 82,
           "comentarios": 2,
-          "views": 2885,
-          "alcance": 2488,
+          "views": 2887,
+          "alcance": 2490,
           "salvos": 1,
           "compartilhamentos": 2,
           "interacoes": 88,
           "pularam_pct": 38.5,
-          "tempo_medio_s": 19.2,
-          "tempo_total_s": 48205.6
+          "tempo_medio_s": 19.1,
+          "tempo_total_s": 48209.3
         },
         {
           "id": "18432871234151948",
           "titulo": "A caixa de correio da esquina atende um pedido por ano. Um s",
           "data": "2026-11-28T21:04:55+0000",
           "link": "https://www.instagram.com/reel/DgTLWhghfqv/",
-          "likes": 762,
+          "likes": 763,
           "comentarios": 78,
-          "views": 19893,
+          "views": 19907,
           "alcance": 14246,
           "salvos": 38,
           "compartilhamentos": 7,
-          "interacoes": 898,
-          "pularam_pct": 23.1,
+          "interacoes": 899,
+          "pularam_pct": 23,
           "tempo_medio_s": 38.7,
-          "tempo_total_s": 571586.6
+          "tempo_total_s": 572045.5
         },
         {
           "id": "17984875176152842",
@@ -705,27 +721,27 @@
           "link": "https://www.instagram.com/reel/DgQ7LpdOdUt/",
           "likes": 205,
           "comentarios": 2,
-          "views": 7093,
-          "alcance": 6024,
+          "views": 7094,
+          "alcance": 6025,
           "salvos": 15,
           "compartilhamentos": 5,
           "interacoes": 234,
           "pularam_pct": 22.7,
           "tempo_medio_s": 32.5,
-          "tempo_total_s": 199528.7
+          "tempo_total_s": 199529.4
         },
         {
           "id": "17903659683610945",
           "titulo": "A rua do Nino · Ep. 3 🏠 A Regra nº 35 da Isabelly virou verd",
           "data": "2026-11-27T21:05:11+0000",
           "link": "https://www.instagram.com/reel/DgQmni3IDWL/",
-          "likes": 328,
+          "likes": 327,
           "comentarios": 11,
           "views": 9207,
           "alcance": 7858,
           "salvos": 31,
           "compartilhamentos": 7,
-          "interacoes": 388,
+          "interacoes": 387,
           "pularam_pct": 23.1,
           "tempo_medio_s": 33.3,
           "tempo_total_s": 268691.1
@@ -785,27 +801,27 @@
           "link": "https://www.instagram.com/reel/DgNmQ_aKjOl/",
           "likes": 861,
           "comentarios": 651,
-          "views": 19480,
-          "alcance": 14907,
+          "views": 19489,
+          "alcance": 14939,
           "salvos": 47,
           "compartilhamentos": 25,
           "interacoes": 1669,
           "pularam_pct": 24.9,
           "tempo_medio_s": 18.1,
-          "tempo_total_s": 295504.9
+          "tempo_total_s": 295654.6
         },
         {
           "id": "18102239408103154",
           "titulo": "Regra nº 12 da minha rua 🔤 #historias #animacao #avo #reflex",
           "data": "2026-11-26T15:04:41+0000",
           "link": "https://www.instagram.com/reel/DgNYi2Sq29E/",
-          "likes": 356,
+          "likes": 355,
           "comentarios": 3,
           "views": 8655,
           "alcance": 6868,
           "salvos": 19,
           "compartilhamentos": 3,
-          "interacoes": 390,
+          "interacoes": 389,
           "pularam_pct": 18.8,
           "tempo_medio_s": 47.0,
           "tempo_total_s": 332659.9
@@ -815,16 +831,16 @@
           "titulo": "Regra nº 11 da minha rua 🏷️ #historias #animacao #escola #re",
           "data": "2026-11-26T00:04:11+0000",
           "link": "https://www.instagram.com/reel/DgLxe53JYlC/",
-          "likes": 600,
+          "likes": 599,
           "comentarios": 2,
-          "views": 22322,
+          "views": 22325,
           "alcance": 17026,
           "salvos": 30,
           "compartilhamentos": 2,
-          "interacoes": 651,
+          "interacoes": 650,
           "pularam_pct": 15.6,
           "tempo_medio_s": 49.2,
-          "tempo_total_s": 879599.5
+          "tempo_total_s": 879663.7
         },
         {
           "id": "18145107097720302",
@@ -833,30 +849,30 @@
           "link": "https://www.instagram.com/reel/DgLdA0LJ7lg/",
           "likes": 704,
           "comentarios": 2,
-          "views": 20766,
+          "views": 20767,
           "alcance": 16421,
           "salvos": 35,
           "compartilhamentos": 53,
           "interacoes": 816,
           "pularam_pct": 20.5,
           "tempo_medio_s": 43.1,
-          "tempo_total_s": 749283.5
+          "tempo_total_s": 749361.1
         },
         {
           "id": "18117387260464737",
           "titulo": "Regra nº 9 da minha rua 🪁 #historias #animacao #amizade #ref",
           "data": "2026-11-25T16:49:19+0000",
           "link": "https://www.instagram.com/reel/DgK_uejhiqA/",
-          "likes": 32115,
+          "likes": 32125,
           "comentarios": 25,
-          "views": 438956,
-          "alcance": 362454,
-          "salvos": 972,
-          "compartilhamentos": 4780,
-          "interacoes": 39098,
+          "views": 439192,
+          "alcance": 362648,
+          "salvos": 973,
+          "compartilhamentos": 4782,
+          "interacoes": 39111,
           "pularam_pct": 16.6,
           "tempo_medio_s": 49.0,
-          "tempo_total_s": 17594917.6
+          "tempo_total_s": 17603737.3
         },
         {
           "id": "18119565113582784",
@@ -895,16 +911,16 @@
           "titulo": "Regra nº 6 da minha rua 🐶 #historias #animacao #cachorro #re",
           "data": "2026-11-22T21:03:10+0000",
           "link": "https://www.instagram.com/reel/DgDuWo6kns5/",
-          "likes": 980,
+          "likes": 979,
           "comentarios": 6,
-          "views": 9202,
+          "views": 9203,
           "alcance": 7916,
           "salvos": 57,
           "compartilhamentos": 66,
-          "interacoes": 1132,
+          "interacoes": 1131,
           "pularam_pct": 24.6,
           "tempo_medio_s": 59.0,
-          "tempo_total_s": 471763.1
+          "tempo_total_s": 471774.5
         },
         {
           "id": "18120505990825581",
@@ -913,14 +929,14 @@
           "link": "https://www.instagram.com/reel/DgBJvS6ClNz/",
           "likes": 1392,
           "comentarios": 5,
-          "views": 16138,
+          "views": 16142,
           "alcance": 13812,
           "salvos": 67,
           "compartilhamentos": 49,
           "interacoes": 1546,
           "pularam_pct": 20.3,
           "tempo_medio_s": 72.8,
-          "tempo_total_s": 1011296.2
+          "tempo_total_s": 1011353.1
         },
         {
           "id": "18213150676369486",
@@ -929,14 +945,14 @@
           "link": "https://www.instagram.com/reel/Df-lB9ODrh8/",
           "likes": 2006,
           "comentarios": 2,
-          "views": 26364,
-          "alcance": 23049,
+          "views": 26381,
+          "alcance": 23064,
           "salvos": 66,
           "compartilhamentos": 23,
           "interacoes": 2126,
           "pularam_pct": 17,
           "tempo_medio_s": 80.1,
-          "tempo_total_s": 1826826.1
+          "tempo_total_s": 1827794.6
         },
         {
           "id": "18187636441427336",
@@ -945,14 +961,14 @@
           "link": "https://www.instagram.com/reel/Df8ANqZDI0M/",
           "likes": 3888,
           "comentarios": 5,
-          "views": 61996,
-          "alcance": 53130,
+          "views": 62022,
+          "alcance": 53154,
           "salvos": 115,
           "compartilhamentos": 74,
           "interacoes": 4160,
           "pularam_pct": 19.4,
           "tempo_medio_s": 73.9,
-          "tempo_total_s": 3926642.4
+          "tempo_total_s": 3927628.9
         },
         {
           "id": "18391295386233314",
@@ -988,10 +1004,6 @@
         }
       ],
       "seguidores_por_dia": [
-        {
-          "data": "2026-11-18",
-          "novos": 1
-        },
         {
           "data": "2026-11-19",
           "novos": 27
@@ -1103,21 +1115,36 @@
         {
           "data": "2026-12-16",
           "novos": 0
+        },
+        {
+          "data": "2026-12-17",
+          "novos": 0
         }
       ]
     },
     "tiktok": {
       "conta": "Nino",
       "seguidores": 490,
-      "curtidas_total": 28733,
+      "curtidas_total": 28747,
       "videos": [
+        {
+          "id": "7720011843162492180",
+          "titulo": "Regra nº 49: o sininho da porta toca quando alguém sente sau",
+          "data": 1797455330,
+          "link": "https://www.tiktok.com/@nino.historia/video/7720011843162492180?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
+          "views": 169,
+          "likes": 8,
+          "comentarios": 0,
+          "compartilhamentos": 0,
+          "duracao_s": 74
+        },
         {
           "id": "7719640187436813574",
           "titulo": "Regra nº 48: no domingo, cada um escolhe o passeio. A vó sem",
           "data": 1797368798,
           "link": "https://www.tiktok.com/@nino.historia/video/7719640187436813574?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 245,
-          "likes": 20,
+          "views": 247,
+          "likes": 21,
           "comentarios": 0,
           "compartilhamentos": 0,
           "duracao_s": 70
@@ -1127,7 +1154,7 @@
           "titulo": "Regra nº 47: cada aluno pode faltar um dia por ano. Eu guard",
           "data": 1797282369,
           "link": "https://www.tiktok.com/@nino.historia/video/7719268962617347380?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 6040,
+          "views": 6053,
           "likes": 449,
           "comentarios": 1,
           "compartilhamentos": 10,
@@ -1160,7 +1187,7 @@
           "titulo": "Regra nº 44: o último pedaço de pudim só some quando todo mu",
           "data": 1797023201,
           "link": "https://www.tiktok.com/@nino.historia/video/7718155841475530005?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 1397,
+          "views": 1400,
           "likes": 110,
           "comentarios": 0,
           "compartilhamentos": 0,
@@ -1171,7 +1198,7 @@
           "titulo": "Regra nº 13 da minha rua 🎂 #historias #animacao #pai #reflex",
           "data": 1796569515,
           "link": "https://www.tiktok.com/@nino.historia/video/7716207919414693140?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 3327,
+          "views": 3329,
           "likes": 413,
           "comentarios": 1,
           "compartilhamentos": 3,
@@ -1193,7 +1220,7 @@
           "titulo": "Regra nº 22 da minha rua 🏠 #historias #animacao #familia #in",
           "data": 1796504706,
           "link": "https://www.tiktok.com/@nino.historia/video/7715928942481378568?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 6383,
+          "views": 6386,
           "likes": 596,
           "comentarios": 0,
           "compartilhamentos": 2,
@@ -1259,7 +1286,7 @@
           "titulo": "Regra nº 16 da minha rua 🧵 #historias #animacao #avó #famili",
           "data": 1796331936,
           "link": "https://www.tiktok.com/@nino.historia/video/7715186910657826068?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 3278,
+          "views": 3279,
           "likes": 339,
           "comentarios": 0,
           "compartilhamentos": 0,
@@ -1319,34 +1346,119 @@
           "comentarios": 0,
           "compartilhamentos": 0,
           "duracao_s": 81
-        },
-        {
-          "id": "7714444492962680082",
-          "titulo": "Regra nº 28 da minha rua 🎨 #historias #animacao #familia #ir",
-          "data": 1796159081,
-          "link": "https://www.tiktok.com/@nino.historia/video/7714444492962680082?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 2763,
-          "likes": 252,
-          "comentarios": 0,
-          "compartilhamentos": 1,
-          "duracao_s": 83
         }
       ]
     }
   },
-  "contas_instagram": {},
+  "contas_instagram": {
+    "glai.ia": {
+      "conta": "glai.ia",
+      "seguidores": 4,
+      "videos": [
+        {
+          "id": "18145398817534003",
+          "titulo": "Você não precisa estar online pra atender seus clientes.\nEnq",
+          "data": "2026-07-25T22:36:49+0000",
+          "link": "https://www.instagram.com/p/DbO5zQzxg_X/",
+          "likes": 1,
+          "comentarios": 1,
+          "views": 23,
+          "alcance": 17,
+          "salvos": 0,
+          "compartilhamentos": 0,
+          "interacoes": 2
+        },
+        {
+          "id": "17940049230289254",
+          "titulo": "Quantos clientes te mandaram mensagem ontem à noite e não re",
+          "data": "2026-07-25T22:36:25+0000",
+          "link": "https://www.instagram.com/p/DbO5wShxJuY/",
+          "likes": 1,
+          "comentarios": 0,
+          "views": 32,
+          "alcance": 18,
+          "salvos": 0,
+          "compartilhamentos": 0,
+          "interacoes": 1
+        },
+        {
+          "id": "18120137320742814",
+          "titulo": "Você colocou um agente de IA no WhatsApp e ele \nnão tá conve",
+          "data": "2026-06-17T22:16:57+0000",
+          "link": "https://www.instagram.com/p/DZtBUvwkalj/",
+          "likes": 2,
+          "comentarios": 0,
+          "views": 37,
+          "alcance": 22,
+          "salvos": 0,
+          "compartilhamentos": 0,
+          "interacoes": 2
+        },
+        {
+          "id": "17943469704038337",
+          "titulo": "Sua lista de tarefas tá maior que o dia? 👇\n\nTodo dono de neg",
+          "data": "2026-06-17T22:15:23+0000",
+          "link": "https://www.instagram.com/p/DZtBJFRx7m5/",
+          "likes": 3,
+          "comentarios": 0,
+          "views": 262,
+          "alcance": 171,
+          "salvos": 0,
+          "compartilhamentos": 1,
+          "interacoes": 4
+        },
+        {
+          "id": "18112202896799087",
+          "titulo": "Seu WhatsApp tá te fazendo perder dinheiro todo dia. 👇\n\nNão ",
+          "data": "2026-06-17T21:42:11+0000",
+          "link": "https://www.instagram.com/p/DZs9WM7EdB4/",
+          "likes": 1,
+          "comentarios": 0,
+          "views": 37,
+          "alcance": 18,
+          "salvos": 0,
+          "compartilhamentos": 0,
+          "interacoes": 1
+        },
+        {
+          "id": "17909521593240911",
+          "titulo": "Você acredita em algum desses mitos? 👇\n\nA maioria dos donos ",
+          "data": "2026-06-17T21:39:52+0000",
+          "link": "https://www.instagram.com/p/DZs9FO1EVYD/",
+          "likes": 1,
+          "comentarios": 0,
+          "views": 36,
+          "alcance": 18,
+          "salvos": 0,
+          "compartilhamentos": 0,
+          "interacoes": 1
+        }
+      ],
+      "seguidores_por_dia": []
+    }
+  },
   "contas": {
     "cidade.semregra": {
       "conta": "cidade.semregra",
       "rede": "tiktok",
-      "seguidores": 8,
+      "seguidores": 10,
       "videos": [
+        {
+          "id": "6b23192582843059b5ea1618",
+          "titulo": "Nessa cidade, uma vez por ano, todo casal troca de celular p",
+          "data": "2026-12-16T21:09:07.000Z",
+          "link": "https://www.tiktok.com/@cidade.semregra/video/7720011913433992469?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+          "views": 1677,
+          "likes": 212,
+          "comentarios": 0,
+          "compartilhamentos": 9
+        },
         {
           "id": "6b21e0d9b6959634740409f7",
           "titulo": "Nessa cidade, quando o seu time perde, você veste a camisa d",
           "data": "2026-12-15T21:07:05.000Z",
           "link": "https://www.tiktok.com/@cidade.semregra/video/7719640309373734165?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 531,
+          "views": 537,
           "likes": 55,
           "comentarios": 0,
           "compartilhamentos": 0
@@ -1356,7 +1468,7 @@
           "titulo": "Nessa cidade, todo ex mora na mesma rua que você 🏠😬 Quantas ",
           "data": "2026-12-14T21:05:41.000Z",
           "link": "https://www.tiktok.com/@cidade.semregra/video/7719268844015013172?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 2701,
+          "views": 2703,
           "likes": 383,
           "comentarios": 0,
           "compartilhamentos": 11
@@ -1366,7 +1478,7 @@
           "titulo": "Nessa cidade, a herança vai pra quem mais visitou 👵📖 Na sua ",
           "data": "2026-12-13T21:05:42.000Z",
           "link": "https://www.tiktok.com/@cidade.semregra/video/7718897748178750740?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 932,
+          "views": 933,
           "likes": 88,
           "comentarios": 0,
           "compartilhamentos": 0
@@ -1403,20 +1515,30 @@
         }
       ],
       "avisos": [],
-      "curtidas_total": 812,
-      "total_videos": 6
+      "curtidas_total": 1034,
+      "total_videos": 7
     },
     "opiorpai.darua": {
       "conta": "opiorpai.darua",
       "rede": "tiktok",
-      "seguidores": 3,
+      "seguidores": 5,
       "videos": [
+        {
+          "id": "6b2318b6da28e3457505879e",
+          "titulo": "Eu contei pra Cláudia que não sou o marido dela. E ela fez u",
+          "data": "2026-12-16T21:09:22.000Z",
+          "link": "https://www.tiktok.com/@opiorpai.darua/video/7720011964201880852?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+          "views": 265,
+          "likes": 39,
+          "comentarios": 1,
+          "compartilhamentos": 0
+        },
         {
           "id": "6b21e402076466b1039de64c",
           "titulo": "Eu fiquei acordado pela Bia. Só que a troca tem prazo ⏳ Ep. ",
           "data": "2026-12-15T21:07:20.000Z",
           "link": "https://www.tiktok.com/@opiorpai.darua/video/7719640390009097479?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 419,
+          "views": 433,
           "likes": 36,
           "comentarios": 0,
           "compartilhamentos": 0
@@ -1426,7 +1548,7 @@
           "titulo": "A noite da troca chegou. E a Bia descobriu tudo 📺 Ep. 5 Cont",
           "data": "2026-12-14T21:06:26.000Z",
           "link": "https://www.tiktok.com/@opiorpai.darua/video/7719269001947286792?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 142,
+          "views": 154,
           "likes": 12,
           "comentarios": 1,
           "compartilhamentos": 0
@@ -1436,7 +1558,7 @@
           "titulo": "Fui atrás do meu próprio corpo. E ele abriu a porta 📺 Ep. 4 ",
           "data": "2026-12-13T21:07:20.000Z",
           "link": "https://www.tiktok.com/@opiorpai.darua/video/7718898205504654612?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 621,
+          "views": 636,
           "likes": 54,
           "comentarios": 1,
           "compartilhamentos": 0
@@ -1446,7 +1568,7 @@
           "titulo": "Contei tudo pra Cláudia. E aí chegou uma carta com a minha l",
           "data": "2026-12-12T21:06:29.000Z",
           "link": "https://www.tiktok.com/@opiorpai.darua/video/7718526895377124614?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 318,
+          "views": 330,
           "likes": 36,
           "comentarios": 0,
           "compartilhamentos": 0
@@ -1456,8 +1578,8 @@
           "titulo": "A redação da Bia e um homem enorme no portão 📺 Ep. 2 No luga",
           "data": "2026-12-11T21:05:30.000Z",
           "link": "https://www.tiktok.com/@opiorpai.darua/video/7718155515955580161?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 17,
-          "likes": 2,
+          "views": 28,
+          "likes": 3,
           "comentarios": 0,
           "compartilhamentos": 0
         },
@@ -1466,15 +1588,15 @@
           "titulo": "Dormi como o Davi e acordei como o pior pai da rua 📺 Ep. 1 E",
           "data": "2026-12-10T21:05:37.000Z",
           "link": "https://www.tiktok.com/@opiorpai.darua/video/7717784464201469185?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 16,
-          "likes": 3,
+          "views": 25,
+          "likes": 4,
           "comentarios": 1,
           "compartilhamentos": 0
         }
       ],
       "avisos": [],
-      "curtidas_total": 143,
-      "total_videos": 6
+      "curtidas_total": 189,
+      "total_videos": 7
     },
     "naroca.davo": {
       "conta": "naroca.davo",
@@ -1482,12 +1604,22 @@
       "seguidores": 35,
       "videos": [
         {
+          "id": "6b2353cd27c9592026161d09",
+          "titulo": "Ninguém senta na cadeira de balanço do vô. Meu primo sentou ",
+          "data": "2026-12-17T00:03:43.000Z",
+          "link": "https://www.tiktok.com/@naroca.davo/video/7720056892176829697?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+          "views": 151,
+          "likes": 8,
+          "comentarios": 0,
+          "compartilhamentos": 1
+        },
+        {
           "id": "6b21e402f7a603a6bff25104",
           "titulo": "O assobio que chamou alguém... e o jeito que a vó mandou emb",
           "data": "2026-12-16T00:06:56.000Z",
           "link": "https://www.tiktok.com/@naroca.davo/video/7719686592738118964?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 445,
-          "likes": 11,
+          "views": 583,
+          "likes": 13,
           "comentarios": 0,
           "compartilhamentos": 0
         },
@@ -1506,7 +1638,7 @@
           "titulo": "Na roça da vó, ninguém assobiava depois que escurecia 🌙🎶 O a",
           "data": "2026-12-14T00:04:24.000Z",
           "link": "https://www.tiktok.com/@naroca.davo/video/7718943834457001236?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 72,
+          "views": 73,
           "likes": 2,
           "comentarios": 1,
           "compartilhamentos": 0
@@ -1536,15 +1668,15 @@
           "titulo": "Na roça da minha vó, ninguém varria a casa depois que o sol ",
           "data": "2026-12-11T00:05:17.000Z",
           "link": "https://www.tiktok.com/@naroca.davo/video/7717830774455536917?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 272,
+          "views": 273,
           "likes": 25,
           "comentarios": 1,
           "compartilhamentos": 0
         }
       ],
       "avisos": [],
-      "curtidas_total": 223,
-      "total_videos": 12
+      "curtidas_total": 235,
+      "total_videos": 13
     }
   }
 }
