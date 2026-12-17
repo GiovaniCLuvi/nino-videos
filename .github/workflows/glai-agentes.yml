@@ -49,6 +49,12 @@ jobs:
         if: env.DIARIO == 'true'
         continue-on-error: true
         run: python glai/agentes/analista.py
+      - name: Radar de empresas
+        if: env.DIARIO == 'true'
+        continue-on-error: true
+        run: python glai/agentes/radar.py
+        env:
+          COFRE_CHAVE: ${{ secrets.COFRE_CHAVE }}
       - name: Revisor da agenda
         continue-on-error: true
         run: python glai/agentes/revisor_agenda.py ${{ env.DIARIO == 'true' && '--completo' || '' }}
