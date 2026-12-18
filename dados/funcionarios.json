@@ -1,10 +1,10 @@
 {
  "_leia": "Gerado por robo/funcionarios.py. Lido pelo Escritório virtual e pelo painel.",
- "atualizado": "2026-12-18T07:21-03:00",
+ "atualizado": "2026-12-18T13:17-03:00",
  "fila": {
   "nino": {
    "nome": "Nino (A rua do Nino)",
-   "posts_pendentes": 28,
+   "posts_pendentes": 27,
    "dias_cobertos": 10,
    "ultimo_dia": "2026-12-27",
    "precisa_produzir": 0,
@@ -12,7 +12,7 @@
   },
   "cidade.semregra": {
    "nome": "Cidade Sem Regra",
-   "posts_pendentes": 5,
+   "posts_pendentes": 4,
    "dias_cobertos": 3,
    "ultimo_dia": "2026-12-20",
    "precisa_produzir": 0,
