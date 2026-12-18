@@ -11,57 +11,27 @@
   [
    "2026-12-17",
    4
+  ],
+  [
+   "2026-12-18",
+   4
+  ],
+  [
+   "2026-12-18",
+   4
   ]
  ],
- "posts": 7,
+ "posts": 9,
  "melhores": [
   {
-   "titulo": "Você colocou um agente de IA no WhatsApp e ele \nnão tá conve",
-   "data": "2026-06-17T22:16:57+0000",
-   "link": "https://www.instagram.com/p/DZtBUvwkalj/",
+   "titulo": "WhatsApp fecha a porta pras IAs",
+   "data": "2026-12-18T15:05:03+0000",
+   "link": "https://www.instagram.com/p/DhGCI1dGkPe/",
    "formato": "carrossel",
    "pilar": "",
    "cta": "",
-   "alcance": 22,
-   "views": 37,
-   "curtidas": 2,
-   "comentarios": 0,
-   "salvos": 0,
-   "envios": 0,
-   "seguidores_ganhos": null,
-   "taxa_salvar": 0.0,
-   "taxa_enviar": 0.0,
-   "taxa_curtir": 0.0909,
-   "nota": 0.0909
-  },
-  {
-   "titulo": "Você não precisa estar online pra atender seus clientes.\nEnq",
-   "data": "2026-07-25T22:36:49+0000",
-   "link": "https://www.instagram.com/p/DbO5zQzxg_X/",
-   "formato": "carrossel",
-   "pilar": "",
-   "cta": "",
-   "alcance": 17,
-   "views": 23,
-   "curtidas": 1,
-   "comentarios": 1,
-   "salvos": 0,
-   "envios": 0,
-   "seguidores_ganhos": null,
-   "taxa_salvar": 0.0,
-   "taxa_enviar": 0.0,
-   "taxa_curtir": 0.0588,
-   "nota": 0.0588
-  },
-  {
-   "titulo": "Quantos clientes te mandaram mensagem ontem à noite e não re",
-   "data": "2026-07-25T22:36:25+0000",
-   "link": "https://www.instagram.com/p/DbO5wShxJuY/",
-   "formato": "carrossel",
-   "pilar": "",
-   "cta": "",
-   "alcance": 18,
-   "views": 32,
+   "alcance": 1,
+   "views": 2,
    "curtidas": 1,
    "comentarios": 0,
    "salvos": 0,
@@ -69,11 +39,9 @@
    "seguidores_ganhos": null,
    "taxa_salvar": 0.0,
    "taxa_enviar": 0.0,
-   "taxa_curtir": 0.0556,
-   "nota": 0.0556
-  }
- ],
- "piores": [
+   "taxa_curtir": 1.0,
+   "nota": 1.0
+  },
   {
    "titulo": "A Glai em 1 minuto",
    "data": "2026-12-17T15:06:44+0000",
@@ -81,18 +49,39 @@
    "formato": "carrossel",
    "pilar": "",
    "cta": "",
-   "alcance": 2,
-   "views": 7,
-   "curtidas": 0,
+   "alcance": 4,
+   "views": 15,
+   "curtidas": 1,
    "comentarios": 0,
    "salvos": 0,
    "envios": 0,
    "seguidores_ganhos": null,
    "taxa_salvar": 0.0,
    "taxa_enviar": 0.0,
-   "taxa_curtir": 0.0,
-   "nota": 0
+   "taxa_curtir": 0.25,
+   "nota": 0.25
   },
+  {
+   "titulo": "POV 22h",
+   "data": "2026-12-17T22:05:39+0000",
+   "link": "https://www.instagram.com/reel/DhENcUdugnO/",
+   "formato": "reel",
+   "pilar": "",
+   "cta": "",
+   "alcance": 6,
+   "views": 9,
+   "curtidas": 1,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "seguidores_ganhos": null,
+   "taxa_salvar": 0.0,
+   "taxa_enviar": 0.0,
+   "taxa_curtir": 0.1667,
+   "nota": 0.1667
+  }
+ ],
+ "piores": [
   {
    "titulo": "Sua lista de tarefas tá maior que o dia? 👇\n\nTodo dono de neg",
    "data": "2026-06-17T22:15:23+0000",
@@ -130,14 +119,38 @@
    "taxa_enviar": 0.0,
    "taxa_curtir": 0.0556,
    "nota": 0.0556
+  },
+  {
+   "titulo": "Seu WhatsApp tá te fazendo perder dinheiro todo dia. 👇\n\nNão ",
+   "data": "2026-06-17T21:42:11+0000",
+   "link": "https://www.instagram.com/p/DZs9WM7EdB4/",
+   "formato": "carrossel",
+   "pilar": "",
+   "cta": "",
+   "alcance": 18,
+   "views": 37,
+   "curtidas": 1,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "seguidores_ganhos": null,
+   "taxa_salvar": 0.0,
+   "taxa_enviar": 0.0,
+   "taxa_curtir": 0.0556,
+   "nota": 0.0556
   }
  ],
  "grupos": {
   "formato": {
    "carrossel": {
-    "posts": 7,
-    "alcance_medio": 38,
-    "nota_media": 0.0502
+    "posts": 8,
+    "alcance_medio": 34,
+    "nota_media": 0.2002
+   },
+   "reel": {
+    "posts": 1,
+    "alcance_medio": 6,
+    "nota_media": 0.1667
    }
   },
   "pilar": {},
@@ -146,6 +159,6 @@
  "recomendacoes": [],
  "comentarios_total": 1,
  "_leia": "Análise diária do @glai.ia (gerada por glai/agentes/analista.py).",
- "atualizado": "2026-12-17T13:54-03:00",
- "metricas_de": "2026-12-17T13:36-03:00"
+ "atualizado": "2026-12-18T13:29-03:00",
+ "metricas_de": "2026-12-18T13:14-03:00"
 }
