@@ -1,5 +1,5 @@
 {
- "dias_de_fila": 10,
+ "dias_de_fila": 9,
  "ultimo_dia": "2026-12-26",
  "pendentes": 18,
  "postados": 2,
@@ -12,5 +12,5 @@
  "alertas": [],
  "links_conferidos_em": "2026-12-17T04:56-03:00",
  "_leia": "Revisão da agenda da Glai (glai/agentes/revisor_agenda.py).",
- "atualizado": "2026-12-17T19:54-03:00"
+ "atualizado": "2026-12-18T05:29-03:00"
 }

@@ -3,9 +3,9 @@
  "agentes": {
   "revisor": {
    "estado": "ok",
-   "resumo": "Agenda ok: 10 dia(s) de fila, próximo: WhatsApp fecha a porta pras IAs",
-   "em": "2026-12-17T19:54-03:00",
-   "dias_de_fila": 10
+   "resumo": "Agenda ok: 9 dia(s) de fila, próximo: WhatsApp fecha a porta pras IAs",
+   "em": "2026-12-18T05:29-03:00",
+   "dias_de_fila": 9
   },
   "analista": {
    "estado": "trabalhou",
@@ -38,5 +38,5 @@
    "talvez": 0
   }
  },
- "atualizado": "2026-12-17T19:54-03:00"
+ "atualizado": "2026-12-18T05:29-03:00"
 }
