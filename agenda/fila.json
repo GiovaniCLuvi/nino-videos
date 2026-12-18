@@ -1751,13 +1751,27 @@
       "comentario": "Qual mentira os seus pais te contavam que hoje você entende?",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-18T18:05-03:00",
+          "id": "18070845956794351",
+          "link": "https://www.instagram.com/reel/DhGrTfOhf8G/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-18T18:05-03:00",
+          "id": "6b25a01c3c3e971ab49d8d11",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         },
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-18T18:05-03:00",
+          "id": "0nCXMl4vXI8",
+          "link": "https://youtube.com/shorts/0nCXMl4vXI8",
+          "privacidade": "public"
         }
       }
     },
@@ -1874,7 +1888,13 @@
       "comentario": "Comia tudo calado ou falava a verdade?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-18T18:06-03:00",
+          "id": "6b25a02e3c3e971ab49d8d5d",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       },
       "tiktok_conta": "cidade.semregra"
@@ -1903,7 +1923,13 @@
       "comentario": "Você deixava ele ficar com a sua vida? Sim ou não?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-18T18:06-03:00",
+          "id": "6b25a03e3c3e971ab49d8d9e",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": null
         }
       },
       "tiktok_conta": "opiorpai.darua",
