@@ -1,16 +1,16 @@
 {
  "dias_de_fila": 9,
  "ultimo_dia": "2026-12-26",
- "pendentes": 18,
- "postados": 2,
+ "pendentes": 17,
+ "postados": 3,
  "erros": 0,
  "proximo": {
-  "titulo": "WhatsApp fecha a porta pras IAs",
-  "quando": "2026-12-18T12:00:00-03:00",
-  "id": "glai-002-whatsapp-fecha-ias"
+  "titulo": "3 perguntas de todo dia",
+  "quando": "2026-12-18T19:00:00-03:00",
+  "id": "glai-reel-02-3-perguntas"
  },
  "alertas": [],
  "links_conferidos_em": "2026-12-17T04:56-03:00",
  "_leia": "Revisão da agenda da Glai (glai/agentes/revisor_agenda.py).",
- "atualizado": "2026-12-18T05:29-03:00"
+ "atualizado": "2026-12-18T12:17-03:00"
 }
