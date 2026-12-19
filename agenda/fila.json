@@ -2265,7 +2265,10 @@
       "legenda": "A OpenAI lançou o GPT-6.3 Astra no dia 11/12: entende texto, imagem e áudio, lê mais de 1 milhão de tokens e pode passar até 24h num único problema.\n\nO que isso muda pra quem tem negócio? Tá no último slide.\n\nFontes: buildfastwithai.com e genaibrief.com (dez/2026).\n\n#openai #chatgpt #inteligenciaartificial #ia #tecnologia",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-19T12:05-03:00",
+          "id": "17972837454226653",
+          "link": "https://www.instagram.com/p/DhIm_3HGBkC/"
         }
       }
     },
@@ -2589,7 +2592,13 @@
       "comentario": "Você ficava e dava a senha, ou fugia da cidade?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-19T12:05-03:00",
+          "id": "6b269d3cb600d462915c626e",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       },
       "tiktok_conta": "cidade.semregra"
