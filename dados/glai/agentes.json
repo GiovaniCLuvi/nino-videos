@@ -3,9 +3,9 @@
  "agentes": {
   "revisor": {
    "estado": "ok",
-   "resumo": "Agenda ok: 9 dia(s) de fila, próximo: GPT-6.3 Astra",
-   "em": "2026-12-18T20:12-03:00",
-   "dias_de_fila": 9
+   "resumo": "Agenda ok: 8 dia(s) de fila, próximo: GPT-6.3 Astra",
+   "em": "2026-12-19T05:11-03:00",
+   "dias_de_fila": 8
   },
   "analista": {
    "estado": "trabalhou",
@@ -38,5 +38,5 @@
    "talvez": 0
   }
  },
- "atualizado": "2026-12-18T20:12-03:00"
+ "atualizado": "2026-12-19T05:11-03:00"
 }
