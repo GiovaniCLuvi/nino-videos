@@ -19,9 +19,17 @@
   [
    "2026-12-18",
    4
+  ],
+  [
+   "2026-12-19",
+   4
+  ],
+  [
+   "2026-12-19",
+   4
   ]
  ],
- "posts": 9,
+ "posts": 11,
  "melhores": [
   {
    "titulo": "WhatsApp fecha a porta pras IAs",
@@ -30,9 +38,9 @@
    "formato": "carrossel",
    "pilar": "",
    "cta": "",
-   "alcance": 1,
-   "views": 2,
-   "curtidas": 1,
+   "alcance": 2,
+   "views": 12,
+   "curtidas": 2,
    "comentarios": 0,
    "salvos": 0,
    "envios": 0,
@@ -83,6 +91,25 @@
  ],
  "piores": [
   {
+   "titulo": "3 perguntas de todo dia",
+   "data": "2026-12-18T22:04:13+0000",
+   "link": "https://www.instagram.com/reel/DhGyEl4BVMn/",
+   "formato": "reel",
+   "pilar": "",
+   "cta": "",
+   "alcance": 2,
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "seguidores_ganhos": null,
+   "taxa_salvar": 0.0,
+   "taxa_enviar": 0.0,
+   "taxa_curtir": 0.0,
+   "nota": 0
+  },
+  {
    "titulo": "Sua lista de tarefas tá maior que o dia? 👇\n\nTodo dono de neg",
    "data": "2026-06-17T22:15:23+0000",
    "link": "https://www.instagram.com/p/DZtBJFRx7m5/",
@@ -119,38 +146,19 @@
    "taxa_enviar": 0.0,
    "taxa_curtir": 0.0556,
    "nota": 0.0556
-  },
-  {
-   "titulo": "Seu WhatsApp tá te fazendo perder dinheiro todo dia. 👇\n\nNão ",
-   "data": "2026-06-17T21:42:11+0000",
-   "link": "https://www.instagram.com/p/DZs9WM7EdB4/",
-   "formato": "carrossel",
-   "pilar": "",
-   "cta": "",
-   "alcance": 18,
-   "views": 37,
-   "curtidas": 1,
-   "comentarios": 0,
-   "salvos": 0,
-   "envios": 0,
-   "seguidores_ganhos": null,
-   "taxa_salvar": 0.0,
-   "taxa_enviar": 0.0,
-   "taxa_curtir": 0.0556,
-   "nota": 0.0556
   }
  ],
  "grupos": {
   "formato": {
+   "reel": {
+    "posts": 2,
+    "alcance_medio": 4,
+    "nota_media": 0.0833
+   },
    "carrossel": {
     "posts": 8,
     "alcance_medio": 34,
     "nota_media": 0.2002
-   },
-   "reel": {
-    "posts": 1,
-    "alcance_medio": 6,
-    "nota_media": 0.1667
    }
   },
   "pilar": {},
@@ -159,6 +167,6 @@
  "recomendacoes": [],
  "comentarios_total": 1,
  "_leia": "Análise diária do @glai.ia (gerada por glai/agentes/analista.py).",
- "atualizado": "2026-12-18T13:29-03:00",
- "metricas_de": "2026-12-18T13:14-03:00"
+ "atualizado": "2026-12-19T12:35-03:00",
+ "metricas_de": "2026-12-19T12:28-03:00"
 }

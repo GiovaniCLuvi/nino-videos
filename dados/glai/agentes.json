@@ -3,8 +3,8 @@
  "agentes": {
   "revisor": {
    "estado": "ok",
-   "resumo": "Agenda ok: 8 dia(s) de fila, próximo: GPT-6.3 Astra",
-   "em": "2026-12-19T05:11-03:00",
+   "resumo": "Agenda ok: 8 dia(s) de fila, próximo: O que significa GPT",
+   "em": "2026-12-19T12:35-03:00",
    "dias_de_fila": 8
   },
   "analista": {
@@ -26,8 +26,8 @@
   },
   "pesquisador": {
    "estado": "trabalhou",
-   "resumo": "Melhor do dia: Quais números jogar na Mega da Virada 2026? Testamos ChatGPT, Gemini e",
-   "em": "2026-12-18T13:29-03:00",
+   "resumo": "Melhor do dia: Quatro estados dos EUA processam OpenAI, Anthropic, Google e Meta por ",
+   "em": "2026-12-19T12:35-03:00",
    "noticias": 12
   },
   "radar": {
@@ -38,5 +38,5 @@
    "talvez": 0
   }
  },
- "atualizado": "2026-12-19T05:11-03:00"
+ "atualizado": "2026-12-19T12:35-03:00"
 }
