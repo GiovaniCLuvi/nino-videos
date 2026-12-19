@@ -1950,7 +1950,13 @@
       "comentario": "A Bia escolheu certo? Sim ou não?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-19T18:04-03:00",
+          "id": "6b26f140bd1f208a4b3780f2",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": null
         }
       },
       "tiktok_conta": "opiorpai.darua",
@@ -1999,7 +2005,13 @@
       "comentario": "A, casar de novo, ou B, entregar a sogra?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-19T18:04-03:00",
+          "id": "6b26f1507b6550a30abbfad6",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       },
       "tiktok_conta": "cidade.semregra"
@@ -2057,13 +2069,27 @@
       "comentario": "Com quem você gastaria um 13º que não pode ser seu?",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-19T18:05-03:00",
+          "id": "17974234157965227",
+          "link": "https://www.instagram.com/reel/DhJQGsfSZx2/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-19T18:05-03:00",
+          "id": "6b26f1977b6550a30abbfbcf",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         },
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-19T18:05-03:00",
+          "id": "U--MnlCzZpA",
+          "link": "https://youtube.com/shorts/U--MnlCzZpA",
+          "privacidade": "public"
         }
       }
     },
