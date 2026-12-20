@@ -1,0 +1,46 @@
+# Rodada de domingo 20/12/2026. Cidade Sem Regra C17 (sogra, ceia de Natal; final A ou B).
+id: C17
+saida: C17-o-lugar-da-sogra.mp4
+voz: Rafael Valente CSR
+musica: quente@0 curioso@3 tenso@7 pad_triste@10 tenso@13 curioso@16
+titulo: O lugar da sogra na ceia
+legenda: Nessa cidade, na ceia de Natal, a sogra senta do lado de quem ela mais ama. E todo mundo vê 🎄🍗
+legenda:
+legenda: A ou B? Comenta a sua escolha.
+legenda:
+legenda: #nessacidade #historia #animação #sogra #natal
+comentario: A, contava pra família, ou B, guardava o segredo da sogra?
+quando: 2026-12-24T18:00:00-03:00
+redes: tiktok
+tiktok_conta: cidade.semregra
+---
+Nessa cidade, na ceia de Natal, a sogra senta do lado de quem ela mais ama. E a família inteira fica olhando pra ver onde ela senta.
+  > mesa sala_jantar placa="A SOGRA ESCOLHE O LUGAR" placa_y=1700 som=coro_anjo:-34
+Em doze anos de casado, a dona Cida nunca sentou do meu lado. Nem uma vez.
+  > so CIDA sala_jantar expr=serio placa="12 ANOS, NENHUMA VEZ" placa_tam=56
+Ela sempre sentava do lado do filho. O Marcos. O preferido.
+  > dois CIDA MARCOS sala_jantar a.expr=feliz b.expr=riso
+Esse ano, eu decidi ganhar. Fiz o pernil dela, do jeito dela, com a receita roubada do caderno.
+  > so MARIDO cozinha_dia expr=riso segura=receita som=fritura:-32
+Arrumei a casa. Comprei a flor que ela gosta. Até deixei ela ganhar no dominó.
+  > so MARIDO sala_estar expr=riso segura=caixa_domino
+Na hora da ceia, a família toda em pé, esperando a dona Cida escolher.
+  > grupo sala_jantar ESPOSA MARCOS VIZINHA expr=surpreso som=relogio_tique:-30
+Ela olhou pra cadeira do Marcos. Olhou pra minha. E sentou do meu lado.
+  > dois CIDA MARIDO sala_jantar a.expr=calmo b.expr=surpreso som=vizinhos_oh:-30
+O Marcos largou o garfo. A minha esposa chorou. Eu ganhei o Natal.
+  > so MARCOS sala_jantar expr=bravo som=louca:-30
+Depois da ceia, eu fui lavar a louça. E a dona Cida veio atrás de mim na cozinha.
+  > dois CIDA MARIDO cozinha_noite a.expr=serio b.expr=feliz
+Ela segurou o meu braço e falou: "Eu não sentei do seu lado porque eu te amo."
+  > so CIDA cozinha_noite zoom=1.8 expr=serio fala="NÃO FOI POR AMOR."
+"Eu sentei porque o Marcos me pediu. Ele tá devendo dinheiro pra metade da cidade e não queria que ninguém olhasse pra ele."
+  > texto "ELE TÁ DEVENDO" l2="PRA METADE DA CIDADE" cor=preto som=impacto:-28
+"E você é o único que ainda não sabe que ele pegou emprestado no seu nome."
+  > texto "NO SEU NOME" cor=preto som=impacto:-28
+A: eu volto na sala e conto pra família inteira, na frente do pernil.
+  > texto "A) EU CONTO" l2="NA CEIA" cor=preto
+B: eu fico quieto, e no ano que vem ela senta do meu lado de novo.
+  > texto "B) FICO QUIETO" l2="E GANHO O LUGAR" cor=preto
+E você, A ou B?
+  > so MARIDO cozinha_noite expr=pensativo anim=ombros fala="A ou B?"

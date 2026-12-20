@@ -1,0 +1,45 @@
+# Rodada de domingo 20/12/2026. Pior Pai temporada 2, ep. 13.
+id: P13
+saida: P13-acordei-como-o-pior-pai-ep13.mp4
+voz: Will
+pers: DAVIH = pele=#C68A5E cabelo=#2B1B12 tipo=curto camisa=#3A6EA5 calca=#2E2E3A adulto=sim barba=#2B1B12 perna=longa
+musica: tenso@0 curioso@3 pad_triste@6 tenso@9 quente@12
+titulo: Acordei como o pior pai, ep. 13
+legenda: Eu tô no corpo do pai que sumiu por 5 anos. A filha de 5 anos nem sabe quem ele é 🏠
+legenda:
+legenda: Você contava pra eles que não é o pai? Sim ou não?
+legenda:
+legenda: #novela #historia #animação #pai #plottwist
+comentario: Você contava pra eles que não é o pai? Sim ou não?
+quando: 2026-12-22T18:00:00-03:00
+redes: tiktok
+tiktok_conta: opiorpai.darua
+---
+Eu troquei de corpo com o seu Valdir, o pai que sumiu por cinco anos. E agora eu moro na casa dele, com os três filhos.
+  > so VALDIR casa_porta expr=medo placa="EP. 13" placa_y=1700
+O Caio tem quinze anos e não olha na minha cara.
+  > so CAIO quarto_dia expr=bravo segura=celular
+A Duda tem dez e fica me vigiando, como se eu fosse roubar alguma coisa.
+  > so DUDA sala_estar expr=serio
+E a Lu, a caçula, tem cinco anos. Ela nunca tinha visto o pai.
+  > so LU sala_estar expr=surpreso
+A mãe deles, a Rosana, trabalha à noite no hospital. Ela me deixou dormir no sofá, com uma condição.
+  > so ROSANA cozinha_dia expr=serio fala="SÓ ATÉ O NATAL."
+No primeiro dia, eu fiz o café. O Caio jogou na pia.
+  > so CAIO cozinha_dia expr=bravo segura=xicara som=respingo:-30
+No segundo, eu levei a Lu na escola. Ela soltou a minha mão no portão e correu.
+  > anda LU escola de=e expr=feliz som=escola_amb:-34
+No terceiro, a Duda me chamou no quintal e falou baixinho: "Você não é ele."
+  > so DUDA quintal zoom=1.8 expr=serio fala="VOCÊ NÃO É ELE."
+Eu gelei. Ela continuou: "O meu pai não sabia fazer café. E nunca falou obrigado."
+  > dois DUDA VALDIR quintal a.expr=serio b.expr=medo
+Ela tinha dez anos. E já tinha percebido em três dias.
+  > texto "TRÊS DIAS" cor=preto som=impacto:-30
+Ela me fez prometer uma coisa: "Não conta pra Lu. Ela gosta de você."
+  > so DUDA quintal expr=triste
+Naquela noite, a Lu deitou no sofá do meu lado e dormiu segurando o meu dedo.
+  > dois VALDIR LU sala_noite a.expr=triste b.expr=sono fx=zzz
+E eu pensei no seu Valdir, no meu corpo, do outro lado da rua. Sem saber de nada disso.
+  > so DAVIH rua_noite expr=pensativo
+Você contava pros três que não é o pai deles? Sim ou não? O episódio 14 sai amanhã.
+  > so VALDIR sala_noite expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50

@@ -1,0 +1,45 @@
+# Rodada de domingo 20/12/2026. Pior Pai temporada 2, ep. 18.
+id: P18
+saida: P18-acordei-como-o-pior-pai-ep18.mp4
+voz: Will
+pers: DAVIH = pele=#C68A5E cabelo=#2B1B12 tipo=curto camisa=#3A6EA5 calca=#2E2E3A adulto=sim barba=#2B1B12 perna=longa
+musica: curioso@0 tenso@3 quente@6 pad_triste@9 tenso@12
+titulo: Acordei como o pior pai, ep. 18
+legenda: Último dia antes da destroca. A caçula fez um pedido que mudou tudo 🌙
+legenda:
+legenda: Você destrocava mesmo assim? Sim ou não?
+legenda:
+legenda: #novela #historia #animação #pai #plottwist
+comentario: Você destrocava mesmo assim? Sim ou não?
+quando: 2026-12-27T18:00:00-03:00
+redes: tiktok
+tiktok_conta: opiorpai.darua
+---
+Eu tô no corpo do seu Valdir, o pai que sumiu cinco anos. Amanhã, às duas da manhã, a gente destroca. E hoje foi o último dia.
+  > so VALDIR rua expr=pensativo placa="ÚLTIMO DIA" placa_y=1700 som=manha_rua:-34
+Eu levei a Lu na praça. Ela pediu pra andar de balanço até o céu.
+  > so LU parquinho expr=riso som=risadas_criancas:-32
+Eu empurrava, e ela gritava: "Mais alto, pai! Mais alto!"
+  > so LU parquinho zoom=1.8 expr=riso fala="MAIS ALTO, PAI!"
+Na volta, ela perguntou: "Pai, você vai embora de novo?"
+  > dois VALDIR LU rua a.expr=triste b.expr=calmo
+Eu não quis mentir. Falei que o pai dela ia ficar. Mas que ele ia estar um pouco diferente.
+  > so VALDIR rua expr=triste
+Ela pensou e falou: "Tudo bem. Desde que ele empurre o balanço igual você."
+  > so LU rua zoom=1.8 expr=feliz fala="IGUAL VOCÊ."
+De noite, eu fui no meu corpo, na minha casa, ensinar o Valdir a empurrar balanço. Sério.
+  > dois VALDIR DAVIH quintal_muro_noite a.expr=serio b.expr=pensativo
+E a fazer café. E a falar obrigado. A Duda tinha me passado a lista.
+  > objeto caderninho quintal_muro_noite zoom=1.6 placa="LISTA DA DUDA" placa_tam=56
+Ele errava tudo. Empurrava forte demais, esquecia o açúcar, e pedia desculpa pra parede.
+  > so DAVIH quintal_muro_noite expr=vergonha anim=ombros
+Na hora de ir pro bar, a campainha tocou. Era o Caio.
+  > so CAIO casa_porta expr=serio som=campainha:-28
+Ele não falou com o pai. Falou comigo. "Você vai voltar a ser você?"
+  > so CAIO casa_porta zoom=1.8 expr=triste fala="VOCÊ VAI VOLTAR?"
+Eu disse que sim. Ele ficou quieto um tempão. E aí falou: "Então ensina ele a jogar bola. Eu nunca aprendi."
+  > so CAIO casa_porta expr=choro fala="ENSINA ELE A JOGAR BOLA."
+Faltavam duas horas. E a gente foi pro campinho, os três, no escuro.
+  > grupo campinho CAIO VALDIR DAVIH expr=calmo segura=bola noite=0.4
+Você destrocava mesmo depois disso? Sim ou não? O episódio 19, o final, sai amanhã.
+  > so VALDIR campinho expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50 noite=0.4

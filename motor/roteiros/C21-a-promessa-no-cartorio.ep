@@ -1,0 +1,46 @@
+# Rodada de domingo 20/12/2026. Cidade Sem Regra C21 (casal, promessa de Ano Novo; final A ou B).
+id: C21
+saida: C21-a-promessa-no-cartorio.mp4
+voz: Rafael Valente CSR
+musica: curioso@0 leve@3 tenso@7 curioso@10 tenso@13
+titulo: A promessa no cartório
+legenda: Nessa cidade, toda promessa de Ano Novo de casal é registrada em cartório. Quem descumpre, paga 📜
+legenda:
+legenda: A ou B? Comenta a sua escolha.
+legenda:
+legenda: #nessacidade #historia #animação #casal #anonovo
+comentario: A, rasgava o contrato, ou B, cumpria a promessa?
+quando: 2026-12-28T18:00:00-03:00
+redes: tiktok
+tiktok_conta: cidade.semregra
+---
+Nessa cidade, toda promessa de Ano Novo de casal vai pro cartório. Com assinatura e carimbo. Quem descumpre, paga.
+  > so TABELIAO cartorio expr=serio segura=papel_carimbo placa="PROMESSA COM CARIMBO" placa_y=1700 som=carimbo:-28
+E não é multa. Quem descumpre perde um dia de memória do casamento. Escolhido pelo outro.
+  > texto "PERDE UM DIA" l2="DE MEMÓRIA" cor=preto som=impacto:-30
+Ano passado, eu prometi parar de chegar atrasado. A Rosana prometeu parar de mexer no meu celular.
+  > dois MARIDO ROSANA cartorio a.expr=feliz b.expr=feliz
+Eu cheguei atrasado em março. Ela apagou da minha cabeça o dia do nosso primeiro beijo.
+  > so ROSANA sala_estar expr=serio fala="APAGUEI O BEIJO."
+Eu cheguei atrasado em julho. Ela apagou a nossa viagem pra praia.
+  > objeto casa_praia sala_estar som=apito_triste:-32
+Em outubro, ela apagou o dia do casamento. Eu só sei que casei porque tem foto.
+  > so MARIDO sala_estar expr=triste segura=foto
+A cidade inteira faz isso. Tem casal que não lembra mais nem como se conheceu.
+  > grupo praca CASAL_A CASAL_B expr=pensativo
+Só que, ontem, eu achei o celular dela aberto na mesa. E tinha uma conversa com o meu irmão. Todo dia, desde fevereiro.
+  > objeto celular sala_noite zoom=1.6 som=notificacao:-30
+Ela quebrou a promessa dela. Antes de mim.
+  > texto "ELA QUEBROU" l2="ANTES DE MIM" cor=preto som=impacto:-28
+E pela regra, agora eu escolho um dia pra ela esquecer.
+  > so MARIDO sala_noite expr=pensativo
+Eu poderia apagar o dia que ela conheceu o meu irmão.
+  > texto "O DIA QUE ELA" l2="CONHECEU MEU IRMÃO" cor=preto
+Ou eu poderia rasgar o contrato e perguntar pra ela, olhando no olho, o que tava acontecendo.
+  > so ROSANA sala_noite expr=medo
+A: eu rasgo o contrato e pergunto tudo.
+  > texto "A) EU RASGO" l2="E PERGUNTO" cor=preto
+B: eu uso a regra e apago o meu irmão da cabeça dela.
+  > texto "B) EU APAGO" l2="O MEU IRMÃO" cor=preto
+E você, A ou B?
+  > so MARIDO sala_noite expr=pensativo anim=ombros fala="A ou B?"

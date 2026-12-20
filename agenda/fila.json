@@ -2637,6 +2637,105 @@
         }
       },
       "tiktok_conta": "cidade.semregra"
+    },
+    {
+      "id": "c14-a-regua-dos-maridos",
+      "quando": "2026-12-21T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/C14-a-regua-dos-maridos.mp4",
+      "titulo": "A régua dos maridos",
+      "legenda": "Nessa cidade, quando um marido faz um gesto romântico, todo marido da rua tem 24 horas pra igualar 💐⏰\n\nA ou B? Comenta a sua escolha.\n\n#nessacidade #historia #animação #casal #marido",
+      "comentario": "A, contava pra esposa dele, ou B, guardava o segredo?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "cidade.semregra"
+    },
+    {
+      "id": "c15-o-sorriso-feio",
+      "quando": "2026-12-22T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/C15-o-sorriso-feio.mp4",
+      "titulo": "O sorriso mais feio",
+      "legenda": "Nessa cidade, todo primeiro encontro começa com os dois mostrando o sorriso mais feio que têm 😬\n\nA ou B? Comenta a sua escolha.\n\n#nessacidade #historia #animação #casal #date",
+      "comentario": "A, contava a verdade, ou B, deixava ela achar que foi sorte?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "cidade.semregra"
+    },
+    {
+      "id": "c16-o-amigo-secreto-do-ex",
+      "quando": "2026-12-23T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/C16-o-amigo-secreto-do-ex.mp4",
+      "titulo": "O amigo secreto do ex",
+      "legenda": "Nessa cidade, no amigo secreto de Natal, você sempre tira o ex do seu par 🎁\n\nA ou B? Comenta a sua escolha.\n\n#nessacidade #historia #animação #casal #natal",
+      "comentario": "A, entregava a caixa, ou B, trocava o presente?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "cidade.semregra"
+    },
+    {
+      "id": "c17-o-lugar-da-sogra",
+      "quando": "2026-12-24T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/C17-o-lugar-da-sogra.mp4",
+      "titulo": "O lugar da sogra na ceia",
+      "legenda": "Nessa cidade, na ceia de Natal, a sogra senta do lado de quem ela mais ama. E todo mundo vê 🎄🍗\n\nA ou B? Comenta a sua escolha.\n\n#nessacidade #historia #animação #sogra #natal",
+      "comentario": "A, contava pra família, ou B, guardava o segredo da sogra?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "cidade.semregra"
+    },
+    {
+      "id": "c18-a-etiqueta-do-amor",
+      "quando": "2026-12-25T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/C18-a-etiqueta-do-amor.mp4",
+      "titulo": "A etiqueta do amor",
+      "legenda": "Nessa cidade, todo presente de Natal vem com uma etiqueta que mostra quanto a pessoa te ama 🎁❤️\n\nA ou B? Comenta a sua escolha.\n\n#nessacidade #historia #animação #casal #presente",
+      "comentario": "A, mostrava a etiqueta, ou B, arrancava ela?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "cidade.semregra"
+    },
+    {
+      "id": "c19-a-fama-de-30-dias",
+      "quando": "2026-12-26T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/C19-a-fama-de-30-dias.mp4",
+      "titulo": "A fama de 30 dias",
+      "legenda": "Nessa cidade, a fama dura 30 dias. No dia 31, ninguém te reconhece. Nem a sua esposa 🕶️\n\nA ou B? Comenta a sua escolha.\n\n#nessacidade #historia #animação #casal #fama",
+      "comentario": "A, contava que lembrava dele, ou B, deixava ele conquistar de novo?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "cidade.semregra"
+    },
+    {
+      "id": "p12-acordei-como-o-pior-pai-ep12",
+      "quando": "2026-12-21T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/P12-acordei-como-o-pior-pai-ep12.mp4",
+      "titulo": "Acordei como o pior pai, ep. 12 (temporada 2)",
+      "legenda": "Eu já troquei de corpo com o pior pai da rua. Agora o seu Valdir quer trocar comigo 🍺🌀 Temporada 2\n\nVocê aceitava trocar de novo? Sim ou não?\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "Você aceitava trocar de novo? Sim ou não?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
     }
   ]
 }

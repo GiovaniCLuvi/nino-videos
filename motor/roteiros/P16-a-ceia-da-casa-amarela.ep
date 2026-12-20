@@ -1,0 +1,43 @@
+# Rodada de domingo 20/12/2026. Pior Pai temporada 2, ep. 16.
+id: P16
+saida: P16-acordei-como-o-pior-pai-ep16.mp4
+voz: Will
+pers: DAVIH = pele=#C68A5E cabelo=#2B1B12 tipo=curto camisa=#3A6EA5 calca=#2E2E3A adulto=sim barba=#2B1B12 perna=longa
+musica: quente@0 curioso@3 tenso@6 pad_triste@9 quente@12
+titulo: Acordei como o pior pai, ep. 16
+legenda: Noite de Natal. Eu levei o pai de verdade até a janela da casa amarela. E a caçula viu 🎄🪟
+legenda:
+legenda: Você deixava o Valdir entrar na ceia? Sim ou não?
+legenda:
+legenda: #novela #historia #animação #pai #plottwist
+comentario: Você deixava o Valdir entrar na ceia? Sim ou não?
+quando: 2026-12-25T18:00:00-03:00
+redes: tiktok
+tiktok_conta: opiorpai.darua
+---
+Eu tô no corpo do seu Valdir, o pai que sumiu cinco anos. E na noite de Natal eu fiz uma loucura: chamei o Valdir de verdade pra casa dele.
+  > so VALDIR sala_jantar expr=serio placa="NOITE DE NATAL" placa_y=1700 som=coro_anjo:-34
+Ele veio no meu corpo, de camisa azul, e ficou do lado de fora, olhando pela janela.
+  > so DAVIH quintal_rua_noite expr=triste
+Lá dentro, a Rosana pôs a mesa. O Caio tava com o carrinho de madeira no bolso.
+  > grupo sala_jantar ROSANA CAIO DUDA expr=calmo segura=prato
+A Lu levantou pra pegar o refrigerante e viu o homem na janela.
+  > so LU sala_jantar expr=surpreso som=impacto:-30
+Ela não teve medo. Ela abriu a porta e falou: "Moço, você tá com fome?"
+  > so LU casa_porta zoom=1.8 expr=calmo fala="TÁ COM FOME?"
+O Valdir, no meu corpo, se ajoelhou e chorou na frente dela. Ela nem sabia por quê.
+  > dois DAVIH LU casa_porta a.expr=choro b.expr=surpreso
+A Rosana veio ver o que era. E reconheceu o jeito que ele chorava.
+  > so ROSANA casa_porta expr=surpreso
+Ela olhou pra ele, olhou pra mim, e falou baixinho: "Não é possível."
+  > so ROSANA casa_porta zoom=1.8 expr=medo fala="NÃO É POSSÍVEL."
+Eu achei que ela ia gritar. Mas ela só pôs mais um prato na mesa.
+  > objeto prato sala_jantar zoom=1.6 som=louca:-32
+E a gente jantou assim. Eu no corpo dele, ele no meu, e só a Rosana e a Duda sabendo.
+  > grupo sala_jantar VALDIR DAVIH ROSANA DUDA LU expr=calmo
+Na hora do brinde, o Caio tirou o carrinho do bolso e pôs na frente do meu corpo. Não do Valdir. Do meu.
+  > objeto carrinho sala_jantar zoom=1.6 som=brilho:-30
+Ele olhou pro homem de camisa azul e falou: "Eu sei que foi você que fez."
+  > so CAIO sala_jantar zoom=1.8 expr=choro fala="FOI VOCÊ QUE FEZ."
+Como o Caio descobriu? Você acha que a Duda contou? Sim ou não? O episódio 17 sai amanhã.
+  > so VALDIR sala_jantar expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50

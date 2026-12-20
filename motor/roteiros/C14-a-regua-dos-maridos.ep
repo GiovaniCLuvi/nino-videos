@@ -1,0 +1,52 @@
+# Rodada de domingo 20/12/2026. Cidade Sem Regra C14 (casal; tendência "maridos viraram alvo"; final A ou B).
+id: C14
+saida: C14-a-regua-dos-maridos.mp4
+voz: Rafael Valente CSR
+musica: curioso@0 leve@3 tenso@7 curioso@9 tenso@12 curioso@15
+titulo: A régua dos maridos
+legenda: Nessa cidade, quando um marido faz um gesto romântico, todo marido da rua tem 24 horas pra igualar 💐⏰
+legenda:
+legenda: A ou B? Comenta a sua escolha.
+legenda:
+legenda: #nessacidade #historia #animação #casal #marido
+comentario: A, contava pra esposa dele, ou B, guardava o segredo?
+quando: 2026-12-21T18:00:00-03:00
+redes: tiktok
+tiktok_conta: cidade.semregra
+---
+Nessa cidade, quando um marido faz um gesto romântico, todo marido da rua tem vinte e quatro horas pra fazer igual. Ou maior.
+  > grupo rua VIZ1 VIZ2 VIZ3 expr=medo placa="24 HORAS PRA IGUALAR" placa_y=1700 som=relogio_tique:-30
+Quem não iguala, dorme no sofá. É lei.
+  > so MARIDO sala_noite expr=triste segura=travesseiro
+Segunda de manhã, o Jorge, do 14, saiu de casa com um buquê do tamanho dele.
+  > so JORGE rua expr=feliz segura=buque9 segura_s=1.2 som=vizinhos_oh:-30
+Na hora, todo marido da rua apareceu na janela. Suando.
+  > grupo rua VIZ1 VIZ2 MARIDO expr=medo fx=suor
+Na terça, o Jorge contratou um carro de som. Na quarta, pintou o nome dela no muro.
+  > texto "CARRO DE SOM" l2="NOME NO MURO" cor=preto som=impacto:-30
+A gente tava falindo. Eu vendi a minha bicicleta pra pagar flor.
+  > so MARIDO rua expr=vergonha segura=flores_mao
+Então os maridos se juntaram no bar pra descobrir o segredo do Jorge.
+  > grupo bar_esquina VIZ1 VIZ2 MARIDO expr=serio som=bar_amb:-34
+Eu fui o escolhido pra seguir ele.
+  > so MARIDO rua_noite expr=pensativo som=passos:-34~1.0
+Enquanto isso, a esposa dele, a Neide, desfilava pela rua mostrando as flores pra todo mundo.
+  > so NEIDE rua expr=feliz segura=flores_mao som=vizinhos_oh:-32
+Quinta à noite, o Jorge entrou numa joalheria. Eu entrei atrás.
+  > so JORGE joalheria expr=serio
+E ouvi ele pedindo pro vendedor: "Embrulha bonito. A minha esposa não pode desconfiar de nada."
+  > so JORGE joalheria zoom=1.8 expr=serio fala="NÃO PODE DESCONFIAR."
+O buquê, o carro de som, o muro. Não era amor.
+  > texto "NÃO ERA AMOR" cor=preto som=impacto:-28
+Era culpa. Ele tinha outra família na cidade vizinha.
+  > texto "ELE TINHA" l2="OUTRA FAMÍLIA" cor=preto som=impacto:-28
+E agora eu sei. E ele sabe que eu sei.
+  > dois MARIDO JORGE rua_noite a.expr=medo b.expr=bravo
+Ele me puxou pelo braço na saída e falou baixinho: "Se você contar, a régua cai em cima de você também."
+  > so JORGE rua_noite zoom=1.8 expr=bravo fala="SE CONTAR, CAI EM VOCÊ."
+A: eu conto pra esposa dele, e a régua dos maridos acaba.
+  > texto "A) EU CONTO" l2="E A RÉGUA ACABA" cor=preto
+B: eu guardo o segredo, e o Jorge paga as minhas flores pro resto da vida.
+  > texto "B) EU GUARDO" l2="E ELE PAGA AS FLORES" cor=preto
+E você, A ou B?
+  > so MARIDO rua expr=pensativo anim=ombros fala="A ou B?"
