@@ -3,8 +3,8 @@
  "agentes": {
   "revisor": {
    "estado": "ok",
-   "resumo": "Agenda ok: 7 dia(s) de fila, próximo: Mensagem de ausência",
-   "em": "2026-12-20T12:49-03:00",
+   "resumo": "Agenda ok: 7 dia(s) de fila, próximo: Nano Banana 3",
+   "em": "2026-12-20T20:24-03:00",
    "dias_de_fila": 7
   },
   "analista": {
@@ -38,5 +38,5 @@
    "talvez": 0
   }
  },
- "atualizado": "2026-12-20T12:49-03:00"
+ "atualizado": "2026-12-20T20:24-03:00"
 }
