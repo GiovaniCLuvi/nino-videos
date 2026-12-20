@@ -1971,7 +1971,13 @@
       "comentario": "Quer a temporada 2, com o seu Valdir? Sim ou não?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-20T18:04-03:00",
+          "id": "6b2842c2aeb1e203cf479d16",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": null
         }
       },
       "tiktok_conta": "opiorpai.darua",
@@ -1986,13 +1992,27 @@
       "comentario": "Qual o presente de amigo secreto mais estranho que você já ganhou?",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-20T18:05-03:00",
+          "id": "17955984972055345",
+          "link": "https://www.instagram.com/reel/DhL03-_uoTR/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-20T18:05-03:00",
+          "id": "6b284309aeb1e203cf479e21",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         },
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-20T18:05-03:00",
+          "id": "uOCiPm3KD3U",
+          "link": "https://youtube.com/shorts/uOCiPm3KD3U",
+          "privacidade": "public"
         }
       }
     },
@@ -2025,7 +2045,13 @@
       "comentario": "A, o aniversário, ou B, o nome do outro?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-20T18:05-03:00",
+          "id": "6b28431bd6d380f5e11f7527",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       },
       "tiktok_conta": "cidade.semregra"
