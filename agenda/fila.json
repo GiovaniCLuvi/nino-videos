@@ -2736,6 +2736,64 @@
       },
       "tiktok_conta": "opiorpai.darua",
       "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
+    },
+    {
+      "id": "c20-o-segredo-da-virada",
+      "quando": "2026-12-27T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/C20-o-segredo-da-virada.mp4",
+      "titulo": "O segredo da virada",
+      "legenda": "Nessa cidade, todo casal conta um segredo antes da meia-noite do Ano Novo. Quem não conta, o segredo aparece escrito na testa 🎆\n\nA ou B? Comenta a sua escolha.\n\n#nessacidade #historia #animação #casal #anonovo",
+      "comentario": "A, contava o segredo, ou B, deixava ele aparecer na testa?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "cidade.semregra"
+    },
+    {
+      "id": "c21-a-promessa-no-cartorio",
+      "quando": "2026-12-28T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/C21-a-promessa-no-cartorio.mp4",
+      "titulo": "A promessa no cartório",
+      "legenda": "Nessa cidade, toda promessa de Ano Novo de casal é registrada em cartório. Quem descumpre, paga 📜\n\nA ou B? Comenta a sua escolha.\n\n#nessacidade #historia #animação #casal #anonovo",
+      "comentario": "A, rasgava o contrato, ou B, cumpria a promessa?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "cidade.semregra"
+    },
+    {
+      "id": "p13-acordei-como-o-pior-pai-ep13",
+      "quando": "2026-12-22T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/P13-acordei-como-o-pior-pai-ep13.mp4",
+      "titulo": "Acordei como o pior pai, ep. 13",
+      "legenda": "Eu tô no corpo do pai que sumiu por 5 anos. A filha de 5 anos nem sabe quem ele é 🏠\n\nVocê contava pra eles que não é o pai? Sim ou não?\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "Você contava pra eles que não é o pai? Sim ou não?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
+    },
+    {
+      "id": "p14-acordei-como-o-pior-pai-ep14",
+      "quando": "2026-12-23T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/P14-acordei-como-o-pior-pai-ep14.mp4",
+      "titulo": "Acordei como o pior pai, ep. 14",
+      "legenda": "Achei a caixa que o pai sumido escondeu por 5 anos. Dentro tinha 60 envelopes 📦\n\nVocê mostrava os envelopes pra Rosana? Sim ou não?\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "Você mostrava os envelopes pra Rosana? Sim ou não?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
     }
   ]
 }
