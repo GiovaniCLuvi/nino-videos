@@ -1,0 +1,43 @@
+# Rodada de domingo 20/12/2026. Pior Pai temporada 2, ep. 12.
+id: P12
+saida: P12-acordei-como-o-pior-pai-ep12.mp4
+voz: Will
+pers: DAVIH = pele=#C68A5E cabelo=#2B1B12 tipo=curto camisa=#3A6EA5 calca=#2E2E3A adulto=sim barba=#2B1B12 perna=longa
+musica: tenso@0 curioso@2 tenso@6 curioso@9 tenso@12 tenso@15
+titulo: Acordei como o pior pai, ep. 12 (temporada 2)
+legenda: Eu já troquei de corpo com o pior pai da rua. Agora o seu Valdir quer trocar comigo 🍺🌀 Temporada 2
+legenda:
+legenda: Você aceitava trocar de novo? Sim ou não?
+legenda:
+legenda: #novela #historia #animação #pai #plottwist
+comentario: Você aceitava trocar de novo? Sim ou não?
+quando: 2026-12-21T18:00:00-03:00
+redes: tiktok
+tiktok_conta: opiorpai.darua
+---
+Eu já acordei uma vez no corpo do pior pai da rua. Agora tem outro pai querendo trocar comigo.
+  > so DAVIH bar_esquina expr=serio placa="TEMPORADA 2" placa_y=1700 som=impacto:-28
+Funciona assim: no bar do Tonhão, às duas da manhã, dois pais fazem um brinde. E acordam um no corpo do outro.
+  > dois TONHAO DAVIH bar_esquina a.expr=serio b.expr=pensativo segura=copo som=bar_amb:-34
+Da última vez, eu virei o Rogério. Ele esqueceu a filha, e aprendeu de novo a ser pai dela.
+  > dois ROGERIO BIA rua a.expr=feliz b.expr=feliz
+Agora quem apareceu foi o seu Valdir. Pai de três. Sumido há cinco anos.
+  > so VALDIR bar_esquina expr=serio placa="PAI DE TRÊS, SUMIDO 5 ANOS" placa_tam=50
+Ele voltou pra cidade semana passada. Os filhos fecham a janela quando ele passa.
+  > anda VALDIR rua de=d expr=triste som=janela_fecha:-28
+Ele me pediu: "Vai no meu lugar. Só uma semana. Eles não abrem a porta pra mim."
+  > so VALDIR bar_esquina zoom=1.8 expr=triste fala="VAI NO MEU LUGAR."
+Eu perguntei por que ele sumiu. Ele não respondeu. Só olhou pro copo.
+  > so VALDIR bar_esquina expr=vergonha segura=copo
+A minha esposa, a Cláudia, falou que eu tava louco.
+  > so CLAUDIA sala_estar expr=bravo fala="VOCÊ TÁ LOUCO?"
+Mas a Bia, a filha do Rogério, me disse uma coisa: "Ninguém ia ter me devolvido o meu pai se você não tivesse ido."
+  > so BIA rua expr=calmo
+Às duas da manhã, eu voltei pro bar. O seu Valdir já tava lá, com dois copos.
+  > dois VALDIR DAVIH bar_esquina a.expr=serio b.expr=medo som=relogio_tique:-30
+A gente brindou. E eu acordei numa casa amarela, com três crianças me olhando da porta.
+  > grupo casa_porta CAIO DUDA LU expr=bravo som=impacto:-28
+O mais velho, o Caio, falou: "O que você tá fazendo aqui?"
+  > so CAIO casa_porta zoom=1.8 expr=bravo fala="O QUE VOCÊ TÁ FAZENDO AQUI?"
+Você acha que eu devia ter aceitado a troca? Sim ou não? O episódio 13 sai amanhã.
+  > so VALDIR casa_porta expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50

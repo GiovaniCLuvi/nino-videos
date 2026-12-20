@@ -1,0 +1,45 @@
+# Rodada de domingo 20/12/2026. Pior Pai temporada 2, ep. 17.
+id: P17
+saida: P17-acordei-como-o-pior-pai-ep17.mp4
+voz: Will
+pers: DAVIH = pele=#C68A5E cabelo=#2B1B12 tipo=curto camisa=#3A6EA5 calca=#2E2E3A adulto=sim barba=#2B1B12 perna=longa
+musica: tenso@0 curioso@3 tenso@6 pad_triste@9 tenso@12
+titulo: Acordei como o pior pai, ep. 17
+legenda: O filho descobriu a troca de corpo. E agora quer que o pai de verdade fique longe 🚪
+legenda:
+legenda: O Caio tá certo em não perdoar? Sim ou não?
+legenda:
+legenda: #novela #historia #animação #pai #plottwist
+comentario: O Caio tá certo em não perdoar? Sim ou não?
+quando: 2026-12-26T18:00:00-03:00
+redes: tiktok
+tiktok_conta: opiorpai.darua
+---
+Eu troquei de corpo com o seu Valdir pra ele reconquistar os três filhos. E na ceia de Natal, o mais velho descobriu tudo.
+  > so CAIO sala_jantar expr=bravo placa="EP. 17" placa_y=1700
+Quem contou não foi a Duda. Foi a Bia, a filha do Rogério. Ela estuda na mesma escola que o Caio.
+  > dois BIA CAIO patio_escola a.expr=vergonha b.expr=surpreso som=escola_amb:-34
+Ela contou que o pai dela também tinha trocado de corpo comigo. E que voltou melhor.
+  > so BIA patio_escola expr=calmo fala="ELE VOLTOU MELHOR."
+No dia seguinte, o Caio chamou os dois no quintal. Eu e o Valdir.
+  > grupo quintal CAIO VALDIR DAVIH expr=serio
+Ele falou pro pai de verdade, no meu corpo: "Você não teve coragem nem de voltar no seu próprio corpo."
+  > so CAIO quintal zoom=1.8 expr=bravo fala="NEM NO SEU CORPO."
+Eu fiquei do lado, no corpo dele, sem saber pra onde olhar. Era a briga mais estranha da minha vida.
+  > so VALDIR quintal expr=vergonha
+O Valdir não respondeu. Ele tirou do bolso um papel dobrado.
+  > so DAVIH quintal expr=triste segura=folha
+Era o recibo da última dívida. Paga. Com data de ontem.
+  > texto "DÍVIDA PAGA" l2="ONTEM" cor=preto som=carimbo:-28
+"Agora eles não vêm mais atrás de vocês. Eu só voltei quando tive certeza."
+  > so DAVIH quintal expr=choro fala="AGORA É SEGURO."
+O Caio rasgou o recibo e jogou no chão.
+  > so CAIO quintal expr=bravo som=papel_amassa:-28
+"A gente não precisava de dinheiro. A gente precisava de pai." E entrou batendo a porta.
+  > so CAIO casa_porta expr=choro som=bate_porta:-26
+A Duda ficou. Ela catou os pedaços do recibo, um por um, e guardou no bolso.
+  > so DUDA quintal expr=triste
+Faltam dois dias pro brinde da destroca. E o Caio não quer o pai de volta.
+  > texto "FALTAM 2 DIAS" cor=preto som=relogio_tique:-30
+Você acha que o Caio tá certo em não perdoar? Sim ou não? O episódio 18 sai amanhã.
+  > so VALDIR quintal expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50

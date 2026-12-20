@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por robo/funcionarios.py. Lido pelo Escritório virtual e pelo painel.",
- "atualizado": "2026-12-20T07:20-03:00",
+ "atualizado": "2026-12-20T08:11-03:00",
  "fila": {
   "nino": {
    "nome": "Nino (A rua do Nino)",
@@ -37,13 +37,13 @@
  },
  "creditos": {
   "limite": 40000,
-  "usado": 10282,
-  "restante": 29718,
+  "usado": 19058,
+  "restante": 20942,
   "por_video": 800,
-  "videos_que_cabem": 37,
+  "videos_que_cabem": 26,
   "renova": "2027-01-14",
   "dias_ate_renovar": 25,
-  "orcamento_por_dia": 1189,
+  "orcamento_por_dia": 838,
   "nivel": "atencao",
   "lido_em": "2026-12-14T07:45:00-03:00"
  },
@@ -62,8 +62,8 @@
   },
   "analista": {
    "nome": "Analista",
-   "ultima": null,
-   "resumo": "Ainda não rodou",
+   "ultima": "2026-12-20T08:11-03:00",
+   "resumo": "semana 14-20/12: Cidade casal/sogra/ex melhor; Pior Pai cai no meio da temporada (recap na 1ª frase); Roça só 2 partes",
    "alerta": null
   },
   "revisor": {
@@ -74,8 +74,8 @@
   },
   "contador": {
    "nome": "Contador de créditos",
-   "ultima": "2026-12-14T06:35-03:00",
-   "resumo": "14/12: 10.282 de 40.000 créditos usados; sobram 29.718 até 14/01",
+   "ultima": "2026-12-20T08:11-03:00",
+   "resumo": "20/12: 20.942 créditos livres; cabem ~30 vídeos; semana precisa de 25",
    "alerta": null
   }
  }

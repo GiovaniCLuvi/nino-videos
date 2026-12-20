@@ -1,0 +1,44 @@
+# Rodada de domingo 20/12/2026. Cidade Sem Regra C20 (casal, Réveillon; final A ou B).
+id: C20
+saida: C20-o-segredo-da-virada.mp4
+voz: Rafael Valente CSR
+musica: curioso@0 tenso@4 curioso@7 tenso@10 pad_triste@12 tenso@14
+titulo: O segredo da virada
+legenda: Nessa cidade, todo casal conta um segredo antes da meia-noite do Ano Novo. Quem não conta, o segredo aparece escrito na testa 🎆
+legenda:
+legenda: A ou B? Comenta a sua escolha.
+legenda:
+legenda: #nessacidade #historia #animação #casal #anonovo
+comentario: A, contava o segredo, ou B, deixava ele aparecer na testa?
+quando: 2026-12-27T18:00:00-03:00
+redes: tiktok
+tiktok_conta: cidade.semregra
+---
+Nessa cidade, na virada do ano, todo casal tem que contar um segredo antes da meia-noite. Quem não conta, o segredo aparece escrito na testa. Na frente de todo mundo.
+  > dois MARIDO ESPOSA praca a.expr=medo b.expr=surpreso placa="CONTA OU APARECE NA TESTA" placa_y=1700 som=relogio_tique:-30
+Ano passado, o seu Valter não contou. À meia-noite, apareceu na testa dele: "Eu odeio a sua lasanha."
+  > so VALTER praca expr=vergonha segura=testa_1 placa="EU ODEIO A SUA LASANHA" placa_tam=50
+Ele dorme no sofá até hoje.
+  > so VALTER sala_noite expr=triste segura=travesseiro
+Esse ano, eu e a Lara fomos pra praça com a cidade inteira. Faltando dez minutos.
+  > grupo praca VIZ1 VIZ2 VIZINHA expr=feliz som=festa_amb:-34
+A Lara contou o dela primeiro: "Eu li o seu diário quando a gente começou a namorar."
+  > so LARA praca expr=vergonha fala="EU LI O SEU DIÁRIO."
+Eu ri. Era fácil. E aí chegou a minha vez.
+  > so MARIDO praca expr=riso
+Eu tinha um segredo pequeno pra contar. E um grande, que eu nunca contei pra ninguém.
+  > texto "UM PEQUENO" l2="E UM GRANDE" cor=preto
+O pequeno: eu não gosto de praia. O grande: a aliança que eu dei pra ela não era nova.
+  > objeto aliancas praca zoom=1.6 som=impacto:-30
+Era da minha ex. Eu comprei pra ela e ela devolveu.
+  > texto "ERA DA" l2="MINHA EX" cor=preto som=impacto:-28
+A regra diz que tem que ser um segredo de verdade. Se for pequeno demais, o grande aparece na testa mesmo assim.
+  > texto "PEQUENO DEMAIS" l2="O GRANDE APARECE" cor=preto
+Faltando um minuto, a Lara segurou a minha mão e falou: "Fala. Eu tô pronta pra qualquer coisa."
+  > so LARA praca zoom=1.8 expr=calmo fala="EU TÔ PRONTA."
+A: eu conto da aliança, com a cidade inteira em volta.
+  > texto "A) EU CONTO" l2="DA ALIANÇA" cor=preto
+B: eu conto da praia e torço pra testa ficar limpa.
+  > texto "B) EU CONTO" l2="DA PRAIA" cor=preto
+E você, A ou B?
+  > dois MARIDO LARA praca a.expr=medo b.expr=calmo fala="A ou B?"

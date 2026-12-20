@@ -1,0 +1,43 @@
+# Rodada de domingo 20/12/2026. Pior Pai temporada 2, ep. 14.
+id: P14
+saida: P14-acordei-como-o-pior-pai-ep14.mp4
+voz: Will
+pers: DAVIH = pele=#C68A5E cabelo=#2B1B12 tipo=curto camisa=#3A6EA5 calca=#2E2E3A adulto=sim barba=#2B1B12 perna=longa
+musica: curioso@0 tenso@3 curioso@6 pad_triste@9 tenso@12
+titulo: Acordei como o pior pai, ep. 14
+legenda: Achei a caixa que o pai sumido escondeu por 5 anos. Dentro tinha 60 envelopes 📦
+legenda:
+legenda: Você mostrava os envelopes pra Rosana? Sim ou não?
+legenda:
+legenda: #novela #historia #animação #pai #plottwist
+comentario: Você mostrava os envelopes pra Rosana? Sim ou não?
+quando: 2026-12-23T18:00:00-03:00
+redes: tiktok
+tiktok_conta: opiorpai.darua
+---
+Eu tô no corpo do seu Valdir, o pai que sumiu cinco anos. E hoje eu achei o motivo, debaixo da cama dele.
+  > so VALDIR quarto_pai expr=surpreso placa="EP. 14" placa_y=1700
+Uma caixa de sapato, fechada com fita. Escrito em cima: "Não abrir."
+  > objeto caixa_velha quarto_pai zoom=1.6 som=fita_adesiva:-30
+Eu abri. Tinha sessenta envelopes de correio, um pra cada mês. Todos vazios.
+  > texto "60 ENVELOPES" l2="TODOS VAZIOS" cor=preto som=impacto:-28
+E um caderno com uma conta: mês, valor, e o nome da Rosana.
+  > objeto caderno quarto_pai zoom=1.6 som=pagina:-30
+Fui perguntar pra Rosana se ela recebia dinheiro de alguém. Ela riu.
+  > so ROSANA cozinha_dia expr=riso
+"Todo mês chega um envelope sem nome. Eu achava que era o meu irmão, que mora em São Paulo."
+  > so ROSANA cozinha_dia zoom=1.8 expr=calmo fala="ERA O MEU IRMÃO."
+Não era o irmão. Era o Valdir. Por cinco anos, ele mandou dinheiro escondido.
+  > texto "ERA O VALDIR" cor=preto som=impacto:-28
+Eu fui direto no bar do Tonhão. O seu Valdir, no meu corpo, tava tomando café.
+  > dois DAVIH TONHAO bar_esquina a.expr=serio b.expr=serio som=bar_amb:-34
+Eu mostrei o caderno. Ele ficou um tempão quieto. E aí contou.
+  > so DAVIH bar_esquina expr=triste
+Ele perdeu o emprego, ficou devendo pra gente perigosa, e foi embora pra eles não baterem na porta da família.
+  > texto "FOI EMBORA" l2="PRA PROTEGER" cor=preto
+Trabalhou cinco anos numa obra em outro estado. Cada centavo ia pra casa amarela.
+  > so DAVIH bar_esquina expr=choro anim=maos_rosto
+"Eu não mandei carta porque eu tinha vergonha. Pai que some não tem direito de escrever."
+  > so DAVIH bar_esquina zoom=1.8 expr=choro fala="EU TINHA VERGONHA."
+Você mostrava os envelopes pra Rosana, mesmo sem ele deixar? Sim ou não? O episódio 15 sai amanhã.
+  > so VALDIR rua expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50

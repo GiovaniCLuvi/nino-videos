@@ -1,0 +1,50 @@
+# Rodada de domingo 20/12/2026. Regra nº 59 (absurda: devolver o ano; continua N61, pai que perdeu o emprego).
+id: N62
+saida: N62-a-loja-de-devolver-o-ano.mp4
+regra: 59
+voz: Jonas
+musica: curioso@0 tenso@2 curioso@4 tenso@7 pad_triste@9 quente@12 leve@15
+titulo: A loja de devolver o ano
+legenda: Regra nº 59: na minha rua, no dia 28 de dezembro, dá pra devolver o ano numa loja. O meu pai levou 2026 numa caixa de sapato. E ela tava pesada 📦
+legenda:
+legenda: Que ano você devolvia?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #nino
+comentario: Que ano você devolvia? 📦
+quando: 2026-12-28T18:00:00-03:00
+redes: instagram tiktok
+---
+Na minha rua, no dia vinte e oito de dezembro, dá pra devolver o ano. Numa loja. Com nota e tudo.
+  > so NINO rua expr=surpreso placa="DEVOLVA O SEU ANO" placa_y=1700 som=campainha:-30
+Você põe o ano numa caixa, leva no balcão, e a moça te dá o dinheiro de volta. Em dias.
+  > dois VENDEDORA NINO loja_horas a.expr=calmo b.expr=surpreso segura=caixa_mao
+O meu pai levou dois mil e vinte e seis numa caixa de sapato. E a caixa tava pesada.
+  > so PAI rua expr=serio segura=caixa_mao som=saco_arrasta:-30
+Foi o ano que ele perdeu o emprego. E encolheu até caber na gaveta.
+  > so PAI_MINI cozinha_dia expr=vergonha s=0.45 som=gaveta_fecha:-30
+A fila da loja dava a volta no quarteirão. Todo mundo com uma caixa.
+  > grupo rua VIZ1 VIZ2 VIZ3 expr=triste segura=caixa_mao
+O seu Jorge devolveu o ano da separação. A dona Neide devolveu o ano do joelho.
+  > dois JORGE NEIDE rua a.expr=triste b.expr=triste segura=caixa_mao
+Quando chegou a vez do meu pai, a moça abriu a caixa e começou a tirar as coisas.
+  > dois VENDEDORA PAI loja_horas a.expr=serio b.expr=pensativo segura=caixa_mao
+O dia da demissão. A gaveta. O choro escondido no banheiro.
+  > texto "A DEMISSÃO/A GAVETA/O CHORO" cor=preto som=impacto:-30
+E aí a moça tirou um bolo. O primeiro bolo que o meu pai fez pra vender.
+  > objeto bolo loja_horas zoom=1.6 som=brilho:-30
+E o sofá, com nós três no meio, que nem cabia antes.
+  > grupo sala_estar MAE NINO PAI expr=riso fx=coracoes
+A moça falou: "Se devolver, volta tudo. O ruim e o bom. O senhor quer o dinheiro?"
+  > so VENDEDORA loja_horas zoom=1.8 expr=serio fala="VOLTA TUDO."
+O meu pai olhou pro bolo um tempão.
+  > so PAI loja_horas expr=pensativo segura=bolo
+Pegou a caixa de volta, agradeceu, e saiu da fila.
+  > anda PAI rua de=e expr=aliviado segura=caixa_mao som=passos:-34~1.0
+Hoje a caixa fica em cima do armário. E toda vez que ele alcança, ele lembra que cresceu.
+  > so PAI quarto_pai expr=riso anim=aponta_cima
+Que ano você devolvia?
+  > pergunta "Que ano/você/devolvia?" rua
+Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome.
+  > so NINO rua expr=riso anim=acena placa="ME CONTA NOS COMENTÁRIOS" placa_tam=56 som=pop:-30

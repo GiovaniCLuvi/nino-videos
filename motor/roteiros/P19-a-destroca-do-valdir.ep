@@ -1,0 +1,47 @@
+# Rodada de domingo 20/12/2026. Pior Pai temporada 2, ep. 19.
+id: P19
+saida: P19-acordei-como-o-pior-pai-ep19.mp4
+voz: Will
+pers: DAVIH = pele=#C68A5E cabelo=#2B1B12 tipo=curto camisa=#3A6EA5 calca=#2E2E3A adulto=sim barba=#2B1B12 perna=longa
+musica: tenso@0 curioso@3 quente@6 pad_triste@9 quente@12 leve@15
+titulo: Acordei como o pior pai, ep. 19 (final da temporada 2)
+legenda: A destroca. O pai que sumiu voltou pro próprio corpo. E os filhos abriram a porta? 🚪❤️ Final da temporada 2
+legenda:
+legenda: Quer a temporada 3? Sim ou não?
+legenda:
+legenda: #novela #historia #animação #pai #plottwist
+comentario: Quer a temporada 3? Sim ou não?
+quando: 2026-12-28T18:00:00-03:00
+redes: tiktok
+tiktok_conta: opiorpai.darua
+---
+Eu passei uma semana no corpo do seu Valdir, o pai que sumiu cinco anos. Hoje, às duas da manhã, a gente destrocou.
+  > dois VALDIR DAVIH bar_esquina a.expr=serio b.expr=serio placa="FINAL DA TEMPORADA" placa_y=1700 som=relogio_tique:-30
+O Tonhão serviu os dois copos e falou: "Dessa vez, quem decide se volta é você, Valdir."
+  > so TONHAO bar_esquina zoom=1.8 expr=serio fala="QUEM DECIDE É VOCÊ."
+Ele podia ficar no meu corpo. Os filhos já gostavam mais de mim.
+  > so DAVIH bar_esquina expr=pensativo
+Ele olhou pro copo um tempão. E brindou.
+  > dois VALDIR DAVIH bar_esquina a.expr=calmo b.expr=calmo segura=copo som=impacto:-28
+Eu acordei na minha cama, do lado da Cláudia. Com as minhas mãos de novo.
+  > so DAVIH quarto_mae expr=aliviado som=despertador:-30
+A Cláudia acordou, olhou pra mim e falou: "Bem-vindo de volta. Você ronca igual antes."
+  > so CLAUDIA quarto_mae expr=riso fala="BEM-VINDO DE VOLTA."
+De manhã, eu passei na frente da casa amarela. O seu Valdir tava no portão. Parado. Com medo de tocar a campainha.
+  > so VALDIR casa_porta expr=medo
+Quem abriu foi a Lu. Ela olhou pra ele e perguntou: "Você empurra o balanço?"
+  > so LU casa_porta zoom=1.8 expr=calmo fala="EMPURRA O BALANÇO?"
+Ele falou que sim. E ela segurou a mão dele.
+  > dois VALDIR LU casa_porta a.expr=choro b.expr=feliz
+A Duda trouxe o café que ele fez. Tava horrível. Ela bebeu tudo.
+  > so DUDA cozinha_dia expr=riso segura=xicara
+O Caio não saiu do quarto. Mas, de tarde, a bola apareceu no portão. Sozinha.
+  > objeto bola casa_porta zoom=1.6 som=bola_chute:-30
+Ele ficou chutando a bola no muro até escurecer. E o Caio olhando pela janela.
+  > dois VALDIR CAIO quintal_rua a.expr=feliz b.expr=pensativo som=bola_chute:-30
+E a Rosana colou no recibo rasgado da dívida um bilhete: "Aqui ninguém precisa mais fugir."
+  > objeto bilhete cozinha_dia zoom=1.6 placa="NINGUÉM PRECISA FUGIR" placa_tam=50
+À noite, o Tonhão me mandou mensagem. "Tem mais um pai na fila. E esse é da sua família."
+  > so TONHAO bar_esquina expr=serio segura=celular som=notificacao:-28
+Fim da segunda temporada. Você quer a terceira? Sim ou não?
+  > so DAVIH rua_noite expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50

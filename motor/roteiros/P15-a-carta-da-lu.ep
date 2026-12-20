@@ -1,0 +1,41 @@
+# Rodada de domingo 20/12/2026. Pior Pai temporada 2, ep. 15.
+id: P15
+saida: P15-acordei-como-o-pior-pai-ep15.mp4
+voz: Will
+pers: DAVIH = pele=#C68A5E cabelo=#2B1B12 tipo=curto camisa=#3A6EA5 calca=#2E2E3A adulto=sim barba=#2B1B12 perna=longa
+musica: quente@0 curioso@3 tenso@6 pad_triste@9 quente@12
+titulo: Acordei como o pior pai, ep. 15
+legenda: Véspera de Natal. A caçula pediu uma coisa pro Papai Noel: o pai dela ficar 🎄
+legenda:
+legenda: Você levava o Valdir de verdade pra ver a Lu? Sim ou não?
+legenda:
+legenda: #novela #historia #animação #pai #plottwist
+comentario: Você levava o Valdir de verdade pra ver a Lu? Sim ou não?
+quando: 2026-12-24T18:00:00-03:00
+redes: tiktok
+tiktok_conta: opiorpai.darua
+---
+Eu tô vivendo no corpo do seu Valdir, o pai que sumiu. E hoje é véspera de Natal na casa amarela.
+  > so VALDIR sala_estar expr=feliz placa="VÉSPERA DE NATAL" placa_y=1700 som=coro_anjo:-34
+A Lu me pediu pra ajudar a escrever a carta pro Papai Noel. Ela ainda não sabe escrever.
+  > dois VALDIR LU sala_estar a.expr=feliz b.expr=feliz segura=carta
+Ela ditou devagar: "Papai Noel, eu quero que o meu pai fique."
+  > so LU sala_estar zoom=1.8 expr=calmo fala="QUE O MEU PAI FIQUE."
+Eu escrevi tremendo. Porque o pai que ela quer é eu. E eu vou embora depois do Natal.
+  > so VALDIR sala_estar expr=triste segura=caneta
+A Duda viu a carta e me puxou pra cozinha. "Ela vai sofrer duas vezes. Por causa de você."
+  > so DUDA cozinha_noite expr=bravo fala="DUAS VEZES."
+O Caio passou o dia fora. Voltou às dez da noite, com um pacote.
+  > so CAIO casa_porta expr=serio segura=presente som=porta_abre:-30
+Ele jogou o pacote no meu colo e falou: "Achei isso no bar do Tonhão. Tava com o seu nome."
+  > dois CAIO VALDIR sala_noite a.expr=bravo b.expr=surpreso
+Dentro tinha um carrinho de madeira, feito à mão. E um bilhete: "Pro Caio, de 10 anos."
+  > objeto carrinho sala_noite zoom=1.6 som=brilho:-30
+O seu Valdir fez aquele carrinho no aniversário de dez anos do Caio. E nunca teve coragem de entregar.
+  > texto "ELE NUNCA" l2="ENTREGOU" cor=preto
+O Caio olhou pra mim e perguntou: "Por que agora?"
+  > so CAIO sala_noite zoom=1.8 expr=choro fala="POR QUE AGORA?"
+E eu não sabia o que responder. Porque quem tinha que responder tava do outro lado da rua, no meu corpo.
+  > so DAVIH rua_noite expr=triste noite=0.3
+Você levava o seu Valdir de verdade pra ver a Lu na noite de Natal? Sim ou não? O episódio 16 sai amanhã.
+  > so VALDIR sala_noite expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50

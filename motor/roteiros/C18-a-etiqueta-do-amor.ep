@@ -1,0 +1,48 @@
+# Rodada de domingo 20/12/2026. Cidade Sem Regra C18 (casal, presente de Natal; final A ou B).
+id: C18
+saida: C18-a-etiqueta-do-amor.mp4
+voz: Rafael Valente CSR
+musica: leve@0 curioso@3 quente@6 tenso@9 curioso@13
+titulo: A etiqueta do amor
+legenda: Nessa cidade, todo presente de Natal vem com uma etiqueta que mostra quanto a pessoa te ama 🎁❤️
+legenda:
+legenda: A ou B? Comenta a sua escolha.
+legenda:
+legenda: #nessacidade #historia #animação #casal #presente
+comentario: A, mostrava a etiqueta, ou B, arrancava ela?
+quando: 2026-12-25T18:00:00-03:00
+redes: tiktok
+tiktok_conta: cidade.semregra
+---
+Nessa cidade, todo presente de Natal vem com uma etiqueta. E nela aparece, de zero a cem, quanto a pessoa que deu te ama.
+  > objeto presente sala_estar zoom=1.6 placa="ETIQUETA: 0 A 100" placa_y=1700 som=brilho:-30
+Não dá pra mentir. A etiqueta aparece sozinha quando você embrulha.
+  > texto "ELA APARECE" l2="SOZINHA" cor=preto
+Tem casal que separa na manhã de Natal. Tem casal que casa de novo.
+  > dois CASAL_A CASAL_B praca a.expr=choro b.expr=riso
+No primeiro Natal de namoro, o meu presente pra Ana deu noventa e oito. Ela chorou.
+  > dois MARIDO ESPOSA sala_estar a.expr=feliz b.expr=choro placa="98" placa_tam=90
+No quinto, oitenta e cinco. No décimo, setenta.
+  > texto "85... 70..." cor=preto som=apito_triste:-32
+Esse ano, eu embrulhei um colar caríssimo pra ela. E a etiqueta apareceu: quarenta.
+  > objeto presente sala_noite zoom=1.6 placa="40" placa_tam=90 som=impacto:-28
+Eu passei a noite em claro. Eu ainda amo a Ana. Eu acho.
+  > so MARIDO quarto_noite expr=triste fx=zzz
+Na manhã de Natal, ela me entregou o presente dela. A etiqueta dizia cem.
+  > so ESPOSA sala_estar expr=feliz segura=presente placa="100" placa_tam=90
+Cem. Depois de doze anos. Eu fiquei com vergonha do meu quarenta.
+  > so MARIDO sala_estar expr=vergonha segura=presente
+Aí eu fui no quarto e vi a caixa de embrulho dela. Tinha mais seis etiquetas jogadas no lixo.
+  > objeto lata_lixo quarto_mae zoom=1.6 som=papel_amassa:-30
+Trinta. Trinta e dois. Vinte e oito. Ela embrulhou o meu presente sete vezes.
+  > texto "30... 32... 28..." cor=preto som=impacto:-30
+Até a etiqueta dar cem. Porque na sétima vez, ela embrulhou chorando.
+  > texto "NA SÉTIMA VEZ" l2="ELA CHOROU" cor=preto
+E o meu quarenta tá lá na árvore, esperando ela abrir.
+  > objeto arvore_natal sala_estar som=relogio_tique:-30
+A: eu deixo ela abrir e ver o quarenta. A gente conversa de verdade.
+  > texto "A) ELA VÊ" l2="O QUARENTA" cor=preto
+B: eu arranco a etiqueta e falo que ela caiu.
+  > texto "B) EU ARRANCO" l2="A ETIQUETA" cor=preto
+E você, A ou B?
+  > dois MARIDO ESPOSA sala_estar a.expr=pensativo b.expr=feliz fala="A ou B?"

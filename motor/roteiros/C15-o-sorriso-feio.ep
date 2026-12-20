@@ -1,0 +1,46 @@
+# Rodada de domingo 20/12/2026. Cidade Sem Regra C15 (primeiro encontro; tendência do sorriso; final A ou B).
+id: C15
+saida: C15-o-sorriso-feio.mp4
+voz: Rafael Valente CSR
+musica: leve@0 curioso@3 quente@7 tenso@10 curioso@13
+titulo: O sorriso mais feio
+legenda: Nessa cidade, todo primeiro encontro começa com os dois mostrando o sorriso mais feio que têm 😬
+legenda:
+legenda: A ou B? Comenta a sua escolha.
+legenda:
+legenda: #nessacidade #historia #animação #casal #date
+comentario: A, contava a verdade, ou B, deixava ela achar que foi sorte?
+quando: 2026-12-22T18:00:00-03:00
+redes: tiktok
+tiktok_conta: cidade.semregra
+---
+Nessa cidade, todo primeiro encontro começa com os dois mostrando o sorriso mais feio que têm. Se um dos dois não rir, acabou.
+  > dois MARIDO ESPOSA padaria a.expr=riso b.expr=surpreso placa="MOSTRA O SORRISO FEIO" placa_y=1700 som=boing:-30
+A regra veio dos nossos avós. Eles diziam que bonito todo mundo é na foto. O que segura casamento é o feio.
+  > texto "BONITO É NA FOTO" l2="O FEIO SEGURA" cor=preto
+O meu primeiro encontro com a Carla foi na padaria. Eu treinei a careta a semana inteira no espelho.
+  > so MARIDO quarto_dia expr=riso segura=moldura_espelho
+Na hora, eu fiz. Ela olhou. E não riu.
+  > so ESPOSA padaria zoom=1.8 expr=serio som=disco_risca:-30
+Eu já ia levantar, quando ela falou: "Calma. Agora é a minha vez."
+  > so ESPOSA padaria expr=calmo fala="AGORA É A MINHA VEZ."
+E ela fez a careta mais horrorosa que eu já vi na vida. Eu ri tanto que derrubei o café.
+  > dois MARIDO ESPOSA padaria a.expr=riso b.expr=riso som=risadas_criancas:-34
+A gente casou um ano depois. E na festa, os convidados fizeram fila pra mostrar o sorriso mais feio pros noivos.
+  > grupo sala_festa VIZ1 VIZ2 VIZ3 expr=riso fx=confete som=festa_amb:-34
+Vinte anos depois, a gente é o único casal daquela padaria que continua junto.
+  > texto "20 ANOS DEPOIS" cor=preto
+No nosso aniversário de casamento, eu fui buscar a foto daquele dia, na casa da minha sogra.
+  > so MARIDO sala_estar expr=feliz segura=foto
+E a minha sogra me contou rindo: a Carla não riu da minha careta porque ela nem enxergava direito.
+  > so MAE sala_estar expr=riso fala="ELA TAVA SEM ÓCULOS!"
+Ela tava sem óculos. Ela riu foi do barulho do café caindo.
+  > texto "ELA RIU" l2="DO CAFÉ CAINDO" cor=preto som=impacto:-30
+Quer dizer, pela lei, o nosso casamento nunca valeu.
+  > so MARIDO sala_estar expr=surpreso anim=maos_rosto
+A: eu conto pra Carla que pela lei a gente nem devia estar junto.
+  > texto "A) EU CONTO" l2="A VERDADE" cor=preto
+B: eu derrubo um café todo dia, só pra garantir.
+  > texto "B) UM CAFÉ" l2="POR DIA" cor=preto
+E você, A ou B?
+  > dois MARIDO ESPOSA sala_estar a.expr=pensativo b.expr=feliz fala="A ou B?"
