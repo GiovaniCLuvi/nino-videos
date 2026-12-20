@@ -2933,6 +2933,81 @@
       },
       "tiktok_conta": "opiorpai.darua",
       "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
+    },
+    {
+      "id": "roca-r13",
+      "quando": "2026-12-22T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R13-na-roca-da-vo-a-vela-da-janela-parte2.mp4",
+      "titulo": "Na roça da vó: A vela da janela (parte 2, final)",
+      "legenda": "A menina do bananal procurava a mãe fazia sessenta anos 🕯️🌙 Parte 2, final\n\nNa sua família, alguém canta pra quem já foi?\n\n#terror #roça #causo #natal #vó",
+      "comentario": "Alguém da sua família canta pra quem já foi?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "roca-r14",
+      "quando": "2026-12-23T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R14-na-roca-da-vo-o-nome-errado-parte1.mp4",
+      "titulo": "Na roça da vó: O nome errado (parte 1)",
+      "legenda": "Depois da meia-noite, se chamarem seu nome na porta, você responde com um nome errado 🚪🌙 Parte 1\n\nNa sua família todo mundo tem apelido. Você sabe por quê?\n\n#terror #roça #causo #natal #vó",
+      "comentario": "Qual era o seu apelido de criança? Você sabe por quê?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "roca-r15",
+      "quando": "2026-12-24T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R15-na-roca-da-vo-o-nome-errado-parte2.mp4",
+      "titulo": "Na roça da vó: O nome errado (parte 2, final)",
+      "legenda": "Só uma pessoa sabia os nomes errados de todo mundo. E ela tinha morrido fazia 40 anos 🚪🌙 Parte 2, final\n\nNa sua família, quem cuida de vocês mesmo depois de ir embora?\n\n#terror #roça #causo #natal #vó",
+      "comentario": "Quem da sua família ainda cuida de vocês, mesmo depois de ir?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "roca-r17",
+      "quando": "2026-12-26T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R17-na-roca-da-vo-o-espantalho-parte2.mp4",
+      "titulo": "Na roça da vó: O espantalho (parte 2, final)",
+      "legenda": "Não era o vento que virava o espantalho. Era o vô 🌽🌙 Parte 2, final\n\nNa sua família, quem ficou de olho em vocês, mesmo depois de ir?\n\n#terror #roça #causo #vó",
+      "comentario": "Quem da sua família ficou de olho em vocês, mesmo depois de ir?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "roca-r19",
+      "quando": "2026-12-28T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R19-na-roca-da-vo-o-poco-que-responde-parte2.mp4",
+      "titulo": "Na roça da vó: O poço que responde (parte 2, final)",
+      "legenda": "O poço não mata ninguém. Ele só avisa pra gente aproveitar 🪣🌙 Parte 2, final\n\nNa sua família, o que a sua vó te ensinou que você nunca esqueceu?\n\n#roça #causo #vó #saudade",
+      "comentario": "O que a sua vó te ensinou que você nunca esqueceu?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
     }
   ]
 }

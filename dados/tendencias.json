@@ -1,49 +1,58 @@
 {
- "data": "2026-12-20",
- "atualizado": "2026-12-20T07:49:00-03:00",
- "arquivo": "tendencias/2026-12-20.md",
- "temas": [
-  {
-   "conta": "nino",
-   "nota": 6,
-   "titulo": "As cantoras da janela",
-   "gancho": "Duas senhoras em janelas vizinhas cantando juntas, cada uma com um microfone de escova.",
-   "fonte": "https://tribunadonorte.com.br/natal/leia-e-sonia-dupla-viraliza-nas-redes-sociais-com-cancoes-catolicas/"
-  },
-  {
-   "conta": "cidade.semregra",
-   "nota": 5,
-   "titulo": "A régua dos maridos",
-   "gancho": "Um marido saindo de casa com um buquê gigante e, nas janelas, os outros maridos suando.",
-   "fonte": "https://quenty.com.br/resumo/19-dezembro-2026/malu-borges-e-a-bronca-no-marido-por-causa-de-richarlison-a-polemica-com-belle-kinzel-vira-meme-de-nota-de-repudio"
-  },
-  {
-   "conta": "nino",
-   "nota": 4,
-   "titulo": "A corrente da vó",
-   "gancho": "Um bilhete na porta do Nino: \"Se ignorar, terá o pior Natal da vida\".",
-   "fonte": "https://quenty.com.br/resumo/19-dezembro-2026/gatinhos-dancando-no-natal-2026-video-vira-ameaca-de-pior-natal-da-vida-para-quem-ignorar"
-  },
-  {
-   "conta": "cidade.semregra",
-   "nota": 3,
-   "titulo": "O sorriso do primeiro encontro",
-   "gancho": "Um casal num restaurante, os dois fazendo a careta mais feia do mundo ao mesmo tempo.",
-   "fonte": "https://quenty.com.br/resumo/19-dezembro-2026/foto-sorrindo-antes-do-date-video-de-rapaz-com-caninos-protuberantes-vira-debate-sobre-sorriso-e-aparencia"
-  },
-  {
-   "conta": "nino",
-   "nota": 2,
-   "titulo": "Show sem cadeira vazia",
-   "gancho": "O Nino tocando violão de brinquedo na garagem pra dez cadeiras vazias.",
-   "fonte": "https://quenty.com.br/resumo/19-dezembro-2026/liniker-na-fonte-nova-video-do-estadio-vazio-apos-o-show-vira-treta-sobre-publico-em-salvador"
-  },
-  {
-   "conta": "cidade.semregra",
-   "nota": 1,
-   "titulo": "A fama de 30 dias",
-   "gancho": "Um homem de óculos escuros acenando no aeroporto, e todo mundo passando reto.",
-   "fonte": "https://quenty.com.br/resumo/19-dezembro-2026/sergio-hondjakoff-campeao-de-a-fazenda-18-passa-sem-ser-reconhecido-em-aeroporto-e-video-vira-assunto"
+  "data": "2026-12-20",
+  "atualizado": "2026-12-20T07:49:00-03:00",
+  "arquivo": "tendencias/2026-12-20.md",
+  "temas": [
+    {
+      "conta": "nino",
+      "nota": 6,
+      "titulo": "As cantoras da janela",
+      "gancho": "Duas senhoras em janelas vizinhas cantando juntas, cada uma com um microfone de escova.",
+      "fonte": "https://tribunadonorte.com.br/natal/leia-e-sonia-dupla-viraliza-nas-redes-sociais-com-cancoes-catolicas/"
+    },
+    {
+      "conta": "cidade.semregra",
+      "nota": 5,
+      "titulo": "A régua dos maridos",
+      "gancho": "Um marido saindo de casa com um buquê gigante e, nas janelas, os outros maridos suando.",
+      "fonte": "https://quenty.com.br/resumo/19-dezembro-2026/malu-borges-e-a-bronca-no-marido-por-causa-de-richarlison-a-polemica-com-belle-kinzel-vira-meme-de-nota-de-repudio"
+    },
+    {
+      "conta": "nino",
+      "nota": 4,
+      "titulo": "A corrente da vó",
+      "gancho": "Um bilhete na porta do Nino: \"Se ignorar, terá o pior Natal da vida\".",
+      "fonte": "https://quenty.com.br/resumo/19-dezembro-2026/gatinhos-dancando-no-natal-2026-video-vira-ameaca-de-pior-natal-da-vida-para-quem-ignorar"
+    },
+    {
+      "conta": "cidade.semregra",
+      "nota": 3,
+      "titulo": "O sorriso do primeiro encontro",
+      "gancho": "Um casal num restaurante, os dois fazendo a careta mais feia do mundo ao mesmo tempo.",
+      "fonte": "https://quenty.com.br/resumo/19-dezembro-2026/foto-sorrindo-antes-do-date-video-de-rapaz-com-caninos-protuberantes-vira-debate-sobre-sorriso-e-aparencia"
+    },
+    {
+      "conta": "nino",
+      "nota": 2,
+      "titulo": "Show sem cadeira vazia",
+      "gancho": "O Nino tocando violão de brinquedo na garagem pra dez cadeiras vazias.",
+      "fonte": "https://quenty.com.br/resumo/19-dezembro-2026/liniker-na-fonte-nova-video-do-estadio-vazio-apos-o-show-vira-treta-sobre-publico-em-salvador"
+    },
+    {
+      "conta": "cidade.semregra",
+      "nota": 1,
+      "titulo": "A fama de 30 dias",
+      "gancho": "Um homem de óculos escuros acenando no aeroporto, e todo mundo passando reto.",
+      "fonte": "https://quenty.com.br/resumo/19-dezembro-2026/sergio-hondjakoff-campeao-de-a-fazenda-18-passa-sem-ser-reconhecido-em-aeroporto-e-video-vira-assunto"
+    }
+  ],
+  "roteirista": {
+    "data": "2026-12-20",
+    "usados": [
+      "Cidade: régua dos maridos, amigo secreto do ex, lugar da sogra, segredo da virada (Natal/Ano-Novo)",
+      "Pior Pai: temporada 2, ceia e destroca de Natal",
+      "Roça: vela da janela, nome errado, espantalho, poço que responde (Natal na roça)",
+      "Nino: Regra 59, a loja de devolver o ano (28/12)"
+    ]
   }
- ]
 }
