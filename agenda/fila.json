@@ -2858,6 +2858,81 @@
           "status": "pendente"
         }
       }
+    },
+    {
+      "id": "roca-r12",
+      "quando": "2026-12-21T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R12-na-roca-da-vo-a-vela-da-janela-parte1.mp4",
+      "titulo": "Na roça da vó: A vela da janela (parte 1)",
+      "legenda": "Eu apaguei a vela da janela. E alguém começou a chorar no bananal 🕯️🌙 Parte 1\n\nNa sua família, tem alguma vela que ninguém pode apagar?\n\n#terror #roça #causo #natal #vó",
+      "comentario": "Na sua família tem alguma vela que ninguém pode apagar?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "roca-r16",
+      "quando": "2026-12-25T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R16-na-roca-da-vo-o-espantalho-parte1.mp4",
+      "titulo": "Na roça da vó: O espantalho (parte 1)",
+      "legenda": "O espantalho do milharal vira sozinho toda noite. Meu primo virou ele pra estrada 🌽🌙 Parte 1\n\nNa sua família, tem alguma coisa que ninguém pode tirar do lugar?\n\n#terror #roça #causo #natal #vó",
+      "comentario": "Tem alguma coisa na casa da sua vó que ninguém pode mexer?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "roca-r18",
+      "quando": "2026-12-27T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R18-na-roca-da-vo-o-poco-que-responde-parte1.mp4",
+      "titulo": "Na roça da vó: O poço que responde (parte 1)",
+      "legenda": "Perto do poço ninguém faz pergunta. Porque ele responde. E nunca erra 🪣🌙 Parte 1\n\nNa sua família, tem algum lugar onde ninguém pode fazer pergunta?\n\n#terror #roça #causo #vó",
+      "comentario": "Que pergunta você teria coragem de fazer pro poço?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "p18-acordei-como-o-pior-pai-ep18",
+      "quando": "2026-12-27T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/P18-acordei-como-o-pior-pai-ep18.mp4",
+      "titulo": "Acordei como o pior pai, ep. 18",
+      "legenda": "Último dia antes da destroca. A caçula fez um pedido que mudou tudo 🌙\n\nVocê destrocava mesmo assim? Sim ou não?\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "Você destrocava mesmo assim? Sim ou não?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
+    },
+    {
+      "id": "p19-acordei-como-o-pior-pai-ep19",
+      "quando": "2026-12-28T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/P19-acordei-como-o-pior-pai-ep19.mp4",
+      "titulo": "Acordei como o pior pai, ep. 19 (final da temporada 2)",
+      "legenda": "A destroca. O pai que sumiu voltou pro próprio corpo. E os filhos abriram a porta? 🚪❤️ Final da temporada 2\n\nQuer a temporada 3? Sim ou não?\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "Quer a temporada 3? Sim ou não?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
     }
   ]
 }
