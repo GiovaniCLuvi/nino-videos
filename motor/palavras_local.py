@@ -26,7 +26,11 @@ def main():
     else:
         fr = frases_ep(ep)
     p = PROD / ID; mp3 = p / "narracao_bruta.mp3"
-    sil, dur = silencios(mp3)
+    n_ped = sum(len([x for x in re.split(r'(?<=[.!?:;])\s+', f) if x]) for f in fr)
+    for db, d in ((-35, 0.18), (-32, 0.14), (-30, 0.10), (-28, 0.08)):
+        sil, dur = silencios(mp3, db, d)
+        if len(sil) >= n_ped + 1:
+            break
     fala_ini = sil[0][1] if sil and sil[0][0] < 0.05 else 0.0
     fala_fim = sil[-1][0] if sil and sil[-1][1] >= dur - 0.05 else dur
     meio = [s for s in sil if s[0] > fala_ini + 0.3 and s[1] < fala_fim - 0.3]
@@ -36,6 +40,8 @@ def main():
     for i, f in enumerate(fr):
         for s in [x for x in re.split(r'(?<=[.!?:;])\s+', f) if x]:
             ped.append((i, s))
+    if len(meio) < len(ped) - 1:   # poucas pausas: casa só as fronteiras de linha
+        ped = [(i, f) for i, f in enumerate(fr)]
     tam = [len(s) for _, s in ped]; tot = sum(tam); acc = 0; esper = []
     for t in tam[:-1]:
         acc += t; esper.append(fala_ini + (fala_fim - fala_ini) * acc / tot)
