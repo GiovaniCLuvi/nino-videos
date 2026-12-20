@@ -27,9 +27,17 @@
   [
    "2026-12-19",
    4
+  ],
+  [
+   "2026-12-20",
+   4
+  ],
+  [
+   "2026-12-20",
+   4
   ]
  ],
- "posts": 11,
+ "posts": 13,
  "melhores": [
   {
    "titulo": "WhatsApp fecha a porta pras IAs",
@@ -110,63 +118,65 @@
    "nota": 0
   },
   {
-   "titulo": "Sua lista de tarefas tá maior que o dia? 👇\n\nTodo dono de neg",
-   "data": "2026-06-17T22:15:23+0000",
-   "link": "https://www.instagram.com/p/DZtBJFRx7m5/",
+   "titulo": "GPT-6.3 Astra",
+   "data": "2026-12-19T15:05:27+0000",
+   "link": "https://www.instagram.com/p/DhIm_3HGBkC/",
    "formato": "carrossel",
    "pilar": "",
    "cta": "",
-   "alcance": 171,
-   "views": 262,
-   "curtidas": 3,
-   "comentarios": 0,
-   "salvos": 0,
-   "envios": 1,
-   "seguidores_ganhos": null,
-   "taxa_salvar": 0.0,
-   "taxa_enviar": 0.0058,
-   "taxa_curtir": 0.0175,
-   "nota": 0.0349
-  },
-  {
-   "titulo": "Você acredita em algum desses mitos? 👇\n\nA maioria dos donos ",
-   "data": "2026-06-17T21:39:52+0000",
-   "link": "https://www.instagram.com/p/DZs9FO1EVYD/",
-   "formato": "carrossel",
-   "pilar": "",
-   "cta": "",
-   "alcance": 18,
-   "views": 36,
-   "curtidas": 1,
+   "alcance": 1,
+   "views": 3,
+   "curtidas": 0,
    "comentarios": 0,
    "salvos": 0,
    "envios": 0,
    "seguidores_ganhos": null,
    "taxa_salvar": 0.0,
    "taxa_enviar": 0.0,
-   "taxa_curtir": 0.0556,
-   "nota": 0.0556
+   "taxa_curtir": 0.0,
+   "nota": 0
+  },
+  {
+   "titulo": "O que significa GPT",
+   "data": "2026-12-19T22:04:42+0000",
+   "link": "https://www.instagram.com/reel/DhJW7GYBmfN/",
+   "formato": "reel",
+   "pilar": "",
+   "cta": "",
+   "alcance": 1,
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "seguidores_ganhos": null,
+   "taxa_salvar": 0.0,
+   "taxa_enviar": 0.0,
+   "taxa_curtir": 0.0,
+   "nota": 0
   }
  ],
  "grupos": {
   "formato": {
    "reel": {
-    "posts": 2,
-    "alcance_medio": 4,
-    "nota_media": 0.0833
+    "posts": 3,
+    "alcance_medio": 3,
+    "nota_media": 0.0556
    },
    "carrossel": {
-    "posts": 8,
-    "alcance_medio": 34,
-    "nota_media": 0.2002
+    "posts": 9,
+    "alcance_medio": 30,
+    "nota_media": 0.1779
    }
   },
   "pilar": {},
   "cta": {}
  },
- "recomendacoes": [],
+ "recomendacoes": [
+  "No formato, 'carrossel' está indo melhor que 'reel' (9 x 3 posts). Faz mais 'carrossel'."
+ ],
  "comentarios_total": 1,
  "_leia": "Análise diária do @glai.ia (gerada por glai/agentes/analista.py).",
- "atualizado": "2026-12-19T12:35-03:00",
- "metricas_de": "2026-12-19T12:28-03:00"
+ "atualizado": "2026-12-20T12:49-03:00",
+ "metricas_de": "2026-12-20T12:41-03:00"
 }

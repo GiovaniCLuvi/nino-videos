@@ -1,16 +1,16 @@
 {
  "dias_de_fila": 7,
  "ultimo_dia": "2026-12-26",
- "pendentes": 14,
- "postados": 6,
+ "pendentes": 13,
+ "postados": 7,
  "erros": 0,
  "proximo": {
-  "titulo": "Reel 23h47",
-  "quando": "2026-12-20T12:00:00-03:00",
-  "id": "glai-004-reel-23h47"
+  "titulo": "Mensagem de ausência",
+  "quando": "2026-12-20T19:00:00-03:00",
+  "id": "glai-reel-04-mensagem-ausencia"
  },
  "alertas": [],
- "links_conferidos_em": "2026-12-19T12:35-03:00",
+ "links_conferidos_em": "2026-12-20T12:49-03:00",
  "_leia": "Revisão da agenda da Glai (glai/agentes/revisor_agenda.py).",
- "atualizado": "2026-12-20T02:18-03:00"
+ "atualizado": "2026-12-20T12:49-03:00"
 }
