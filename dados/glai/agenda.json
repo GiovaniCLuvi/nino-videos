@@ -1,16 +1,16 @@
 {
  "dias_de_fila": 8,
  "ultimo_dia": "2026-12-26",
- "pendentes": 15,
- "postados": 5,
+ "pendentes": 14,
+ "postados": 6,
  "erros": 0,
  "proximo": {
-  "titulo": "O que significa GPT",
-  "quando": "2026-12-19T19:00:00-03:00",
-  "id": "glai-reel-03-o-que-e-gpt"
+  "titulo": "Reel 23h47",
+  "quando": "2026-12-20T12:00:00-03:00",
+  "id": "glai-004-reel-23h47"
  },
  "alertas": [],
  "links_conferidos_em": "2026-12-19T12:35-03:00",
  "_leia": "Revisão da agenda da Glai (glai/agentes/revisor_agenda.py).",
- "atualizado": "2026-12-19T12:35-03:00"
+ "atualizado": "2026-12-19T21:10-03:00"
 }
