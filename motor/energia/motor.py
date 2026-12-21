@@ -343,7 +343,7 @@ def video(arq):
     import base
     import nino_kit as K
     cab, frases = ler(arq)
-    base.ENERGIA = cab.get("energia", "sim") not in ("nao", "não", "0")
+    base.ENERGIA = cab.get("energia", "nao") in ("sim", "1")   # 21/12: Gio rejeitou o balanco/zoom; fica desligado
     if base.ENERGIA:
         import bonecos_e
         bonecos_e.K["mola"] = max(bonecos_e.K["mola"], 0.6)
