@@ -1,0 +1,53 @@
+# Thread "Ver métricas" 21/12/2026. Remake/parte 2 da Regra 4 (a cara do primo, 37 mil YT). Plano do Gio: só temas campeões.
+id: N63
+saida: N63-a-cara-da-vo.mp4
+regra: 4
+voz: Jonas
+musica: curioso@0 tenso@2 curioso@5 tenso@7 pad_triste@9 leve@11 quente@14 pad_quente@16
+titulo: A cara da vó (Regra 4, parte 2)
+legenda: Regra nº 4, parte 2: quem é comparado fica com a cara do outro. A minha vó não via a própria cara fazia 60 anos 🪞
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #parte2
+comentario: Com quem te comparavam quando você era criança? 🪞
+quando: 2026-12-26T18:00:00-03:00
+redes: instagram tiktok youtube
+---
+Na minha rua, quem é comparado fica com a cara do outro. Essa é a parte dois.
+  > dois NINO PRIMO rua a.expr=surpreso b.expr=surpreso placa="COM QUEM TE COMPARAVAM?" placa_y=470 placa_tam=56 som=whoosh:-30
+Na parte um, eu e o meu primo trocamos de cara, de tanto ouvir "por que você não é igual a ele?".
+  > texto "POR QUE VOCÊ NÃO É" l2="IGUAL A ELE?" cor=preto som=impacto:-30
+Esse Natal, quem começou a mudar foi a minha mãe.
+  > so MAE sala_estar expr=triste
+O nariz dela foi ficando igual ao da tia Rosana. Depois o cabelo.
+  > so MAE sala_estar zoom=1.7 expr=surpreso
+  >@0.5 so ROSANA sala_estar zoom=1.7 expr=neutro
+Porque toda ligação da vó terminava igual: "Por que você não é organizada igual a sua irmã?"
+  > so VO sala_estar expr=serio segura=telefone_mao fala="Igual a sua irmã..."
+Eu fui falar com a vó. Expliquei a regra e pedi pra ela parar.
+  > dois NINO VO sala_estar a.expr=serio a.anim=fala b.expr=neutro
+Ela riu. "E por que você acha que eu tenho essa cara?"
+  > so VO sala_estar zoom=1.8 expr=riso fala="Por que eu tenho essa cara?"
+Ela tirou do armário uma foto de quando tinha a minha idade.
+  > so ZINHA_MENINA quarto_vo expr=riso noite=0.2 placa="A VÓ COM 9 ANOS" placa_y=1700 som=gaveta_fecha:-32
+Não era ela. Era uma menina completamente diferente.
+  > so NINO sala_estar zoom=1.8 expr=surpreso som=impacto:-30
+A cara que a vó tem hoje é da irmã dela, a tia Olga. A bisavó comparou as duas a vida inteira.
+  > texto "A CARA DA VÓ" l2="ERA DA IRMÃ DELA" cor=verm som=carimbo:-30
+Sessenta anos sem ver a própria cara no espelho.
+  > so VO quarto_vo expr=triste anim=suspira
+Na ceia, eu fiz uma regra nova lá em casa: quem comparar alguém, lava a louça da noite inteira.
+  > texto "COMPAROU?" l2="LAVA A LOUÇA" cor=preto som=carimbo:-30
+Ninguém comparou ninguém. Nem o meu tio.
+  > mesa sala_jantar VO MAE ROSANA TIO toalha=verde
+De madrugada, a minha mãe acordou com o nariz dela de volta.
+  > so MAE quarto_mae expr=riso anim=maos_rosto noite=0.3
+Mas às seis da manhã, a vó me chamou no banheiro, chorando.
+  > so VO quarto_vo expr=choro
+Pela primeira vez em sessenta anos, a cara no espelho era a dela.
+  > so VO quarto_vo zoom=1.8 expr=riso anim=maos_rosto fx=brilhos som=brilho:-30
+Ela disse que tinha esquecido como era bonita.
+  > so VO quarto_vo expr=riso fala="Eu tinha esquecido."
+Com quem te comparavam quando você era criança?
+  > pergunta "Com quem te/comparavam quando você/era criança?" sala_estar

@@ -1,0 +1,50 @@
+# Thread "Ver métricas" 21/12/2026. Remake/parte 2 da Regra 5 (o tamanho da professora, 28 mil YT). Plano do Gio: só temas campeões.
+id: N64
+saida: N64-a-ultima-aula.mp4
+regra: 5
+voz: Jonas
+musica: curioso@0 pad_triste@2 tenso@4 leve@6 quente@9 quente@13 pad_quente@15
+titulo: A última aula (Regra 5, parte 2)
+legenda: Regra nº 5, parte 2: cada professor tem o tamanho do que te ensinou. No último dia da dona Marta, ela não cabia mais na escola 📏
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #professor #parte2
+comentario: Qual professor é gigante pra você? Escreve o nome dele 📏
+quando: 2026-12-27T18:00:00-03:00
+redes: instagram tiktok youtube
+---
+Na minha rua, cada professor tem o tamanho do que te ensinou. Essa é a parte dois.
+  > lugar escola placa="QUAL PROFESSOR É GIGANTE PRA VOCÊ?" placa_y=470 placa_tam=48 som=sinal_escola:-30
+Pra minha turma, a dona Marta é do tamanho de uma caneta.
+  > objeto caneta s=5 som=pop:-30
+E sexta foi o último dia dela. Ela vai se aposentar.
+  > so PROFESSORA sala_aula expr=triste s=0.55
+Ela arrumou a mesa sozinha e disse que ninguém ia lembrar dela.
+  > so PROFESSORA sala_aula expr=triste segura=caixa_mao fala="Ninguém vai lembrar."
+Então eu e o meu pai passamos a noite batendo de porta em porta.
+  > dois NINO PAI rua_noite a.expr=serio b.expr=serio a.segura=lanterna som=passos:-34
+Com uma pergunta só: a dona Marta foi sua professora?
+  > so NINO casa_porta expr=pensativo fala="Ela foi sua professora?" som=campainha:-30
+No sábado, a gente levou ela pro pátio de olhos fechados.
+  > so PROFESSORA patio_escola expr=neutro anim=tapa_olhos
+Quando ela abriu, tinha cento e doze pessoas lá.
+  > grupo patio_escola PREFEITO ENFERMEIRA VALDIR ZE CIDA PAI expr=riso placa="112 PESSOAS" placa_y=1700 som=palmas:-30
+E pra cada um que chegava perto, ela crescia um pouco.
+  > so PROFESSORA patio_escola expr=surpreso fx=brilhos som=magia_sobe:-30
+Pro padeiro, que aprendeu a fazer conta com ela, ela batia no ombro.
+  > dois ZE PROFESSORA patio_escola a.expr=riso b.expr=riso
+Pro meu pai, que só aprendeu a ler com onze anos, ela batia no teto.
+  > dois PAI PROFESSORA patio_escola a.expr=choro b.expr=riso b.s=1.35 fx=coracoes ono="GIGANTE!"
+No fim, ela tava tão grande que não cabia mais no pátio. Teve que ficar no meio da rua.
+  > lugar rua placa="GRANDE DEMAIS" placa_y=1700 som=vizinhos_oh:-32
+Aí chegou uma senhora de bengala, de noventa anos.
+  > so VO rua expr=riso segura=bengala
+Ela foi a professora da dona Marta, setenta anos atrás.
+  > texto "A PROFESSORA" l2="DA PROFESSORA" cor=rosa som=brilho:-30
+E a dona Marta, gigante, se ajoelhou na frente dela. Porque pra ela, aquela senhora era maior que o céu.
+  > dois PROFESSORA VO rua a.expr=choro b.expr=riso a.anim=maos_peito fx=coracoes som=coracao:-30
+Todo professor pequeno é gigante pra alguém.
+  > texto "PROFESSOR PEQUENO" l2="É GIGANTE PRA ALGUÉM" cor=preto
+Qual professor é gigante pra você? Escreve o nome dele aqui.
+  > pergunta "Qual professor é/gigante pra você?" sala_aula
