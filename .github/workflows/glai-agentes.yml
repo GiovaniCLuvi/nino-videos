@@ -49,6 +49,12 @@ jobs:
         if: env.DIARIO == 'true'
         continue-on-error: true
         run: python glai/agentes/analista.py
+      - name: Observador de referências (o que funciona em outros perfis)
+        if: env.DIARIO == 'true'
+        continue-on-error: true
+        run: python glai/agentes/observador.py
+        env:
+          COFRE_CHAVE: ${{ secrets.COFRE_CHAVE }}
       - name: Radar de empresas
         if: env.DIARIO == 'true'
         continue-on-error: true
