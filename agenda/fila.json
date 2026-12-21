@@ -2140,13 +2140,27 @@
       "comentario": "Quem já faltou alguma coisa por você? 💛",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-21T18:07-03:00",
+          "id": "17918396565583903",
+          "link": "https://www.instagram.com/reel/DhOZ4wcNmsL/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-21T18:07-03:00",
+          "id": "6b2994fbc57684a935343a01",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         },
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-21T18:07-03:00",
+          "id": "Mnm8l3gJrSI",
+          "link": "https://youtube.com/shorts/Mnm8l3gJrSI",
+          "privacidade": "public"
         }
       }
     },
@@ -2690,7 +2704,13 @@
       "comentario": "A, contava pra esposa dele, ou B, guardava o segredo?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-21T18:07-03:00",
+          "id": "6b299511999ac0f4e453613e",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       },
       "tiktok_conta": "cidade.semregra"
@@ -2774,7 +2794,13 @@
       "comentario": "Você aceitava trocar de novo? Sim ou não?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-21T18:07-03:00",
+          "id": "6b29952135457b4ccb07ed73",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": null
         }
       },
       "tiktok_conta": "opiorpai.darua",
