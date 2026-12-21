@@ -8,13 +8,13 @@
  },
  "por_palavra": {},
  "pendentes": [],
- "atualizado": "2026-12-20T20:24-03:00",
+ "atualizado": "2026-12-21T16:33-03:00",
  "ultima_rodada": {
   "respondidos": 0,
   "avisos": [
    "A Meta conta comentários que a API não entrega (app em modo de desenvolvimento só mostra quem tem papel no app)"
   ],
-  "posts": 14,
+  "posts": 16,
   "posts_com_comentario": 1,
   "comentarios_segundo_a_meta": 1,
   "comentarios_entregues": 0
