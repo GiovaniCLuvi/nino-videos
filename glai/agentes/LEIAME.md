@@ -13,10 +13,17 @@ O escritório em pixel-art que mostra todos eles: `docs/escritorio-glai.html` (1
 | Revisor da agenda | `revisor_agenda.py` | 15 min (rápido) e 7h40 (abre os links) | Confere os posts da Glai: JPEG, legenda, hashtags, horário, id repetido, fila acabando e **toda chamada "comenta X" com X configurado**. | `dados/glai/agenda.json` |
 | Radar de empresas | `radar.py` | 7h40 | Olha só quem comentou ou chamou no direct, consulta o perfil público pela API oficial (Business Discovery) e marca "negócio", "talvez" ou "pessoa" (conta comercial, site, contato na bio, palavra de ramo). Não manda mensagem pra ninguém. A lista com nomes fica **criptografada** em `dados/glai/radar.enc` e abre em `docs/radar-glai.html` com a senha do cofre (COFRE_CHAVE). | `dados/glai/radar.json` (só contagem) |
 | Pesquisador | `pesquisador.py` | 7h40 | Lê feeds RSS (Google Notícias, OpenAI, Google, Tecnoblog, Canaltech, Olhar Digital), dá nota por tema e sugere a pauta do dia, com fonte. Banco de pautas que não envelhecem: `banco-pautas.json`. | `dados/glai/ideias.json` |
+| Observador de referências | `observador.py` | 7h40 | "Rola o Instagram" pela API oficial (Business Discovery, sem login, sem curtir nem comentar): lê os últimos 25 posts de cada perfil de IA/tecnologia em `config.json > referencias`, acha os posts **fora da curva** (2x ou mais o engajamento normal daquele perfil) e compara com os normais e com os do @glai.ia: formato, horário, gancho (1ª linha), número, pergunta, "você". Tenta também o topo de hashtags (só funciona se a Meta liberar o recurso de conteúdo público). | `dados/glai/referencias.json` |
 | Analista | `analista.py` | 7h40 | Lê as métricas do @glai.ia (já puxadas pelo robô às 7h17) e ranqueia posts por envios/salvamentos por alcance. Só compara grupos com 3+ posts. | `dados/glai/analise.json` |
 
 Todos atualizam `dados/glai/agentes.json` (estado de cada um, lido pelo escritório). O repositório é público:
 nenhum arquivo guarda @, nome ou texto de quem comentou, só contagens e ids embaralhados.
+
+## Análise semanal de ganchos (Claude, toda segunda)
+O Observador junta os números; quem **olha as capas** é uma tarefa agendada do Claude, toda segunda de manhã.
+Ela baixa as capas dos posts fora da curva e as do @glai.ia, compara o que tem nas deles e não tem nas nossas
+(primeira imagem do carrossel e primeiro frame do Reel), escreve o relatório em `dados/glai/ganchos/AAAA-MM-DD.md`
+e ajusta as capas e ganchos dos posts da semana seguinte na fila, via PR com merge.
 
 ## Palavras-chave
 Ficam em `config.json` (pode editar). Cada palavra tem o link, o texto da DM e as respostas públicas.

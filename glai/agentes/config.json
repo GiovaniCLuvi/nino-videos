@@ -110,5 +110,29 @@
    ],
    "resposta": "A Glai cria atendentes de IA pro WhatsApp de negócios locais: responde na hora, tira dúvida de preço e horário e agenda. Quando precisa de gente, passa pra você. Qual é o teu negócio?"
   }
- ]
+ ],
+ "_referencias": "Perfis que o Observador lê todo dia (só contas comerciais/criador aparecem na API). Pode trocar à vontade. hashtags só funcionam se a Meta liberar o recurso de conteúdo público.",
+ "referencias": {
+  "perfis": [
+   "anatex",
+   "jonylan",
+   "tonyventuratecnologia",
+   "marcelaluzzio",
+   "alvaromachadodias",
+   "umaiahumana",
+   "kadubaracho",
+   "tecmundo",
+   "canaltech",
+   "olhardigital",
+   "tecnoblog",
+   "sebrae",
+   "openai"
+  ],
+  "posts_por_perfil": 25,
+  "hashtags": [
+   "inteligenciaartificial",
+   "chatgpt",
+   "dicasdeia"
+  ]
+ }
 }
