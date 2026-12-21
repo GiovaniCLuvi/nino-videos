@@ -1,6 +1,6 @@
 # Energia (21/12/2026)
 
-Camada que deixa os vídeos do motor agitados como os do Vitinho. Ligada por padrão no motor; para desligar num roteiro, ponha `energia: nao` no cabeçalho.
+Camada que deixa os vídeos do motor agitados como os do Vitinho. DESLIGADA por padrão (21/12: o Gio achou o balanço e o zoom horríveis, dá ânsia). Só liga com `energia: sim`. Não usar câmera nervosa.
 
 Cópia de segurança. Os arquivos em uso ficam em `/mnt/project-files/fabrica/estudio/` (energia.py, base.py, cena.py) e `.../estudio/motor/motor.py`.
 
