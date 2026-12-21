@@ -1,58 +1,49 @@
 {
-  "data": "2026-12-20",
-  "atualizado": "2026-12-20T07:49:00-03:00",
-  "arquivo": "tendencias/2026-12-20.md",
-  "temas": [
-    {
-      "conta": "nino",
-      "nota": 6,
-      "titulo": "As cantoras da janela",
-      "gancho": "Duas senhoras em janelas vizinhas cantando juntas, cada uma com um microfone de escova.",
-      "fonte": "https://tribunadonorte.com.br/natal/leia-e-sonia-dupla-viraliza-nas-redes-sociais-com-cancoes-catolicas/"
-    },
-    {
-      "conta": "cidade.semregra",
-      "nota": 5,
-      "titulo": "A régua dos maridos",
-      "gancho": "Um marido saindo de casa com um buquê gigante e, nas janelas, os outros maridos suando.",
-      "fonte": "https://quenty.com.br/resumo/19-dezembro-2026/malu-borges-e-a-bronca-no-marido-por-causa-de-richarlison-a-polemica-com-belle-kinzel-vira-meme-de-nota-de-repudio"
-    },
-    {
-      "conta": "nino",
-      "nota": 4,
-      "titulo": "A corrente da vó",
-      "gancho": "Um bilhete na porta do Nino: \"Se ignorar, terá o pior Natal da vida\".",
-      "fonte": "https://quenty.com.br/resumo/19-dezembro-2026/gatinhos-dancando-no-natal-2026-video-vira-ameaca-de-pior-natal-da-vida-para-quem-ignorar"
-    },
-    {
-      "conta": "cidade.semregra",
-      "nota": 3,
-      "titulo": "O sorriso do primeiro encontro",
-      "gancho": "Um casal num restaurante, os dois fazendo a careta mais feia do mundo ao mesmo tempo.",
-      "fonte": "https://quenty.com.br/resumo/19-dezembro-2026/foto-sorrindo-antes-do-date-video-de-rapaz-com-caninos-protuberantes-vira-debate-sobre-sorriso-e-aparencia"
-    },
-    {
-      "conta": "nino",
-      "nota": 2,
-      "titulo": "Show sem cadeira vazia",
-      "gancho": "O Nino tocando violão de brinquedo na garagem pra dez cadeiras vazias.",
-      "fonte": "https://quenty.com.br/resumo/19-dezembro-2026/liniker-na-fonte-nova-video-do-estadio-vazio-apos-o-show-vira-treta-sobre-publico-em-salvador"
-    },
-    {
-      "conta": "cidade.semregra",
-      "nota": 1,
-      "titulo": "A fama de 30 dias",
-      "gancho": "Um homem de óculos escuros acenando no aeroporto, e todo mundo passando reto.",
-      "fonte": "https://quenty.com.br/resumo/19-dezembro-2026/sergio-hondjakoff-campeao-de-a-fazenda-18-passa-sem-ser-reconhecido-em-aeroporto-e-video-vira-assunto"
-    }
-  ],
-  "roteirista": {
-    "data": "2026-12-20",
-    "usados": [
-      "Cidade: régua dos maridos, amigo secreto do ex, lugar da sogra, segredo da virada (Natal/Ano-Novo)",
-      "Pior Pai: temporada 2, ceia e destroca de Natal",
-      "Roça: vela da janela, nome errado, espantalho, poço que responde (Natal na roça)",
-      "Nino: Regra 59, a loja de devolver o ano (28/12)"
-    ]
+ "data": "2026-12-21",
+ "atualizado": "2026-12-21T07:49:00-03:00",
+ "arquivo": "tendencias/2026-12-21.md",
+ "temas": [
+  {
+   "conta": "nino",
+   "nota": 6,
+   "titulo": "O primeiro abraço",
+   "gancho": "O Nino com uma medalha de lata correndo pelo meio da festa, direto pro pai.",
+   "fonte": "https://quenty.com.br/resumo/20-dezembro-2026/serginho-hondjakoff-abraca-o-pai-apos-vencer-a-fazenda-18-e-o-reencontro-vira-assunto-nas-redes"
+  },
+  {
+   "conta": "cidade.semregra",
+   "nota": 5,
+   "titulo": "A tatuagem que some",
+   "gancho": "O nome \"RICARDO\" no braço dela sumindo letra por letra.",
+   "fonte": "https://piauihoje.com/noticias/entretenimento/viraliza-video-em-que-mulher-tatua-nome-de-namorado-e-descobre-que-ele-e-casado-423110.html"
+  },
+  {
+   "conta": "nino",
+   "nota": 4,
+   "titulo": "A arara do seu Zé",
+   "gancho": "Uma arara voando colada na bicicleta do seu Zé da padaria, todo dia às 6h.",
+   "fonte": "https://portalgo020.com.br/2026/12/arara-acompanha-tutor-durante-passeio-de-moto-e-registro-chama-a-atencao-veja-video.html"
+  },
+  {
+   "conta": "cidade.semregra",
+   "nota": 3,
+   "titulo": "O telão dos gastos",
+   "gancho": "Um telão na praça com \"ELE: R$ 4.312\" e o casal olhando de boca aberta.",
+   "fonte": "https://quenty.com.br/resumo/20-dezembro-2026/farmacia-revela-quanto-cada-funcionario-ja-gastou-na-propria-loja-e-video-vira-assunto-o-salario-volta-tudo"
+  },
+  {
+   "conta": "nino",
+   "nota": 2,
+   "titulo": "O tio que abre o presente",
+   "gancho": "O tio rasgando o papel de presente do aniversariante antes dele.",
+   "fonte": "https://quenty.com.br/resumo/20-dezembro-2026/leonardo-abre-presente-de-aniversario-de-funcionaria-antes-dela-e-video-divide-opinioes-na-internet"
+  },
+  {
+   "conta": "cidade.semregra",
+   "nota": 1,
+   "titulo": "Sete dias pra dizer sim",
+   "gancho": "Uma sala inteira entupida de buquês gigantes e um relógio na parede marcando \"DIA 7\".",
+   "fonte": "https://quenty.com.br/resumo/20-dezembro-2026/virginia-fonseca-e-o-bilionario-de-dubai-apos-buques-gigantes-ele-aparece-comprando-joias"
   }
+ ]
 }
