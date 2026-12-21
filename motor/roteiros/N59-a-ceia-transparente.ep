@@ -1,0 +1,98 @@
+# Thread "Fazer o Nino ganhar seguidores" 16/12/2026. Regra nº 56 (pesquisa 16/12, Nino 3, Natal).
+id: N59
+saida: N59-a-ceia-transparente.mp4
+regra: 56
+voz: Jonas
+pecas: natal,linha
+energia: firme
+musica: tenso@0 curioso@2 tenso@4 curioso@7 pad_triste@11 tenso@12 pad_quente@15 quente@16 leve@18
+titulo: A ceia transparente
+legenda: Regra nº 56: na minha rua, quem mexe no celular durante o jantar fica transparente. No Natal, a minha família inteira sumiu da mesa 📱
+legenda:
+legenda: Na sua família, quem ia sumir primeiro?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #natal #nino
+comentario: Na sua família, quem ia sumir primeiro? 👻
+quando: 2026-12-25T18:00:00-03:00
+redes: instagram tiktok
+---
+Na minha rua, quem mexe no celular durante o jantar fica transparente.
+  > mesa sala_jantar NINO NINO.expr=surpreso item=celular_flutua@250,1250,1.4;celular_flutua@830,1250,1.4 som=ov_notif:-30 placa="CELULAR NA MESA?" placa_y=470 placa_ini=0.02
+  >@0.22 objeto celular s=2.6 cor=azul flash=540,960,0.0,0.9
+  >@0.48 lugar sala_jantar item=celular_flutua@540,1150,1.5 degraus=540,1150,1.6
+  >@0.68 so NINO sala_jantar expr=medo anim=maos_rosto pop=linha.exclama@830,600,0.5,0.05 placa="TRANSPARENTE" placa_y=470 placa_cor=azul placa_ini=0.02
+No Natal, a minha família inteira sumiu da mesa.
+  > mesa sala_jantar MAE VO PAI NINO expr=riso fx=brilhos
+  >@0.26 objeto arvore_natal s=1.5 cor=verde flash=540,700,0.0,1.0
+  >@0.54 lugar sala_jantar item=celular_flutua@250,1200,1.5;celular_flutua@540,1150,1.5;celular_flutua@830,1200,1.5 ono="CADÊ TODO MUNDO?" som=notificacao:-30@0.55
+Só ficaram os celulares boiando em cima das cadeiras. E os garfos mexendo sozinhos.
+  > objeto celular_flutua s=4 som=notificacao:-32
+  >@0.25 lugar sala_jantar item=celular_flutua@250,1200,1.5;celular_flutua@540,1150,1.5;celular_flutua@830,1200,1.5 degraus=540,1150,1.5
+  >@0.59 objeto garfo s=4 som=louca:-34@0.6
+  >@0.80 objeto garfo s=3 cor=roxo pop=garfo@300,700,1.2,0.05;garfo@780,1300,1.2,0.1
+Eu era o único que dava pra ver.
+  > so NINO sala_jantar zoom=1.8 expr=triste item=arvore_natal@860,1100,0.9
+  >@0.42 so NINO sala_jantar expr=triste destaca=540,1100,330,0.0 afasta=540,1100,1.5
+Aqui a regra tem um detalhe: você some pelo tempo que ficou olhando a tela.
+  > so NINO sala_jantar expr=serio anim=aponta_cima pop=linha.exclama@830,600,0.5,0.05
+  >@0.26 texto "VOCÊ SOME PELO TEMPO/QUE OLHOU A TELA" cor=preto tam=78 som=letra_plin:-30@0.27
+  >@0.68 objeto celular s=2.6 cor=azul pop=linha.relogio_corre@540,1450,0.8,0.05
+A minha prima ia voltar em dez minutos. A minha mãe, em uma hora.
+  > lugar sala_jantar item=celular_flutua@540,1150,1.6 placa="PRIMA" placa_y=470 placa_ini=0.02
+  >@0.30 texto "10 MINUTOS" cor=azul tam=110 pop=linha.relogio_corre@540,1300,1.0,0.05
+  >@0.60 lugar sala_jantar item=celular_flutua@540,1150,1.6 placa="MÃE" placa_y=470 placa_ini=0.02
+  >@0.79 texto "1 HORA" cor=roxo tam=120 pop=linha.relogio_corre@540,1300,1.0,0.05
+E o meu pai, ninguém sabia. Ele tava transparente desde terça.
+  > lugar sala_jantar item=celular_flutua@540,1150,1.6 placa="PAI" placa_y=470 placa_ini=0.02 pop=linha.interroga@540,700,0.9,0.1
+  >@0.20 texto "???" cor=preto tam=150
+  >@0.47 so NINO sala_jantar expr=medo anim=treme som=impacto:-30@0.48 degraus=540,1000,1.4
+  >@0.71 texto "DESDE TERÇA" cor=verm tam=100 flash=540,960,0.0,1.0
+Então eu peguei a caixa do panetone.
+  > so NINO sala_jantar expr=serio anim=aponta
+  >@0.37 objeto caixa_panetone s=4 som=papel_amassa:-30@0.38 flash=540,960,0.05,1.1
+Fui de cadeira em cadeira e guardei os celulares, um por um.
+  > anda NINO sala_jantar de=e expr=serio segura=caixa_panetone som=passos:-34
+  >@0.40 so NINO sala_jantar expr=serio segura=caixa_panetone item=celular_flutua@820,900,0.8
+  >@0.56 objeto caixa_panetone s=3.2 voa=celular@1200,300,540,900,1.0,0.0,0.4 som=pop:-32@0.57
+  >@0.80 objeto caixa_panetone s=3.2 voa=celular@-100,300,540,900,1.0,0.0,0.4 som=pop:-32@0.81
+A primeira a voltar foi a minha vó. Ela nem tinha celular. Só tinha vergonha de ficar sozinha.
+  > so VO sala_jantar expr=surpreso fx=brilhos flash=540,1000,0.02,1.2 som=magia_sobe:-30
+  >@0.35 so VO sala_jantar expr=pensativo pop=x_vermelho@820,560,0.8,0.05 placa="SEM CELULAR" placa_y=470 placa_ini=0.02
+  >@0.61 so VO sala_jantar expr=vergonha anim=maos_rosto degraus=540,1000,1.4
+Depois a prima. Depois a minha mãe, ainda com o dedo deslizando no ar.
+  > so PRIMA sala_jantar expr=surpreso flash=540,1000,0.02,1.0 som=magia_sobe:-32
+  >@0.29 so MAE sala_jantar expr=vergonha anim=aponta flash=540,1000,0.02,1.0 som=magia_sobe:-32@0.3
+  >@0.54 so MAE sala_jantar expr=vergonha anim=aponta zoom=2.4
+A ceia esfriou. E o meu pai não voltava.
+  > objeto prato s=2.6 cor=azul placa="ESFRIOU" placa_y=470 placa_cor=azul placa_ini=0.02
+  >@0.48 mesa sala_jantar VO MAE PRIMA NINO expr=triste noite=0.2 som=relogio_tique:-32@0.5
+  >@0.71 lugar sala_jantar item=celular_flutua@540,1150,1.5 cinza=1 escuro=0.5 placa="PAI" placa_y=470 placa_cor=preto placa_ini=0.02
+Até que eu fiz a única coisa que tinha sobrado.
+  > so NINO sala_jantar zoom=1.8 expr=serio
+  >@0.49 so NINO sala_jantar expr=serio degraus=540,1000,1.5
+Coloquei o meu próprio celular na caixa. E sentei do lado da cadeira vazia.
+  > objeto celular s=2.8 cor=amarelo placa="O MEU" placa_y=470 placa_ini=0.02
+  >@0.30 objeto caixa_panetone s=3.2 voa=celular@540,200,540,900,1.0,0.0,0.4 som=pop:-32@0.31
+  >@0.57 so NINO sala_jantar expr=triste sentado=sim segura=caixa_panetone
+  >@0.78 lugar sala_jantar degraus=540,1250,1.5 escuro=0.4
+Comecei a contar pra cadeira como tinha sido o meu ano.
+  > so NINO sala_jantar expr=calmo anim=fala sentado=sim
+  >@0.36 so NINO sala_jantar expr=riso anim=bracos_cima sentado=sim pop=linha.nuvem_balanca@540,480,1.0,0.05
+  >@0.72 so NINO sala_jantar expr=calmo anim=fala zoom=2.4
+No meio da história, a cadeira riu.
+  > lugar sala_jantar empurra=540,1150,1.15
+  >@0.58 lugar sala_jantar ono="HA HA" som=risadinha:-30@0.59 flash=540,1100,0.0,1.0
+E o meu pai foi aparecendo, devagar. Ele tava ali o tempo todo. Só ninguém tinha falado com ele.
+  > so PAI sala_jantar expr=choro fx=brilhos flash=540,1000,0.05,1.3 som=magia_sobe:-30
+  >@0.30 so NINO sala_jantar expr=surpreso anim=maos_rosto pop=linha.exclama@830,600,0.5,0.05
+  >@0.43 dois NINO PAI sala_jantar a.expr=surpreso b.expr=choro fx=brilhos
+  >@0.72 so PAI sala_jantar expr=choro degraus=540,1000,1.4
+  >@0.87 dois NINO PAI sala_jantar a.anim=abraco_d b.anim=abraco_e a.expr=riso b.expr=choro fx=coracoes
+Na sua família, quem ia sumir primeiro?
+  > pergunta "Na sua família,/quem ia sumir/primeiro?" sala_estar
+Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome.
+  > so NINO rua expr=riso anim=acena placa="ME CONTA NOS COMENTÁRIOS" placa_tam=56 placa_ini=0.02 som=pop:-30
+  >@0.52 objeto caixa_panetone s=3.2 flash=540,960,0.0,1.0
+  >@0.83 so NINO rua expr=riso anim=aponta degraus=540,1000,1.35

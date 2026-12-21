@@ -2,6 +2,8 @@
 id: N63
 saida: N63-a-cara-da-vo.mp4
 regra: 4
+pecas: linha
+energia: firme
 voz: Jonas
 musica: curioso@0 tenso@2 curioso@5 tenso@7 pad_triste@9 leve@11 quente@14 pad_quente@16
 titulo: A cara da vó (Regra 4, parte 2)
@@ -15,39 +17,80 @@ quando: 2026-12-26T18:00:00-03:00
 redes: instagram tiktok youtube
 ---
 Na minha rua, quem é comparado fica com a cara do outro. Essa é a parte dois.
-  > dois NINO PRIMO rua a.expr=surpreso b.expr=surpreso placa="COM QUEM TE COMPARAVAM?" placa_y=470 placa_tam=56 som=whoosh:-30
+  > dois NINO PRIMO rua a.expr=surpreso b.expr=surpreso placa="COM QUEM TE COMPARAVAM?" placa_y=470 placa_tam=56 placa_ini=0.02 som=whoosh:-30
+  >@0.24 so NINO rua expr=surpreso anim=maos_rosto flash=540,1000,0.0,1.0
+  >@0.44 so PRIMO rua expr=surpreso anim=maos_rosto degraus=540,1000,1.4
+  >@0.66 so NINO rua expr=riso anim=acena placa="PARTE 2" placa_y=470 placa_ini=0.02 flash=540,470,0.0,0.8
 Na parte um, eu e o meu primo trocamos de cara, de tanto ouvir "por que você não é igual a ele?".
-  > texto "POR QUE VOCÊ NÃO É" l2="IGUAL A ELE?" cor=preto som=impacto:-30
+  > dois NINO PRIMO rua a.expr=riso b.expr=riso placa="PARTE 1" placa_y=470 placa_ini=0.02
+  >@0.32 dois NINO PRIMO rua a.expr=surpreso b.expr=surpreso fx=brilhos flash=540,1000,0.0,1.2
+  >@0.56 so VO sala_estar expr=serio anim=aponta
+  >@0.72 texto "POR QUE VOCÊ NÃO É" l2="IGUAL A ELE?" cor=preto tam=84 som=impacto:-30@0.73
 Esse Natal, quem começou a mudar foi a minha mãe.
-  > so MAE sala_estar expr=triste
+  > lugar sala_estar pop=arvore_natal@820,1330,2.2,0.0 flash=820,1050,0.05,1.0
+  >@0.36 so MAE sala_estar expr=triste
+  >@0.70 so MAE sala_estar expr=triste degraus=540,1000,1.5
 O nariz dela foi ficando igual ao da tia Rosana. Depois o cabelo.
-  > so MAE sala_estar zoom=1.7 expr=surpreso
-  >@0.5 so ROSANA sala_estar zoom=1.7 expr=neutro
+  > so MAE sala_estar zoom=1.7 expr=surpreso degraus=540,1050,1.7 circulo=540,1060,110,0.6
+  >@0.33 so MAE sala_estar zoom=1.7 expr=surpreso flash=540,1060,0.0,0.8
+  >@0.45 so ROSANA sala_estar zoom=1.7 expr=neutro placa="TIA ROSANA" placa_y=470 placa_ini=0.02
+  >@0.69 so MAE sala_estar zoom=1.7 expr=surpreso anim=maos_rosto flash=540,850,0.05,1.0 pop=linha.exclama@830,600,0.5,0.05
 Porque toda ligação da vó terminava igual: "Por que você não é organizada igual a sua irmã?"
-  > so VO sala_estar expr=serio segura=telefone_mao fala="Igual a sua irmã..."
+  > objeto telefone_mao s=2.6 cor=roxo som=telefone:-32
+  >@0.24 so VO sala_estar expr=serio segura=telefone_mao
+  >@0.56 so VO sala_estar expr=serio segura=telefone_mao fala="Igual a sua irmã..."
+  >@0.83 so MAE sala_estar expr=triste cinza=1 escuro=0.4
 Eu fui falar com a vó. Expliquei a regra e pedi pra ela parar.
-  > dois NINO VO sala_estar a.expr=serio a.anim=fala b.expr=neutro
+  > anda NINO sala_estar de=e expr=serio
+  >@0.36 dois NINO VO sala_estar a.expr=serio a.anim=fala b.expr=neutro
+  >@0.66 so NINO sala_estar expr=serio anim=nega placa="PARA, VÓ" placa_y=470 placa_ini=0.02
 Ela riu. "E por que você acha que eu tenho essa cara?"
-  > so VO sala_estar zoom=1.8 expr=riso fala="Por que eu tenho essa cara?"
+  > so VO sala_estar expr=riso flash=540,1000,0.0,0.7
+  >@0.36 so VO sala_estar zoom=1.8 expr=riso fala="Por que eu tenho essa cara?"
+  >@0.72 so VO sala_estar expr=serio degraus=540,1000,1.5
 Ela tirou do armário uma foto de quando tinha a minha idade.
-  > so ZINHA_MENINA quarto_vo expr=riso noite=0.2 placa="A VÓ COM 9 ANOS" placa_y=1700 som=gaveta_fecha:-32
+  > lugar quarto_vo degraus=540,1100,1.5 som=gaveta_fecha:-32
+  >@0.41 objeto foto s=3.0 cor=creme flash=540,960,0.0,1.1
+  >@0.62 so ZINHA_MENINA quarto_vo expr=riso noite=0.2 placa="A VÓ COM 9 ANOS" placa_y=470 placa_ini=0.02
 Não era ela. Era uma menina completamente diferente.
-  > so NINO sala_estar zoom=1.8 expr=surpreso som=impacto:-30
+  > so NINO sala_estar zoom=1.8 expr=surpreso som=impacto:-30 pop=linha.interroga@830,600,0.6,0.05
+  >@0.26 so VO quarto_vo expr=neutro
+  >@0.44 so ZINHA_MENINA quarto_vo expr=riso noite=0.2 degraus=540,1000,1.4
+  >@0.69 so NINO sala_estar expr=surpreso anim=maos_rosto zoom=2.4 flash=540,1000,0.0,0.8
 A cara que a vó tem hoje é da irmã dela, a tia Olga. A bisavó comparou as duas a vida inteira.
-  > texto "A CARA DA VÓ" l2="ERA DA IRMÃ DELA" cor=verm som=carimbo:-30
+  > so VO quarto_vo expr=neutro degraus=540,1000,1.5
+  >@0.25 texto "A CARA DA VÓ" l2="ERA DA IRMÃ DELA" cor=verm tam=90 som=carimbo:-30@0.26
+  >@0.41 so OLGA quarto_vo expr=riso placa="TIA OLGA" placa_y=470 placa_ini=0.02
+  >@0.56 texto "A BISAVÓ" l2="COMPARAVA AS DUAS" cor=preto tam=96
+  >@0.75 dois ZINHA_MENINA OLGA quarto_vo a.expr=triste b.expr=riso cinza=1 placa="A VIDA INTEIRA" placa_y=470 placa_cor=preto placa_ini=0.02
 Sessenta anos sem ver a própria cara no espelho.
-  > so VO quarto_vo expr=triste anim=suspira
+  > texto "60 ANOS" cor=preto tam=130
+  >@0.35 so VO quarto_vo expr=triste anim=suspira cinza=1 escuro=0.5
+  >@0.61 texto "NO ESPELHO" cor=roxo tam=110 pop=linha.interroga@540,1300,1.0,0.1
 Na ceia, eu fiz uma regra nova lá em casa: quem comparar alguém, lava a louça da noite inteira.
-  > texto "COMPAROU?" l2="LAVA A LOUÇA" cor=preto som=carimbo:-30
+  > mesa sala_jantar VO MAE ROSANA NINO toalha=verde expr=neutro
+  >@0.20 so NINO sala_jantar expr=serio anim=aponta_cima placa="REGRA NOVA" placa_y=470 placa_ini=0.02 flash=540,470,0.0,0.8
+  >@0.47 texto "COMPAROU?" cor=preto tam=120
+  >@0.70 texto "LAVA A LOUÇA" l2="DA NOITE INTEIRA" cor=azul tam=90 pop=prato@540,1350,1.2,0.05 som=carimbo:-30@0.71
 Ninguém comparou ninguém. Nem o meu tio.
   > mesa sala_jantar VO MAE ROSANA TIO toalha=verde
+  >@0.37 so VO sala_jantar expr=serio pop=boca_zipada@820,600,0.9,0.05
+  >@0.68 so TIO sala_jantar expr=pensativo anim=cruza pop=boca_zipada@820,600,0.9,0.05
 De madrugada, a minha mãe acordou com o nariz dela de volta.
-  > so MAE quarto_mae expr=riso anim=maos_rosto noite=0.3
+  > objeto despertador cor=roxo s=1.6 placa="MADRUGADA" placa_y=470 placa_cor=roxo placa_ini=0.02
+  >@0.31 so MAE quarto_mae expr=sono noite=0.4
+  >@0.59 so MAE quarto_mae expr=riso anim=maos_rosto noite=0.3 flash=540,1060,0.02,1.0 degraus=540,1050,1.6 circulo=540,1060,110,0.7
 Mas às seis da manhã, a vó me chamou no banheiro, chorando.
-  > so VO quarto_vo expr=choro
+  > objeto despertador cor=amarelo s=1.6 placa="6 DA MANHÃ" placa_y=470 placa_ini=0.02
+  >@0.39 so NINO_PIJ quarto_noite expr=surpreso noite=0.2 pop=linha.exclama@830,600,0.5,0.05
+  >@0.62 so VO quarto_vo expr=choro anim=maos_rosto
 Pela primeira vez em sessenta anos, a cara no espelho era a dela.
-  > so VO quarto_vo zoom=1.8 expr=riso anim=maos_rosto fx=brilhos som=brilho:-30
+  > texto "NO ESPELHO" cor=roxo tam=110
+  >@0.29 texto "60 ANOS" cor=preto tam=130 pop=x_vermelho@540,1000,1.6,0.05
+  >@0.61 so VO quarto_vo zoom=1.8 expr=riso anim=maos_rosto fx=brilhos flash=540,1000,0.0,1.3 som=brilho:-30@0.62
+  >@0.85 so VO quarto_vo expr=riso destaca=540,1000,300,0.0
 Ela disse que tinha esquecido como era bonita.
   > so VO quarto_vo expr=riso fala="Eu tinha esquecido."
+  >@0.63 so VO quarto_vo expr=riso anim=maos_peito degraus=540,1000,1.4 fx=coracoes
 Com quem te comparavam quando você era criança?
   > pergunta "Com quem te/comparavam quando você/era criança?" sala_estar
