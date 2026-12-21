@@ -1,0 +1,92 @@
+# Thread "Fazer o Nino ganhar seguidores" 16/12/2026. Regra nº 58 (pesquisa 16/12, Nino 4: dinheiro em casa).
+id: N61
+saida: N61-quem-ganha-mais-cresce.mp4
+regra: 58
+voz: Jonas
+pecas: natal,linha
+energia: firme
+musica: tenso@0 curioso@1 pad_triste@2 tenso@4 pad_triste@6 tenso@8 curioso@10 quente@13 leve@15
+titulo: Quem ganha mais cresce
+legenda: Regra nº 58: na minha rua, quem ganha mais dinheiro em casa fica mais alto. A minha mãe bate no teto. O meu pai cabe na gaveta 📏
+legenda:
+legenda: Na sua casa, quem ia bater no teto?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #nino
+comentario: Na sua casa, quem ia bater no teto? 📏
+quando: 2026-12-27T18:00:00-03:00
+redes: instagram tiktok
+---
+Na minha rua, quem ganha mais dinheiro em casa fica mais alto.
+  > dois MAE PAI_MINI sala_estar a.s=1.45 a.expr=surpreso b.s=0.45 b.expr=vergonha placa="QUEM GANHA MAIS CRESCE" placa_y=470 placa_ini=0.02 som=magia_sobe:-30
+  >@0.27 objeto contas s=2.4 cor=verde flash=540,960,0.02,1.0
+  >@0.56 dois MAE PAI_MINI sala_estar a.s=1.45 a.expr=surpreso b.s=0.45 b.expr=vergonha afasta=540,900,1.5
+  >@0.78 dois MAE PAI_MINI sala_estar a.s=1.6 a.expr=riso b.s=0.45 b.expr=vergonha flash=380,500,0.0,1.0
+A minha mãe bate no teto. O meu pai cabe na gaveta.
+  > dois MAE NINO sala_estar a.s=1.6 a.expr=vergonha b.expr=surpreso som=impacto:-32
+  >@0.22 dois MAE NINO sala_estar a.s=1.6 a.expr=vergonha b.expr=surpreso degraus=380,400,1.6 circulo=380,330,200,0.6
+  >@0.53 dois NINO PAI_MINI cozinha_dia a.expr=surpreso b.s=0.4 b.expr=vergonha som=gaveta_fecha:-30@0.6
+  >@0.75 dois NINO PAI_MINI cozinha_dia a.expr=surpreso b.s=0.4 b.expr=vergonha degraus=740,1450,1.8 circulo=740,1480,170,0.4
+Não foi sempre assim. Em março, o meu pai perdeu o emprego. E foi encolhendo um pouco por semana.
+  > dois MAE PAI sala_estar a.expr=riso b.expr=riso placa="ANTES" placa_y=470 placa_ini=0.02 fx=coracoes
+  >@0.23 texto "MARÇO" cor=roxo tam=120
+  >@0.43 so PAI rua expr=triste segura=caixa_escritorio cinza=1 escuro=0.4 placa="PERDEU O EMPREGO" placa_y=470 placa_cor=preto placa_ini=0.02
+  >@0.64 so PAI sala_estar expr=triste s=0.8
+  >@0.78 so PAI_MINI sala_estar expr=triste s=0.6 flash=540,1300,0.0,0.8
+  >@0.88 dois NINO PAI_MINI sala_estar a.expr=triste b.s=0.5 b.expr=triste som=apito_triste:-32
+Primeiro, ele parou de alcançar o armário. Depois, a maçaneta.
+  > dois NINO PAI_MINI corredor_casa a.expr=triste b.s=0.5 b.expr=triste b.anim=aponta_cima
+  >@0.31 lugar corredor_casa degraus=540,700,1.5 pop=x_vermelho@540,700,1.0,0.6 placa="O ARMÁRIO" placa_y=470 placa_ini=0.02
+  >@0.58 so PAI_MINI casa_porta expr=triste s=0.45 anim=aponta_cima
+  >@0.79 lugar casa_porta degraus=640,1150,1.8 circulo=640,1150,140,0.6 placa="A MAÇANETA" placa_y=470 placa_ini=0.02
+A minha mãe pegou dois empregos. E foi subindo.
+  > so MAE sala_estar expr=serio s=1.25
+  >@0.32 texto "2 EMPREGOS" cor=verde tam=110 flash=540,800,0.02,1.0
+  >@0.68 dois MAE NINO sala_estar a.s=1.5 a.expr=sono b.expr=triste som=magia_sobe:-32@0.69
+Ela tinha que entrar em casa abaixada. E não conseguia mais abraçar a gente.
+  > so MAE casa_porta expr=triste s=1.6
+  >@0.26 so MAE casa_porta expr=triste s=1.6 degraus=540,500,1.5
+  >@0.52 dois MAE NINO sala_estar a.s=1.6 a.expr=triste b.expr=triste b.anim=bracos_cima
+  >@0.77 so NINO sala_estar expr=triste anim=bracos_cima cinza=1 escuro=0.4
+No meu aniversário, ela deu os parabéns lá de cima. Que nem aviso de aeroporto.
+  > objeto bolo s=2.4 cor=rosa flash=540,960,0.02,1.0 placa="MEU ANIVERSÁRIO" placa_y=470 placa_ini=0.02
+  >@0.27 dois MAE NINO sala_estar a.s=1.6 a.expr=triste b.expr=triste fala_a="Parabéns, filho!"
+  >@0.67 objeto aviao s=2.6 cor=ceu placa="ATENÇÃO, PASSAGEIROS" placa_y=470 placa_tam=56 placa_ini=0.02
+  >@0.86 so NINO sala_estar expr=triste degraus=540,1000,1.4
+E o meu pai passava o dia escondido, com vergonha do tamanho.
+  > lugar quarto_pai noite=0.2 empurra=540,1300,1.15
+  >@0.38 so PAI_MINI quarto_pai expr=vergonha noite=0.2 anim=maos_rosto
+  >@0.62 so PAI_MINI quarto_pai expr=vergonha noite=0.2 anim=maos_rosto degraus=540,1400,1.6 cinza=1
+Até que, numa noite, eu ouvi a minha mãe ligando pro chefe.
+  > lugar sala_noite noite=0.4 placa="NUMA NOITE" placa_y=470 placa_cor=roxo placa_ini=0.02
+  >@0.32 so NINO_PIJ corredor_casa_noite expr=surpreso noite=0.3 pop=linha.exclama@830,600,0.5,0.05
+  >@0.66 so MAE sala_noite expr=pensativo segura=celular s=1.5 noite=0.3 som=telefone:-32@0.67
+Ela queria ganhar menos.
+  > so MAE sala_noite expr=serio segura=celular s=1.5 noite=0.3 degraus=540,700,1.4
+  >@0.36 texto "ELA QUERIA/GANHAR MENOS" cor=preto som=impacto:-30@0.37 flash=540,800,0.02,1.0
+Largou um dos empregos. E desceu um palmo.
+  > texto "2 EMPREGOS" cor=verde tam=110 pop=x_vermelho@540,1000,1.4,0.15
+  >@0.56 so MAE sala_estar expr=aliviado s=1.25 som=whoosh:-32@0.57 flash=540,700,0.0,1.0
+E o meu pai começou a fazer bolo pra fora. Subiu um palmo.
+  > so PAI cozinha_dia expr=riso s=0.8 segura=bolo
+  >@0.38 objeto bolo s=2.6 cor=rosa flash=540,960,0.02,1.0 placa="BOLO PRA FORA" placa_y=470 placa_ini=0.02
+  >@0.70 so PAI cozinha_dia expr=riso s=1.0 anim=bracos_cima flash=540,1100,0.0,1.1 som=magia_sobe:-32@0.71
+Ninguém na rua entendia. Lá em casa todo mundo tava ganhando menos.
+  > grupo rua VIZ1 VIZ2 VIZ3 expr=surpreso som=vizinhos_oh:-32 pop=linha.interroga@540,520,0.8,0.05
+  >@0.40 objeto contas s=2.4 cor=verde afasta=540,960,1.5
+  >@0.66 texto "GANHANDO" l2="MENOS" cor=verm tam=110
+Mas, pela primeira vez, os dois tinham o mesmo tamanho.
+  > so NINO sala_estar expr=surpreso pop=linha.exclama@830,600,0.5,0.05
+  >@0.34 dois MAE PAI sala_estar a.expr=riso b.expr=riso som=coracao:-32@0.5 flash=540,800,0.05,1.2
+  >@0.72 dois MAE PAI sala_estar a.expr=riso b.expr=riso degraus=540,850,1.3 fx=coracoes
+E cabiam os dois no sofá. Comigo no meio.
+  > objeto sofa_frente s=1.6 cor=azul flash=540,960,0.0,0.9
+  >@0.40 grupo sala_estar MAE NINO PAI expr=riso MAE.anim=abraco_d PAI.anim=abraco_e fx=coracoes
+  >@0.68 grupo sala_estar MAE NINO PAI expr=riso MAE.anim=abraco_d PAI.anim=abraco_e fx=coracoes degraus=560,1250,1.5
+Na sua casa, quem ia bater no teto?
+  > pergunta "Na sua casa,/quem ia bater/no teto?" sala_estar
+Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome.
+  > so NINO rua expr=riso anim=acena placa="ME CONTA NOS COMENTÁRIOS" placa_tam=56 placa_ini=0.02 som=pop:-30
+  >@0.50 objeto contas s=2.4 cor=verde flash=540,960,0.0,1.0
+  >@0.82 so NINO rua expr=riso anim=aponta degraus=540,1000,1.35

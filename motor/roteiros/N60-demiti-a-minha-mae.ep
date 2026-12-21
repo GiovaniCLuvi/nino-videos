@@ -1,0 +1,98 @@
+# Thread "Fazer o Nino ganhar seguidores" 16/12/2026. Regra nº 57 (pesquisa 16/12, Nino 2, puxa a Regra 22).
+id: N60
+saida: N60-demiti-a-minha-mae.mp4
+regra: 57
+voz: Jonas
+pecas: natal,linha
+energia: firme
+musica: tenso@0 curioso@1 leve@3 curioso@4 tenso@6 pad_triste@9 curioso@10 quente@13 leve@15
+titulo: Demiti a minha mãe
+legenda: Regra nº 57: na minha rua, os filhos podem demitir os pais uma vez por ano. Eu demiti a minha mãe. Erro 📝
+legenda:
+legenda: Se você pudesse demitir alguém da sua família, quem seria?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #mae #nino
+comentario: Se você pudesse demitir alguém da sua família, quem seria? 😅
+quando: 2026-12-26T18:00:00-03:00
+redes: instagram tiktok
+---
+Na minha rua, os filhos podem demitir os pais. Uma vez por ano. Eu demiti a minha mãe.
+  > so NINO rua expr=serio anim=aponta placa="FILHO DEMITE PAI" placa_y=470 placa_ini=0.02 som=whoosh:-30
+  >@0.29 objeto papel_carimbo s=2.6 cor=creme flash=540,960,0.02,1.0 som=carimbo:-28@0.3
+  >@0.56 texto "1 VEZ" l2="POR ANO" cor=roxo tam=120
+  >@0.77 so MAE_CASA cozinha_dia expr=surpreso placa="DEMITIDA" placa_cor=verm placa_y=470 placa_ini=0.02 som=carimbo:-26@0.78 degraus=540,1000,1.4
+Foi por causa de um videogame. Ela me deixou de castigo, e eu fui no cartório.
+  > objeto controle_game s=3 cor=azul flash=540,960,0.02,1.0
+  >@0.43 so MAE_CASA sala_estar expr=bravo anim=aponta placa="DE CASTIGO" placa_y=470 placa_ini=0.02
+  >@0.74 so NINO cartorio expr=bravo segura=controle_game degraus=540,1000,1.4
+Carimbaram na hora. Mãe demitida, com aviso prévio de zero dias.
+  > lugar cartorio degraus=540,1100,1.6 som=carimbo:-26@0.1
+  >@0.32 texto "MÃE DEMITIDA" cor=verm tam=110 flash=540,800,0.0,1.0 som=carimbo:-26@0.33
+  >@0.52 texto "AVISO PRÉVIO" l2="0 DIAS" cor=preto tam=100
+  >@0.74 texto "0" cor=verm tam=220 pop=x_vermelho@540,800,1.6,0.05
+No dia seguinte, ela não acordou ninguém. Sentou no sofá e leu um livro.
+  > objeto despertador cor=amarelo s=1.6 placa="NO DIA SEGUINTE" placa_y=470 placa_ini=0.02
+  >@0.23 so NINO_PIJ quarto_noite expr=sono noite=0.2 pop=linha.zzz_pula@740,640,1.2,0.05
+  >@0.55 so MAE_CASA sala_estar expr=calmo sentado=sim segura=caderno
+  >@0.78 so MAE_CASA sala_estar expr=riso sentado=sim segura=caderno degraus=540,1050,1.4 fx=brilhos
+A gente se atrasou. O pão queimou. A Lara foi pra escola de chinelo.
+  > objeto despertador cor=verm s=1.6 placa="ATRASADOS" placa_y=470 placa_cor=verm placa_ini=0.02 som=relogio_tique:-30
+  >@0.28 objeto pao_queimado s=4 som=fritura:-32@0.3 flash=540,960,0.0,0.8
+  >@0.57 so LARA escola expr=vergonha segura=chinelo
+  >@0.76 so LARA escola expr=vergonha degraus=540,1500,1.8 circulo=540,1700,200,0.6
+Eu não achava o uniforme. Nem a lancheira. Nem a minha meia esquerda.
+  > so NINO quarto_dia expr=medo anim=maos_rosto som=gaveta_fecha:-32
+  >@0.28 objeto camisa_botao s=2.6 cor=azul pop=linha.interroga@820,600,0.6,0.05
+  >@0.43 objeto lancheira s=4 cor=verde pop=linha.interroga@820,600,0.6,0.05
+  >@0.67 objeto meia s=3 cor=roxo pop=linha.interroga@820,600,0.6,0.05 placa="A ESQUERDA" placa_y=470 placa_ini=0.02
+Na quarta, a dona Cida bateu lá em casa.
+  > texto "QUARTA" cor=roxo tam=120
+  >@0.34 anda CIDA casa_porta de=d expr=riso som=campainha:-30@0.5
+Ela queria contratar a minha mãe. Pra ser mãe dos filhos dela.
+  > so CIDA casa_porta expr=riso anim=aponta
+  >@0.31 objeto curriculo s=4 cor=creme flash=540,960,0.0,0.9 placa="CONTRATA-SE MÃE" placa_y=470 placa_ini=0.02
+  >@0.54 dois CIDA MAE_CASA casa_porta a.expr=riso b.expr=surpreso fala_a="Começa segunda?"
+  >@0.79 so NINO casa_porta expr=medo anim=maos_rosto pop=linha.exclama@830,600,0.5,0.05
+E a minha mãe disse que ia pensar.
+  > so MAE_CASA casa_porta expr=pensativo pop=linha.interroga@830,600,0.6,0.05
+  >@0.41 so MAE_CASA casa_porta zoom=1.8 expr=pensativo ono="VOU PENSAR..." degraus=540,1000,1.4
+Eu corri pro cartório. Recontratar pode. Mas tem uma condição.
+  > anda NINO rua de=e expr=medo som=passos:-30
+  >@0.21 so NINO cartorio expr=medo anim=treme
+  >@0.51 texto "RECONTRATAR" l2="PODE" cor=verde tam=100 flash=540,800,0.02,0.9
+  >@0.67 texto "MAS..." cor=preto tam=150
+O filho tem que mandar um currículo. Pra vaga de filho.
+  > so NINO cartorio expr=surpreso pop=linha.exclama@830,600,0.5,0.05
+  >@0.33 objeto curriculo s=5
+  >@0.64 objeto curriculo s=5 placa="VAGA: FILHO" placa_y=470 placa_ini=0.02 degraus=540,960,1.4 circulo=540,470,300,0.5
+Eu escrevi tudo o que eu sabia fazer. Coube em duas linhas.
+  > so NINO quarto_noite expr=pensativo segura=caneta noite=0.3
+  >@0.37 objeto curriculo s=5 empurra=540,960,1.1
+  >@0.64 texto "2 LINHAS" cor=verm tam=120
+  >@0.80 so NINO quarto_noite expr=vergonha segura=caneta noite=0.3 cinza=1
+Então eu escrevi o que eu ia aprender. Lavar a louça. Não ser grosso. Achar a minha meia sozinho.
+  > so NINO quarto_noite expr=serio segura=caneta noite=0.3 flash=820,560,0.0,0.8 pop=lampada@820,560,0.8,0.0
+  >@0.37 objeto prato s=2.6 cor=azul placa="LAVAR A LOUÇA" placa_y=470 placa_ini=0.02 som=risco_caneta:-32@0.38
+  >@0.55 objeto boca_zipada s=2.4 cor=rosa placa="NÃO SER GROSSO" placa_y=470 placa_ini=0.02 som=risco_caneta:-32@0.56
+  >@0.75 objeto meia s=3 cor=roxo placa="ACHAR A MEIA SOZINHO" placa_y=470 placa_tam=60 placa_ini=0.02 som=risco_caneta:-32@0.76
+Entreguei pra ela de manhã, junto com um café.
+  > anda NINO cozinha_dia de=e expr=vergonha segura=xicara
+  >@0.40 objeto xicara s=3.2 cor=creme flash=540,960,0.02,0.8
+  >@0.61 dois NINO MAE_CASA cozinha_dia a.segura=xicara a.expr=vergonha b.expr=surpreso
+Ela leu. Leu de novo. E disse que eu tava contratado. Com período de experiência.
+  > so MAE_CASA cozinha_dia expr=pensativo segura=curriculo
+  >@0.20 so MAE_CASA cozinha_dia expr=surpreso segura=curriculo degraus=540,1000,1.4
+  >@0.39 texto "CONTRATADO!" cor=verde tam=120 flash=540,800,0.0,1.2 som=carimbo:-26@0.4
+  >@0.74 so MAE_CASA cozinha_dia expr=riso fala="Período de experiência."
+Faz trinta dias. Eu ainda não achei a meia. Mas a louça tá limpa.
+  > texto "30 DIAS" cor=roxo tam=120
+  >@0.40 objeto meia s=3 cor=roxo pop=x_vermelho@540,960,1.4,0.1
+  >@0.74 so NINO cozinha_dia expr=riso anim=lava som=louca:-32@0.75 fx=brilhos
+Se você pudesse demitir alguém da sua família, quem seria?
+  > pergunta "Se você pudesse demitir/alguém da sua família,/quem seria?" sala_estar
+Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome.
+  > so NINO rua expr=riso anim=acena placa="ME CONTA NOS COMENTÁRIOS" placa_tam=56 placa_ini=0.02 som=pop:-30
+  >@0.52 objeto papel_carimbo s=2.6 cor=creme flash=540,960,0.0,1.0
+  >@0.82 so NINO rua expr=riso anim=aponta degraus=540,1000,1.35
