@@ -22,6 +22,7 @@ RAIO_CLOSE = 250       # raio da cabeca na tela no close (px)
 RAIO_MEDIO = 165
 Y_ROSTO = 800          # altura do rosto na tela nos closes (legenda fica em 1350-1480)
 CHICOTE = 0.10         # s de cada lado do corte com chicote
+FIRME = [True]         # 21/12: Gio odiou balanco/zoom continuo. FIRME = so cortes secos de enquadramento (jump cut + punch-in), camera parada
 
 CAB = []               # cabecas registradas no ultimo desenho: (x, y, raio_tela, fala) em coords de tela-base
 _INV = [None]
@@ -50,14 +51,21 @@ class Camera:
         self.v = video
         self.cache = {}
         self.sub = []                       # por bloco: lista de inicios (tempo global)
+        self.jloc = []                      # por bloco: indice do enquadramento dentro da parte (0 = plano original)
         pal = sorted(a for _, a, _ in video.palavras)
         for (ini, fim, fn, i) in video.blocos:
-            cortes = [ini]
-            if True:
+            partes = getattr(fn, "partes", None)
+            limites = [ini + f * (fim - ini) for f in partes] if partes else [ini]
+            cortes, jl = [], []
+            for n, a0 in enumerate(limites):
+                b0 = limites[n + 1] if n + 1 < len(limites) else fim
+                cortes.append(a0); jl.append(0)
+                if FIRME[0] and not partes and not getattr(fn, "atores", None):
+                    continue
                 for a in pal:
-                    if a - cortes[-1] >= SUB_MIN and fim - a >= SUB_FIM:
-                        cortes.append(a)
-            self.sub.append(cortes)
+                    if a > a0 and a - cortes[-1] >= SUB_MIN and b0 - a >= SUB_FIM:
+                        cortes.append(a); jl.append(jl[-1] + 1)
+            self.sub.append(cortes); self.jloc.append(jl)
         # palavras de impacto (terminam com !) -> tremida
         self.tremidas = [a for w, a, b in video.palavras if w.strip().endswith("!")]
 
@@ -74,13 +82,31 @@ class Camera:
         _INV[0] = None
         return list(CAB)
 
-    def enquadra(self, k, j, t0):
+    def enquadra(self, k, jg, t0, j):
         """(fx, fy, z, tx, ty): leva o ponto (fx,fy) da tela-base para (tx,ty) com zoom z."""
-        chave = (k, j)
+        chave = (k, jg)
         if chave in self.cache:
             return self.cache[chave]
         res = (W / 2, H / 2, 1.0, W / 2, H / 2)
-        if j > 0 and not getattr(self.v.blocos[k][2], "atores", None):    # texto, objeto, lugar: soco de zoom alternado
+        fnb = self.v.blocos[k][2]
+        sem_ator = not getattr(fnb, "atores", None) and not getattr(fnb, "partes", None)
+        if FIRME[0] and j > 0:
+            hs = [h for h in self.cabecas(k, t0 + 0.05) if -100 < h[0] < W + 100 and -100 < h[1] < H + 100]
+            if hs:                                              # jump cut: punch-in parado no rosto (alterna close / medio)
+                falam = [h for h in hs if h[3]]
+                alvo = (falam or hs)[(j - 1) % len(falam or hs)] if len(hs) >= 2 and j % 2 == 1 else None
+                if alvo is None and len(hs) == 1:
+                    alvo = hs[0]
+                if alvo is not None:
+                    raio = RAIO_CLOSE if j % 2 == 1 else RAIO_MEDIO
+                    z = min(1.9, max(1.15, raio / max(20, alvo[2])))
+                    res = (alvo[0], alvo[1], z, W / 2, Y_ROSTO if j % 2 == 1 else Y_ROSTO + 80)
+                else:
+                    xs = [h[0] for h in hs]; ys = [h[1] for h in hs]
+                    res = ((min(xs) + max(xs)) / 2, sum(ys) / len(ys), 1.15, W / 2, Y_ROSTO + 120)
+            self.cache[chave] = res
+            return res
+        if j > 0 and sem_ator:    # texto, objeto, lugar: soco de zoom alternado
             res = (W / 2, 760, 1.0 + (0.28 if j % 2 == 1 else 0.12), W / 2, 760)
         elif j > 0:
             hs = self.cabecas(k, t0 + 0.05)
@@ -115,11 +141,17 @@ class Camera:
         j = max(n for n in range(len(cortes)) if cortes[n] <= tg + 1e-6)
         a = cortes[j]; b = cortes[j + 1] if j + 1 < len(cortes) else fim
         u = (tg - a) / max(0.3, b - a)
-        fx, fy, z, tx, ty = self.enquadra(k, j, a)
+        fx, fy, z, tx, ty = self.enquadra(k, j, a, self.jloc[k][j])
+        if FIRME[0]:
+            if tg - a < 0.12 and (j > 0 or k > 0):
+                z *= 1 + 0.03 * (1 - ease((tg - a) / 0.12))
+            tx = min(max(tx, W - z * (W - fx)), z * fx); ty = min(max(ty, H - z * (H - fy)), z * fy)
+            m = cairo.Matrix(); m.translate(tx, ty); m.scale(z, z); m.translate(-fx, -fy)
+            return m
         z *= 1.035 + 0.045 * ease(u)                                   # zoom lento continuo
         if tg - a < 0.2 and (j > 0 or k > 0):                         # soco no corte
             z *= 1 + 0.06 * (1 - ease((tg - a) / 0.2))
-        if not getattr(self.v.blocos[k][2], "atores", None):          # sem boneco: pulsa no ritmo da fala
+        if not FIRME[0] and not getattr(self.v.blocos[k][2], "atores", None):  # sem boneco: pulsa
             z *= 1 + 0.025 * abs(math.sin(tg * 4.2))
         rot = 0.010 * math.sin(tg * 0.9 + k * 1.7) + 0.004 * math.sin(tg * 2.3)
         dx = 5 * math.sin(tg * 2.1 + k) + 2.5 * math.sin(tg * 5.3)
@@ -154,6 +186,9 @@ class Camera:
         k = max(n for n in range(len(bl)) if bl[n][0] <= tg + 1e-6)
         # chicote nos cortes de frase impares (os outros ficam com corte seco + soco)
         alvo = None
+        if FIRME[0]:
+            self.desenha(cr, k, tg)
+            return
         if k + 1 < len(bl) and bl[k + 1][0] - tg < CHICOTE and (k + 1) % 2 == 1:
             alvo = (k, (CHICOTE - (bl[k + 1][0] - tg)) / CHICOTE, 1)        # saindo
         elif k > 0 and tg - bl[k][0] < CHICOTE and k % 2 == 1:
@@ -175,6 +210,8 @@ class Camera:
 
 def mexe_ator(kw, t, sem, sentado=False):
     """Movimento secundario constante dos bonecos (aditivo, nao estraga as poses)."""
+    if FIRME[0]:
+        return kw
     f = 1.0 if kw.get("fala") else 0.45
     kw["cab"] = kw.get("cab", 0.0) + 6 * f * math.sin(t * 3.4 + sem) + 2 * math.sin(t * 7.1 + sem)
     kw["inclina"] = kw.get("inclina", 0.0) + 2.6 * f * math.sin(t * 2.2 + sem * 1.3)

@@ -178,6 +178,34 @@ def efeitos_comuns(kw, cam_mundo=True):
                   "brilhos": lambda: C.brilhos(540, 800, 160), "impacto": lambda: C.impacto(540, 900),
                   "escurece": lambda: C.escurece(0.5), "zzz": lambda: C.zzz(700, 700), "suor": lambda: C.gotas_suor(650, 820),
                   "luz": lambda: C.luz_quente(540, 700), "anel": lambda: kit.anel(540, 900, 160, 0.3)}[nome]())
+    from cena import tela as _tela
+    for it in filter(None, kw.get("pop", "").split(";")):            # pop=peca@x,y,s,ini[,fim]  (tela, entra pulando e fica se mexendo)
+        nome, _, posi = it.rpartition("@")
+        v = [float(q) for q in posi.split(",")]
+        x, y, sc, ini = v[0], v[1], v[2] if len(v) > 2 else 1.0, v[3] if len(v) > 3 else 0.1
+        fim = v[4] if len(v) > 4 else None
+        def fpop(cr, t, d, des=peca(nome), x=x, y=y, sc=sc, ini=ini, fim=fim):
+            if t < ini:
+                return
+            import bonecos_e as BB
+            e = BB.pop(t, ini, 0.3)
+            if fim is not None and t > fim:
+                e *= max(0.0, 1 - (t - fim) / 0.2)
+                if e <= 0: return
+            cr.save(); cr.translate(x, y + 7 * math.sin((t - ini) * 4)); cr.rotate(0.04 * math.sin((t - ini) * 3)); cr.scale(sc * e, sc * e)
+            des(cr, t - ini); cr.restore()
+        f.append(_tela(fpop))
+    for it in filter(None, kw.get("voa", "").split(";")):            # voa=peca@x0,y0,x1,y1,s,ini,dur  (tela, atravessa)
+        nome, _, posi = it.rpartition("@")
+        v = [float(q) for q in posi.split(",")] + [1.0, 0.0, 1.2][len(posi.split(",")) - 4:]
+        x0, y0, x1, y1, sc, ini, du = v[:7]
+        def fvoa(cr, t, d, des=peca(nome), x0=x0, y0=y0, x1=x1, y1=y1, sc=sc, ini=ini, du=du):
+            if t < ini or t > ini + du:
+                return
+            k = (t - ini) / du; k = k * k * (3 - 2 * k)
+            cr.save(); cr.translate(x0 + (x1 - x0) * k, y0 + (y1 - y0) * k - 25 * abs(math.sin((t - ini) * 9)))
+            cr.rotate(0.08 * math.sin((t - ini) * 9)); cr.scale(sc, sc); des(cr, t - ini); cr.restore()
+        f.append(_tela(fvoa))
     mundo = []
     for it in filter(None, kw.get("item", "").split(";")):
         nome, _, pos = it.partition("@")
@@ -282,7 +310,16 @@ def uma_cena(cmd):
     if tipo == "texto":                                # texto "LINHA/LINHA" [l2="..."]
         l1 = pos[1].split("/")
         l2 = kw["l2"].split("/") if kw.get("l2") else None
-        return kit.final_tela(l1, l2, cor=cor(kw.get("cor", "preto")))
+        tam = int(kw.get("tam", 105))
+        base_t = kit.final_tela(l1, l2, cor=cor(kw.get("cor", "preto")), tam1=tam, tam2=tam)
+        if not (fxt or mundo):
+            return base_t
+        def fn_t(cr, t, d, base_t=base_t, extra=fxt + mundo):
+            base_t(cr, t, d)
+            for g in extra:
+                g(cr, t, d)
+        fn_t.tela = True
+        return fn_t
     if tipo == "calendario":                           # calendario SEG,TER,QUA
         return kit.cena(None, [], fx=[fundo_cor(cor(kw.get("cor", "ceu"))), calendario(pos[1].split(","), 540, 860)] + fxt)
     if tipo == "pergunta":                             # pergunta "txt" fundo
@@ -343,8 +380,12 @@ def video(arq):
     import base
     import nino_kit as K
     cab, frases = ler(arq)
-    base.ENERGIA = cab.get("energia", "nao") in ("sim", "1")   # 21/12: Gio rejeitou o balanco/zoom; fica desligado
-    if base.ENERGIA:
+    # 21/12: Gio rejeitou balanco/zoom continuo. "firme" = jump cuts com punch-in parado (tecnica de edicao), sem balanco.
+    modo = cab.get("energia", "nao")
+    base.ENERGIA = modo in ("sim", "1", "firme")
+    import energia
+    energia.FIRME[0] = modo != "sim"
+    if modo == "sim":
         import bonecos_e
         bonecos_e.K["mola"] = max(bonecos_e.K["mola"], 0.6)
     cenas = montar(cab, frases)
