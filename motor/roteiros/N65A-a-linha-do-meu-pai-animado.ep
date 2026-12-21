@@ -18,66 +18,66 @@ redes: instagram tiktok youtube
 ---
 Na minha rua, amizade de verdade vira uma linha presa no dedo. Essa é a parte dois.
   > so NINO rua expr=surpreso anim=aponta_cima placa="QUEM PUXA PRIMEIRO?" placa_y=470 placa_tam=60 som=whoosh:-30
-  >@0.42 lugar rua pop=linha.dedo_linha@200,1000,2.0,0.0;linha.exclama@860,560,0.7,0.4 som=pop:-32@0.45
-  >@0.70 so NINO rua expr=riso anim=acena pop=linha.numero_conta:2@820,640,0.8,0.2 placa="PARTE 2" placa_y=470
+  >@0.42 lugar rua zoom=1.6 y=1150 pop=linha.insert_dedo:nino@330,1150,1.6,0.0 som=pop:-32@0.45
+  >@0.70 so NINO rua expr=riso anim=acena placa="PARTE 2" placa_y=470
 Só que tem uma coisa que eu não contei. Se ninguém puxar a linha por um ano, ela some. Pra sempre.
-  > so NINO rua expr=vergonha anim=maos_rosto pop=linha.interroga@820,680,0.7,0.3
-  >@0.33 lugar rua pop=linha.ampulheta@540,950,2.2,0.0 placa="1 ANO" placa_y=470 som=relogio_tique:-32@0.4
-  >@0.66 texto "1 ANO SEM PUXAR" l2="A LINHA SOME" cor=verm tam=88 pop=linha.dedo_linha_some@250,1250,1.5,0.2 som=carimbo:-30@0.68
+  > so NINO rua expr=vergonha anim=maos_rosto pop=linha.interroga@830,600,0.6,0.3
+  >@0.33 lugar rua zoom=1.6 y=1150 pop=linha.insert_dedo:nino,some@330,1150,1.6,0.0 placa="1 ANO SEM PUXAR..." placa_y=470 placa_tam=60 som=relogio_tique:-32@0.4
+  >@0.66 texto "1 ANO SEM PUXAR" l2="A LINHA SOME" cor=verm tam=88 pop=linha.ampulheta@540,1150,1.3,0.15 som=carimbo:-30@0.68
 E na semana do Natal, eu vi o dedo do meu pai.
-  > lugar sala_estar pop=arvore_natal@540,1000,3.2,0.05;gorro_noel@820,560,1.2,0.5 som=brilho:-34
-  >@0.46 so NINO sala_estar expr=surpreso anim=aponta pop=linha.exclama@820,620,0.5,0.15
+  > lugar sala_estar pop=arvore_natal@820,1330,2.2,0.05 som=brilho:-34
+  >@0.46 so NINO sala_estar expr=surpreso anim=aponta pop=linha.exclama@830,600,0.5,0.15
   >@0.74 so PAI sala_estar expr=serio zoom=1.6
 Tinha uma linha cinza, fininha, quase sumindo.
-  > lugar sala_estar pop=linha.dedo_linha@200,1000,2.0,0.0
-  >@0.62 lugar sala_estar pop=linha.dedo_linha_some@200,1000,2.0,0.0 fx=brilhos som=brilho:-34@0.65
+  > lugar sala_estar zoom=1.7 y=1150 pop=linha.insert_dedo:pai@330,1150,1.6,0.0
+  >@0.62 lugar sala_estar zoom=1.7 y=1150 pop=linha.insert_dedo:pai,some@330,1150,1.6,0.0 fx=brilhos som=brilho:-34@0.65
 Eu perguntei de quem era. Ele disse que de ninguém.
-  > so NINO sala_estar expr=pensativo anim=aponta pop=linha.interroga@820,640,0.7,0.2
+  > so NINO sala_estar expr=pensativo anim=aponta pop=linha.interroga@830,600,0.6,0.2
   >@0.47 so PAI sala_estar expr=serio anim=nega fala="De ninguém."
 De noite, eu fui seguindo a linha pela rua, de lanterna.
   > anda NINO rua_noite de=e expr=medo segura=lanterna som=passos:-34
-  >@0.45 lugar rua_noite pop=linha.linha_corre@540,1150,1.0,0.0 som=whoosh:-34@0.47
+  >@0.45 lugar rua_noite pop=linha.linha_corre@540,1500,1.0,0.0 som=whoosh:-34@0.47
   >@0.73 so NINO rua_noite expr=medo segura=lanterna zoom=2.0
 Ela não ia pra outro estado. Ela parava três ruas depois da praça.
-  > lugar estrada_noite pop=linha.linha_corre@540,1200,1.0,0.0;x_vermelho@540,850,1.4,0.7 som=noite_grilos:-34
-  >@0.42 lugar praca pop=linha.linha_corre@540,1250,1.0,0.0 noite=0.5
-  >@0.70 lugar duas_casas_noite placa="3 RUAS DEPOIS" placa_y=1700 pop=linha.exclama@540,700,0.6,0.15
+  > lugar estrada_noite pop=linha.linha_corre@540,1500,1.0,0.0 som=noite_grilos:-34
+  >@0.42 lugar praca pop=linha.linha_corre@540,1500,1.0,0.0 noite=0.5
+  >@0.70 lugar duas_casas_noite placa="3 RUAS DEPOIS" placa_y=1700
 Na garagem de um homem que conserta bicicleta. O seu Valdir.
-  > lugar garagem_noite pop=bicicleta@540,1150,1.3,0.3;chave_fenda@830,620,1.5,0.8 som=chaves:-34
+  > lugar garagem_noite pop=bicicleta@540,1380,1.3,0.3 som=chaves:-34
   >@0.68 so VALDIR garagem_noite expr=serio segura=chave_fenda placa="SEU VALDIR" placa_y=470
 O melhor amigo do meu pai. Eles brigaram por causa de uma bicicleta, vinte anos atrás.
   > dois PAI VALDIR rua a.expr=riso b.expr=riso a.anim=abraco_d b.anim=abraco_e fx=coracoes
-  >@0.35 dois PAI VALDIR rua a.expr=bravo b.expr=bravo a.anim=aponta b.anim=maos_cintura pop=linha.coracao_partido@540,560,1.2,0.2 som=impacto:-32@0.37
-  >@0.76 texto "20 ANOS" l2="SEM SE FALAR" cor=preto pop=linha.relogio_corre@540,1150,1.5,0.05 som=relogio_tique:-32@0.78
+  >@0.35 dois PAI VALDIR rua a.expr=bravo b.expr=bravo a.anim=aponta b.anim=maos_cintura pop=linha.coracao_partido@560,620,0.8,0.2 som=impacto:-32@0.37
+  >@0.76 texto "20 ANOS" l2="SEM SE FALAR" cor=preto pop=linha.relogio_corre@540,1150,1.3,0.05 som=relogio_tique:-32@0.78
 O dedo do seu Valdir tinha a mesma linha cinza. E as duas tinham só mais um dia.
   > so VALDIR garagem_noite expr=triste anim=suspira
-  >@0.25 lugar garagem_noite pop=linha.dedo_linha@200,1000,2.0,0.0
-  >@0.55 texto "FALTA" l2="1 DIA" cor=verm pop=linha.ampulheta@540,1150,1.5,0.05 som=relogio_tique:-30@0.6
+  >@0.25 lugar garagem_noite zoom=1.7 y=1150 pop=linha.insert_dedo:valdir@330,1150,1.6,0.0
+  >@0.55 texto "FALTA" l2="1 DIA" cor=verm pop=linha.ampulheta@540,1150,1.3,0.05 som=relogio_tique:-30@0.6
 Eu voltei correndo e pedi pro meu pai puxar. Ele disse que não ia ser o primeiro.
   > anda NINO sala_noite de=d expr=medo
   >@0.30 dois NINO PAI sala_noite a.expr=choro a.anim=maos_peito b.expr=serio
   >@0.60 so PAI sala_noite expr=bravo anim=cruza fala="Não vou ser o primeiro."
 Então de madrugada, com ele dormindo, eu peguei o dedo dele e puxei duas vezes.
-  > lugar quarto_pai noite=0.45 pop=linha.zzz_pula@600,850,2.0,0.1;despertador@820,560,1.3,0.3
-  >@0.44 so NINO_PIJ quarto_pai expr=medo noite=0.4 anim=tapa_olhos
-  >@0.66 lugar quarto_pai noite=0.5 pop=linha.puxa_dedo@170,1000,1.4,0.0 som=linha_puxao:-28@0.68
+  > so PAI_PIJ quarto_pai expr=sono noite=0.45 pop=linha.zzz_pula@740,640,1.2,0.1
+  >@0.44 so NINO_PIJ quarto_pai expr=medo noite=0.4 anim=aponta
+  >@0.66 lugar quarto_pai zoom=1.7 y=1150 noite=0.25 pop=linha.insert_puxa@440,1150,1.3,0.0 som=linha_puxao:-28@0.68
 Dez segundos. Nada. Vinte segundos. Nada.
-  > lugar quarto_pai noite=0.5 pop=linha.numero_conta:10@540,700,1.4,0.05;linha.relogio_corre@540,1150,1.3,0.2 som=relogio_tique:-30@0.05
-  >@0.33 so NINO_PIJ quarto_noite expr=triste noite=0.4 anim=ombros
-  >@0.55 lugar quarto_pai noite=0.5 pop=linha.numero_conta:20@540,700,1.4,0.05;linha.relogio_corre@540,1150,1.3,0.2 som=relogio_tique:-30@0.56
-  >@0.88 so NINO_PIJ quarto_noite expr=choro anim=suspira noite=0.4
+  > texto "10 SEGUNDOS" cor=roxo pop=linha.relogio_corre@540,1150,1.3,0.05 som=relogio_tique:-30@0.05
+  >@0.33 so NINO_PIJ quarto_noite expr=triste noite=0.4 anim=ombros placa="NADA" placa_y=470
+  >@0.55 texto "20 SEGUNDOS" cor=roxo pop=linha.relogio_corre@540,1150,1.3,0.05 som=relogio_tique:-30@0.56
+  >@0.88 so NINO_PIJ quarto_noite expr=choro anim=suspira noite=0.4 placa="NADA" placa_y=470
 Aí a campainha tocou.
-  > lugar casa_porta noite=0.4 pop=linha.campainha_toca@540,850,1.8,0.35 som=campainha:-26@0.3
-  >@0.62 so NINO_PIJ quarto_noite expr=surpreso anim=bracos_cima noite=0.3 pop=linha.exclama@820,620,0.55,0.05
+  > lugar casa_porta noite=0.4 pop=linha.campainha_toca@540,620,1.0,0.35 som=campainha:-26@0.3
+  >@0.62 so NINO_PIJ quarto_noite expr=surpreso anim=bracos_cima noite=0.3 pop=linha.exclama@830,600,0.5,0.05
 Era o seu Valdir, de pijama, com uma bicicleta velha na mão.
   > so VALDIR casa_porta expr=choro noite=0.3 anim=acena
-  >@0.55 so VALDIR casa_porta expr=choro segura=bicicleta noite=0.3 pop=bicicleta@820,1250,0.8,0.3
+  >@0.55 so VALDIR casa_porta expr=choro segura=bicicleta noite=0.3
 Ele ficou vinte anos esperando o meu pai puxar primeiro. E o meu pai, esperando ele.
-  > so VALDIR casa_porta expr=triste noite=0.3 pop=linha.relogio_corre@820,620,0.55,0.3
-  >@0.38 lugar casa_porta noite=0.3 pop=linha.ampulheta@540,950,2.0,0.0 placa="20 ANOS" placa_y=470
+  > so VALDIR casa_porta expr=triste noite=0.3 placa="20 ANOS ESPERANDO" placa_y=470 placa_tam=60
+  >@0.38 lugar casa_porta zoom=1.5 y=1150 noite=0.3 pop=linha.dois_dedos:cinza@540,1150,1.2,0.0
   >@0.64 dois PAI VALDIR casa_porta a.anim=abraco_d b.anim=abraco_e a.expr=choro b.expr=choro fx=coracoes som=coracao:-30@0.7
 Hoje a linha deles é a mais grossa da rua inteira.
-  > lugar rua pop=linha.dedo_linha_grossa@200,1000,2.0,0.1 som=brilho:-32@0.05
+  > lugar rua zoom=1.5 y=1150 pop=linha.dois_dedos:grossa@540,1150,1.2,0.05 som=brilho:-32@0.05
   >@0.50 grupo rua PAI VALDIR NINO expr=riso NINO.anim=comemora fx=confete som=palmas:-34@0.55
 Tem alguém que você tá esperando puxar primeiro?
   > pergunta "Tem alguém que você/tá esperando/puxar primeiro?" sala_estar

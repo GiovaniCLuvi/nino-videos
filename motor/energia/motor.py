@@ -237,7 +237,7 @@ def noite_de(kw):
     return float(v)
 
 
-def uma_cena(cmd):
+def _uma_cena(cmd):
     import kit, cena as C
     from nino_kit import fundo_cor, calendario
     pos, kw = opcoes(cmd)
@@ -303,7 +303,8 @@ def uma_cena(cmd):
         at = kit.ator(L, 540, kit.YR, s, entra=(lado, 1.2), **a)
         return kit.cena(fundo, [at], cam=(540, 1250, 1.05, 1.08), fx=cabecas([(at, kw.get("cabeca"))]) + mundo + fxt, noite=nt)
     if tipo == "lugar":                                # lugar fundo  (so o cenario, camera lenta)
-        return kit.cena(pos[1], [], cam=(540, 1100, 1.0, 1.08), fx=mundo + fxt, noite=nt)
+        z = float(kw.get("zoom", 1.0))
+        return kit.cena(pos[1], [], cam=(int(kw.get("x", 540)), int(kw.get("y", 1100)), z, z + 0.08), fx=mundo + fxt, noite=nt)
     if tipo == "objeto":                               # objeto peca
         return kit.objeto(peca(pos[1]), fundo=cor(kw.get("cor", "creme")), s=float(kw.get("s", 1.6)), fx=fxt + mundo,
                           rot=float(kw.get("rot", 0)))
@@ -330,6 +331,124 @@ def uma_cena(cmd):
     if tipo == "proxima":                              # proxima "TXT" fundo
         return kit.proxima(pos[1], pos[2], noite=nt)
     raise SystemExit(f"tipo de cena desconhecido: {tipo}")
+
+
+# ------------------------------------------------------------------ modificadores de plano (v4, 21/12, tecnicas do Vitinho)
+def _ease(x):
+    x = min(1.0, max(0.0, x)); return x * x * (3 - 2 * x)
+
+
+def _vals(v, n_padrao):
+    out = [float(q) for q in v.split(",")]
+    return out + n_padrao[len(out):]
+
+
+def uma_cena(cmd):
+    """Plano + modificadores (camera sempre firme, sem balanco):
+    degraus=x,y[,z]      zoom em 3 degraus (cortes secos) chegando perto do ponto x,y da tela (z final, padrao 1.8)
+    afasta=x,y[,z]       o contrario: comeca perto e afasta em 3 degraus
+    empurra=x,y[,z]      aproximacao lenta e reta (padrao 1.08), sem tremer
+    circulo=x,y,r[,ini]  circulo vermelho desenhado a mao em volta do detalhe (ini = fracao do plano)
+    destaca=x,y,r[,ini]  o resto da tela perde a cor; so o circulo fica colorido, com anel de luz
+    cinza=1              tela inteira sem cor (tristeza) ; escuro=0.5 vinheta escura
+    flash=x,y[,ini][,s]  estouro de brilho (estrela + raios + faiscas) - para toda transformacao
+    """
+    fn = _uma_cena(cmd)
+    if fn is None:
+        return fn
+    _, kw = opcoes(cmd)
+    chaves = ("degraus", "afasta", "empurra", "circulo", "destaca", "cinza", "escuro", "flash")
+    if not any(kw.get(k) for k in chaves):
+        return fn
+    import cairo
+    deg = _vals(kw["degraus"], [540, 960, 1.8]) if kw.get("degraus") else None
+    afa = _vals(kw["afasta"], [540, 960, 1.8]) if kw.get("afasta") else None
+    emp = _vals(kw["empurra"], [540, 960, 1.08]) if kw.get("empurra") else None
+    cir = _vals(kw["circulo"], [540, 960, 120, 0.55]) if kw.get("circulo") else None
+    des = _vals(kw["destaca"], [540, 960, 200, 0.2]) if kw.get("destaca") else None
+    fla = [_vals(q, [540, 900, 0.1, 1.0]) for q in kw["flash"].split(";")] if kw.get("flash") else []
+    cinza = float(kw.get("cinza", 0) or 0); escuro = float(kw.get("escuro", 0) or 0)
+
+    def g(cr, t, d):
+        k = t / max(d, 1e-6)
+        z, px, py = 1.0, 540, 960
+        if deg:
+            px, py = deg[0], deg[1]; z = 1 + (deg[2] - 1) * min(2, int(k * 3)) / 2
+        elif afa:
+            px, py = afa[0], afa[1]; z = afa[2] - (afa[2] - 1) * min(2, int(k * 3)) / 2
+        elif emp:
+            px, py = emp[0], emp[1]; z = 1 + (emp[2] - 1) * _ease(k)
+        cr.save()
+        if z != 1.0:
+            cr.translate(px, py); cr.scale(z, z); cr.translate(-px, -py)
+        fn(cr, t, d)
+        cr.restore()
+        if cinza or des:
+            a = 1.0 if cinza else _ease((k - des[3]) / 0.12)
+            if a > 0:
+                cr.save()
+                cr.rectangle(-50, -50, 1180, 2020)
+                if des:
+                    cr.new_sub_path(); cr.arc_negative(des[0], des[1], des[2], 0, -2 * math.pi)
+                cr.set_fill_rule(cairo.FILL_RULE_EVEN_ODD); cr.clip()
+                cr.set_operator(cairo.OPERATOR_HSL_SATURATION); cr.set_source_rgba(0.5, 0.5, 0.5, a); cr.paint()
+                cr.set_operator(cairo.OPERATOR_OVER); cr.set_source_rgba(0.15, 0.15, 0.2, 0.18 * a); cr.paint()
+                cr.restore()
+                if des:
+                    pul = 1 + 0.03 * math.sin(t * 6)
+                    for lw, al in ((26, 0.18), (12, 0.35), (5, 0.9)):
+                        cr.set_source_rgba(1, 0.86, 0.35, al * a); cr.set_line_width(lw)
+                        cr.arc(des[0], des[1], des[2] * pul, 0, 2 * math.pi); cr.stroke()
+        if escuro:
+            pat = cairo.RadialGradient(540, 900, 300, 540, 900, 1250)
+            pat.add_color_stop_rgba(0, 0, 0, 0.05, 0); pat.add_color_stop_rgba(1, 0, 0, 0.05, escuro)
+            cr.set_source(pat); cr.paint()
+        if cir and k >= cir[3]:
+            p = _ease((t - cir[3] * d) / 0.28)
+            x, y, r = cir[0], cir[1], cir[2]
+            cr.save(); cr.set_line_cap(cairo.LINE_CAP_ROUND)
+            pts = []
+            n = 48
+            for i in range(int(n * 1.12 * p) + 1):
+                ang = -2.2 + 2 * math.pi * i / n
+                rr = r * (1 + 0.05 * math.sin(i * 0.9) + 0.04 * i / n)
+                pts.append((x + rr * 1.08 * math.cos(ang), y + rr * 0.95 * math.sin(ang)))
+            for lw, c in ((22, (1, 1, 1)), (13, (0.86, 0.12, 0.12))):
+                cr.set_line_width(lw); cr.set_source_rgb(*c)
+                for i, (qx, qy) in enumerate(pts):
+                    (cr.move_to if i == 0 else cr.line_to)(qx, qy)
+                cr.stroke()
+            cr.restore()
+        for (x, y, ini, s) in fla:
+            u = t - ini * d
+            if 0 <= u < 0.55:
+                e = u / 0.55; al = 1 - e
+                cr.save(); cr.translate(x, y); cr.scale(s, s)
+                pat = cairo.RadialGradient(0, 0, 0, 0, 0, 420 * (0.4 + e))
+                pat.add_color_stop_rgba(0, 1, 1, 0.9, 0.85 * al); pat.add_color_stop_rgba(1, 1, 0.95, 0.6, 0)
+                cr.set_source(pat); cr.paint()
+                cr.rotate(e * 0.6)
+                cr.set_source_rgba(1, 0.92, 0.4, al)
+                for i in range(12):
+                    a0 = i * math.pi / 6; L = 160 + 240 * _ease(e * 1.6)
+                    cr.move_to(math.cos(a0 - 0.05) * 60, math.sin(a0 - 0.05) * 60)
+                    cr.line_to(math.cos(a0) * L, math.sin(a0) * L)
+                    cr.line_to(math.cos(a0 + 0.05) * 60, math.sin(a0 + 0.05) * 60); cr.close_path()
+                cr.fill()
+                R = 90 * (1 - e) + 30; cr.set_source_rgba(1, 1, 1, al)
+                cr.move_to(0, -R)
+                for i in range(1, 8):
+                    a0 = -math.pi / 2 + i * math.pi / 4; rr = R if i % 2 == 0 else R * 0.35
+                    cr.line_to(math.cos(a0) * rr, math.sin(a0) * rr)
+                cr.close_path(); cr.fill()
+                for i in range(10):
+                    a0 = i * 2.4 + 0.3; dd = 120 + 330 * e
+                    cr.arc(math.cos(a0) * dd, math.sin(a0) * dd, 11 * al + 2, 0, 2 * math.pi); cr.fill()
+                cr.restore()
+    for at in ("tela", "partes"):
+        if hasattr(fn, at):
+            setattr(g, at, getattr(fn, at))
+    return g
 
 
 def montar(cab, frases):
