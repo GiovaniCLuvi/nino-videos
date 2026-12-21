@@ -1,0 +1,89 @@
+# Thread "Fazer o Nino ganhar seguidores" 16/12/2026. Regra nº 54 (pesquisa 16/12, regra Nino 1: sentimento visível com preço).
+id: N56
+saida: N56-os-eu-te-amo-contados.mp4
+regra: 54
+voz: Jonas
+pecas: natal,linha
+energia: firme
+musica: curioso@0 leve@2 tenso@4 pad_triste@6 tenso@8 pad_triste@9 quente@12 leve@16
+titulo: Os eu te amo contados
+legenda: Regra nº 54: na minha rua, toda criança nasce com um número na testa. É quantos "eu te amo" ainda vai ouvir do pai. O meu tava em 3 ❤️
+legenda:
+legenda: Quando foi a última vez que você disse isso pro seu pai?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #pai #nino
+comentario: Quando foi a última vez que você disse "eu te amo" pro seu pai?
+quando: 2026-12-22T18:00:00-03:00
+redes: instagram tiktok
+---
+Na minha rua, toda criança nasce com um número na testa.
+  > so NINO rua zoom=1.8 expr=surpreso cabeca=testa_3 som=brilho:-30 placa="QUANTOS VOCÊ TEM?" placa_y=470 placa_ini=0.02
+  >@0.35 objeto bebe s=2.4 cor=rosa flash=540,960,0.05,1.0
+  >@0.65 so NINO rua expr=surpreso cabeca=testa_3 degraus=540,850,1.7 circulo=540,820,170,0.6
+É quantos "eu te amo" ela ainda vai ouvir do pai. O meu tá em três.
+  > texto "EU TE AMO" cor=rosa tam=120 pop=coracao_ic@540,1300,1.4,0.05
+  >@0.32 so PAI sala_estar expr=riso anim=maos_peito fx=coracoes
+  >@0.54 so NINO rua expr=triste cabeca=testa_3
+  >@0.69 texto "3" cor=verm tam=200 flash=540,800,0.0,1.0
+O do Léo tá em duzentos e dezessete. O pai dele fala até pro cachorro.
+  > so LEO rua expr=riso cabeca=testa_217
+  >@0.20 texto "217" cor=verde tam=200 flash=540,800,0.0,1.1
+  >@0.60 dois LEO NINO rua a.cabeca=testa_217 a.expr=riso b.cabeca=testa_3 b.expr=triste
+  >@0.80 objeto osso s=2.6 cor=amarelo som=latido:-34@0.81 fx=coracoes
+Quando eu fiz seis anos, o meu pai descobriu o meu número.
+  > objeto bolo s=2.4 cor=rosa placa="6 ANOS" placa_y=470 placa_ini=0.02
+  >@0.45 so PAI sala_estar expr=surpreso som=impacto:-30@0.46 pop=linha.exclama@830,600,0.5,0.05
+  >@0.71 so NINO sala_estar expr=riso cabeca=testa_3 degraus=540,850,1.7 circulo=540,820,170,0.5
+E daí em diante, ele parou de falar. Pra não gastar.
+  > so PAI sala_estar expr=serio anim=nega
+  >@0.37 so PAI sala_estar expr=serio pop=boca_zipada@540,1050,0.9,0.05 degraus=540,1000,1.5
+  >@0.68 texto "PRA NÃO" l2="GASTAR" cor=preto tam=110 cinza=1
+Ele escrevia em papel. Deixava na lancheira. Mas papel não conta.
+  > texto "EU TE AMO," l2="FILHO" cor=creme flash=540,960,0.02,0.8
+  >@0.31 objeto lancheira s=5 som=papel_amassa:-32@0.32
+  >@0.63 texto "EU TE AMO," l2="FILHO" cor=creme pop=x_vermelho@540,960,1.6,0.1 placa="NÃO CONTA" placa_y=470 placa_cor=verm placa_ini=0.02
+No dia que eu caí da bicicleta, ele abriu a boca. E fechou de novo.
+  > lugar rua voa=bicicleta@-200,1300,1300,1350,1.2,0.0,0.7 som=impacto:-30@0.2
+  >@0.22 dois PAI NINO rua a.expr=medo b.expr=choro b.cabeca=testa_3
+  >@0.44 so PAI rua expr=surpreso degraus=540,1000,1.6
+  >@0.75 so PAI rua expr=serio pop=boca_zipada@540,1050,0.9,0.0
+Eu achei que ele não queria mais gastar comigo.
+  > so NINO_PIJ quarto_noite expr=choro noite=0.3 cabeca=testa_3
+  >@0.51 so NINO_PIJ quarto_noite expr=choro noite=0.3 cabeca=testa_3 cinza=1 escuro=0.5 afasta=540,1000,1.5
+Até que, numa noite, eu ouvi ele chorando na cozinha. Contando nos dedos.
+  > lugar corredor_casa_noite empurra=540,1000,1.12 som=suspiro:-32@0.35
+  >@0.36 so PAI cozinha_noite expr=choro anim=maos_rosto
+  >@0.58 so PAI cozinha_noite expr=choro anim=maos_rosto degraus=540,1000,1.4
+  >@0.76 texto "1... 2... 3..." cor=roxo tam=110
+Ele tava guardando os três. Um pra minha formatura. Um pro meu casamento.
+  > texto "3" cor=rosa tam=200 pop=coracao_ic@540,1350,1.0,0.1
+  >@0.40 texto "1" l2="FORMATURA" cor=azul tam=110 pop=cartola@540,1350,1.0,0.05
+  >@0.71 texto "2" l2="CASAMENTO" cor=rosa tam=110 pop=aliancas@540,1350,1.0,0.05
+E o último, pro dia que ele fosse embora de vez.
+  > texto "3" l2="?" cor=preto tam=150
+  >@0.34 so PAI cozinha_noite zoom=1.8 expr=triste noite=0.4 cinza=1 escuro=0.6
+Aí eu fiz uma coisa que ninguém na rua tinha tentado.
+  > so NINO_PIJ corredor_casa_noite expr=serio cabeca=testa_3 anim=aponta
+  >@0.38 so NINO_PIJ corredor_casa_noite expr=serio cabeca=testa_3 degraus=540,1000,1.5
+Eu falei primeiro. "Eu te amo, pai."
+  > anda NINO_PIJ cozinha_noite de=e expr=serio cabeca=testa_3
+  >@0.50 dois NINO_PIJ PAI cozinha_noite a.expr=riso a.cabeca=testa_3 b.expr=surpreso fala_a="Eu te amo, pai."
+E o número da minha testa subiu. Quatro.
+  > so NINO_PIJ cozinha_noite zoom=1.8 expr=surpreso cabeca=testa_3 degraus=540,850,1.6
+  >@0.53 so NINO_PIJ cozinha_noite zoom=1.8 expr=surpreso cabeca=testa_4 ono="+1" flash=540,830,0.0,1.2 som=magia_sobe:-30@0.54 circulo=540,820,170,0.3
+Ninguém sabia. Quando o filho fala primeiro, o pai ganha mais um.
+  > so NINO_PIJ cozinha_noite expr=riso cabeca=testa_4 pop=linha.exclama@830,600,0.5,0.05
+  >@0.30 texto "O FILHO FALA" l2="PRIMEIRO" cor=rosa tam=100
+  >@0.69 so PAI cozinha_noite expr=choro anim=maos_peito fx=coracoes flash=540,1000,0.0,0.9
+Hoje eu tô em nove. E o meu pai fala toda noite, sem medo.
+  > so NINO rua expr=riso cabeca=testa_9 degraus=540,850,1.6 circulo=540,820,170,0.6 placa="HOJE" placa_y=470 placa_ini=0.02
+  >@0.32 dois NINO_PIJ PAI quarto_noite a.cabeca=testa_9 a.anim=abraco_d a.expr=riso b.anim=abraco_e b.expr=riso fx=coracoes
+  >@0.66 so PAI quarto_noite expr=riso anim=maos_peito fx=coracoes noite=0.3 placa="SEM MEDO" placa_y=470 placa_ini=0.02
+Quando foi a última vez que você disse isso pro seu pai?
+  > pergunta "Quando foi a última vez/que você disse isso/pro seu pai?" sala_estar
+Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome.
+  > so NINO rua expr=riso anim=acena cabeca=testa_9 placa="ME CONTA NOS COMENTÁRIOS" placa_tam=56 placa_ini=0.02 som=pop:-30
+  >@0.50 texto "EU TE AMO" cor=rosa tam=120 pop=coracao_ic@540,1300,1.4,0.05
+  >@0.82 so NINO rua expr=riso anim=aponta cabeca=testa_9 degraus=540,1000,1.35
