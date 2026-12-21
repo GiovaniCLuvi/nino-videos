@@ -35,10 +35,33 @@
   [
    "2026-12-20",
    4
+  ],
+  [
+   "2026-12-21",
+   4
   ]
  ],
- "posts": 13,
+ "posts": 14,
  "melhores": [
+  {
+   "titulo": "Reel 23h47",
+   "data": "2026-12-20T15:06:22+0000",
+   "link": "https://www.instagram.com/reel/DhLL2C1gst4/",
+   "formato": "reel",
+   "pilar": "",
+   "cta": "PROMPT",
+   "alcance": 1,
+   "views": 4,
+   "curtidas": 1,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "seguidores_ganhos": null,
+   "taxa_salvar": 0.0,
+   "taxa_enviar": 0.0,
+   "taxa_curtir": 1.0,
+   "nota": 1.0
+  },
   {
    "titulo": "WhatsApp fecha a porta pras IAs",
    "data": "2026-12-18T15:05:03+0000",
@@ -76,25 +99,6 @@
    "taxa_enviar": 0.0,
    "taxa_curtir": 0.25,
    "nota": 0.25
-  },
-  {
-   "titulo": "POV 22h",
-   "data": "2026-12-17T22:05:39+0000",
-   "link": "https://www.instagram.com/reel/DhENcUdugnO/",
-   "formato": "reel",
-   "pilar": "",
-   "cta": "",
-   "alcance": 6,
-   "views": 9,
-   "curtidas": 1,
-   "comentarios": 0,
-   "salvos": 0,
-   "envios": 0,
-   "seguidores_ganhos": null,
-   "taxa_salvar": 0.0,
-   "taxa_enviar": 0.0,
-   "taxa_curtir": 0.1667,
-   "nota": 0.1667
   }
  ],
  "piores": [
@@ -106,7 +110,7 @@
    "pilar": "",
    "cta": "",
    "alcance": 2,
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "salvos": 0,
@@ -144,7 +148,7 @@
    "pilar": "",
    "cta": "",
    "alcance": 1,
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "salvos": 0,
@@ -159,9 +163,9 @@
  "grupos": {
   "formato": {
    "reel": {
-    "posts": 3,
-    "alcance_medio": 3,
-    "nota_media": 0.0556
+    "posts": 5,
+    "alcance_medio": 2,
+    "nota_media": 0.2333
    },
    "carrossel": {
     "posts": 9,
@@ -170,13 +174,24 @@
    }
   },
   "pilar": {},
-  "cta": {}
+  "cta": {
+   "WHATS": {
+    "posts": 1,
+    "alcance_medio": 1,
+    "nota_media": 0
+   },
+   "PROMPT": {
+    "posts": 1,
+    "alcance_medio": 1,
+    "nota_media": 1.0
+   }
+  }
  },
  "recomendacoes": [
-  "No formato, 'carrossel' está indo melhor que 'reel' (9 x 3 posts). Faz mais 'carrossel'."
+  "No formato, 'reel' está indo melhor que 'carrossel' (5 x 9 posts). Faz mais 'reel'."
  ],
  "comentarios_total": 1,
  "_leia": "Análise diária do @glai.ia (gerada por glai/agentes/analista.py).",
- "atualizado": "2026-12-20T12:49-03:00",
- "metricas_de": "2026-12-20T12:41-03:00"
+ "atualizado": "2026-12-21T13:56-03:00",
+ "metricas_de": "2026-12-21T07:21-03:00"
 }
