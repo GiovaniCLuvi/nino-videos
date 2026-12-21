@@ -405,6 +405,7 @@ def montagem(partes):
             partes[i][1](cr, t - a, b - a); cr.restore()
         else:
             partes[i][1](cr, t - a, b - a)
+    fn.partes = [p[0] for p in partes]
     return fn
 
 
