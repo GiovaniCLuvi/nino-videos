@@ -25,6 +25,7 @@ import requests
 from base import DADOS, BRT, CONTA, agora, iso, ler_json, gravar_json, config, normalizar, acesso, erro_meta, eh_falta_permissao, registrar_agente
 
 SAIDA = DADOS / "referencias.json"
+FOLHA = DADOS / "capas-referencias.jpg"
 FORA_DA_CURVA = 2.0
 CAMPOS_MIDIA = "id,caption,media_type,media_product_type,like_count,comments_count,timestamp,permalink,media_url,thumbnail_url"
 EMOJI = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF]")
@@ -147,6 +148,40 @@ def hashtags_topo(g, token, uid, tags, chamar, avisos):
     return sorted(achados, key=lambda p: -p["engajamento"])
 
 
+def folha_de_capas(itens, destino, baixar=None):
+    """Folha de contato pequena (6 colunas, miniaturas de 200 px) pra análise semanal olhar as capas.
+    Só miniaturas: as capas originais não vão pro repositório."""
+    try:
+        from io import BytesIO
+        from PIL import Image, ImageDraw
+    except ImportError:
+        return "sem Pillow"
+    baixar = baixar or (lambda u: requests.get(u, timeout=30).content)
+    L, A, R = 200, 250, 18
+    tiles = []
+    for rot, url in itens:
+        try:
+            im = Image.open(BytesIO(baixar(url))).convert("RGB")
+        except Exception:
+            continue
+        esc = max(L / im.width, A / im.height)
+        im = im.resize((max(L, round(im.width * esc)), max(A, round(im.height * esc))))
+        x, y = (im.width - L) // 2, (im.height - A) // 2
+        t = Image.new("RGB", (L, A + R), "white")
+        t.paste(im.crop((x, y, x + L, y + A)), (0, 0))
+        ImageDraw.Draw(t).text((3, A + 3), rot[:34], fill="black")
+        tiles.append(t)
+    if not tiles:
+        return "nenhuma capa baixou"
+    col = 6
+    lin = (len(tiles) + col - 1) // col
+    folha = Image.new("RGB", (col * (L + 4), lin * (A + R + 4)), (120, 120, 120))
+    for i, t in enumerate(tiles):
+        folha.paste(t, ((i % col) * (L + 4), (i // col) * (A + R + 4)))
+    folha.save(destino, quality=72)
+    return None
+
+
 def rodar(chamar=None, acesso_fn=None):
     chamar = chamar or (lambda m, u, **kw: requests.request(m, u, timeout=60, **kw))
     cfg = (config().get("referencias") or {})
@@ -189,6 +224,12 @@ def rodar(chamar=None, acesso_fn=None):
         "glai": glai["posts"],
         "avisos": avisos[:15],
     }
+    itens = [(f"{p['perfil']} {p['formato']} {p['vezes_o_normal']}x", p["capa"]) for p in fora if p.get("capa")][:24]
+    itens += [(f"GLAI {p['formato']} eng {p['engajamento']}", p["capa"]) for p in glai["posts"] if p.get("capa")][:12]
+    erro_folha = folha_de_capas(itens, FOLHA) if itens else "sem capas"
+    if erro_folha:
+        avisos.append("folha de capas: " + erro_folha)
+    saida["folha_de_capas"] = None if erro_folha else "dados/glai/capas-referencias.jpg"
     gravar_json(SAIDA, saida)
     if not perfis:
         estado, frase = "erro", "Não consegui ler nenhum perfil de referência" + (f": {avisos[0]}" if avisos else "")
