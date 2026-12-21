@@ -160,3 +160,75 @@ def numero_conta(cr, t=0.0, txt="10"):
     cr.save(); cr.scale(s, s)
     texto(cr, txt, 0, 70, 230, BRANCO, contorno=B.LINHA, lw=18)
     cr.restore()
+
+
+# ---------------- 21/12 v3: planos de detalhe (insert) com contexto: o braco entra pela borda da tela
+MANGAS = {"pai": (hexc("#6FBF73"), hexc("#4E8A57")), "valdir": (hexc("#F28C38"), hexc("#C96A1E")),
+          "nino": (hexc("#2A2A2E"), hexc("#3A3A40")), "pij": (hexc("#6A8FD0"), hexc("#4E6FB0"))}
+
+
+def _braco(cr, quem, rot=0.0, pele=PELE):
+    m, m2 = MANGAS.get(quem, MANGAS["pai"])
+    cr.save(); cr.rotate(rot)
+    rrect(cr, -78, 90, 156, 1100, 30, m)
+    if quem == "pai":
+        for k in range(6):
+            linha(cr, [(-78, 150 + k * 90), (78, 150 + k * 90)], m2, 8)
+        for k in range(3):
+            linha(cr, [(-40 + k * 40, 100), (-40 + k * 40, 1180)], m2, 8)
+    rrect(cr, -86, 80, 172, 46, 18, m2)
+    cr.restore()
+
+
+def insert_dedo(cr, t=0.0, arg="pai"):
+    """Plano de detalhe: braco de baixo, dedo com a linha indo para a direita (sai da tela).
+    arg = pai|valdir|nino[,some|grossa]"""
+    quem, _, modo = arg.partition(",")
+    _braco(cr, quem)
+    _mao(cr)
+    if modo == "some":
+        a = 0.3 + 0.4 * (0.5 + 0.5 * math.sin(t * 9))
+        cr.push_group(); _onda(cr, 43, -70, 1300, 26, t, CINZA, 6); ellipse(cr, 43, -70, 30, 12, CINZA)
+        cr.pop_group_to_source(); cr.paint_with_alpha(a)
+    elif modo == "grossa":
+        _onda(cr, 43, -70, 1300, 26, t, OURO, 22); ellipse(cr, 43, -70, 34, 16, OURO)
+    else:
+        _onda(cr, 43, -70, 1300, 26, t, CINZA, 8); ellipse(cr, 43, -70, 30, 12, CINZA)
+
+
+def dois_dedos(cr, t=0.0, arg="grossa"):
+    """Pai (esq) e seu Valdir (dir) ligados pela linha. arg = grossa|cinza."""
+    cor, lw = (OURO, 24) if arg == "grossa" else (CINZA, 8)
+    for x, quem, vira in ((-300, "pai", 1), (300, "valdir", -1)):
+        cr.save(); cr.translate(x, 0); cr.scale(vira, 1); _braco(cr, quem, -0.15); cr.rotate(-0.15); _mao(cr); cr.restore()
+    xa, xb = -300 + 43 * math.cos(-0.15) + 70 * math.sin(-0.15), 300 - (43 * math.cos(-0.15) + 70 * math.sin(-0.15))
+    pts = [(xa + (xb - xa) * i / 30, -78 + 30 * math.sin(i / 30 * math.pi) * math.sin(t * 3) - 40 * math.sin(i / 30 * math.pi)) for i in range(31)]
+    linha(cr, pts, B.LINHA, lw + 8); linha(cr, pts, cor, lw)
+    if arg == "grossa":
+        for j in range(6):
+            k = (t * 0.6 + j / 6) % 1
+            estrela(cr, xa + (xb - xa) * k, -120 - 40 * math.sin(k * math.pi) - 20 * math.sin(t * 5 + j), 16 * math.sin(k * math.pi) + 4, BRANCO)
+
+
+def insert_puxa(cr, t=0.0):
+    """Dedo do pai (braco de baixo, esq) e a mao do Nino de pijama entrando pela direita, dando dois puxoes."""
+    k = t % 1.6
+    p = math.sin(min(k, 0.4) / 0.4 * math.pi) if k < 0.4 else (math.sin((k - 0.6) / 0.4 * math.pi) if 0.6 < k < 1.0 else 0.0)
+    cr.save(); cr.translate(-250, 0); _braco(cr, "pai"); cr.rotate(-0.12 * p); _mao(cr); cr.restore()
+    fx, fy = -250 + 43, -70
+    hx, hy = 300 + 90 * p, -70
+    pts = [(fx + (hx - fx) * i / 30, fy + (1 - p) * 35 * math.sin(i / 30 * math.pi) * (0.6 + 0.4 * math.sin(t * 4))) for i in range(31)]
+    linha(cr, pts, B.LINHA, 16); linha(cr, pts, CINZA, 8)
+    ellipse(cr, fx, fy, 30, 12, CINZA)
+    cr.save(); cr.translate(hx, hy); cr.rotate(-math.pi / 2); _braco(cr, "pij"); cr.restore()
+    rrect(cr, hx - 60, hy - 60, 130, 120, 45, hexc("#E0A878"))
+    for q in range(3):
+        rrect(cr, hx - 66, hy - 50 + q * 34, 36, 30, 14, hexc("#C98E62"))
+    if p > 0.4:
+        texto(cr, "PUXA!", 120, -300, 80, OURO, contorno=B.LINHA, lw=12)
+        for a in (-1, 0, 1):
+            linha(cr, [(hx + 180, hy + 50 * a), (hx + 250, hy + 80 * a)], B.LINHA, 9)
+
+
+def zzz_cabeca(cr, t=0.0):
+    zzz_pula(cr, t)
