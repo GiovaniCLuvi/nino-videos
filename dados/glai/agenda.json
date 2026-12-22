@@ -1,16 +1,16 @@
 {
  "dias_de_fila": 5,
  "ultimo_dia": "2026-12-26",
- "pendentes": 9,
- "postados": 11,
+ "pendentes": 8,
+ "postados": 12,
  "erros": 0,
  "proximo": {
-  "titulo": "5 coisas pra pedir pra IA",
-  "quando": "2026-12-22T12:00:00-03:00",
-  "id": "glai-006-5-pedidos-pra-ia"
+  "titulo": "Pedido fraco x pedido bom",
+  "quando": "2026-12-22T19:00:00-03:00",
+  "id": "glai-reel-06-prompt-ruim-bom"
  },
  "alertas": [],
  "links_conferidos_em": "2026-12-21T13:56-03:00",
  "_leia": "Revisão da agenda da Glai (glai/agentes/revisor_agenda.py).",
- "atualizado": "2026-12-22T05:05-03:00"
+ "atualizado": "2026-12-22T12:51-03:00"
 }
