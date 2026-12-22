@@ -1,6 +1,8 @@
 # Rodada de domingo 20/12/2026. Cidade Sem Regra C19 (casal; tendência do famoso não reconhecido; final A ou B).
 id: C19
 saida: C19-a-fama-de-30-dias.mp4
+pecas: linha
+energia: firme
 voz: Ana Dias CSR
 musica: curioso@0 leve@3 tenso@7 pad_triste@10 curioso@14
 titulo: A fama de 30 dias
@@ -15,36 +17,75 @@ redes: tiktok
 tiktok_conta: cidade.semregra
 ---
 Nessa cidade, a fama dura trinta dias. No dia trinta e um, ninguém mais te reconhece. Nem a sua família.
-  > so MARIDO rua expr=riso placa="A FAMA DURA 30 DIAS" placa_y=1700 som=camera:-30
+  > so WAGNER rua expr=riso placa="A FAMA DURA 30 DIAS" placa_y=470 placa_ini=0.02 som=camera:-30 flash=540,1000,0.02,1.0
+  >@0.22 texto "30 DIAS" cor=roxo tam=150
+  >@0.36 texto "DIA 31" cor=verm tam=150 som=impacto:-30@0.37
+  >@0.55 so WAGNER rua expr=surpreso degraus=540,1000,1.5 pop=linha.interroga@820,600,0.5,0.05
+  >@0.80 grupo rua VIZ1 VIZ2 VIZINHA expr=serio placa="NEM A FAMÍLIA" placa_y=470 placa_ini=0.02
 O meu marido, o Wagner, ganhou o concurso de canto da praça. E virou o homem mais famoso da cidade.
-  > so WAGNER praca expr=riso segura=mic som=torcida:-30
+  > so ESPOSA sala_estar expr=feliz placa="O MEU MARIDO" placa_y=470 placa_ini=0.02
+  >@0.17 so WAGNER praca expr=riso segura=mic placa="WAGNER" placa_y=470 placa_ini=0.02
+  >@0.33 so WAGNER praca expr=riso segura=mic degraus=540,1000,1.5 som=torcida:-30@0.4 fx=confete
+  >@0.62 objeto mic s=3 flash=540,960,0.05,1.1
+  >@0.78 texto "O MAIS FAMOSO" l2="DA CIDADE" cor=roxo tam=100
 Trinta dias de foto, de entrevista, de mulher gritando o nome dele na padaria.
-  > grupo padaria VIZ1 VIZINHA VIZ2 expr=feliz som=camera:-30
+  > objeto celular_foto s=3 som=camera:-30@0.05 flash=540,960,0.05,1.0
+  >@0.30 so WAGNER praca expr=riso segura=mic placa="ENTREVISTA" placa_y=470 placa_ini=0.02
+  >@0.49 grupo padaria VIZ1 VIZINHA VIZ2 expr=feliz fx=coracoes
+  >@0.69 so VIZINHA padaria expr=riso degraus=540,1000,1.5 fala="WAGNEEER!"
 Ele dormia fora, ele esquecia o meu aniversário, ele falava que eu não entendia a vida de artista.
-  > so WAGNER sala_noite expr=serio segura=celular
+  > so WAGNER sala_noite expr=serio segura=celular placa="DORMIA FORA" placa_y=470 placa_ini=0.02
+  >@0.20 objeto bolo s=3 pop=x_vermelho@540,960,1.1,0.2 placa="MEU ANIVERSÁRIO" placa_y=470 placa_ini=0.02
+  >@0.47 so WAGNER sala_noite expr=serio degraus=540,1000,1.5
+  >@0.68 so WAGNER sala_noite zoom=2.0 expr=serio fala="Você não entende."
+  >@0.84 so ESPOSA sala_noite expr=triste cinza=1
 No dia trinta e um, ele voltou pra casa de manhã. Tocou a campainha.
-  > so WAGNER casa_porta expr=feliz som=campainha:-28
+  > texto "DIA 31" cor=verm tam=150 flash=540,800,0.02,1.0
+  >@0.30 lugar rua degraus=540,1000,1.3 placa="DE MANHÃ" placa_y=470 placa_ini=0.02
+  >@0.66 so WAGNER casa_porta expr=feliz som=campainha:-28@0.7
 E eu olhei pra ele e falei: "Pois não? O senhor deseja?"
-  > so ESPOSA casa_porta zoom=1.8 expr=calmo fala="POIS NÃO?"
+  > so ESPOSA casa_porta expr=calmo
+  >@0.36 so ESPOSA casa_porta zoom=1.8 expr=calmo fala="POIS NÃO?"
+  >@0.62 so ESPOSA casa_porta zoom=2.3 expr=calmo fala="O senhor deseja?"
 Ele ficou branco. "Sou eu, amor. O Wagner. Seu marido."
-  > so WAGNER casa_porta expr=medo fala="SOU EU, AMOR!"
+  > so WAGNER casa_porta expr=medo zoom=1.8 cinza=1
+  >@0.25 so WAGNER casa_porta expr=medo fala="SOU EU, AMOR!"
+  >@0.53 so WAGNER casa_porta expr=medo degraus=540,1000,1.5 fala="O Wagner!"
+  >@0.72 so WAGNER casa_porta expr=choro zoom=2.4 fala="Seu marido."
 "Desculpa, eu não conheço nenhum Wagner."
-  > so ESPOSA casa_porta expr=serio
+  > so ESPOSA casa_porta expr=serio fala="Desculpa."
+  >@0.40 so ESPOSA casa_porta expr=serio zoom=2.0 fala="Não conheço nenhum Wagner." som=bate_porta:-30@0.9
 Ele ficou três dias sentado na calçada. Cantando a nossa música.
-  > so WAGNER rua_noite expr=choro segura=violao som=violao_acorde:-30
+  > so WAGNER rua_noite expr=choro segura=violao
+  >@0.24 texto "3 DIAS" l2="NA CALÇADA" cor=roxo tam=120
+  >@0.58 so WAGNER rua_noite expr=choro segura=violao som=violao_acorde:-30@0.6 degraus=540,1000,1.4
+  >@0.80 objeto coracao_partido s=3
 Os vizinhos passavam e jogavam moeda no chapéu dele, achando que era um mendigo cantor.
   > grupo rua_noite VIZ1 VIZ2 expr=triste som=passos:-34
+  >@0.27 objeto chapeu_solto s=3 flash=540,960,0.3,1.0 placa="MOEDA NO CHAPÉU" placa_y=470 placa_ini=0.02
+  >@0.58 so WAGNER rua_noite expr=choro segura=violao zoom=1.8 cinza=1
+  >@0.78 texto "MENDIGO" l2="CANTOR" cor=preto tam=120
 Só que eu tenho um segredo. A fama esquece todo mundo. Menos quem ama de verdade.
-  > texto "A FAMA ESQUECE" l2="MENOS QUEM AMA" cor=preto som=impacto:-28
+  > so ESPOSA sala_estar expr=serio placa="MEU SEGREDO" placa_y=470 placa_ini=0.02
+  >@0.24 so ESPOSA sala_estar expr=serio degraus=540,1000,1.6 pop=boca_zipada@540,1080,0.8,0.1
+  >@0.33 texto "A FAMA" l2="ESQUECE TODO MUNDO" cor=preto tam=91
+  >@0.64 texto "MENOS QUEM" l2="AMA DE VERDADE" cor=verm tam=100 som=impacto:-28@0.66
 Eu sempre reconheci ele. Todo dia.
-  > so ESPOSA sala_estar expr=triste
+  > so ESPOSA sala_estar expr=riso
+  >@0.40 so ESPOSA sala_estar expr=riso zoom=2.0 fx=coracoes flash=540,1000,0.05,1.0 placa="TODO DIA" placa_y=470 placa_ini=0.02
 Nos trinta dias de fama, eu é que fingi que não tava vendo nada.
-  > so ESPOSA quarto_noite expr=triste
+  > so ESPOSA quarto_noite expr=triste placa="30 DIAS" placa_y=470 placa_ini=0.02
+  >@0.45 so ESPOSA quarto_noite expr=triste anim=tapa_olhos degraus=540,1000,1.5
+  >@0.75 so ESPOSA quarto_noite expr=triste zoom=2.3 cinza=1
 E agora, na calçada, ele tá do jeito que era quando eu me apaixonei.
   > so WAGNER rua_noite expr=triste segura=violao
+  >@0.34 so WAGNER rua_noite expr=calmo segura=violao degraus=540,1000,1.5
+  >@0.62 dois WAGNER ESPOSA praca a.expr=feliz b.expr=feliz fx=coracoes placa="QUANDO EU ME APAIXONEI" placa_tam=56 placa_y=470 placa_ini=0.02
 A: eu abro a porta e conto que eu sempre soube quem ele era.
-  > texto "A) EU CONTO" l2="QUE SEMPRE SOUBE" cor=preto
+  > texto "A)" l2="EU SEMPRE SOUBE" cor=azul tam=110
+  >@0.55 lugar casa_porta som=porta_abre:-30@0.56 degraus=540,900,1.3
 B: eu finjo que não conheço, e deixo ele me conquistar do zero.
-  > texto "B) ELE ME CONQUISTA" l2="DO ZERO" cor=preto
+  > texto "B)" l2="FINJO QUE NÃO CONHEÇO" cor=verm tam=78
+  >@0.45 dois WAGNER ESPOSA casa_porta a.expr=feliz b.expr=serio fx=coracoes placa="DO ZERO" placa_y=470 placa_ini=0.02
 E você, A ou B?
-  > so ESPOSA sala_estar expr=pensativo anim=ombros fala="A ou B?"
+  > so ESPOSA sala_estar expr=pensativo anim=ombros fala="A ou B?" placa="COMENTA: A OU B?" placa_y=470 placa_ini=0.02
