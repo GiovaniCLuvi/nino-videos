@@ -1,0 +1,69 @@
+titulo: O ESPANTALHO
+parte: 1
+continua: 2
+saida: R16-na-roca-da-vo-o-espantalho-parte1.mp4
+musica: curioso@0 tenso@3 curioso@5 tenso@8 silencio@11 tenso@12
+ambiente: noite_grilos@3-14 vento@0-3
+---
+Na roça da minha vó, o espantalho do milharal vira sozinho toda noite. De manhã ele olha pro milho. De noite, ele olha pra casa.
+> pal=lua fundo=bananal,chao lua=820,380 figs=homem@540:1.3:1:parado placa="ELE VIRA SOZINHO" placa_y=1700 som=vento:-30
+>@0.16 pal=lua fundo=bananal,chao lua=820,380 figs=homem@540:1.3:1:parado zoom=1.9 foco=540,800
+>@0.38 pal=sangue placa="TODA NOITE" placa_tam=120 placa_y=900
+>@0.54 pal=manha fundo=bananal,chao figs=homem@540:1.3:1:parado placa="DE MANHÃ: O MILHO" placa_y=1700
+>@0.76 pal=noite fundo=bananal,chao lua=820,380 figs=homem@540:1.3:-1:parado placa="DE NOITE: A CASA" placa_y=1700 placa_cor=ambar
+>@0.90 pal=noite fundo=casa_luz,chao zoom=1.5 foco=540,1100
+A vó diz que é ele que vigia a gente dormir. E que ninguém mexe nele.
+> pal=lamp fundo=varanda,lampiao figs=vo@420:1.1:1:sentado
+>@0.30 pal=lamp figs=vo@470:2.3:1:close placa="ELE VIGIA" placa_y=1700 placa_cor=ambar
+>@0.62 pal=sangue placa="NINGUÉM MEXE NELE" placa_tam=90 placa_y=900
+O espantalho usa a camisa xadrez do meu vô. E o chapéu de palha dele também.
+> pal=tarde fundo=bananal,chao figs=homem@540:1.3:1:parado
+>@0.27 pal=tarde fundo=bananal,chao figs=homem@540:1.3:1:parado zoom=1.8 foco=540,1050 placa="A CAMISA DO VÔ" placa_y=1700 placa_cor=ambar
+>@0.59 pal=tarde fundo=bananal,chao figs=homem@540:1.3:1:parado zoom=2.2 foco=540,700 placa="O CHAPÉU DELE" placa_y=1700 placa_cor=ambar
+Meu primo Tiago jurava que era só o vento. E apostou comigo que ia virar o espantalho pra estrada.
+> pal=tarde fundo=terreiro figs=tiago@380:1.0:1:rir,menino@700:1.0:-1:parado som=risadinha:-34
+>@0.30 pal=tarde fundo=terreiro figs=tiago@540:1.0:1:rir zoom=1.8 foco=540,900 placa="É SÓ O VENTO" placa_y=1700
+>@0.56 pal=tarde placa="UMA APOSTA" placa_tam=110 placa_y=900 placa_cor=ambar
+>@0.74 pal=tarde fundo=bananal,chao figs=homem@540:1.3:1:parado placa="VIRAR PRA ESTRADA" placa_y=1700
+Na noite de Natal, depois da ceia, ele foi lá. Eu fui atrás, com a lanterna.
+> pal=lamp fundo=mesa,lampiao placa="NOITE DE NATAL" placa_y=1700 placa_cor=ambar
+>@0.44 pal=noite fundo=bananal,chao lua=820,380 figs=tiago@380:1.0:1:andar som=passos:-32@0.45~1.4
+>@0.66 pal=noite fundo=bananal,chao lua=820,380 figs=tiago@380:1.0:1:andar,menino@620:1.0:1:andar brilho=1.3 placa="COM A LANTERNA" placa_y=1700
+Ele girou o espantalho de costas pra casa. De frente pra estrada. E riu.
+> pal=noite fundo=chao figs=homem@540:1.3:1:parado,tiago@340:1.0:1:aponta
+>@0.33 pal=noite fundo=chao figs=homem@540:1.3:-1:parado,tiago@340:1.0:1:parado placa="DE COSTAS PRA CASA" placa_y=1700
+>@0.62 pal=noite fundo=chao figs=homem@540:1.3:-1:parado zoom=1.8 foco=540,800 placa="DE FRENTE PRA ESTRADA" placa_tam=78 placa_y=1700
+>@0.85 pal=noite fundo=chao figs=tiago@540:1.0:1:rir zoom=1.8 foco=540,900 som=risadinha:-30@0.86
+Na mesma hora, o vento parou. O cachorro parou de latir. Os grilos pararam.
+> pal=noite fundo=chao,casa_longe lua=820,380 som=impacto:-30@0.2
+>@0.38 pal=noite fundo=cachorro,chao zoom=1.6 foco=760,1250 placa="O CACHORRO PAROU" placa_y=1700
+>@0.70 pal=noite fundo=chao zoom=1.4 foco=540,1300 placa="OS GRILOS PARARAM" placa_y=1700
+Ficou um silêncio tão grande que eu ouvia o meu coração.
+> pal=noite figs=menino@470:2.3:1:close
+>@0.45 pal=sangue placa="SILÊNCIO" placa_tam=130 placa_y=900 som=coracao:-30@0.6
+Aí, lá da estrada, veio um barulho de passos. Devagar. Arrastando.
+> pal=noite fundo=chao,cerca
+>@0.25 pal=noite fundo=chao,cerca zoom=1.6 foco=540,1300 som=passos:-28@0.3~2.0 placa="PASSOS" placa_y=1700
+>@0.66 pal=sangue placa="DEVAGAR" placa_tam=110 placa_y=900
+>@0.80 pal=sangue placa="ARRASTANDO" placa_tam=110 placa_y=900
+Uma sombra comprida subiu a estrada, passou pela porteira aberta, e foi direto pra casa.
+> pal=noite fundo=chao,cerca fant=homem@300:1.5:0.4
+>@0.40 pal=sangue fundo=porteira_abre,chao fant=homem@600:1.5:0.5 tremor=0.03 som=portao_range:-26@0.45
+>@0.72 pal=sangue fundo=casa,chao fant=homem@540:1.5:0.45 zoom=1.4 foco=540,1100 placa="DIRETO PRA CASA" placa_y=1700
+A gente se escondeu atrás do espantalho. E eu senti a mão de palha dele pousar no meu ombro.
+> pal=noite fundo=chao figs=homem@540:1.3:1:parado,menino@420:1.0:1:treme,tiago@680:1.0:-1:treme
+>@0.40 pal=noite fundo=chao figs=homem@540:1.3:1:parado,menino@420:1.0:1:treme zoom=1.9 foco=470,900
+>@0.62 pal=sangue placa="A MÃO DE PALHA" placa_tam=100 placa_y=900
+>@0.80 pal=noite fundo=chao figs=homem@540:1.3:1:parado,menino@420:1.0:1:susto zoom=2.2 foco=470,850 tremor=0.04
+Quando eu olhei pra cima, ele tava virando a cabeça. Sozinho. Na direção da casa.
+> pal=noite figs=menino@470:2.3:1:close
+>@0.33 pal=sangue figs=homem@470:2.3:1:close tremor=0.05 som=impacto:-24@0.4
+>@0.64 pal=sangue placa="SOZINHO" placa_tam=130 placa_y=900
+>@0.78 pal=sangue figs=homem@470:2.3:-1:close tremor=0.05 placa="OLHANDO PRA CASA" placa_y=1700
+E da janela do quarto da vó, a luz se apagou.
+> pal=noite fundo=casa_luz,chao lua=820,380 zoom=1.5 foco=540,1100
+>@0.55 pal=noite fundo=casa,chao lua=820,380 placa="A LUZ APAGOU" placa_y=1700 placa_cor=ambar som=impacto:-28@0.7
+Na sua família, tem alguma coisa que ninguém pode tirar do lugar? Amanhã, a parte 2.
+> pal=lua fundo=bananal,chao lua=820,380 figs=homem@540:1.3:-1:parado
+>@0.40 pal=lua fundo=bananal,chao lua=820,380 figs=homem@540:1.3:-1:parado zoom=1.8 foco=540,800 placa="NÃO PODE TIRAR DO LUGAR?" placa_y=1700 placa_tam=60
+>@0.78 pal=sangue placa="AMANHÃ, PARTE 2" placa_tam=90 placa_y=900

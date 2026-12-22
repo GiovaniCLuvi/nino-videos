@@ -1,0 +1,71 @@
+titulo: O NOME ERRADO
+parte: 2
+saida: R15-na-roca-da-vo-o-nome-errado-parte2.mp4
+musica: tenso@0 tenso@3 curioso@6 pad_triste@9 pad_quente@12 tenso@14
+ambiente: noite_grilos@1-14
+---
+Na roça da minha vó, uma voz chamou o nome do meu primo na porta. E quando eu menti o nome, ela sabia o meu nome falso também.
+> pal=sangue fundo=porta figs=menino@470:2.3:1:close placa="PARTE 2" placa_y=1700 tremor=0.04
+>@0.22 pal=noite fundo=porta,chao_casa zoom=1.6 foco=760,1100 placa="CHAMOU O MEU PRIMO" placa_y=1700
+>@0.50 pal=lamp fundo=quarto figs=menino@460:1.1:1:aponta,tiago@640:1.0:-1:treme placa="EU MENTI O NOME" placa_y=1700
+>@0.73 pal=sangue placa="ELA SABIA O MEU" placa_tam=100 placa_y=900 som=impacto:-28@0.75
+Só tinha uma pessoa que sabia os nomes errados de todo mundo. A vó.
+> pal=lamp fundo=cozinha figs=menino@380:1.0:1:treme
+>@0.31 pal=lamp fundo=cozinha figs=menino@540:1.0:1:treme zoom=1.9 foco=540,900 placa="SÓ UMA PESSOA SABIA" placa_y=1700 placa_tam=70
+>@0.80 pal=lamp figs=vo@470:2.3:1:close placa="A VÓ" placa_y=1700 placa_cor=ambar
+Ou alguma coisa que tinha ouvido a vó ensinar, pela janela, todos esses anos.
+> pal=noite fundo=janela_vulto lua=820,380
+>@0.30 pal=noite fundo=janela_vulto zoom=1.7 foco=540,860 placa="PELA JANELA" placa_y=1700
+>@0.62 pal=lamp fundo=cozinha figs=vo@380:1.1:1:aponta,menino@640:1.0:-1:parado placa="TODOS ESSES ANOS" placa_y=1700
+A batida voltou. Mais forte. A porta tremia no trinco.
+> pal=noite fundo=porta,chao_casa tremor=0.06 som=bate_porta:-22@0.2
+>@0.34 pal=sangue fundo=porta zoom=1.6 foco=760,1100 tremor=0.06 placa="MAIS FORTE" placa_y=1700 som=bate_porta:-22@0.4
+>@0.65 pal=sangue fundo=porta zoom=2.0 foco=760,1000 tremor=0.07 placa="O TRINCO TREMIA" placa_y=1700
+O Tiago pegou o sal da cozinha e fez uma linha no chão, igual a vó fazia.
+> pal=lamp fundo=cozinha figs=tiago@540:1.0:1:andar
+>@0.30 pal=lamp fundo=porta,sal figs=tiago@420:1.0:1:parado
+>@0.55 pal=lamp fundo=porta,sal zoom=1.8 foco=400,1300 placa="UMA LINHA DE SAL" placa_y=1700 placa_cor=ambar
+>@0.78 pal=tarde fundo=porta,sal figs=vo@420:1.1:1:parado placa="IGUAL A VÓ" placa_y=1700 placa_cor=ambar
+Aí a voz mudou de novo. Ficou velha, cansada. Uma voz que eu nunca tinha ouvido.
+> pal=noite fundo=porta zoom=1.4 foco=760,1100
+>@0.30 pal=noite placa="A VOZ MUDOU" placa_tam=100 placa_y=900
+>@0.50 pal=sangue fundo=porta zoom=1.8 foco=760,1100 placa="VELHA. CANSADA." placa_y=1700
+>@0.70 pal=noite figs=menino@470:2.3:1:close placa="NUNCA TINHA OUVIDO" placa_y=1700
+"Joaquim. Bento. Eu sei porque fui eu que inventei esses nomes."
+> pal=sangue fundo=porta placa="JOAQUIM. BENTO." placa_y=1700
+>@0.35 pal=sangue fundo=porta zoom=1.7 foco=760,1100
+>@0.58 pal=sangue placa="FUI EU QUE INVENTEI" placa_tam=86 placa_y=900 som=impacto:-28@0.6
+Era a voz da mãe da vó. A bisa. Morta fazia quarenta anos.
+> pal=lua fundo=porteira,chao fant=vo@540:1.2:0.4 lua=820,380
+>@0.40 pal=lua fundo=porteira,chao fant=vo@540:1.2:0.6 lua=820,380 zoom=1.6 foco=540,1000 placa="A BISA" placa_y=1700 placa_cor=ambar
+>@0.66 pal=noite placa="MORTA HÁ 40 ANOS" placa_tam=90 placa_y=900 som=impacto:-28@0.7
+"Eu inventei os nomes errados pra coisa do mato não levar vocês. Hoje ela tá rondando a casa. Eu vim avisar."
+> pal=lua fundo=porteira,chao fant=vo@540:1.2:0.5 lua=820,380
+>@0.20 pal=sangue fundo=bananal_vulto,chao tremor=0.04 placa="PRA COISA DO MATO NÃO LEVAR" placa_y=1700 placa_tam=56
+>@0.58 pal=sangue fundo=bananal_vulto,chao zoom=1.6 foco=540,1050 tremor=0.04
+>@0.78 pal=sangue placa="EU VIM AVISAR" placa_tam=100 placa_y=900
+No mesmo instante, o cachorro latiu pro bananal. E lá no fundo, uma outra voz chamou: "Joaquim..."
+> pal=noite fundo=bananal_forte,cachorro_late,chao som=latido:-26@0.2
+>@0.36 pal=noite fundo=cachorro_late,chao zoom=1.8 foco=760,1250
+>@0.55 pal=sangue fundo=bananal_vulto,chao zoom=1.5 foco=540,1050 placa="OUTRA VOZ" placa_y=1700
+>@0.80 pal=sangue placa="JOAQUIM..." placa_tam=120 placa_y=900 tremor=0.05
+A bisa falou: "Fica quieto. Quem responde, vai."
+> pal=noite figs=menino@470:2.3:1:close
+>@0.30 pal=lua fant=vo@540:1.2:0.6 zoom=1.4 foco=540,1000 placa="FICA QUIETO" placa_y=1700 placa_cor=ambar
+>@0.62 pal=sangue placa="QUEM RESPONDE, VAI." placa_tam=86 placa_y=900 som=impacto:-26@0.66
+A gente ficou abraçado no chão até o galo cantar. Sem falar uma palavra.
+> pal=lamp fundo=quarto figs=menino@460:1.0:1:abraco,tiago@600:1.0:-1:abraco
+>@0.40 pal=lamp fundo=quarto figs=menino@460:1.0:1:abraco,tiago@600:1.0:-1:abraco zoom=1.8 foco=530,950 placa="ATÉ O GALO CANTAR" placa_y=1700
+>@0.70 pal=manha fundo=terreiro,chao placa="SEM UMA PALAVRA" placa_y=1700
+De manhã, a vó chegou. Olhou a linha de sal na porta e chorou.
+> pal=manha fundo=porteira_abre,chao figs=vo@700:1.0:-1:andar
+>@0.36 pal=manha fundo=porta,sal zoom=1.8 foco=400,1300
+>@0.62 pal=manha fundo=porta,sal figs=vo@600:1.1:-1:parado
+>@0.80 pal=manha figs=vo@470:2.3:1:close
+Ela disse: "A minha mãe sempre vem quando eu não tô." E colocou uma flor na porta.
+> pal=manha fundo=porta figs=vo@600:1.1:-1:parado
+>@0.30 pal=manha figs=vo@470:2.3:1:close placa="ELA SEMPRE VEM" placa_y=1700 placa_cor=ambar
+>@0.62 pal=manha fundo=porta zoom=1.7 foco=760,1100 placa="UMA FLOR NA PORTA" placa_y=1700 placa_cor=ambar
+Na sua família, quem cuida de vocês mesmo depois de ir embora?
+> pal=lua fundo=casa_luz,chao lua=820,380
+>@0.45 pal=lua fundo=casa_luz,chao lua=820,380 zoom=1.6 foco=540,1100 placa="QUEM CUIDA DE VOCÊS?" placa_y=1700 placa_cor=ambar placa_tam=70
