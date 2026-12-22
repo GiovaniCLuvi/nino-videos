@@ -13,6 +13,9 @@ python3 robo/revisor.py <video.mp4> --conta <conta> --legenda "<legenda do post>
 Bloqueia (código 1): formato errado, sem áudio, > 95 MB, duração fora da faixa (Nino < 61 s), começa mudo, tela preta ou imagem parada no 1º segundo, isca de engajamento na legenda.
 Avisa: volume fora de -24 a -12 LUFS (os aprovados ficam em -21), pico alto, silêncio > 0,9 s no meio, tela preta/parada no meio, legenda sem pergunta.
 
+## Passo 1b, ritmo
+`python3 motor/energia/medir_movimento.py <video.mp4>`: reprove se cortes/min < 45 (motor) ou < 22 (Roça), ou se há trecho parado > 1,5 s. Conserte acrescentando planos `>@` e re-renderize (sem voz nova).
+
 ## Passo 2, de olho (1 imagem só)
 Abra a folha `/tmp/rev-<id>.jpg` (8 quadros: início, meio, fim) e confira:
 - Quadro 1 tem rosto/efeito estranho e texto curto (não é cenário vazio).

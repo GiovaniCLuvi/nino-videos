@@ -31,3 +31,5 @@ Fonte: `dados/retencao_youtube.json` (o robô refaz todo dia; painel, seção "E
 - EVITAR: 21h para o Nino; temas de produto; fábula fechada com moral dita no fim.
 - Experimento sugerido: no Nino, chamada "Amanhã eu conto a regra da/do ..." no meio do vídeo contra só no fim (medir seguidores/mil em 72 h).
 - Contas novas (10/12): naroca.davo 31 seguidores com 45 views no ep. 1; cidade.semregra 0 seguidores, 77 curtidas; opiorpai.darua 0 curtidas (conferir se ficou privado). Ainda sem base para comparar.
+
+- 22/12: ritmo novo em todas as contas (ver conhecimento §Ritmo de edição). Na segunda 28/12, comparar retenção média e % que assistiu até o fim dos vídeos de 22-28/12 com os de 15-21/12, por conta.
