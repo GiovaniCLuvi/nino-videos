@@ -2730,7 +2730,13 @@
       "comentario": "A, contava a verdade, ou B, deixava ela achar que foi sorte?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-22T18:06-03:00",
+          "id": "6b2ae647269833bd6c08175f",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       },
       "tiktok_conta": "cidade.semregra"
@@ -2849,7 +2855,13 @@
       "comentario": "Você contava pra eles que não é o pai? Sim ou não?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-22T18:06-03:00",
+          "id": "6b2ae65821744639d4469c3b",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": null
         }
       },
       "tiktok_conta": "opiorpai.darua",
@@ -3099,13 +3111,27 @@
       "comentario": "Tem alguém que você tá esperando puxar primeiro? 🪁",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-22T18:07-03:00",
+          "id": "17881579293636242",
+          "link": "https://www.instagram.com/reel/DhQ-wXYCaw5/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-22T18:08-03:00",
+          "id": "6b2ae6a977ea3c06bdedf3ae",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         },
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-22T18:08-03:00",
+          "id": "VqgIwjcB73Q",
+          "link": "https://youtube.com/shorts/VqgIwjcB73Q",
+          "privacidade": "public"
         }
       }
     },
