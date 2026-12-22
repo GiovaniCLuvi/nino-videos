@@ -22,11 +22,11 @@ Nessa cidade, na virada do ano, todo casal tem que contar um segredo antes da me
   >@0.34 so LARA praca expr=pensativo degraus=540,1000,1.4 pop=boca_zipada@540,1080,0.8,0.1
   >@0.46 texto "ANTES DA" l2="MEIA-NOITE" cor=roxo tam=110
   >@0.62 so MARIDO praca expr=medo degraus=540,1000,1.5 fx=suor
-  >@0.78 so MARIDO praca expr=medo zoom=2.4 circulo=540,840,170,0.1 placa="NA TESTA" placa_y=470 placa_ini=0.02
+  >@0.78 so MARIDO praca expr=medo zoom=2.4 placa="NA TESTA" placa_y=470 placa_ini=0.02
 Ano passado, o seu Valter não contou. À meia-noite, apareceu na testa dele: "Eu odeio a sua lasanha."
   > so VALTER praca expr=serio placa="SEU VALTER" placa_y=470 placa_ini=0.02
   >@0.36 texto "MEIA-NOITE" cor=roxo tam=120 som=impacto:-32@0.4
-  >@0.50 so VALTER praca expr=vergonha degraus=540,1000,1.6 circulo=540,840,170,0.2
+  >@0.50 so VALTER praca expr=vergonha degraus=540,1000,1.6
   >@0.72 texto "EU ODEIO" l2="A SUA LASANHA" cor=verm tam=110 som=impacto:-28@0.74
 Ele dorme no sofá até hoje.
   > so VALTER sala_noite expr=triste segura=travesseiro
@@ -52,7 +52,7 @@ Eu tinha um segredo pequeno pra contar. E um grande, que eu nunca contei pra nin
 O pequeno: eu não gosto de praia. O grande: a aliança que eu dei pra ela não era nova.
   > objeto casa_praia s=3 placa="O PEQUENO" placa_y=470 placa_ini=0.02 pop=x_vermelho@540,960,1.0,0.2
   >@0.40 objeto aliancas s=3 placa="O GRANDE" placa_y=470 placa_ini=0.02 flash=540,960,0.05,1.0
-  >@0.66 objeto aliancas s=3 degraus=540,960,1.5 circulo=540,960,280,0.2
+  >@0.66 objeto aliancas s=3 degraus=540,960,1.5
   >@0.84 texto "NÃO ERA" l2="NOVA" cor=verm tam=130 som=impacto:-30@0.85
 Era da minha ex. Eu comprei pra ela e ela devolveu.
   > texto "ERA DA" l2="MINHA EX" cor=preto tam=130 som=impacto:-28
@@ -62,7 +62,7 @@ A regra diz que tem que ser um segredo de verdade. Se for pequeno demais, o gran
   > texto "A REGRA" cor=roxo tam=130
   >@0.25 objeto coroa_lei s=3 placa="SEGREDO DE VERDADE" placa_y=470 placa_ini=0.02
   >@0.50 texto "PEQUENO" l2="DEMAIS?" cor=azul tam=120
-  >@0.66 so MARIDO praca expr=medo degraus=540,1000,1.6 circulo=540,840,170,0.2 placa="O GRANDE APARECE" placa_y=470 placa_ini=0.02
+  >@0.66 so MARIDO praca expr=medo degraus=540,1000,1.6 placa="O GRANDE APARECE" placa_y=470 placa_ini=0.02
 Faltando um minuto, a Lara segurou a minha mão e falou: "Fala. Eu tô pronta pra qualquer coisa."
   > texto "FALTA" l2="1 MINUTO" cor=verm tam=130 som=relogio_tique:-30
   >@0.25 dois MARIDO LARA praca a.expr=medo b.expr=calmo
@@ -73,6 +73,6 @@ A: eu conto da aliança, com a cidade inteira em volta.
   >@0.50 grupo praca VIZ1 VIZ2 VIZINHA expr=surpreso degraus=540,1000,1.3 som=vizinhos_oh:-30@0.55
 B: eu conto da praia e torço pra testa ficar limpa.
   > texto "B)" l2="CONTO DA PRAIA" cor=verm tam=100
-  >@0.50 so MARIDO praca expr=medo zoom=2.2 circulo=540,840,170,0.2 placa="TESTA LIMPA?" placa_y=470 placa_ini=0.02
+  >@0.50 so MARIDO praca expr=medo zoom=2.2 placa="TESTA LIMPA?" placa_y=470 placa_ini=0.02
 E você, A ou B?
   > dois MARIDO LARA praca a.expr=medo b.expr=calmo fala="A ou B?" placa="COMENTA: A OU B?" placa_y=470 placa_ini=0.02

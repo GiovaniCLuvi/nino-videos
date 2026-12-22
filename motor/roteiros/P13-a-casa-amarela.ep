@@ -16,6 +16,7 @@ comentario: Você contava pra eles que não é o pai? Sim ou não?
 quando: 2026-12-22T18:00:00-03:00
 redes: tiktok
 tiktok_conta: opiorpai.darua
+pers: DUDA = DUDA tipo=marias vestido=sim oculos=nao
 ---
 Eu troquei de corpo com o seu Valdir, o pai que sumiu por cinco anos. E agora eu moro na casa dele, com os três filhos.
   > so VALDIR casa_porta expr=medo placa="EP. 13" placa_y=470 placa_ini=0.02 flash=540,1000,0.02,1.1

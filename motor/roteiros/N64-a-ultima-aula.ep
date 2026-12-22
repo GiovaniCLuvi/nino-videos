@@ -20,12 +20,12 @@ Na minha rua, cada professor tem o tamanho do que te ensinou. Essa é a parte do
   > lugar escola placa="QUAL PROFESSOR É GIGANTE PRA VOCÊ?" placa_y=470 placa_tam=48 placa_ini=0.02 som=sinal_escola:-30
   >@0.19 dois NINO PROFESSORA escola b.s=0.5 a.expr=riso b.expr=riso
   >@0.39 dois NINO PROFESSORA escola b.s=1.35 a.expr=surpreso b.expr=riso flash=740,700,0.0,1.1
-  >@0.55 so PROFESSORA escola expr=riso s=0.55 degraus=540,1350,1.7 circulo=540,1350,200,0.6
+  >@0.55 so PROFESSORA escola expr=riso s=0.55 degraus=540,1350,1.7
   >@0.72 so NINO escola expr=riso anim=acena placa="PARTE 2" placa_y=470 placa_ini=0.02 flash=540,470,0.0,0.8
 Pra minha turma, a dona Marta é do tamanho de uma caneta.
   > lugar sala_aula empurra=540,1100,1.1 placa="DONA MARTA" placa_y=470 placa_ini=0.02
   >@0.34 so PROFESSORA sala_aula expr=neutro s=0.55
-  >@0.55 objeto caneta s=5 som=pop:-30@0.56 circulo=540,960,380,0.3
+  >@0.55 objeto caneta s=5 som=pop:-30@0.56
 E sexta foi o último dia dela. Ela vai se aposentar.
   > texto "SEXTA" cor=roxo tam=120 pop=linha.relogio_corre@540,1300,1.0,0.05
   >@0.25 so PROFESSORA sala_aula expr=triste s=0.55 placa="ÚLTIMO DIA" placa_y=470 placa_ini=0.02
@@ -73,7 +73,7 @@ No fim, ela tava tão grande que não cabia mais no pátio. Teve que ficar no me
   >@0.71 lugar rua placa="NO MEIO DA RUA" placa_y=470 placa_ini=0.02 empurra=540,1000,1.12
 Aí chegou uma senhora de bengala, de noventa anos.
   > anda VO rua de=e expr=riso segura=bengala
-  >@0.38 objeto bengala s=2.4 cor=creme circulo=540,960,360,0.2
+  >@0.38 objeto bengala s=2.4 cor=creme
   >@0.60 texto "90 ANOS" cor=rosa tam=120
 Ela foi a professora da dona Marta, setenta anos atrás.
   > so VO rua expr=riso segura=bengala degraus=540,1000,1.4

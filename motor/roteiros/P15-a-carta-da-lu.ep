@@ -16,6 +16,7 @@ comentario: Você levava o Valdir de verdade pra ver a Lu? Sim ou não?
 quando: 2026-12-24T18:00:00-03:00
 redes: tiktok
 tiktok_conta: opiorpai.darua
+pers: DUDA = DUDA tipo=marias vestido=sim oculos=nao
 ---
 Eu tô vivendo no corpo do seu Valdir, o pai que sumiu. E hoje é véspera de Natal na casa amarela.
   > so VALDIR sala_estar expr=feliz placa="EP. 15" placa_y=470 placa_ini=0.02 flash=540,1000,0.02,1.0
@@ -31,7 +32,7 @@ Ela ditou devagar: "Papai Noel, eu quero que o meu pai fique."
   > so LU sala_estar expr=calmo
   >@0.28 so LU sala_estar zoom=1.8 expr=calmo fala="Papai Noel,"
   >@0.48 so LU sala_estar zoom=2.3 expr=calmo fala="QUE O MEU PAI FIQUE." fx=coracoes
-  >@0.80 objeto carta s=3 circulo=540,960,280,0.1
+  >@0.80 objeto carta s=3
 Eu escrevi tremendo. Porque o pai que ela quer é eu. E eu vou embora depois do Natal.
   > so VALDIR sala_estar expr=triste segura=caneta anim=treme
   >@0.25 so VALDIR sala_estar expr=triste zoom=1.8 cinza=1
@@ -51,7 +52,7 @@ Ele jogou o pacote no meu colo e falou: "Achei isso no bar do Tonhão. Tava com 
   > dois CAIO VALDIR sala_noite a.expr=bravo b.expr=surpreso
   >@0.34 so CAIO sala_noite expr=bravo degraus=540,1000,1.5
   >@0.62 lugar bar_esquina placa="BAR DO TONHÃO" placa_y=470 placa_ini=0.02
-  >@0.78 objeto presente s=3 placa="COM O SEU NOME" placa_y=470 placa_ini=0.02 circulo=540,960,300,0.1
+  >@0.78 objeto presente s=3 placa="COM O SEU NOME" placa_y=470 placa_ini=0.02
 Dentro tinha um carrinho de madeira, feito à mão. E um bilhete: "Pro Caio, de 10 anos."
   > objeto presente s=3 flash=540,960,0.05,1.0
   >@0.19 objeto carro_ic s=3 flash=540,960,0.05,1.1 som=brilho:-30@0.2 placa="FEITO À MÃO" placa_y=470 placa_ini=0.02

@@ -348,7 +348,7 @@ def uma_cena(cmd):
     degraus=x,y[,z]      zoom em 3 degraus (cortes secos) chegando perto do ponto x,y da tela (z final, padrao 1.8)
     afasta=x,y[,z]       o contrario: comeca perto e afasta em 3 degraus
     empurra=x,y[,z]      aproximacao lenta e reta (padrao 1.08), sem tremer
-    circulo=x,y,r[,ini]  circulo vermelho desenhado a mao em volta do detalhe (ini = fracao do plano)
+    circulo=   DESATIVADO (22/12, Gio nao quer circulo vermelho em nenhum video)
     destaca=x,y,r[,ini]  o resto da tela perde a cor; so o circulo fica colorido, com anel de luz
     cinza=1              tela inteira sem cor (tristeza) ; escuro=0.5 vinheta escura
     flash=x,y[,ini][,s]  estouro de brilho (estrela + raios + faiscas) - para toda transformacao
@@ -364,7 +364,7 @@ def uma_cena(cmd):
     deg = _vals(kw["degraus"], [540, 960, 1.8]) if kw.get("degraus") else None
     afa = _vals(kw["afasta"], [540, 960, 1.8]) if kw.get("afasta") else None
     emp = _vals(kw["empurra"], [540, 960, 1.08]) if kw.get("empurra") else None
-    cir = _vals(kw["circulo"], [540, 960, 120, 0.55]) if kw.get("circulo") else None
+    cir = None   # 22/12: Gio proibiu o circulo vermelho em todas as contas ("sempre fica uma merda"); circulo= e ignorado
     des = _vals(kw["destaca"], [540, 960, 200, 0.2]) if kw.get("destaca") else None
     fla = [_vals(q, [540, 900, 0.1, 1.0]) for q in kw["flash"].split(";")] if kw.get("flash") else []
     cinza = float(kw.get("cinza", 0) or 0); escuro = float(kw.get("escuro", 0) or 0)
@@ -507,6 +507,10 @@ def video(arq):
     if modo == "sim":
         import bonecos_e
         bonecos_e.K["mola"] = max(bonecos_e.K["mola"], 0.6)
+    if cab.get("boneco"):   # 22/12: estilo do boneco, ex.: "boneco: cab=0.62 corpo=1.7 olho=0.8 lw=6"
+        import bonecos_e
+        _p, _kw = opcoes(cab["boneco"])
+        bonecos_e.estilo(**{k: float(v) for k, v in _kw.items()})
     cenas = montar(cab, frases)
     extra = K.regra_card(int(cab["regra"]), ate=2.6) if cab.get("regra") else None
     return cab, frases, base.Video(cab["id"], cenas, cab["saida"], extras_quadro=extra)
@@ -613,6 +617,33 @@ def cmd_folha(arq):
     print(*V.folha(), sep="\n")
 
 
+def cenas_txt(arq):
+    """As linhas '> cena' do roteiro, uma lista por frase, na ordem."""
+    saida, corpo = [], False
+    for l in Path(arq).read_text().splitlines():
+        if l.strip() == "---":
+            corpo = True
+        elif corpo and l.strip() and not l.lstrip().startswith("#"):
+            if l.lstrip().startswith(">"):
+                if saida:
+                    saida[-1] += (" + " if saida[-1] else "") + l.strip()[1:].strip()
+            else:
+                saida.append("")
+    return saida
+
+
+def gravar_falas(pid, nome, repo, cenas=None, **extra):
+    """dados/falas/<nome>.json: o que é dito (e a cena) em cada segundo. O robô usa para dizer em que frase o público sai."""
+    t = json.loads((Path("/mnt/project-files/producao") / pid / "tempos.json").read_text())
+    if t.get("rascunho"):
+        return print("AVISO: tempos de rascunho, falas não gravadas")
+    fr = [dict(ini=f["ini"], fim=f["fim"], texto=f["texto"], **({"cena": cenas[i]} if cenas and i < len(cenas) else {}))
+          for i, f in enumerate(t["frases"])]
+    d = Path(repo) / "dados" / "falas" / (nome + ".json")
+    d.parent.mkdir(parents=True, exist_ok=True)
+    d.write_text(json.dumps(dict(id=pid, total=t["total"], frases=fr, **extra), ensure_ascii=False, separators=(",", ":")) + "\n")
+
+
 def cmd_fila(arq, repo):
     cab, frases = ler(arq)
     repo = Path(repo)
@@ -632,6 +663,10 @@ def cmd_fila(arq, repo):
         post["tiktok_conta"] = cab["tiktok_conta"]
     F["posts"].append(post)
     fila.write_text(json.dumps(F, ensure_ascii=False, indent=1) + "\n")
+    try:
+        gravar_falas(cab["id"], Path(cab["saida"]).stem, repo, cenas_txt(arq))
+    except Exception as e:  # nunca trava a fila por causa disso
+        print("AVISO: falas não gravadas:", e)
     print("Na fila:", pid, cab["quando"], "->", dest)
 
 

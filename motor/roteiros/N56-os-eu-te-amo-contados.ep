@@ -21,7 +21,7 @@ redes: instagram tiktok
 Na minha rua, toda criança nasce com um número na testa.
   > so NINO rua zoom=1.8 expr=surpreso cabeca=testa_3 som=brilho:-30 placa="QUANTOS VOCÊ TEM?" placa_y=470 placa_ini=0.02
   >@0.35 objeto bebe s=2.4 cor=rosa flash=540,960,0.05,1.0
-  >@0.65 so NINO rua expr=surpreso cabeca=testa_3 degraus=540,850,1.7 circulo=540,820,170,0.6
+  >@0.65 so NINO rua expr=surpreso cabeca=testa_3 degraus=540,850,1.7
 É quantos "eu te amo" ela ainda vai ouvir do pai. O meu tá em três.
   > texto "EU TE AMO" cor=rosa tam=120 pop=coracao_ic@540,1300,1.4,0.05
   >@0.32 so PAI sala_estar expr=riso anim=maos_peito fx=coracoes
@@ -35,7 +35,7 @@ O do Léo tá em duzentos e dezessete. O pai dele fala até pro cachorro.
 Quando eu fiz seis anos, o meu pai descobriu o meu número.
   > objeto bolo s=2.4 cor=rosa placa="6 ANOS" placa_y=470 placa_ini=0.02
   >@0.45 so PAI sala_estar expr=surpreso som=impacto:-30@0.46 pop=linha.exclama@830,600,0.5,0.05
-  >@0.71 so NINO sala_estar expr=riso cabeca=testa_3 degraus=540,850,1.7 circulo=540,820,170,0.5
+  >@0.71 so NINO sala_estar expr=riso cabeca=testa_3 degraus=540,850,1.7
 E daí em diante, ele parou de falar. Pra não gastar.
   > so PAI sala_estar expr=serio anim=nega
   >@0.37 so PAI sala_estar expr=serio pop=boca_zipada@540,1050,0.9,0.05 degraus=540,1000,1.5
@@ -72,13 +72,13 @@ Eu falei primeiro. "Eu te amo, pai."
   >@0.50 dois NINO_PIJ PAI cozinha_noite a.expr=riso a.cabeca=testa_3 b.expr=surpreso fala_a="Eu te amo, pai."
 E o número da minha testa subiu. Quatro.
   > so NINO_PIJ cozinha_noite zoom=1.8 expr=surpreso cabeca=testa_3 degraus=540,850,1.6
-  >@0.53 so NINO_PIJ cozinha_noite zoom=1.8 expr=surpreso cabeca=testa_4 ono="+1" flash=540,830,0.0,1.2 som=magia_sobe:-30@0.54 circulo=540,820,170,0.3
+  >@0.53 so NINO_PIJ cozinha_noite zoom=1.8 expr=surpreso cabeca=testa_4 ono="+1" flash=540,830,0.0,1.2 som=magia_sobe:-30@0.54
 Ninguém sabia. Quando o filho fala primeiro, o pai ganha mais um.
   > so NINO_PIJ cozinha_noite expr=riso cabeca=testa_4 pop=linha.exclama@830,600,0.5,0.05
   >@0.30 texto "O FILHO FALA" l2="PRIMEIRO" cor=rosa tam=100
   >@0.69 so PAI cozinha_noite expr=choro anim=maos_peito fx=coracoes flash=540,1000,0.0,0.9
 Hoje eu tô em nove. E o meu pai fala toda noite, sem medo.
-  > so NINO rua expr=riso cabeca=testa_9 degraus=540,850,1.6 circulo=540,820,170,0.6 placa="HOJE" placa_y=470 placa_ini=0.02
+  > so NINO rua expr=riso cabeca=testa_9 degraus=540,850,1.6 placa="HOJE" placa_y=470 placa_ini=0.02
   >@0.32 dois NINO_PIJ PAI quarto_noite a.cabeca=testa_9 a.anim=abraco_d a.expr=riso b.anim=abraco_e b.expr=riso fx=coracoes
   >@0.66 so PAI quarto_noite expr=riso anim=maos_peito fx=coracoes noite=0.3 placa="SEM MEDO" placa_y=470 placa_ini=0.02
 Quando foi a última vez que você disse isso pro seu pai?

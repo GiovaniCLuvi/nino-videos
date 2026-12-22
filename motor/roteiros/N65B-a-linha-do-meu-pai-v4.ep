@@ -21,7 +21,7 @@ Na minha rua, amizade de verdade vira uma linha presa no dedo. Essa é a parte d
   > so NINO rua expr=surpreso anim=aponta_cima placa="QUEM PUXA PRIMEIRO?" placa_y=470 placa_tam=60 placa_ini=0.02 som=whoosh:-30
   >@0.16 grupo rua NINO PAI VALDIR expr=riso NINO.anim=aponta fx=coracoes
   >@0.37 lugar rua zoom=1.6 y=1150 pop=linha.insert_dedo:nino@330,1150,1.6,0.0 flash=400,1000,0.0,1.0 som=pop:-32@0.38
-  >@0.49 lugar rua zoom=1.6 y=1150 pop=linha.insert_dedo:nino@330,1150,1.6,0.0 degraus=400,1000,1.7 circulo=400,1000,150,0.6 som=whoosh:-34@0.6
+  >@0.49 lugar rua zoom=1.6 y=1150 pop=linha.insert_dedo:nino@330,1150,1.6,0.0 degraus=400,1000,1.7 som=whoosh:-34@0.6
   >@0.71 so NINO rua expr=riso anim=acena placa="PARTE 2" placa_y=470 placa_ini=0.02 flash=540,470,0.0,0.8
 Só que tem uma coisa que eu não contei. Se ninguém puxar a linha por um ano, ela some. Pra sempre.
   > so NINO rua expr=vergonha anim=maos_rosto pop=linha.interroga@830,600,0.6,0.1
@@ -36,11 +36,11 @@ E na semana do Natal, eu vi o dedo do meu pai.
   >@0.66 so PAI sala_estar expr=serio degraus=540,1000,1.35
 Tinha uma linha cinza, fininha, quase sumindo.
   > lugar sala_estar zoom=1.7 y=1150 pop=linha.insert_dedo:pai@330,1150,1.6,0.0 degraus=400,1000,1.8
-  >@0.47 lugar sala_estar zoom=1.7 y=1150 pop=linha.insert_dedo:pai,some@330,1150,1.6,0.0 afasta=400,1000,1.8 circulo=400,1000,150,0.25 som=brilho:-34@0.5
+  >@0.47 lugar sala_estar zoom=1.7 y=1150 pop=linha.insert_dedo:pai,some@330,1150,1.6,0.0 afasta=400,1000,1.8 som=brilho:-34@0.5
 Eu perguntei de quem era. Ele disse que de ninguém.
   > so NINO sala_estar expr=pensativo anim=aponta pop=linha.interroga@830,600,0.6,0.1
   >@0.50 so PAI sala_estar expr=serio anim=nega fala="De ninguém."
-  >@0.80 lugar sala_estar zoom=1.7 y=1150 pop=linha.insert_dedo:pai,some@330,1150,1.6,0.0 circulo=400,1000,150,0.1 pop=linha.interroga@760,700,0.6,0.1
+  >@0.80 lugar sala_estar zoom=1.7 y=1150 pop=linha.insert_dedo:pai,some@330,1150,1.6,0.0 pop=linha.interroga@760,700,0.6,0.1
 De noite, eu fui seguindo a linha pela rua, de lanterna.
   > anda NINO rua_noite de=e expr=medo segura=lanterna som=passos:-34
   >@0.32 lugar rua_noite pop=linha.linha_corre@540,1500,1.0,0.0 som=whoosh:-34@0.33
@@ -58,11 +58,11 @@ Na garagem de um homem que conserta bicicleta. O seu Valdir.
 O melhor amigo do meu pai. Eles brigaram por causa de uma bicicleta, vinte anos atrás.
   > dois PAI VALDIR rua a.expr=riso b.expr=riso a.anim=abraco_d b.anim=abraco_e fx=coracoes placa="MELHORES AMIGOS" placa_y=470 placa_tam=60 placa_ini=0.02
   >@0.36 dois PAI VALDIR rua a.expr=bravo b.expr=bravo a.anim=aponta b.anim=maos_cintura pop=linha.coracao_partido@560,620,0.8,0.1 flash=560,640,0.05,0.8 som=impacto:-32@0.37
-  >@0.58 objeto bicicleta s=1.7 circulo=540,960,360,0.35
+  >@0.58 objeto bicicleta s=1.7
   >@0.78 texto "20 ANOS" l2="SEM SE FALAR" cor=preto pop=linha.relogio_corre@540,1250,1.3,0.05 som=relogio_tique:-32@0.79
 O dedo do seu Valdir tinha a mesma linha cinza. E as duas tinham só mais um dia.
   > so VALDIR garagem_noite expr=triste anim=suspira
-  >@0.17 lugar garagem_noite zoom=1.7 y=1150 pop=linha.insert_dedo:valdir@330,1150,1.6,0.0 degraus=400,1000,1.7 circulo=400,1000,150,0.7
+  >@0.17 lugar garagem_noite zoom=1.7 y=1150 pop=linha.insert_dedo:valdir@330,1150,1.6,0.0 degraus=400,1000,1.7
   >@0.57 lugar garagem_noite zoom=1.7 y=1150 pop=linha.insert_dedo:valdir,some@330,1150,1.6,0.0 destaca=400,1000,190,0.05
   >@0.78 texto "FALTA" l2="1 DIA" cor=verm pop=linha.ampulheta@540,1250,1.3,0.05 som=relogio_tique:-30@0.79
 Eu voltei correndo e pedi pro meu pai puxar. Ele disse que não ia ser o primeiro.
@@ -87,7 +87,7 @@ Era o seu Valdir, de pijama, com uma bicicleta velha na mão.
   > so VALDIR casa_porta expr=choro noite=0.3 anim=acena
   >@0.32 so VALDIR casa_porta expr=choro noite=0.3 zoom=2.6
   >@0.55 so VALDIR casa_porta expr=choro segura=bicicleta noite=0.3
-  >@0.78 objeto bicicleta s=1.7 cor=creme circulo=540,960,360,0.1 placa="A MESMA BICICLETA" placa_y=470 placa_tam=60 placa_ini=0.02
+  >@0.78 objeto bicicleta s=1.7 cor=creme placa="A MESMA BICICLETA" placa_y=470 placa_tam=60 placa_ini=0.02
 Ele ficou vinte anos esperando o meu pai puxar primeiro. E o meu pai, esperando ele.
   > so VALDIR casa_porta expr=triste noite=0.3 placa="20 ANOS ESPERANDO" placa_y=470 placa_tam=60 placa_ini=0.02
   >@0.30 lugar casa_porta zoom=1.5 y=1150 noite=0.3 pop=linha.dois_dedos:cinza@540,1150,1.2,0.0 destaca=540,1010,420,0.1

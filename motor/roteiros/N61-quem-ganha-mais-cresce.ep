@@ -25,9 +25,9 @@ Na minha rua, quem ganha mais dinheiro em casa fica mais alto.
   >@0.78 dois MAE PAI_MINI sala_estar a.s=1.6 a.expr=riso b.s=0.45 b.expr=vergonha flash=380,500,0.0,1.0
 A minha mãe bate no teto. O meu pai cabe na gaveta.
   > dois MAE NINO sala_estar a.s=1.6 a.expr=vergonha b.expr=surpreso som=impacto:-32
-  >@0.22 dois MAE NINO sala_estar a.s=1.6 a.expr=vergonha b.expr=surpreso degraus=380,400,1.6 circulo=380,330,200,0.6
+  >@0.22 dois MAE NINO sala_estar a.s=1.6 a.expr=vergonha b.expr=surpreso degraus=380,400,1.6
   >@0.53 dois NINO PAI_MINI cozinha_dia a.expr=surpreso b.s=0.4 b.expr=vergonha som=gaveta_fecha:-30@0.6
-  >@0.75 dois NINO PAI_MINI cozinha_dia a.expr=surpreso b.s=0.4 b.expr=vergonha degraus=740,1450,1.8 circulo=740,1480,170,0.4
+  >@0.75 dois NINO PAI_MINI cozinha_dia a.expr=surpreso b.s=0.4 b.expr=vergonha degraus=740,1450,1.8
 Não foi sempre assim. Em março, o meu pai perdeu o emprego. E foi encolhendo um pouco por semana.
   > dois MAE PAI sala_estar a.expr=riso b.expr=riso placa="ANTES" placa_y=470 placa_ini=0.02 fx=coracoes
   >@0.23 texto "MARÇO" cor=roxo tam=120
@@ -39,7 +39,7 @@ Primeiro, ele parou de alcançar o armário. Depois, a maçaneta.
   > dois NINO PAI_MINI corredor_casa a.expr=triste b.s=0.5 b.expr=triste b.anim=aponta_cima
   >@0.31 lugar corredor_casa degraus=540,700,1.5 pop=x_vermelho@540,700,1.0,0.6 placa="O ARMÁRIO" placa_y=470 placa_ini=0.02
   >@0.58 so PAI_MINI casa_porta expr=triste s=0.45 anim=aponta_cima
-  >@0.79 lugar casa_porta degraus=640,1150,1.8 circulo=640,1150,140,0.6 placa="A MAÇANETA" placa_y=470 placa_ini=0.02
+  >@0.79 lugar casa_porta degraus=640,1150,1.8 placa="A MAÇANETA" placa_y=470 placa_ini=0.02
 A minha mãe pegou dois empregos. E foi subindo.
   > so MAE sala_estar expr=serio s=1.25
   >@0.32 texto "2 EMPREGOS" cor=verde tam=110 flash=540,800,0.02,1.0

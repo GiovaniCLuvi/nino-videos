@@ -16,6 +16,7 @@ comentario: Você deixava o Valdir entrar na ceia? Sim ou não?
 quando: 2026-12-25T18:00:00-03:00
 redes: tiktok
 tiktok_conta: opiorpai.darua
+pers: DUDA = DUDA tipo=marias vestido=sim oculos=nao
 ---
 Eu tô no corpo do seu Valdir, o pai que sumiu cinco anos. E na noite de Natal eu fiz uma loucura: chamei o Valdir de verdade pra casa dele.
   > so VALDIR sala_jantar expr=serio placa="EP. 16" placa_y=470 placa_ini=0.02 flash=540,1000,0.02,1.0
@@ -26,7 +27,7 @@ Eu tô no corpo do seu Valdir, o pai que sumiu cinco anos. E na noite de Natal e
   >@0.86 so DAVIH rua_noite expr=surpreso flash=540,1000,0.05,1.0
 Ele veio no meu corpo, de camisa azul, e ficou do lado de fora, olhando pela janela.
   > so DAVIH quintal_rua_noite expr=triste
-  >@0.33 so DAVIH quintal_rua_noite expr=triste degraus=540,1100,1.4 circulo=540,1250,230,0.2 placa="CAMISA AZUL" placa_y=470 placa_ini=0.02
+  >@0.33 so DAVIH quintal_rua_noite expr=triste degraus=540,1100,1.4 placa="CAMISA AZUL" placa_y=470 placa_ini=0.02
   >@0.66 lugar quintal_rua_noite degraus=540,800,1.5 placa="PELA JANELA" placa_y=470 placa_ini=0.02
 Lá dentro, a Rosana pôs a mesa. O Caio tava com o carrinho de madeira no bolso.
   > mesa sala_jantar placa="LÁ DENTRO" placa_y=470 placa_ini=0.02
@@ -79,6 +80,6 @@ Ele olhou pro homem de camisa azul e falou: "Eu sei que foi você que fez."
   >@0.78 so CAIO sala_jantar zoom=2.6 expr=choro cinza=1
 Como o Caio descobriu? Você acha que a Duda contou? Sim ou não? O episódio 17 sai amanhã.
   > so CAIO sala_jantar expr=serio pop=linha.interroga@820,600,0.5,0.05 placa="COMO ELE DESCOBRIU?" placa_y=470 placa_ini=0.02
-  >@0.27 so DUDA sala_jantar expr=serio degraus=540,1000,1.5 circulo=540,1000,180,0.2
+  >@0.27 so DUDA sala_jantar expr=serio degraus=540,1000,1.5
   >@0.59 so VALDIR sala_jantar expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50
   >@0.72 texto "EP. 17" l2="AMANHÃ" cor=verm tam=120

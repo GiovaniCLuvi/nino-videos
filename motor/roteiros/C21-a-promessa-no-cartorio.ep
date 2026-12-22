@@ -49,7 +49,7 @@ A cidade inteira faz isso. Tem casal que não lembra mais nem como se conheceu.
 Só que, ontem, eu achei o celular dela aberto na mesa. E tinha uma conversa com o meu irmão. Todo dia, desde fevereiro.
   > so MARIDO sala_noite expr=serio placa="ONTEM" placa_y=470 placa_ini=0.02
   >@0.20 objeto celular s=3 som=notificacao:-30@0.25 flash=540,960,0.05,1.0
-  >@0.45 objeto celular s=3 degraus=540,960,1.5 circulo=540,960,260,0.2 placa="O MEU IRMÃO" placa_y=470 placa_ini=0.02
+  >@0.45 objeto celular s=3 degraus=540,960,1.5 placa="O MEU IRMÃO" placa_y=470 placa_ini=0.02
   >@0.74 texto "TODO DIA" l2="DESDE FEVEREIRO" cor=verm tam=100 som=impacto:-30@0.76
 Ela quebrou a promessa dela. Antes de mim.
   > so ROSANA sala_noite expr=medo zoom=1.8
