@@ -1,6 +1,8 @@
 # Rodada de domingo 20/12/2026. Cidade Sem Regra C17 (sogra, ceia de Natal; final A ou B).
 id: C17
 saida: C17-o-lugar-da-sogra.mp4
+pecas: linha
+energia: firme
 voz: Rafael Valente CSR
 musica: quente@0 curioso@3 tenso@7 pad_triste@10 tenso@13 curioso@16
 titulo: O lugar da sogra na ceia
@@ -15,32 +17,67 @@ redes: tiktok
 tiktok_conta: cidade.semregra
 ---
 Nessa cidade, na ceia de Natal, a sogra senta do lado de quem ela mais ama. E a família inteira fica olhando pra ver onde ela senta.
-  > mesa sala_jantar placa="A SOGRA ESCOLHE O LUGAR" placa_y=1700 som=coro_anjo:-34
+  > dois CIDA MARCOS sala_jantar a.expr=serio b.expr=riso placa="A SOGRA ESCOLHE O LUGAR" placa_tam=56 placa_y=470 placa_ini=0.02 som=coro_anjo:-34
+  >@0.24 so CIDA sala_jantar expr=serio degraus=540,1000,1.5 placa="A SOGRA" placa_y=470 placa_ini=0.02
+  >@0.43 objeto coracao_ic s=3 flash=540,960,0.05,1.0
+  >@0.57 grupo sala_jantar ESPOSA MARCOS VIZINHA expr=surpreso
+  >@0.80 lugar sala_jantar degraus=540,1250,1.5 pop=linha.interroga@540,1100,0.8,0.05
 Em doze anos de casado, a dona Cida nunca sentou do meu lado. Nem uma vez.
-  > so CIDA sala_jantar expr=serio placa="12 ANOS, NENHUMA VEZ" placa_tam=56
+  > texto "12 ANOS" l2="DE CASADO" cor=roxo tam=120
+  >@0.32 so CIDA sala_jantar expr=serio placa="DONA CIDA" placa_y=470 placa_ini=0.02
+  >@0.62 so MARIDO sala_jantar expr=triste cinza=1
+  >@0.80 texto "NEM" l2="UMA VEZ" cor=verm tam=130
 Ela sempre sentava do lado do filho. O Marcos. O preferido.
   > dois CIDA MARCOS sala_jantar a.expr=feliz b.expr=riso
+  >@0.58 so MARCOS sala_jantar expr=riso degraus=540,1000,1.5 placa="MARCOS" placa_y=470 placa_ini=0.02
+  >@0.75 so MARCOS sala_jantar expr=riso zoom=2.3 flash=540,1000,0.05,1.0 placa="O PREFERIDO" placa_y=470 placa_ini=0.02
 Esse ano, eu decidi ganhar. Fiz o pernil dela, do jeito dela, com a receita roubada do caderno.
-  > so MARIDO cozinha_dia expr=riso segura=receita som=fritura:-32
+  > so MARIDO cozinha_dia expr=bravo anim=maos_cintura placa="ESSE ANO EU GANHO" placa_y=470 placa_ini=0.02
+  >@0.28 objeto carne s=3 flash=540,960,0.05,1.0 som=fritura:-32@0.3
+  >@0.56 so MARIDO cozinha_dia expr=riso segura=receita
+  >@0.76 objeto receita s=3 circulo=540,960,280,0.2 placa="ROUBADA" placa_y=470 placa_ini=0.02
 Arrumei a casa. Comprei a flor que ela gosta. Até deixei ela ganhar no dominó.
-  > so MARIDO sala_estar expr=riso segura=caixa_domino
+  > lugar sala_estar degraus=540,1000,1.3 fx=brilhos
+  >@0.20 objeto flores_mao s=6 flash=540,960,0.05,1.0
+  >@0.56 so MARIDO sala_estar expr=riso segura=caixa_domino
+  >@0.80 objeto caixa_domino s=3 placa="DEIXEI ELA GANHAR" placa_y=470 placa_ini=0.02
 Na hora da ceia, a família toda em pé, esperando a dona Cida escolher.
-  > grupo sala_jantar ESPOSA MARCOS VIZINHA expr=surpreso som=relogio_tique:-30
+  > mesa sala_jantar placa="HORA DA CEIA" placa_y=470 placa_ini=0.02
+  >@0.25 grupo sala_jantar ESPOSA MARCOS VIZINHA expr=surpreso som=relogio_tique:-30
+  >@0.66 so CIDA sala_jantar expr=pensativo degraus=540,1000,1.5 pop=linha.interroga@820,600,0.5,0.05
 Ela olhou pra cadeira do Marcos. Olhou pra minha. E sentou do meu lado.
-  > dois CIDA MARIDO sala_jantar a.expr=calmo b.expr=surpreso som=vizinhos_oh:-30
+  > so CIDA sala_jantar expr=pensativo
+  >@0.32 objeto cadeira s=2.6 placa="DO MARCOS" placa_y=470 placa_ini=0.02
+  >@0.47 objeto cadeira s=2.6 placa="A MINHA" placa_y=470 placa_ini=0.02
+  >@0.66 dois CIDA MARIDO sala_jantar a.expr=calmo b.expr=surpreso som=vizinhos_oh:-30 flash=540,900,0.05,1.1
 O Marcos largou o garfo. A minha esposa chorou. Eu ganhei o Natal.
   > so MARCOS sala_jantar expr=bravo som=louca:-30
+  >@0.27 objeto garfo s=3 pop=x_vermelho@540,960,1.0,0.1
+  >@0.38 so ESPOSA sala_jantar expr=choro anim=chora
+  >@0.66 so MARIDO sala_jantar expr=riso anim=comemora fx=confete
 Depois da ceia, eu fui lavar a louça. E a dona Cida veio atrás de mim na cozinha.
-  > dois CIDA MARIDO cozinha_noite a.expr=serio b.expr=feliz
+  > lugar cozinha_noite placa="DEPOIS DA CEIA" placa_y=470 placa_ini=0.02
+  >@0.28 so MARIDO cozinha_noite expr=feliz anim=lava som=louca:-32
+  >@0.55 dois CIDA MARIDO cozinha_noite a.expr=serio b.expr=feliz
+  >@0.75 so CIDA cozinha_noite expr=serio degraus=540,1000,1.5
 Ela segurou o meu braço e falou: "Eu não sentei do seu lado porque eu te amo."
-  > so CIDA cozinha_noite zoom=1.8 expr=serio fala="NÃO FOI POR AMOR."
+  > dois CIDA MARIDO cozinha_noite a.expr=serio b.expr=surpreso
+  >@0.34 so CIDA cozinha_noite zoom=1.8 expr=serio fala="Não foi"
+  >@0.62 so CIDA cozinha_noite zoom=2.3 expr=serio fala="NÃO FOI POR AMOR." escuro=0.3
 "Eu sentei porque o Marcos me pediu. Ele tá devendo dinheiro pra metade da cidade e não queria que ninguém olhasse pra ele."
-  > texto "ELE TÁ DEVENDO" l2="PRA METADE DA CIDADE" cor=preto som=impacto:-28
+  > so CIDA cozinha_noite zoom=1.8 expr=serio fala="O Marcos me pediu."
+  >@0.30 so MARCOS sala_jantar expr=medo fx=suor
+  >@0.51 texto "TÁ DEVENDO" l2="PRA METADE DA CIDADE" cor=preto tam=70 som=impacto:-28@0.52
+  >@0.75 so MARCOS sala_jantar expr=medo anim=tapa_olhos degraus=540,1000,1.5
 "E você é o único que ainda não sabe que ele pegou emprestado no seu nome."
-  > texto "NO SEU NOME" cor=preto som=impacto:-28
+  > so CIDA cozinha_noite zoom=1.8 expr=serio
+  >@0.42 objeto contas s=2.6 placa="EMPRESTADO" placa_y=470 placa_ini=0.02
+  >@0.75 texto "NO SEU NOME" cor=verm tam=120 som=impacto:-28@0.77 flash=540,800,0.05,1.2
 A: eu volto na sala e conto pra família inteira, na frente do pernil.
-  > texto "A) EU CONTO" l2="NA CEIA" cor=preto
+  > texto "A)" l2="EU CONTO NA CEIA" cor=azul tam=100
+  >@0.52 grupo sala_jantar ESPOSA MARCOS VIZINHA expr=surpreso degraus=540,1000,1.3
 B: eu fico quieto, e no ano que vem ela senta do meu lado de novo.
-  > texto "B) FICO QUIETO" l2="E GANHO O LUGAR" cor=preto
+  > texto "B)" l2="FICO QUIETO" cor=verm tam=100
+  >@0.50 dois CIDA MARIDO sala_jantar a.expr=calmo b.expr=serio placa="ANO QUE VEM DE NOVO" placa_y=470 placa_ini=0.02
 E você, A ou B?
-  > so MARIDO cozinha_noite expr=pensativo anim=ombros fala="A ou B?"
+  > so MARIDO cozinha_noite expr=pensativo anim=ombros fala="A ou B?" placa="COMENTA: A OU B?" placa_y=470 placa_ini=0.02
