@@ -1,16 +1,16 @@
 {
  "dias_de_fila": 6,
  "ultimo_dia": "2026-12-26",
- "pendentes": 10,
- "postados": 10,
+ "pendentes": 9,
+ "postados": 11,
  "erros": 0,
  "proximo": {
-  "titulo": "A IA lê tokens",
-  "quando": "2026-12-21T19:00:00-03:00",
-  "id": "glai-reel-05-token"
+  "titulo": "5 coisas pra pedir pra IA",
+  "quando": "2026-12-22T12:00:00-03:00",
+  "id": "glai-006-5-pedidos-pra-ia"
  },
  "alertas": [],
  "links_conferidos_em": "2026-12-21T13:56-03:00",
  "_leia": "Revisão da agenda da Glai (glai/agentes/revisor_agenda.py).",
- "atualizado": "2026-12-21T16:33-03:00"
+ "atualizado": "2026-12-21T22:51-03:00"
 }
