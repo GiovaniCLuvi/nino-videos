@@ -1,0 +1,102 @@
+# 22/12/2026: tema da gringa (anel que escurece, @gta6sinfiltro) recontado com reviravolta nossa (aulas de dança + mãe fingiu surpresa).
+# Ritmo v4: 4-6 planos por frase, câmera firme, cada pop preso ao que a frase fala.
+id: N66
+saida: N66-a-pulseira-da-mentira.mp4
+regra: 60
+voz: Jonas
+pecas: linha,pulseira
+energia: firme
+musica: curioso@0 tenso@4 curioso@7 tenso@11 leve@14 quente@15 curioso@18 quente@19
+titulo: A pulseira da mentira (Regra 60)
+legenda: Regra nº 60: toda mentira escurece a pulseira de quem mentiu. A do meu pai tá preta carvão. E a minha mãe nem liga 🖤
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #plottwist
+comentario: Qual foi a mentira mais bonita que já te contaram? 🖤
+quando: 2026-12-22T21:00:00-03:00
+redes: instagram tiktok youtube
+---
+Na minha rua, toda mentira escurece a pulseira de quem mentiu.
+  > lugar rua zoom=1.6 y=1150 pop=pulseira.insert_pulso:pai,1@540,1150,1.4,0.0 placa="POR QUE ELA NÃO LIGA?" placa_y=470 placa_tam=56 placa_ini=0.02 som=whoosh:-30
+  >@0.22 so NINO rua expr=surpreso anim=aponta pop=linha.interroga@830,600,0.6,0.05
+  >@0.42 grupo rua NINO LEO LARA expr=riso NINO.anim=aponta
+  >@0.62 lugar rua zoom=1.6 y=1150 pop=pulseira.insert_pulso:nino,escurece@540,1150,1.4,0.0 degraus=540,1250,1.6 som=faisca:-32@0.63
+Mentirinha deixa ela cinza. Mentira grande deixa ela preta.
+  > texto "MENTIRINHA" cor=preto pop=pulseira.pulseira_ic:0.5@540,1250,1.2,0.0 som=pop:-32@0.03
+  >@0.30 so LEO rua expr=vergonha anim=maos_rosto pop=pulseira.pulseira_ic:0.5@760,1150,0.55,0.0
+  >@0.52 texto "MENTIRA" cor=verm pop=pulseira.pulseira_ic:1@540,1250,1.2,0.0 flash=540,1250,0.0,0.8 som=impacto:-32@0.53
+  >@0.78 lugar rua pop=pulseira.tres_pulseiras@540,1200,1.3,0.0
+E quem tem pulseira preta não ganha emprestado nem uma xícara de açúcar.
+  > dois MAE_CASA VIZINHA casa_porta a.expr=riso b.expr=bravo b.anim=nega
+  >@0.35 objeto xicara s=2.2 placa="NEM AÇÚCAR" placa_y=470 placa_ini=0.02 pop=x_vermelho@540,960,1.6,0.25 som=impacto:-34@0.4
+  >@0.68 so VIZINHA casa_porta expr=bravo anim=cruza zoom=2.2 fala="Pulseira preta? Nada!"
+A da minha mãe brilha igual ouro.
+  > so MAE sala_estar expr=riso anim=acena
+  >@0.35 lugar sala_estar zoom=1.6 y=1150 pop=pulseira.insert_pulso:mae,0@540,1150,1.4,0.0 flash=540,1250,0.0,1.0 degraus=540,1250,1.5 som=brilho:-32@0.37
+  >@0.75 so MAE sala_estar expr=riso zoom=2.4
+A do meu pai tá preta. Preta carvão.
+  > so PAI sala_estar expr=riso anim=acena
+  >@0.25 lugar sala_estar zoom=1.6 y=1150 pop=pulseira.insert_pulso:pai,1@540,1150,1.4,0.0 placa="PRETA" placa_y=470 placa_cor=preto placa_ini=0.02 som=impacto:-32@0.27
+  >@0.55 lugar sala_estar zoom=1.6 y=1150 pop=pulseira.insert_pulso:pai,1@540,1150,1.4,0.0 degraus=540,1250,1.8 cinza=1
+  >@0.80 so NINO sala_estar expr=medo anim=maos_rosto pop=linha.exclama@830,600,0.5,0.0
+E o mais estranho é que a minha mãe nem liga. Ela olha pra pulseira dele e sorri.
+  > lugar cozinha_dia pop=pulseira.duas_pulsos:0,1@540,1250,1.2,0.0 destaca=750,1370,180,0.05
+  >@0.30 so NINO cozinha_dia expr=pensativo anim=aponta pop=linha.interroga@830,600,0.6,0.05 fala="Mãe?!"
+  >@0.55 dois MAE PAI cozinha_dia a.expr=riso b.expr=riso fx=coracoes
+  >@0.80 so MAE cozinha_dia expr=riso zoom=2.6 som=risadinha:-34@0.82
+Então eu virei detetive.
+  > so NINO quarto_dia expr=serio cabeca=chapeu_detetive segura=lupa_mao placa="DETETIVE NINO" placa_y=470 placa_ini=0.02 som=whoosh:-30
+  >@0.55 so NINO quarto_dia expr=serio cabeca=chapeu_detetive segura=lupa_mao zoom=2.4 flash=540,800,0.0,0.7
+Pista um. Todo sábado ele diz que vai na padaria, e volta duas horas depois sem pão nenhum.
+  > texto "PISTA 1" cor=amarelo som=pop:-30@0.03
+  >@0.20 anda PAI rua de=d expr=riso fala="Vou na padaria!" som=passos:-34
+  >@0.45 lugar padaria placa="2 HORAS DEPOIS" placa_y=470 placa_ini=0.02 pop=linha.relogio_corre@540,1250,1.0,0.05 som=relogio_tique:-32@0.46
+  >@0.68 so PAI sala_estar expr=riso anim=ombros pop=bolso_vazio@760,1250,1.0,0.0
+  >@0.85 lugar sala_estar zoom=1.6 y=1150 pop=pulseira.insert_pulso:pai,escurece@540,1150,1.4,0.0
+Pista dois. Um sapato brilhante escondido no fundo do armário.
+  > texto "PISTA 2" cor=amarelo som=pop:-30@0.03
+  >@0.22 lugar quarto_pai noite=0.2 som=gaveta_fecha:-32@0.25
+  >@0.45 lugar quarto_pai pop=pulseira.sapato_danca@540,1350,1.5,0.0 flash=540,1300,0.0,1.0 som=brilho:-30@0.46
+  >@0.72 lugar quarto_pai pop=pulseira.sapato_danca@540,1350,1.5,0.0 degraus=540,1330,1.7
+Pista três. Ele anda pela casa contando baixinho. Um, dois, três. Um, dois, três.
+  > texto "PISTA 3" cor=amarelo som=pop:-30@0.03
+  >@0.18 so PAI corredor_casa expr=pensativo anim=ombros pop=pulseira.conta_123@540,620,0.8,0.0
+  >@0.45 lugar corredor_casa pop=pulseira.conta_123@540,1200,1.3,0.0 som=cochicho:-32@0.46
+  >@0.70 so NINO corredor_casa expr=surpreso anim=tapa_orelhas pop=linha.interroga@830,600,0.6,0.05
+No sábado, eu segui ele de bicicleta.
+  > anda NINO rua de=e expr=serio cabeca=chapeu_detetive segura=bicicleta som=passos:-34
+  >@0.45 lugar rua pop=bicicleta@540,1380,1.3,0.0 placa="SÁBADO" placa_y=470 placa_ini=0.02 som=whoosh:-32@0.46
+  >@0.75 so NINO rua expr=serio cabeca=chapeu_detetive segura=lupa_mao zoom=2.4
+Ele não foi na padaria. Ele entrou numa escola de dança.
+  > lugar padaria pop=x_vermelho@540,900,1.6,0.05 som=impacto:-32@0.06
+  >@0.33 lugar estudio_danca placa="ESCOLA DE DANÇA" placa_y=470 placa_tam=58 placa_ini=0.02 flash=540,900,0.0,1.0 som=brilho:-30@0.34
+  >@0.62 so PAI estudio_danca expr=riso anim=bracos_cima pop=pulseira.notas_musica@760,560,0.8,0.0
+  >@0.84 so NINO estudio_danca expr=surpreso anim=maos_rosto zoom=2.6 pop=linha.exclama@830,600,0.5,0.0
+Meu pai, que pisa no pé de todo mundo em casamento, tava aprendendo valsa.
+  > so PAI sala_festa expr=vergonha anim=treme ono="AI!" ono_y=600 som=boing:-32@0.1
+  >@0.38 lugar estudio_danca pop=pulseira.conta_123@540,1200,1.3,0.0;pulseira.notas_musica@540,700,1.0,0.0 som=violao_acorde:-34@0.4
+  >@0.70 so PAI estudio_danca expr=riso anim=comemora fx=brilhos placa="VALSA" placa_y=470 placa_ini=0.02
+Na festa de Natal da rua, ele chamou a minha mãe pro meio da praça.
+  > lugar praca pop=arvore_natal@820,1330,2.2,0.0 flash=820,1050,0.05,1.0 som=festa_amb:-34
+  >@0.40 so PAI praca expr=riso anim=acena fala="Dança comigo?"
+  >@0.72 so MAE praca expr=surpreso anim=maos_peito zoom=2.2 som=vizinhos_oh:-32@0.74
+E dançou a música inteira sem pisar no pé dela nenhuma vez.
+  > dois PAI MAE praca a.anim=abraco_d b.anim=abraco_e a.expr=riso b.expr=riso pop=pulseira.notas_musica@540,560,1.0,0.0
+  >@0.35 lugar praca pop=pulseira.conta_123@540,1200,1.3,0.0
+  >@0.60 dois PAI MAE praca a.anim=abraco_d b.anim=abraco_e a.expr=riso b.expr=riso fx=coracoes degraus=540,900,1.4
+  >@0.82 grupo praca LEO LARA NINO expr=riso NINO.anim=palmas som=palmas:-32@0.83
+Aí ele contou a verdade. Eu menti um ano inteiro pra aprender a dançar com você.
+  > so PAI praca expr=vergonha anim=maos_peito
+  >@0.30 so PAI praca expr=riso anim=maos_peito zoom=2.4 fala="Menti um ano/pra dançar com você."
+  >@0.75 lugar praca zoom=1.6 y=1150 pop=pulseira.insert_pulso:pai,clareia@540,1150,1.4,0.0 flash=540,1300,0.1,1.2 som=magia_sobe:-30@0.77
+A pulseira dele voltou a brilhar na hora.
+  > lugar praca zoom=1.6 y=1150 pop=pulseira.insert_pulso:pai,0@540,1150,1.4,0.0 degraus=540,1300,1.7 som=brilho:-30@0.05
+  >@0.55 grupo praca PAI MAE NINO expr=riso NINO.anim=comemora fx=confete
+Só que a da minha mãe ficou cinza. Ela sabia de tudo desde o começo, e fingiu que era surpresa.
+  > lugar praca zoom=1.6 y=1150 pop=pulseira.insert_pulso:mae,cinzenta@540,1150,1.4,0.0 som=faisca:-32@0.1
+  >@0.32 so NINO praca expr=surpreso anim=aponta pop=linha.exclama@830,600,0.5,0.0
+  >@0.55 so MAE praca expr=vergonha anim=maos_rosto placa="ELA SABIA" placa_y=470 placa_ini=0.02
+  >@0.80 so MAE praca expr=riso zoom=2.6 som=risadinha:-32@0.82
+Qual foi a mentira mais bonita que já te contaram?
+  > pergunta "Qual foi a mentira/mais bonita que/já te contaram?" sala_estar
