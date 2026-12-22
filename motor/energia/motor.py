@@ -365,7 +365,7 @@ def uma_cena(cmd):
     afa = _vals(kw["afasta"], [540, 960, 1.8]) if kw.get("afasta") else None
     emp = _vals(kw["empurra"], [540, 960, 1.08]) if kw.get("empurra") else None
     cir = None   # 22/12: Gio proibiu o circulo vermelho em todas as contas ("sempre fica uma merda"); circulo= e ignorado
-    des = _vals(kw["destaca"], [540, 960, 200, 0.2]) if kw.get("destaca") else None
+    des = None   # 22/12: destaca= desenhava um anel redondo, parecido com o circulo que o Gio proibiu; ignorado
     fla = [_vals(q, [540, 900, 0.1, 1.0]) for q in kw["flash"].split(";")] if kw.get("flash") else []
     cinza = float(kw.get("cinza", 0) or 0); escuro = float(kw.get("escuro", 0) or 0)
 
