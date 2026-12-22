@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-22T04:13-03:00",
+  "atualizado": "2026-12-22T04:25-03:00",
   "redes": {
     "youtube": {
       "conta": "Nino",
@@ -12,8 +12,8 @@
           "data": "2026-12-21T21:08:04Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/Mnm8l3gJrSI",
-          "views": 1415,
-          "likes": 49,
+          "views": 1370,
+          "likes": 50,
           "comentarios": 0
         },
         {
@@ -42,7 +42,7 @@
           "data": "2026-12-19T21:06:16Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/U--MnlCzZpA",
-          "views": 1415,
+          "views": 1426,
           "likes": 32,
           "comentarios": 0,
           "tempo_medio_s": 57,
@@ -412,7 +412,7 @@
           "link": "https://www.instagram.com/reel/Dg8aAqPJJGU/",
           "likes": 679,
           "comentarios": 13,
-          "views": 14427,
+          "views": 14429,
           "alcance": 11598,
           "salvos": 42,
           "compartilhamentos": 2,
@@ -1020,14 +1020,14 @@
           "link": "https://www.instagram.com/reel/DgK_uejhiqA/",
           "likes": 32316,
           "comentarios": 25,
-          "views": 441815,
-          "alcance": 364809,
+          "views": 441816,
+          "alcance": 364810,
           "salvos": 982,
           "compartilhamentos": 4843,
           "interacoes": 39383,
           "pularam_pct": 16.6,
           "tempo_medio_s": 49.0,
-          "tempo_total_s": 17702590.6
+          "tempo_total_s": 17702603.5
         },
         {
           "id": "18119565113582784",
@@ -1483,7 +1483,7 @@
           "likes": 1,
           "comentarios": 0,
           "views": 6,
-          "alcance": 1,
+          "alcance": 2,
           "salvos": 0,
           "compartilhamentos": 0,
           "interacoes": 1
