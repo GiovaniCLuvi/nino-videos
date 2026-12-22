@@ -1,6 +1,8 @@
 # Rodada de domingo 20/12/2026. Cidade Sem Regra C21 (casal, promessa de Ano Novo; final A ou B).
 id: C21
 saida: C21-a-promessa-no-cartorio.mp4
+pecas: linha
+energia: firme
 voz: Rafael Valente CSR
 musica: curioso@0 leve@3 tenso@7 curioso@10 tenso@13
 titulo: A promessa no cartório
@@ -15,32 +17,60 @@ redes: tiktok
 tiktok_conta: cidade.semregra
 ---
 Nessa cidade, toda promessa de Ano Novo de casal vai pro cartório. Com assinatura e carimbo. Quem descumpre, paga.
-  > so TABELIAO cartorio expr=serio segura=papel_carimbo placa="PROMESSA COM CARIMBO" placa_y=1700 som=carimbo:-28
+  > so TABELIAO cartorio expr=serio placa="PROMESSA COM CARIMBO" placa_y=470 placa_ini=0.02 som=carimbo:-28@0.6 flash=540,1000,0.02,1.0
+  >@0.27 dois MARIDO ROSANA cartorio a.expr=feliz b.expr=feliz placa="PROMESSA DE ANO NOVO" placa_y=470 placa_tam=56 placa_ini=0.02
+  >@0.56 lugar cartorio degraus=540,1000,1.4 placa="ASSINATURA E CARIMBO" placa_y=470 placa_tam=56 placa_ini=0.02 som=carimbo:-28@0.7
+  >@0.79 texto "DESCUMPRE?" l2="PAGA." cor=verm tam=120 som=impacto:-30@0.92
 E não é multa. Quem descumpre perde um dia de memória do casamento. Escolhido pelo outro.
-  > texto "PERDE UM DIA" l2="DE MEMÓRIA" cor=preto som=impacto:-30
+  > texto "NÃO É" l2="MULTA" cor=preto tam=120
+  >@0.30 texto "PERDE UM DIA" l2="DE MEMÓRIA" cor=verm tam=110 flash=540,800,0.05,1.1 som=impacto:-30@0.32
+  >@0.72 so ROSANA cartorio expr=serio degraus=540,1000,1.5 placa="O OUTRO ESCOLHE" placa_y=470 placa_ini=0.02
 Ano passado, eu prometi parar de chegar atrasado. A Rosana prometeu parar de mexer no meu celular.
-  > dois MARIDO ROSANA cartorio a.expr=feliz b.expr=feliz
+  > lugar cartorio placa="ANO PASSADO" placa_y=470 placa_ini=0.02
+  >@0.17 objeto despertador s=3 pop=x_vermelho@540,960,1.0,0.25 placa="PARAR DE ATRASAR" placa_y=470 placa_ini=0.02
+  >@0.50 so ROSANA sala_estar expr=feliz
+  >@0.68 objeto celular s=3 pop=x_vermelho@540,960,1.0,0.2 placa="PARAR DE MEXER" placa_y=470 placa_ini=0.02
 Eu cheguei atrasado em março. Ela apagou da minha cabeça o dia do nosso primeiro beijo.
-  > so ROSANA sala_estar expr=serio fala="APAGUEI O BEIJO."
+  > texto "MARÇO" cor=roxo tam=140 placa="ATRASEI" placa_y=470 placa_ini=0.02
+  >@0.34 so ROSANA sala_estar expr=serio degraus=540,1000,1.5 placa="APAGOU" placa_y=470 placa_ini=0.02
+  >@0.66 so MARIDO sala_estar expr=pensativo zoom=1.8 cinza=1 placa="O 1º BEIJO" placa_y=470 placa_ini=0.02 pop=linha.interroga@820,600,0.5,0.05
 Eu cheguei atrasado em julho. Ela apagou a nossa viagem pra praia.
-  > objeto casa_praia sala_estar som=apito_triste:-32
+  > texto "JULHO" cor=roxo tam=140 placa="ATRASEI" placa_y=470 placa_ini=0.02
+  >@0.44 objeto casa_praia s=3 pop=x_vermelho@540,960,1.1,0.3 som=apito_triste:-32@0.5 placa="A VIAGEM" placa_y=470 placa_ini=0.02
 Em outubro, ela apagou o dia do casamento. Eu só sei que casei porque tem foto.
-  > so MARIDO sala_estar expr=triste segura=foto
+  > texto "OUTUBRO" cor=roxo tam=140
+  >@0.21 objeto bolo_casamento s=3 pop=x_vermelho@540,960,1.1,0.25 placa="O CASAMENTO" placa_y=470 placa_ini=0.02
+  >@0.52 so MARIDO sala_estar expr=triste segura=foto
+  >@0.75 objeto foto s=3 degraus=540,960,1.4 placa="SÓ TEM FOTO" placa_y=470 placa_ini=0.02
 A cidade inteira faz isso. Tem casal que não lembra mais nem como se conheceu.
   > grupo praca CASAL_A CASAL_B expr=pensativo
+  >@0.33 so CASAL_A praca expr=pensativo degraus=540,1000,1.5 pop=linha.interroga@820,600,0.5,0.05
+  >@0.62 so CASAL_B praca expr=surpreso zoom=1.8 placa="COMO SE CONHECEU?" placa_y=470 placa_ini=0.02
 Só que, ontem, eu achei o celular dela aberto na mesa. E tinha uma conversa com o meu irmão. Todo dia, desde fevereiro.
-  > objeto celular sala_noite zoom=1.6 som=notificacao:-30
+  > so MARIDO sala_noite expr=serio placa="ONTEM" placa_y=470 placa_ini=0.02
+  >@0.20 objeto celular s=3 som=notificacao:-30@0.25 flash=540,960,0.05,1.0
+  >@0.45 objeto celular s=3 degraus=540,960,1.5 circulo=540,960,260,0.2 placa="O MEU IRMÃO" placa_y=470 placa_ini=0.02
+  >@0.74 texto "TODO DIA" l2="DESDE FEVEREIRO" cor=verm tam=100 som=impacto:-30@0.76
 Ela quebrou a promessa dela. Antes de mim.
-  > texto "ELA QUEBROU" l2="ANTES DE MIM" cor=preto som=impacto:-28
+  > so ROSANA sala_noite expr=medo zoom=1.8
+  >@0.50 texto "ELA QUEBROU" l2="ANTES DE MIM" cor=verm tam=110 som=impacto:-28@0.52
 E pela regra, agora eu escolho um dia pra ela esquecer.
-  > so MARIDO sala_noite expr=pensativo
+  > so MARIDO sala_noite expr=pensativo placa="PELA REGRA" placa_y=470 placa_ini=0.02
+  >@0.40 so MARIDO sala_noite expr=pensativo degraus=540,1000,1.5
+  >@0.66 texto "EU ESCOLHO" l2="O DIA" cor=roxo tam=120
 Eu poderia apagar o dia que ela conheceu o meu irmão.
-  > texto "O DIA QUE ELA" l2="CONHECEU MEU IRMÃO" cor=preto
+  > so MARIDO sala_noite expr=bravo zoom=1.8
+  >@0.40 texto "O DIA QUE ELA" l2="CONHECEU MEU IRMÃO" cor=preto tam=90
 Ou eu poderia rasgar o contrato e perguntar pra ela, olhando no olho, o que tava acontecendo.
-  > so ROSANA sala_noite expr=medo
+  > objeto papel_banco s=3 placa="O CONTRATO" placa_y=470 placa_ini=0.02
+  >@0.20 objeto papel_banco s=3 pop=x_vermelho@540,960,1.0,0.1 som=papel_amassa:-30@0.25
+  >@0.50 dois MARIDO ROSANA sala_noite a.expr=serio b.expr=medo
+  >@0.72 so ROSANA sala_noite expr=medo zoom=2.2 fx=suor
 A: eu rasgo o contrato e pergunto tudo.
-  > texto "A) EU RASGO" l2="E PERGUNTO" cor=preto
+  > texto "A)" l2="RASGO E PERGUNTO" cor=azul tam=100
+  >@0.55 so ROSANA sala_noite expr=medo degraus=540,1000,1.5
 B: eu uso a regra e apago o meu irmão da cabeça dela.
-  > texto "B) EU APAGO" l2="O MEU IRMÃO" cor=preto
+  > texto "B)" l2="APAGO O MEU IRMÃO" cor=verm tam=97
+  >@0.50 so MARIDO sala_noite expr=bravo zoom=2.0 escuro=0.3
 E você, A ou B?
-  > so MARIDO sala_noite expr=pensativo anim=ombros fala="A ou B?"
+  > so MARIDO sala_noite expr=pensativo anim=ombros fala="A ou B?" placa="COMENTA: A OU B?" placa_y=470 placa_ini=0.02
