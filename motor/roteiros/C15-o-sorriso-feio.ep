@@ -1,6 +1,8 @@
 # Rodada de domingo 20/12/2026. Cidade Sem Regra C15 (primeiro encontro; tendência do sorriso; final A ou B).
 id: C15
 saida: C15-o-sorriso-feio.mp4
+pecas: linha
+energia: firme
 voz: Rafael Valente CSR
 musica: leve@0 curioso@3 quente@7 tenso@10 curioso@13
 titulo: O sorriso mais feio
@@ -15,32 +17,67 @@ redes: tiktok
 tiktok_conta: cidade.semregra
 ---
 Nessa cidade, todo primeiro encontro começa com os dois mostrando o sorriso mais feio que têm. Se um dos dois não rir, acabou.
-  > dois MARIDO ESPOSA padaria a.expr=riso b.expr=surpreso placa="MOSTRA O SORRISO FEIO" placa_y=1700 som=boing:-30
+  > dois MARIDO ESPOSA padaria a.expr=riso b.expr=surpreso placa="MOSTRA O SORRISO FEIO" placa_y=470 placa_ini=0.02 som=boing:-30 flash=380,900,0.02,1.0
+  >@0.29 so MARIDO padaria expr=riso degraus=540,1000,1.5 circulo=540,1080,170,0.5
+  >@0.45 so ESPOSA padaria expr=riso degraus=540,1000,1.5 flash=540,1080,0.1,0.9
+  >@0.75 dois MARIDO ESPOSA padaria a.expr=riso b.expr=serio
+  >@0.86 texto "NÃO RIU?" l2="ACABOU." cor=verm tam=110 som=impacto:-30@0.87
 A regra veio dos nossos avós. Eles diziam que bonito todo mundo é na foto. O que segura casamento é o feio.
-  > texto "BONITO É NA FOTO" l2="O FEIO SEGURA" cor=preto
+  > dois AVO VO sala_estar a.expr=riso b.expr=riso placa="OS AVÓS" placa_y=470 placa_ini=0.02
+  >@0.31 objeto foto s=3.2 flash=540,960,0.1,1.0 placa="BONITO É NA FOTO" placa_y=470 placa_ini=0.02
+  >@0.70 dois AVO VO sala_estar a.expr=riso b.expr=riso degraus=540,950,1.4 fx=coracoes
+  >@0.86 texto "O FEIO" l2="SEGURA" cor=preto tam=120
 O meu primeiro encontro com a Carla foi na padaria. Eu treinei a careta a semana inteira no espelho.
-  > so MARIDO quarto_dia expr=riso segura=moldura_espelho
+  > lugar padaria degraus=540,1000,1.4 placa="1º ENCONTRO" placa_y=470 placa_ini=0.02
+  >@0.21 so ESPOSA padaria expr=feliz placa="CARLA" placa_y=470 placa_ini=0.02
+  >@0.48 so MARIDO quarto_dia expr=riso placa="NO ESPELHO" placa_y=470 placa_ini=0.02
+  >@0.66 so MARIDO quarto_dia expr=riso degraus=540,1000,1.6 flash=540,1000,0.1,0.9
+  >@0.83 texto "7 DIAS" l2="TREINANDO" cor=roxo tam=110
 Na hora, eu fiz. Ela olhou. E não riu.
-  > so ESPOSA padaria zoom=1.8 expr=serio som=disco_risca:-30
+  > so MARIDO padaria expr=riso degraus=540,1000,1.5 som=boing:-32@0.3
+  >@0.52 so ESPOSA padaria expr=serio zoom=1.8
+  >@0.77 so ESPOSA padaria expr=serio zoom=2.4 cinza=1 som=disco_risca:-30@0.78
 Eu já ia levantar, quando ela falou: "Calma. Agora é a minha vez."
-  > so ESPOSA padaria expr=calmo fala="AGORA É A MINHA VEZ."
+  > so MARIDO padaria expr=triste anim=suspira escuro=0.3
+  >@0.29 so ESPOSA padaria expr=calmo fala="Calma."
+  >@0.68 so ESPOSA padaria expr=riso degraus=540,1000,1.4 fala="Agora é a minha vez." pop=linha.exclama@820,600,0.5,0.05
 E ela fez a careta mais horrorosa que eu já vi na vida. Eu ri tanto que derrubei o café.
-  > dois MARIDO ESPOSA padaria a.expr=riso b.expr=riso som=risadas_criancas:-34
+  > so ESPOSA padaria expr=riso degraus=540,1000,1.6 flash=540,1000,0.05,1.1 som=boing:-30@0.1
+  >@0.30 so ESPOSA padaria expr=surpreso zoom=2.4 circulo=540,1050,200,0.2
+  >@0.62 so MARIDO padaria expr=riso anim=comemora fx=impacto
+  >@0.82 objeto xicara s=3.2 pop=x_vermelho@540,960,0.9,0.3 som=impacto:-30@0.85
 A gente casou um ano depois. E na festa, os convidados fizeram fila pra mostrar o sorriso mais feio pros noivos.
-  > grupo sala_festa VIZ1 VIZ2 VIZ3 expr=riso fx=confete som=festa_amb:-34
+  > objeto aliancas s=3 flash=540,960,0.05,1.0 placa="1 ANO DEPOIS" placa_y=470 placa_ini=0.02
+  >@0.27 dois MARIDO ESPOSA sala_festa a.expr=riso b.expr=riso fx=confete som=festa_amb:-34
+  >@0.42 grupo sala_festa VIZ1 VIZ2 VIZ3 expr=riso placa="A FILA" placa_y=470 placa_ini=0.02
+  >@0.64 so VIZ1 sala_festa expr=riso degraus=540,1000,1.5
+  >@0.79 so VIZ2 sala_festa expr=riso zoom=1.8 flash=540,1000,0.05,0.9
 Vinte anos depois, a gente é o único casal daquela padaria que continua junto.
-  > texto "20 ANOS DEPOIS" cor=preto
+  > texto "20 ANOS" l2="DEPOIS" cor=roxo tam=120
+  >@0.29 dois MARIDO ESPOSA padaria a.expr=feliz b.expr=feliz fx=coracoes
+  >@0.64 dois MARIDO ESPOSA padaria a.expr=feliz b.expr=feliz degraus=540,950,1.4 destaca=540,1000,380,0.2 placa="O ÚNICO CASAL" placa_y=470 placa_ini=0.02
 No nosso aniversário de casamento, eu fui buscar a foto daquele dia, na casa da minha sogra.
-  > so MARIDO sala_estar expr=feliz segura=foto
+  > objeto bolo_casamento s=3 flash=540,960,0.05,1.0
+  >@0.36 objeto foto s=3.2 circulo=540,960,300,0.3
+  >@0.67 so MAE sala_estar expr=feliz placa="A SOGRA" placa_y=470 placa_ini=0.02
 E a minha sogra me contou rindo: a Carla não riu da minha careta porque ela nem enxergava direito.
-  > so MAE sala_estar expr=riso fala="ELA TAVA SEM ÓCULOS!"
+  > so MAE sala_estar expr=riso anim=fala
+  >@0.31 so MAE sala_estar expr=riso degraus=540,1000,1.5 fala="Ela nem enxergava!"
+  >@0.66 so ESPOSA padaria expr=serio cinza=1 circulo=540,960,180,0.2 pop=linha.interroga@820,600,0.5,0.05
 Ela tava sem óculos. Ela riu foi do barulho do café caindo.
-  > texto "ELA RIU" l2="DO CAFÉ CAINDO" cor=preto som=impacto:-30
+  > so ESPOSA padaria expr=pensativo degraus=540,980,1.6 placa="SEM ÓCULOS" placa_y=470 placa_ini=0.02
+  >@0.38 objeto xicara s=3.2 som=impacto:-30@0.6 flash=540,960,0.3,1.0
+  >@0.68 texto "ELA RIU" l2="DO CAFÉ CAINDO" cor=verm tam=96
 Quer dizer, pela lei, o nosso casamento nunca valeu.
-  > so MARIDO sala_estar expr=surpreso anim=maos_rosto
+  > so MARIDO sala_estar expr=surpreso pop=linha.exclama@820,600,0.5,0.05
+  >@0.27 texto "PELA LEI" l2="NUNCA VALEU" cor=preto tam=110
+  >@0.62 so MARIDO sala_estar expr=medo anim=maos_rosto degraus=540,1000,1.6 escuro=0.4 som=impacto:-30@0.66
 A: eu conto pra Carla que pela lei a gente nem devia estar junto.
-  > texto "A) EU CONTO" l2="A VERDADE" cor=preto
+  > texto "A)" l2="EU CONTO A VERDADE" cor=azul tam=100
+  >@0.50 so ESPOSA sala_estar expr=surpreso degraus=540,1000,1.5 pop=linha.exclama@820,600,0.5,0.05
 B: eu derrubo um café todo dia, só pra garantir.
-  > texto "B) UM CAFÉ" l2="POR DIA" cor=preto
+  > texto "B)" l2="UM CAFÉ POR DIA" cor=verm tam=100
+  >@0.45 objeto xicara s=3.2 flash=540,960,0.1,1.0 som=impacto:-32@0.5
+  >@0.70 dois MARIDO ESPOSA sala_estar a.expr=riso b.expr=riso fx=coracoes
 E você, A ou B?
-  > dois MARIDO ESPOSA sala_estar a.expr=pensativo b.expr=feliz fala="A ou B?"
+  > dois MARIDO ESPOSA sala_estar a.expr=pensativo b.expr=feliz fala="A ou B?" placa="COMENTA: A OU B?" placa_y=470 placa_ini=0.02

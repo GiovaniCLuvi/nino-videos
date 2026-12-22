@@ -1,0 +1,71 @@
+titulo: A VELA DA JANELA
+parte: 2
+saida: R13-na-roca-da-vo-a-vela-da-janela-parte2.mp4
+musica: tenso@0 curioso@2 pad_triste@5 tenso@8 pad_quente@11 pad_quente@14
+ambiente: noite_grilos@1-14
+---
+Na roça da minha vó, eu apaguei a vela da janela. E uma menina perdida no bananal veio bater no vidro.
+> pal=sangue fundo=janela_mao figs=menino@380:1.1:1:susto placa="PARTE 2" placa_y=1700 tremor=0.04
+>@0.23 pal=noite fundo=janela,lampiao_apaga zoom=1.6 foco=540,300 placa="A VELA" placa_y=1700
+>@0.47 pal=lua fundo=bananal_vulto,chao lua=820,380 fant=zefinha@540:0.8:0.4
+>@0.77 pal=sangue fundo=janela_mao zoom=1.7 foco=540,860 som=bate_porta:-30@0.8
+A vó sentou na cama e me contou, com a mão no meu ombro.
+> pal=lamp fundo=quarto,cama figs=vo@440:1.2:1:sentado,menino@640:1.0:-1:sentado
+>@0.40 pal=lamp fundo=quarto,cama figs=vo@440:1.2:1:sentado,menino@640:1.0:-1:sentado zoom=1.7 foco=470,850
+>@0.66 pal=lamp fundo=quarto,cama figs=vo@440:1.2:1:sentado,menino@640:1.0:-1:sentado zoom=2.0 foco=600,950
+Quando ela tinha sete anos, tinha uma irmã menor. A Zefinha.
+> pal=tarde placa="7 ANOS" placa_tam=120 placa_y=900 placa_cor=ambar
+>@0.30 pal=tarde fundo=terreiro,chao figs=vo@380:0.9:1:rir,zefinha@600:0.8:-1:rir som=risadinha:-34
+>@0.79 pal=tarde fundo=terreiro,chao figs=zefinha@540:0.8:-1:rir zoom=1.8 foco=540,1050 placa="ZEFINHA" placa_y=1700 placa_cor=ambar
+Numa véspera de Natal, as duas foram catar banana. E a Zefinha se perdeu no mato.
+> pal=tarde placa="VÉSPERA DE NATAL" placa_tam=90 placa_y=900
+>@0.30 pal=tarde fundo=bananal,chao figs=vo@380:0.9:1:andar,zefinha@560:0.8:1:andar
+>@0.62 pal=lua fundo=bananal_forte,chao lua=820,380 figs=zefinha@540:0.8:1:andar
+>@0.79 pal=lua fundo=bananal_forte,chao lua=820,380 figs=zefinha@540:0.8:1:treme zoom=1.8 foco=540,1050 som=vento:-30@0.8
+A mãe delas acendeu uma vela na janela pra Zefinha achar o caminho. Mas ventou. E a vela apagou.
+> pal=lamp fundo=janela,lampiao placa="A MÃE DELAS" placa_y=1700
+>@0.27 pal=lamp fundo=janela,lampiao zoom=1.7 foco=540,300
+>@0.45 pal=lua fundo=bananal,chao lua=820,380 figs=zefinha@540:0.8:1:andar placa="O CAMINHO" placa_y=1700
+>@0.69 pal=noite fundo=bananal_forte,chao som=vento:-28@0.7
+>@0.81 pal=noite fundo=janela,lampiao_apaga zoom=1.7 foco=540,300
+Acharam a Zefinha de manhã, na beira do rio. Dormindo pra sempre.
+> pal=manha placa="DE MANHÃ" placa_tam=110 placa_y=900
+>@0.30 pal=manha fundo=chao,arvore placa="NA BEIRA DO RIO" placa_y=1700
+>@0.65 pal=manha fundo=chao,arvore zoom=1.6 foco=540,1300 brilho=0.7
+Desde então, toda véspera de Natal, a vó acende a vela. Pra Zefinha não se perder de novo.
+> pal=lamp placa="TODO NATAL" placa_tam=110 placa_y=900 placa_cor=ambar
+>@0.38 pal=lamp fundo=janela,lampiao figs=vo@760:1.1:-1:parado
+>@0.61 pal=lamp fundo=janela,lampiao zoom=1.8 foco=540,300
+>@0.80 pal=lua fundo=bananal_vulto,chao lua=820,380 fant=zefinha@540:0.8:0.35
+Eu perguntei por que ela não deixava a irmã entrar.
+> pal=lamp fundo=quarto figs=menino@460:1.0:1:parado
+>@0.50 pal=lamp fundo=quarto figs=menino@460:1.0:1:parado zoom=1.9 foco=460,950 placa="POR QUÊ?" placa_y=1700 placa_cor=ambar
+A vó chorou e falou: "Porque quem ela procura não sou eu. É a nossa mãe. E a nossa mãe morreu."
+> pal=lamp figs=vo@470:2.3:1:close
+>@0.31 pal=lamp fundo=janela_vulto zoom=1.4 foco=540,860
+>@0.58 pal=lamp figs=vo@470:2.3:1:close placa="É A NOSSA MÃE" placa_tam=80 placa_cor=ambar
+>@0.75 pal=sangue placa="E A NOSSA MÃE MORREU" placa_tam=70 placa_y=900 som=impacto:-32@0.8
+Lá fora, a batida no vidro parou. E a menina começou a cantar baixinho uma música de ninar.
+> pal=noite fundo=janela_mao_some zoom=1.5 foco=540,860
+>@0.39 pal=noite fundo=janela_vulto lua=820,380 som=coro_anjo:-34
+>@0.60 pal=noite fundo=janela_vulto lua=820,380 notas=640,700 zoom=1.6 foco=540,900
+A vó levantou, foi até a janela, e cantou junto. Igual a mãe delas cantava.
+> pal=lamp fundo=quarto,cama figs=vo@440:1.2:1:parado
+>@0.22 pal=lamp fundo=janela,lampiao figs=vo@600:1.2:-1:parado
+>@0.44 pal=lamp fundo=janela,lampiao figs=vo@600:1.2:-1:parado notas=520,700 zoom=1.7 foco=600,850
+>@0.64 pal=tarde fundo=quarto,cama fant=vo@540:1.2:0.5 notas_desce=540,600 placa="IGUAL A MÃE" placa_y=1700 placa_cor=ambar
+A luz no terreiro foi ficando fraca, fraca. Como quem finalmente dorme.
+> pal=lua fundo=terreiro,chao fant=zefinha@540:0.8:0.5 lua=820,380
+>@0.42 pal=lua fundo=terreiro,chao fant=zefinha@540:0.8:0.25 lua=820,380 brilho=0.75
+>@0.61 pal=noite fundo=terreiro,chao fant=zefinha@540:0.8:0.12 lua=820,380 brilho=0.55 zoom=1.6 foco=540,1100
+De manhã, na beira da janela, tinha uma banana. Madura. Igual as que a Zefinha catava.
+> pal=manha fundo=janela figs=vo@760:1.1:-1:parado
+>@0.36 pal=manha fundo=janela zoom=1.9 foco=540,860 placa="UMA BANANA" placa_y=1700
+>@0.64 pal=tarde fundo=bananal,chao figs=zefinha@540:0.8:1:rir placa="IGUAL ÀS DELA" placa_y=1700 placa_cor=ambar
+A vó acende a vela até hoje. Mas agora ela canta antes de dormir.
+> pal=lamp fundo=janela,lampiao zoom=1.7 foco=540,300 placa="ATÉ HOJE" placa_y=1700
+>@0.45 pal=lamp fundo=janela,lampiao figs=vo@760:1.1:-1:sentado notas=700,700
+>@0.72 pal=lamp fundo=quarto,cama figs=vo@440:1.2:1:sentado notas=440,600 zoom=1.6 foco=440,900
+Na sua família, alguém canta pra quem já foi?
+> pal=lua fundo=casa_luz,chao lua=820,380
+>@0.40 pal=lua fundo=casa_luz,chao lua=820,380 zoom=1.6 foco=540,1100 placa="ALGUÉM CANTA?" placa_y=1700 placa_cor=ambar
