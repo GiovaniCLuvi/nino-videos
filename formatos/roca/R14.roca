@@ -1,0 +1,68 @@
+titulo: O NOME ERRADO
+parte: 1
+continua: 2
+saida: R14-na-roca-da-vo-o-nome-errado-parte1.mp4
+musica: tenso@0 curioso@2 tenso@4 silencio@8 tenso@9 tenso@13
+ambiente: noite_grilos@1-14
+---
+Na roça da minha vó, se alguém chamar o seu nome na porta depois da meia-noite, você responde com um nome errado. Sempre.
+> pal=lua fundo=porta,chao_casa figs=vo@380:1.1:1:aponta placa="RESPONDA O NOME ERRADO" placa_tam=75 placa_y=1700 som=impacto:-30@0.2
+>@0.20 pal=lua fundo=casa_luz,chao lua=820,380 zoom=1.5 foco=540,1100
+>@0.42 pal=noite fundo=porta,chao_casa zoom=1.7 foco=760,1100 placa="DEPOIS DA MEIA-NOITE" placa_y=1700 placa_tam=70
+>@0.64 pal=lamp figs=vo@470:2.3:1:close
+>@0.88 pal=sangue placa="SEMPRE." placa_tam=130 placa_y=900 som=impacto:-30@0.9
+A vó ensinou isso pra todos os netos. Eu sou "Joaquim" depois da meia-noite. O Tiago é "Bento".
+> pal=lamp fundo=cozinha figs=vo@380:1.1:1:aponta,menino@640:1.0:-1:parado
+>@0.40 pal=lamp fundo=cozinha figs=menino@540:1.0:1:rir zoom=1.8 foco=540,900 placa="EU: JOAQUIM" placa_y=1700 placa_cor=ambar
+>@0.78 pal=lamp fundo=cozinha figs=tiago@540:1.0:-1:rir zoom=1.8 foco=540,900 placa="TIAGO: BENTO" placa_y=1700 placa_cor=ambar som=risadinha:-34
+Ela diz que tem coisa no mato que aprende o nome da gente. E chama com a voz de quem a gente ama.
+> pal=lamp figs=vo@470:2.3:1:close
+>@0.24 pal=noite fundo=bananal_vulto,chao lua=820,380
+>@0.43 pal=noite fundo=bananal_vulto,chao lua=820,380 zoom=1.7 foco=540,1050 placa="APRENDE O NOME" placa_y=1700
+>@0.70 pal=sangue fundo=bananal_forte,chao placa="COM A VOZ DE QUEM VOCÊ AMA" placa_y=1700 placa_tam=56
+Na noite antes do Natal, a vó foi dormir na casa da tia. Ficou só eu e o Tiago.
+> pal=tarde placa="VÉSPERA DE NATAL" placa_tam=90 placa_y=900 placa_cor=ambar
+>@0.34 pal=tarde fundo=porteira_abre,chao figs=vo@700:1.0:1:andar
+>@0.68 pal=lamp fundo=quarto,cama figs=menino@380:1.0:1:sentado,tiago@700:1.0:-1:sentado placa="SÓ NÓS DOIS" placa_y=1700
+Meia-noite e dez, alguém bateu na porta. Três batidas.
+> pal=noite placa="00:10" placa_tam=150 placa_y=900
+>@0.33 pal=noite fundo=porta,chao_casa som=bate_porta:-26@0.47
+>@0.60 pal=noite fundo=porta,chao_casa zoom=1.6 foco=760,1100 som=bate_porta:-26@0.66,bate_porta:-26@0.8
+>@0.85 pal=sangue placa="TRÊS BATIDAS" placa_tam=100 placa_y=900
+E a voz da vó chamou: "Tiago? Abre pra vó, meu filho, esqueci a chave."
+> pal=noite fundo=porta,chao_casa zoom=1.4 foco=760,1100
+>@0.30 pal=sangue fundo=porta placa="TIAGO?" placa_y=1700 placa_tam=110 tremor=0.03
+>@0.55 pal=sangue fundo=porta zoom=1.7 foco=760,1100 placa="ABRE PRA VÓ" placa_y=1700 tremor=0.03
+>@0.75 pal=noite placa="ESQUECI A CHAVE" placa_tam=100 placa_y=900
+O Tiago levantou na hora. Eu segurei o braço dele.
+> pal=lamp fundo=quarto figs=tiago@460:1.0:1:andar,menino@640:1.0:-1:parado
+>@0.50 pal=lamp fundo=quarto figs=tiago@460:1.0:1:parado,menino@600:1.0:-1:aponta zoom=1.8 foco=530,950
+A vó tinha a chave. Eu vi ela pondo no bolso do vestido.
+> pal=lamp figs=menino@470:2.3:1:close
+>@0.33 pal=tarde placa="A VÓ TINHA A CHAVE" placa_tam=90 placa_y=900 placa_cor=ambar
+>@0.62 pal=tarde fundo=porteira figs=vo@540:1.1:1:parado zoom=1.8 foco=560,1100 placa="NO BOLSO" placa_y=1700 placa_cor=ambar
+A voz chamou de novo, chorando: "Tiago, tá frio aqui fora. Responde a vó."
+> pal=noite fundo=porta,chao_casa som=vento:-30
+>@0.30 pal=sangue fundo=porta zoom=1.6 foco=760,1100 placa="CHORANDO" placa_y=1700
+>@0.55 pal=noite placa="TÁ FRIO AQUI FORA" placa_tam=90 placa_y=900
+>@0.76 pal=sangue fundo=porta zoom=1.9 foco=760,1100 placa="RESPONDE A VÓ" placa_y=1700 tremor=0.04
+Eu tapei a boca dele e gritei: "Aqui não tem Tiago! Aqui só tem o Bento!"
+> pal=lamp fundo=quarto figs=menino@460:1.1:1:susto,tiago@640:1.0:-1:treme
+>@0.30 pal=lamp fundo=quarto figs=menino@460:1.1:1:susto,tiago@640:1.0:-1:treme zoom=1.8 foco=550,950
+>@0.55 pal=sangue placa="AQUI NÃO TEM TIAGO!" placa_tam=80 placa_y=900
+>@0.76 pal=sangue placa="SÓ TEM O BENTO!" placa_tam=100 placa_y=900 placa_cor=ambar
+Do lado de fora, a voz ficou quieta. E aí riu. Uma risada que não era da vó.
+> pal=noite fundo=porta,chao_casa
+>@0.40 pal=noite fundo=porta,chao_casa zoom=1.7 foco=760,1100 som=risadinha:-26@0.5
+>@0.62 pal=sangue fundo=porta tremor=0.05 placa="NÃO ERA DA VÓ" placa_y=1700 placa_cor=ambar
+E falou, agora com a minha voz: "Então chama o Joaquim pra mim."
+> pal=sangue fundo=porta_abre tremor=0.06
+>@0.40 pal=sangue figs=menino@470:2.3:1:close placa="COM A MINHA VOZ" placa_y=1700 placa_cor=ambar tremor=0.04
+>@0.66 pal=sangue placa="CHAMA O JOAQUIM" placa_tam=100 placa_y=900 som=impacto:-24@0.7
+Ela sabia o meu nome errado.
+> pal=noite figs=menino@470:2.3:1:close tremor=0.03
+>@0.45 pal=sangue placa="ELA SABIA" placa_tam=110 placa_y=900 som=impacto:-28@0.5
+Na sua família, todo mundo tem um apelido. Você sabe por quê? Amanhã eu conto o resto.
+> pal=lua fundo=casa_luz,chao lua=820,380
+>@0.40 pal=lua fundo=casa_luz,chao lua=820,380 zoom=1.6 foco=540,1100 placa="POR QUÊ?" placa_y=1700 placa_cor=ambar
+>@0.70 pal=noite placa="AMANHÃ, PARTE 2" placa_tam=90 placa_y=900
