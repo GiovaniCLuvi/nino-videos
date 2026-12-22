@@ -67,6 +67,15 @@ if __name__ == "__main__":
                 continue
             w.writerow([agora().date().isoformat(), "instagram@" + user, r.get("seguidores", 0),
                         sum(v.get("views", 0) or 0 for v in r.get("videos", [])), len(r.get("videos", []))])
+    # Curva de retenção do YouTube (em que segundo as pessoas saem). Refeita inteira todo dia.
+    try:
+        import retencao
+        curvas = retencao.baixar(cofre, saida["redes"]["youtube"].get("videos", []))
+        (dados / "retencao_youtube.json").write_text(json.dumps(
+            {"atualizado": saida["atualizado"], "videos": curvas}, ensure_ascii=False, separators=(",", ":")) + "\n")
+        print("retenção:", {v["titulo"][:25]: v.get("erro") or len(v["pontos"]) for v in curvas.values()})
+    except Exception:
+        traceback.print_exc()
     # Política da API do YouTube: dados do YouTube guardados no máximo 30 dias.
     import datetime as _dt
     limite = (agora().date() - _dt.timedelta(days=30)).isoformat()
