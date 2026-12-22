@@ -1,6 +1,8 @@
 # Rodada de domingo 20/12/2026. Pior Pai temporada 2, ep. 13.
 id: P13
 saida: P13-acordei-como-o-pior-pai-ep13.mp4
+pecas: linha
+energia: firme
 voz: Will
 pers: DAVIH = pele=#C68A5E cabelo=#2B1B12 tipo=curto camisa=#3A6EA5 calca=#2E2E3A adulto=sim barba=#2B1B12 perna=longa
 musica: tenso@0 curioso@3 pad_triste@6 tenso@9 quente@12
@@ -16,30 +18,66 @@ redes: tiktok
 tiktok_conta: opiorpai.darua
 ---
 Eu troquei de corpo com o seu Valdir, o pai que sumiu por cinco anos. E agora eu moro na casa dele, com os três filhos.
-  > so VALDIR casa_porta expr=medo placa="EP. 13" placa_y=1700
+  > so VALDIR casa_porta expr=medo placa="EP. 13" placa_y=470 placa_ini=0.02 flash=540,1000,0.02,1.1
+  >@0.21 dois DAVIH VALDIR rua a.expr=surpreso b.expr=medo
+  >@0.40 texto "SUMIU" l2="5 ANOS" cor=preto tam=120
+  >@0.57 lugar casa_porta degraus=540,900,1.4 placa="A CASA DELE" placa_y=470 placa_ini=0.02
+  >@0.80 grupo sala_estar CAIO DUDA LU expr=serio placa="3 FILHOS" placa_y=470 placa_ini=0.02
 O Caio tem quinze anos e não olha na minha cara.
-  > so CAIO quarto_dia expr=bravo segura=celular
+  > so CAIO quarto_dia expr=bravo segura=celular placa="CAIO, 15" placa_y=470 placa_ini=0.02
+  >@0.50 so CAIO quarto_dia expr=bravo segura=celular degraus=540,1000,1.6 costas=1
 A Duda tem dez e fica me vigiando, como se eu fosse roubar alguma coisa.
-  > so DUDA sala_estar expr=serio
-E a Lu, a caçula, tem cinco anos. Ela nunca tinha visto o pai.
-  > so LU sala_estar expr=surpreso
+  > so DUDA sala_estar expr=serio placa="DUDA, 10" placa_y=470 placa_ini=0.02
+  >@0.34 so DUDA sala_estar expr=serio degraus=540,1000,1.7 circulo=540,1000,170,0.3
+  >@0.69 so VALDIR sala_estar expr=medo anim=treme pop=linha.interroga@820,600,0.5,0.05
+A Lu, a caçula, tem cinco anos. Ela nunca tinha visto o pai.
+  > so LU sala_estar expr=surpreso placa="LU, 5" placa_y=470 placa_ini=0.02 flash=540,1100,0.05,0.9
+  >@0.53 so LU sala_estar expr=surpreso degraus=540,1100,1.6
+  >@0.77 objeto foto_pai s=3 pop=x_vermelho@540,960,1.2,0.2
 A mãe deles, a Rosana, trabalha à noite no hospital. Ela me deixou dormir no sofá, com uma condição.
-  > so ROSANA cozinha_dia expr=serio fala="SÓ ATÉ O NATAL."
+  > so ROSANA cozinha_dia expr=serio placa="ROSANA" placa_y=470 placa_ini=0.02
+  >@0.32 lugar hospital_corredor noite=0.3 placa="PLANTÃO À NOITE" placa_y=470 placa_ini=0.02
+  >@0.52 objeto sofa_frente s=1.6 cor=azul
+  >@0.75 so ROSANA cozinha_dia expr=serio degraus=540,1000,1.5 fala="SÓ ATÉ O NATAL." pop=linha.exclama@820,600,0.5,0.05
 No primeiro dia, eu fiz o café. O Caio jogou na pia.
-  > so CAIO cozinha_dia expr=bravo segura=xicara som=respingo:-30
+  > texto "DIA 1" cor=azul tam=130
+  >@0.24 objeto xicara s=3.2 flash=540,960,0.1,1.0
+  >@0.58 so CAIO cozinha_dia expr=bravo segura=xicara som=respingo:-30@0.75
+  >@0.80 so CAIO cozinha_dia expr=bravo segura=xicara degraus=540,1000,1.5 escuro=0.3
 No segundo, eu levei a Lu na escola. Ela soltou a minha mão no portão e correu.
-  > anda LU escola de=e expr=feliz som=escola_amb:-34
+  > texto "DIA 2" cor=azul tam=130
+  >@0.20 dois VALDIR LU escola a.expr=feliz b.expr=serio som=escola_amb:-34
+  >@0.50 texto "SOLTOU" l2="A MINHA MÃO" cor=preto tam=110
+  >@0.73 anda LU escola de=e expr=feliz
 No terceiro, a Duda me chamou no quintal e falou baixinho: "Você não é ele."
-  > so DUDA quintal zoom=1.8 expr=serio fala="VOCÊ NÃO É ELE."
+  > texto "DIA 3" cor=azul tam=130
+  >@0.27 dois DUDA VALDIR quintal a.expr=serio b.expr=surpreso
+  >@0.57 so DUDA quintal zoom=1.8 expr=serio
+  >@0.74 so DUDA quintal zoom=2.6 expr=serio escuro=0.4 fala="VOCÊ NÃO É ELE." som=impacto:-30@0.8
 Eu gelei. Ela continuou: "O meu pai não sabia fazer café. E nunca falou obrigado."
-  > dois DUDA VALDIR quintal a.expr=serio b.expr=medo
+  > so VALDIR quintal expr=medo zoom=2.2 cinza=1 fx=suor
+  >@0.16 so DUDA quintal expr=serio fala="O meu pai não sabia fazer café."
+  >@0.50 objeto xicara s=3.2 pop=x_vermelho@540,960,1.0,0.1
+  >@0.67 so DUDA quintal expr=serio degraus=540,1000,1.5 fala="E nunca falou obrigado."
 Ela tinha dez anos. E já tinha percebido em três dias.
-  > texto "TRÊS DIAS" cor=preto som=impacto:-30
+  > so DUDA quintal expr=serio placa="10 ANOS" placa_y=470 placa_ini=0.02
+  >@0.38 texto "3 DIAS" cor=verm tam=140 som=impacto:-30@0.4 flash=540,800,0.05,1.2
+  >@0.70 so DUDA quintal expr=serio degraus=540,1000,1.7 circulo=540,960,170,0.3
 Ela me fez prometer uma coisa: "Não conta pra Lu. Ela gosta de você."
   > so DUDA quintal expr=triste
+  >@0.34 so DUDA quintal expr=triste degraus=540,1000,1.5 fala="Não conta pra Lu."
+  >@0.66 so LU sala_estar expr=feliz fx=coracoes destaca=540,1050,330,0.1 placa="ELA GOSTA DE VOCÊ" placa_y=470 placa_ini=0.02
 Naquela noite, a Lu deitou no sofá do meu lado e dormiu segurando o meu dedo.
-  > dois VALDIR LU sala_noite a.expr=triste b.expr=sono fx=zzz
+  > lugar sala_noite noite=0.4 placa="NAQUELA NOITE" placa_y=470 placa_cor=roxo placa_ini=0.02
+  >@0.22 dois VALDIR LU sala_noite a.expr=triste b.expr=sono fx=zzz
+  >@0.58 dois VALDIR LU sala_noite a.expr=triste b.expr=sono fx=zzz degraus=600,1150,1.5
+  >@0.78 dois VALDIR LU sala_noite a.expr=feliz b.expr=sono fx=coracoes degraus=600,1250,1.9
 E eu pensei no seu Valdir, no meu corpo, do outro lado da rua. Sem saber de nada disso.
-  > so DAVIH rua_noite expr=pensativo
+  > so VALDIR sala_noite expr=pensativo zoom=2.0 noite=0.3
+  >@0.20 so DAVIH rua_noite expr=pensativo placa="O MEU CORPO" placa_y=470 placa_ini=0.02
+  >@0.47 lugar rua_noite degraus=540,1000,1.4 placa="DO OUTRO LADO DA RUA" placa_tam=56 placa_y=470 placa_ini=0.02
+  >@0.70 so DAVIH rua_noite expr=pensativo degraus=540,1000,1.6 pop=linha.interroga@820,600,0.5,0.05
 Você contava pros três que não é o pai deles? Sim ou não? O episódio 14 sai amanhã.
-  > so VALDIR sala_noite expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50
+  > grupo sala_noite CAIO DUDA LU expr=serio placa="VOCÊ CONTAVA?" placa_y=470 placa_ini=0.02
+  >@0.53 so VALDIR sala_noite expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50
+  >@0.66 texto "EP. 14" l2="AMANHÃ" cor=verm tam=120

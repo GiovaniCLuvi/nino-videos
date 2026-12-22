@@ -1,6 +1,8 @@
 # Rodada de domingo 20/12/2026. Pior Pai temporada 2, ep. 15.
 id: P15
 saida: P15-acordei-como-o-pior-pai-ep15.mp4
+pecas: linha
+energia: firme
 voz: Will
 pers: DAVIH = pele=#C68A5E cabelo=#2B1B12 tipo=curto camisa=#3A6EA5 calca=#2E2E3A adulto=sim barba=#2B1B12 perna=longa
 musica: quente@0 curioso@3 tenso@6 pad_triste@9 quente@12
@@ -16,26 +18,61 @@ redes: tiktok
 tiktok_conta: opiorpai.darua
 ---
 Eu tô vivendo no corpo do seu Valdir, o pai que sumiu. E hoje é véspera de Natal na casa amarela.
-  > so VALDIR sala_estar expr=feliz placa="VÉSPERA DE NATAL" placa_y=1700 som=coro_anjo:-34
+  > so VALDIR sala_estar expr=feliz placa="EP. 15" placa_y=470 placa_ini=0.02 flash=540,1000,0.02,1.0
+  >@0.29 so DAVIH rua expr=serio placa="O PAI QUE SUMIU" placa_y=470 placa_ini=0.02
+  >@0.55 objeto arvore_natal s=2.4 flash=540,800,0.05,1.0 som=coro_anjo:-34 placa="VÉSPERA DE NATAL" placa_y=470 placa_ini=0.02
+  >@0.80 lugar casa_porta degraus=540,900,1.4 placa="A CASA AMARELA" placa_y=470 placa_ini=0.02
 A Lu me pediu pra ajudar a escrever a carta pro Papai Noel. Ela ainda não sabe escrever.
-  > dois VALDIR LU sala_estar a.expr=feliz b.expr=feliz segura=carta
+  > dois VALDIR LU sala_estar a.expr=feliz b.expr=feliz
+  >@0.24 objeto carta s=3 flash=540,960,0.05,1.0
+  >@0.49 so LU sala_estar expr=feliz anim=pula placa="PAPAI NOEL" placa_y=470 placa_ini=0.02 fx=brilhos
+  >@0.66 so LU sala_estar expr=feliz degraus=540,1100,1.6 placa="NÃO SABE ESCREVER" placa_y=470 placa_ini=0.02
 Ela ditou devagar: "Papai Noel, eu quero que o meu pai fique."
-  > so LU sala_estar zoom=1.8 expr=calmo fala="QUE O MEU PAI FIQUE."
+  > so LU sala_estar expr=calmo
+  >@0.28 so LU sala_estar zoom=1.8 expr=calmo fala="Papai Noel,"
+  >@0.48 so LU sala_estar zoom=2.3 expr=calmo fala="QUE O MEU PAI FIQUE." fx=coracoes
+  >@0.80 objeto carta s=3 circulo=540,960,280,0.1
 Eu escrevi tremendo. Porque o pai que ela quer é eu. E eu vou embora depois do Natal.
-  > so VALDIR sala_estar expr=triste segura=caneta
+  > so VALDIR sala_estar expr=triste segura=caneta anim=treme
+  >@0.25 so VALDIR sala_estar expr=triste zoom=1.8 cinza=1
+  >@0.40 texto "O PAI" l2="SOU EU" cor=preto tam=120
+  >@0.62 lugar rua degraus=540,1000,1.4 placa="DEPOIS DO NATAL" placa_y=470 placa_ini=0.02 escuro=0.3
 A Duda viu a carta e me puxou pra cozinha. "Ela vai sofrer duas vezes. Por causa de você."
-  > so DUDA cozinha_noite expr=bravo fala="DUAS VEZES."
+  > so DUDA sala_estar expr=bravo segura=carta
+  >@0.36 dois DUDA VALDIR cozinha_noite a.expr=bravo b.expr=medo
+  >@0.60 so DUDA cozinha_noite zoom=1.8 expr=bravo fala="DUAS VEZES."
+  >@0.78 so DUDA cozinha_noite zoom=2.4 expr=bravo fala="Por causa de você." som=impacto:-30@0.8
 O Caio passou o dia fora. Voltou às dez da noite, com um pacote.
-  > so CAIO casa_porta expr=serio segura=presente som=porta_abre:-30
+  > lugar casa_porta placa="O CAIO SUMIU O DIA" placa_y=470 placa_ini=0.02
+  >@0.38 objeto despertador s=3 placa="22H" placa_y=470 placa_ini=0.02
+  >@0.62 so CAIO casa_porta expr=serio segura=presente som=porta_abre:-30@0.63
+  >@0.80 objeto presente s=3 flash=540,960,0.05,1.0
 Ele jogou o pacote no meu colo e falou: "Achei isso no bar do Tonhão. Tava com o seu nome."
   > dois CAIO VALDIR sala_noite a.expr=bravo b.expr=surpreso
+  >@0.34 so CAIO sala_noite expr=bravo degraus=540,1000,1.5
+  >@0.62 lugar bar_esquina placa="BAR DO TONHÃO" placa_y=470 placa_ini=0.02
+  >@0.78 objeto presente s=3 placa="COM O SEU NOME" placa_y=470 placa_ini=0.02 circulo=540,960,300,0.1
 Dentro tinha um carrinho de madeira, feito à mão. E um bilhete: "Pro Caio, de 10 anos."
-  > objeto carrinho sala_noite zoom=1.6 som=brilho:-30
+  > objeto presente s=3 flash=540,960,0.05,1.0
+  >@0.19 objeto carro_ic s=3 flash=540,960,0.05,1.1 som=brilho:-30@0.2 placa="FEITO À MÃO" placa_y=470 placa_ini=0.02
+  >@0.56 objeto bilhete s=3
+  >@0.70 texto "PRO CAIO," l2="DE 10 ANOS" cor=preto tam=110
 O seu Valdir fez aquele carrinho no aniversário de dez anos do Caio. E nunca teve coragem de entregar.
-  > texto "ELE NUNCA" l2="ENTREGOU" cor=preto
+  > so DAVIH garagem expr=feliz segura=martelo placa="ANOS ATRÁS" placa_y=470 placa_ini=0.02
+  >@0.35 texto "10 ANOS" l2="DO CAIO" cor=roxo tam=120
+  >@0.66 so DAVIH garagem expr=triste cinza=1
+  >@0.80 texto "NUNCA" l2="ENTREGOU" cor=verm tam=120 som=impacto:-30@0.82
 O Caio olhou pra mim e perguntou: "Por que agora?"
-  > so CAIO sala_noite zoom=1.8 expr=choro fala="POR QUE AGORA?"
+  > so CAIO sala_noite expr=triste segura=carro_ic
+  >@0.42 so CAIO sala_noite zoom=1.8 expr=choro
+  >@0.63 so CAIO sala_noite zoom=2.4 expr=choro fala="POR QUE AGORA?"
 E eu não sabia o que responder. Porque quem tinha que responder tava do outro lado da rua, no meu corpo.
-  > so DAVIH rua_noite expr=triste noite=0.3
+  > so VALDIR sala_noite expr=pensativo zoom=1.8 fx=suor
+  >@0.28 so VALDIR sala_noite expr=triste zoom=2.3 cinza=1
+  >@0.52 lugar rua_noite degraus=540,1000,1.4 placa="DO OUTRO LADO DA RUA" placa_tam=56 placa_y=470 placa_ini=0.02
+  >@0.80 so DAVIH rua_noite expr=triste noite=0.3 degraus=540,1000,1.5
 Você levava o seu Valdir de verdade pra ver a Lu na noite de Natal? Sim ou não? O episódio 16 sai amanhã.
-  > so VALDIR sala_noite expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50
+  > dois DAVIH LU sala_noite a.expr=triste b.expr=feliz placa="VOCÊ LEVAVA?" placa_y=470 placa_ini=0.02
+  >@0.38 objeto arvore_natal s=2.4 fx=brilhos
+  >@0.63 so VALDIR sala_noite expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50
+  >@0.75 texto "EP. 16" l2="AMANHÃ" cor=verm tam=120
