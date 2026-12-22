@@ -1,0 +1,63 @@
+titulo: O POÇO QUE RESPONDE
+parte: 1
+continua: 2
+saida: R18-na-roca-da-vo-o-poco-que-responde-parte1.mp4
+musica: curioso@0 tenso@2 curioso@5 tenso@8 silencio@11 tenso@12
+ambiente: noite_grilos@6-14
+---
+Na roça da minha vó, ninguém faz pergunta perto do poço. Porque o poço responde. E ele nunca erra.
+> pal=tarde fundo=terreiro,chao figs=vo@380:1.1:1:aponta placa="O POÇO RESPONDE" placa_y=1700 som=impacto:-30@0.2
+>@0.20 pal=tarde figs=vo@470:2.3:1:close placa="NINGUÉM PERGUNTA" placa_y=1700 placa_cor=ambar
+>@0.52 pal=noite fundo=terreiro,chao lua=820,380 zoom=1.6 foco=540,1300
+>@0.78 pal=sangue placa="ELE NUNCA ERRA" placa_tam=100 placa_y=900 som=impacto:-28@0.8
+A vó só deixa a gente tirar água de dia. E calado.
+> pal=manha fundo=terreiro figs=vo@540:1.1:1:parado placa="SÓ DE DIA" placa_y=1700
+>@0.70 pal=manha figs=vo@470:2.3:1:close placa="E CALADO" placa_y=1700 placa_cor=ambar
+Meu primo Tiago perguntou uma vez, de brincadeira, se ia chover. O poço respondeu "amanhã". E choveu três dias.
+> pal=tarde fundo=terreiro,chao figs=tiago@540:1.0:1:rir zoom=1.6 foco=540,1000
+>@0.35 pal=tarde placa="VAI CHOVER?" placa_tam=120 placa_y=900
+>@0.58 pal=noite fundo=terreiro,chao zoom=1.8 foco=540,1300 placa="AMANHÃ" placa_y=1700 placa_cor=ambar
+>@0.80 pal=noite fundo=chao,casa_longe lua=820,380 som=trovao:-30@0.82,chuva:-32 placa="3 DIAS DE CHUVA" placa_y=1700
+Na última noite das férias, a gente foi lá escondido. Com a lanterna e um medo enorme.
+> pal=lamp fundo=quarto,cama placa="ÚLTIMA NOITE DAS FÉRIAS" placa_y=1700 placa_tam=70
+>@0.33 pal=noite fundo=terreiro,chao lua=820,380 figs=menino@420:1.0:1:andar,tiago@640:1.0:1:andar som=passos:-32@0.35~1.2
+>@0.63 pal=noite fundo=terreiro,chao lua=820,380 figs=menino@540:1.0:1:treme zoom=1.8 foco=540,900 brilho=1.2 placa="COM A LANTERNA" placa_y=1700
+O Tiago perguntou quem ia casar primeiro. O poço respondeu: "Tiago." Ele riu de nervoso.
+> pal=lamp figs=tiago@470:2.3:1:close
+>@0.22 pal=lamp placa="QUEM CASA PRIMEIRO?" placa_tam=86 placa_y=900
+>@0.50 pal=noite fundo=terreiro,chao zoom=1.8 foco=540,1300 placa="TIAGO" placa_y=1700 placa_cor=ambar
+>@0.74 pal=lamp figs=tiago@470:2.3:1:close som=risadinha:-32@0.76
+Aí eu fiz a pergunta que eu não devia. "Quem vai embora primeiro?"
+> pal=noite figs=menino@470:2.3:1:close tremor=0.02
+>@0.55 pal=sangue placa="QUEM VAI EMBORA PRIMEIRO?" placa_tam=66 placa_y=900
+O poço demorou. A água lá embaixo fez um barulho, como quem engole.
+> pal=noite fundo=chao zoom=1.6 foco=540,1300
+>@0.30 pal=noite fundo=terreiro,chao figs=menino@420:1.0:1:treme,tiago@640:1.0:-1:treme
+>@0.55 pal=noite fundo=chao zoom=2.0 foco=540,1300 som=tchibum:-28@0.6 placa="COMO QUEM ENGOLE" placa_y=1700
+E respondeu, com uma voz que eu conhecia: "A vó."
+> pal=noite figs=menino@470:2.3:1:close tremor=0.03
+>@0.40 pal=noite placa="UMA VOZ CONHECIDA" placa_tam=90 placa_y=900
+>@0.75 pal=sangue fundo=chao placa="A VÓ" placa_tam=110 placa_cor=ambar tremor=0.05 som=impacto:-24@0.78
+A gente voltou correndo. Eu não dormi a noite inteira, olhando a vó roncar no quarto.
+> pal=noite fundo=terreiro,chao lua=820,380 figs=menino@420:1.0:1:andar,tiago@640:1.0:1:andar
+>@0.32 pal=lamp fundo=quarto,cama figs=vo@540:1.2:1:deitado,menino@300:1.0:1:sentado
+>@0.62 pal=lamp fundo=quarto,cama figs=vo@540:1.2:1:deitado zoom=1.8 foco=540,1250 som=ronco:-32@0.65 placa="A NOITE INTEIRA" placa_y=1700
+De manhã, ela fez café como sempre. Cantando. Feliz.
+> pal=manha fundo=cozinha,fogao figs=vo@540:1.2:1:rir
+>@0.45 pal=manha fundo=cozinha,fogao figs=vo@540:1.2:1:rir zoom=1.8 foco=540,900 notas=600,600 placa="CANTANDO" placa_y=1700 placa_cor=ambar
+>@0.80 pal=manha figs=vo@470:2.3:1:close placa="FELIZ" placa_y=1700 placa_cor=ambar
+Eu não aguentei. Contei tudo, chorando.
+> pal=manha fundo=cozinha figs=menino@420:1.0:1:treme,vo@680:1.2:-1:parado
+>@0.40 pal=manha figs=menino@470:2.3:1:close placa="CONTEI TUDO" placa_y=1700
+A vó parou de mexer o café. E falou uma coisa que eu nunca esqueci.
+> pal=manha fundo=cozinha,fogao figs=vo@540:1.2:-1:parado
+>@0.30 pal=lamp figs=vo@470:2.3:1:close
+>@0.62 pal=lamp placa="UMA COISA QUE EU NUNCA ESQUECI" placa_tam=55 placa_y=900
+"O poço não errou, meu filho. Mas você entendeu a pergunta errado."
+> pal=lamp figs=vo@470:2.3:1:close placa="O POÇO NÃO ERROU" placa_y=1700 placa_cor=ambar
+>@0.45 pal=lamp fundo=cozinha figs=vo@540:1.2:-1:parado zoom=1.6 foco=540,900
+>@0.66 pal=sangue placa="ENTENDEU ERRADO" placa_tam=110 placa_y=900 som=impacto:-28@0.7
+Na sua família, tem algum lugar onde ninguém pode fazer pergunta? Amanhã eu conto o que ela quis dizer.
+> pal=lua fundo=terreiro,chao lua=820,380
+>@0.35 pal=lua fundo=terreiro,chao lua=820,380 zoom=1.6 foco=540,1300 placa="NINGUÉM PODE PERGUNTAR?" placa_y=1700 placa_tam=64 placa_cor=ambar
+>@0.70 pal=sangue placa="AMANHÃ, PARTE 2" placa_tam=90 placa_y=900

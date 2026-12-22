@@ -1,0 +1,67 @@
+titulo: O POÇO QUE RESPONDE
+parte: 2
+saida: R19-na-roca-da-vo-o-poco-que-responde-parte2.mp4
+musica: tenso@0 curioso@2 pad_triste@5 tenso@8 pad_quente@11 pad_quente@14
+ambiente: noite_grilos@1-12
+---
+Na roça da minha vó, o poço disse que a vó ia embora primeiro. E ela me disse que eu tinha entendido errado.
+> pal=lamp fundo=cozinha figs=vo@540:1.2:-1:parado placa="PARTE 2" placa_y=1700
+>@0.22 pal=noite fundo=terreiro,chao zoom=1.7 foco=540,1300 placa="O POÇO DISSE" placa_y=1700
+>@0.45 pal=sangue placa="A VÓ VAI PRIMEIRO" placa_tam=97 placa_y=900
+>@0.68 pal=lamp figs=vo@470:2.3:1:close placa="ENTENDEU ERRADO" placa_y=1700 placa_cor=ambar
+Ela me levou até o poço, de dia, e perguntou na minha frente: "Quem vai embora primeiro?"
+> pal=manha fundo=terreiro,chao figs=vo@420:1.1:1:andar,menino@680:1.0:1:andar placa="DE DIA" placa_y=1700
+>@0.38 pal=manha fundo=terreiro,chao figs=vo@420:1.1:1:aponta,menino@680:1.0:-1:treme
+>@0.66 pal=manha figs=vo@470:2.3:1:close placa="QUEM VAI PRIMEIRO?" placa_y=1700 placa_cor=ambar
+O poço respondeu de novo: "A vó."
+> pal=manha fundo=terreiro,chao zoom=1.8 foco=540,1300
+>@0.55 pal=sangue fundo=chao placa="A VÓ" placa_tam=110 placa_cor=ambar tremor=0.04 som=impacto:-26@0.6
+Aí ela sorriu e falou: "Ele não tá falando de mim. Ele tá falando da vó de quem pergunta."
+> pal=manha figs=vo@470:2.3:1:close
+>@0.27 pal=manha placa="NÃO TÁ FALANDO DE MIM" placa_tam=78 placa_y=900
+>@0.55 pal=manha figs=vo@470:2.3:1:close placa="É A VÓ" placa_y=1700 placa_cor=ambar
+>@0.76 pal=tarde placa="DE QUEM PERGUNTA" placa_tam=100 placa_y=900 placa_cor=ambar
+Quando ela era menina, fez a mesma pergunta. E o poço respondeu a mesma coisa.
+> pal=tarde fundo=terreiro,chao figs=zefinha@540:0.8:1:parado placa="QUANDO ERA MENINA" placa_y=1700
+>@0.40 pal=tarde fundo=terreiro,chao figs=zefinha@540:0.8:1:parado zoom=1.9 foco=540,1050 placa="A MESMA PERGUNTA" placa_y=1700
+>@0.66 pal=noite fundo=terreiro,chao zoom=1.8 foco=540,1300 placa="A MESMA RESPOSTA" placa_y=1700 placa_cor=ambar
+A vó dela morreu naquele inverno. E ela passou a vida achando que tinha sido culpa da pergunta.
+> pal=noite fundo=casa_longe,chao lua=820,380 som=vento:-30
+>@0.30 pal=noite fundo=casa_longe,chao lua=820,380 zoom=1.6 foco=560,1150 placa="NAQUELE INVERNO" placa_y=1700
+>@0.56 pal=tarde fundo=terreiro,chao figs=zefinha@540:0.8:1:treme
+>@0.78 pal=sangue placa="CULPA DA PERGUNTA" placa_tam=97 placa_y=900
+"O poço não mata ninguém. Ele só avisa pra gente aproveitar."
+> pal=lamp fundo=varanda,lampiao figs=vo@540:1.2:1:sentado
+>@0.30 pal=lamp figs=vo@470:2.3:1:close placa="NÃO MATA NINGUÉM" placa_y=1700
+>@0.58 pal=lamp fundo=varanda,lampiao figs=vo@540:1.2:1:sentado zoom=1.6 foco=540,1000 placa="ELE SÓ AVISA" placa_y=1700 placa_cor=ambar
+Eu fiquei com raiva. Falei que aquilo não era aviso, era castigo.
+> pal=lamp figs=menino@470:2.3:1:close
+>@0.30 pal=sangue figs=menino@470:2.3:1:close placa="NÃO É AVISO" placa_y=1700
+>@0.70 pal=sangue placa="É CASTIGO" placa_tam=120 placa_y=900 som=impacto:-28@0.72
+Ela segurou a minha mão e falou: "Então aproveita. Que eu ainda tô aqui."
+> pal=lamp fundo=varanda figs=vo@460:1.2:1:abraco,menino@640:1.0:-1:abraco
+>@0.40 pal=lamp fundo=varanda figs=vo@460:1.2:1:abraco,menino@640:1.0:-1:abraco zoom=1.8 foco=550,950 placa="ENTÃO APROVEITA" placa_y=1700 placa_cor=ambar
+>@0.70 pal=lamp figs=vo@470:2.3:1:close placa="EU AINDA TÔ AQUI" placa_y=1700 placa_cor=ambar
+Naquele ano, eu não voltei pra cidade no fim das férias. Fiquei até o Natal.
+> pal=manha fundo=terreiro,casa figs=menino@540:1.0:1:rir
+>@0.45 pal=manha fundo=porteira,chao placa="NÃO VOLTEI PRA CIDADE" placa_y=1700 placa_tam=70
+>@0.72 pal=lamp fundo=mesa,lampiao placa="ATÉ O NATAL" placa_y=1700 placa_cor=ambar
+Ela me ensinou a fazer o doce de leite, a rezar contra trovão, e a assobiar com a mão.
+> pal=tarde fundo=cozinha,fogao figs=vo@380:1.2:1:rir,menino@680:1.0:-1:rir placa="DOCE DE LEITE" placa_y=1700 placa_cor=ambar
+>@0.45 pal=noite fundo=chao,casa_longe lua=820,380 som=trovao:-32@0.5 placa="REZA CONTRA TROVÃO" placa_y=1700
+>@0.72 pal=tarde fundo=cozinha,fogao figs=vo@380:1.2:1:rir,menino@680:1.0:-1:rir zoom=1.6 foco=530,900 som=assobio_mao:-30@0.75 placa="ASSOBIO COM A MÃO" placa_y=1700
+Ela foi no inverno seguinte. Dormindo, depois de um dia bom.
+> pal=lua fundo=quarto,cama lua=820,380
+>@0.40 pal=lua fundo=quarto,cama lua=820,380 zoom=1.7 foco=400,1300 placa="DORMINDO" placa_y=1700
+>@0.70 pal=manha placa="DEPOIS DE UM DIA BOM" placa_tam=82 placa_y=900 placa_cor=ambar
+Hoje eu tenho neto. E ele me perguntou essa semana se pode fazer uma pergunta pro poço.
+> pal=lamp fundo=varanda figs=homem@420:1.2:1:sentado placa="HOJE" placa_y=1700
+>@0.22 pal=lamp fundo=varanda figs=homem@420:1.2:1:sentado,menino@680:0.8:-1:parado placa="TENHO NETO" placa_y=1700 placa_cor=ambar
+>@0.60 pal=lamp fundo=varanda figs=menino@540:0.8:-1:aponta zoom=1.9 foco=540,1100 placa="POSSO PERGUNTAR PRO POÇO?" placa_y=1700 placa_tam=60
+Eu disse que sim. Mas que antes, ele vai aprender a fazer doce de leite comigo.
+> pal=lamp fundo=varanda figs=homem@420:1.2:1:sentado zoom=1.6 foco=420,950 placa="SIM" placa_y=1700 placa_cor=ambar
+>@0.30 pal=lamp placa="MAS ANTES" placa_tam=110 placa_y=900
+>@0.55 pal=lamp fundo=cozinha,fogao figs=homem@420:1.2:1:rir,menino@680:0.8:-1:rir placa="DOCE DE LEITE COMIGO" placa_tam=82 placa_y=1700 placa_cor=ambar
+Na sua família, o que a sua vó te ensinou que você nunca esqueceu?
+> pal=lua fundo=casa_luz,chao lua=820,380
+>@0.35 pal=lua fundo=casa_luz,chao lua=820,380 zoom=1.6 foco=540,1100 placa="O QUE A VÓ TE ENSINOU?" placa_y=1700 placa_tam=64 placa_cor=ambar
