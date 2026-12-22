@@ -39,9 +39,25 @@
   [
    "2026-12-21",
    4
+  ],
+  [
+   "2026-12-21",
+   4
+  ],
+  [
+   "2026-12-22",
+   4
+  ],
+  [
+   "2026-12-22",
+   4
+  ],
+  [
+   "2026-12-22",
+   4
   ]
  ],
- "posts": 14,
+ "posts": 17,
  "melhores": [
   {
    "titulo": "Reel 23h47",
@@ -50,9 +66,9 @@
    "formato": "reel",
    "pilar": "",
    "cta": "PROMPT",
-   "alcance": 1,
-   "views": 4,
-   "curtidas": 1,
+   "alcance": 2,
+   "views": 6,
+   "curtidas": 2,
    "comentarios": 0,
    "salvos": 0,
    "envios": 0,
@@ -82,14 +98,14 @@
    "nota": 1.0
   },
   {
-   "titulo": "A Glai em 1 minuto",
-   "data": "2026-12-17T15:06:44+0000",
-   "link": "https://www.instagram.com/p/DhDdjh9D2-V/",
+   "titulo": "Nano Banana 3",
+   "data": "2026-12-21T15:06:30+0000",
+   "link": "https://www.instagram.com/p/DhNwtO1iULx/",
    "formato": "carrossel",
    "pilar": "",
    "cta": "",
-   "alcance": 4,
-   "views": 15,
+   "alcance": 2,
+   "views": 6,
    "curtidas": 1,
    "comentarios": 0,
    "salvos": 0,
@@ -97,8 +113,8 @@
    "seguidores_ganhos": null,
    "taxa_salvar": 0.0,
    "taxa_enviar": 0.0,
-   "taxa_curtir": 0.25,
-   "nota": 0.25
+   "taxa_curtir": 0.5,
+   "nota": 0.5
   }
  ],
  "piores": [
@@ -129,7 +145,7 @@
    "pilar": "",
    "cta": "",
    "alcance": 1,
-   "views": 3,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "salvos": 0,
@@ -163,14 +179,14 @@
  "grupos": {
   "formato": {
    "reel": {
-    "posts": 5,
+    "posts": 6,
     "alcance_medio": 2,
-    "nota_media": 0.2333
+    "nota_media": 0.1945
    },
    "carrossel": {
-    "posts": 9,
-    "alcance_medio": 30,
-    "nota_media": 0.1779
+    "posts": 10,
+    "alcance_medio": 27,
+    "nota_media": 0.2101
    }
   },
   "pilar": {},
@@ -182,16 +198,14 @@
    },
    "PROMPT": {
     "posts": 1,
-    "alcance_medio": 1,
+    "alcance_medio": 2,
     "nota_media": 1.0
    }
   }
  },
- "recomendacoes": [
-  "No formato, 'reel' está indo melhor que 'carrossel' (5 x 9 posts). Faz mais 'reel'."
- ],
+ "recomendacoes": [],
  "comentarios_total": 1,
  "_leia": "Análise diária do @glai.ia (gerada por glai/agentes/analista.py).",
- "atualizado": "2026-12-21T16:57-03:00",
- "metricas_de": "2026-12-21T07:21-03:00"
+ "atualizado": "2026-12-22T14:42-03:00",
+ "metricas_de": "2026-12-22T07:20-03:00"
 }
