@@ -2942,7 +2942,13 @@
       "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-21T21:05-03:00",
+          "id": "6b29be9f82fc3a931dad8d32",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "naroca.davo",
+          "link": null
         }
       }
     },
