@@ -30,6 +30,8 @@ As skills são o método; **as regras de `funcionarios/conhecimento.md` e `funci
 
 ## Lista de checagem de cada roteiro (todas obrigatórias)
 - [ ] Frase 1 = regra absurda/situação estranha + alguém em risco; quadro 1 com rosto em close + texto curto + o efeito já visível.
+- [ ] Ritmo novo (conhecimento §Ritmo de edição): 3 a 6 planos por frase com `>@fração` (Roça 2 a 4), `energia: firme` no motor.
+- [ ] Virada ou pergunta nova a cada 10-15 s; pergunta final respondível com uma palavra (onde ela fica segue o teste acima).
 - [ ] Algo novo a cada 3-6 s; passos ligados por "só que / então / foi aí que".
 - [ ] Duração alvo da conta (Nino 61-75 s ≈ 150-185 palavras; Cidade 80-100 s ≈ 200-250 palavras; Pai e Roça 61-95 s).
 - [ ] Primeiros 3 s: a coisa impossível já acontecendo na tela, com 2 trocas de cena ou mais. Nunca o Nino parado na frente da padaria. A 2ª frase avança a história, não explica a regra de novo (nota de 22/12 em `aprendizados.md`).

@@ -54,3 +54,18 @@ Quando uma regra daqui cair por causa dos números, o Analista risca (`~~assim~~
 - Produção: "não precisa me perguntar nada, só faça e deixe automático". Sem prévias para aprovar.
 - YouTube: esquecer até chegar o e-mail da auditoria.
 - Ela depende dessa renda: ser prático, sem gastar à toa.
+
+## Ritmo de edição (dono aprovou 21/12 no Nino e mandou usar em TODAS as contas em 22/12)
+Medido no viral do Vitinho quadro a quadro (pesquisa/vitinho-quadro-a-quadro): 1 plano a cada ~1,3 s, nunca 1,5 s sem mudar nada, câmera NUNCA balança.
+- Motor (Nino, Cidade, Pior Pai): cabeçalho `energia: firme` + `pecas: ...,linha`. Cada frase falada tem 3 a 6 planos: `  > cena` e depois `  >@0.xx cena` (fração da frase, no começo de uma palavra; use as frações do tempos.json). Modelo: `motor/roteiros/N65B-a-linha-do-meu-pai-v4.ep` (Nino), `C15`, `P13` (outras contas).
+- Ferramentas de corte em qualquer `>`: `degraus=x,y,z` (zoom em 3 saltos), `zoom=`, `circulo=` (círculo vermelho no detalhe), `destaca=`, `cinza=1`/`escuro=` (momento triste), `flash=` (brilho na transformação), `pop=` e `voa=` (desenho entra na tela), `texto "A" l2="B"` (cartela de palavra-chave), `placa=` no topo (`placa_y=470`).
+- Roça (silhueta, `formatos-novos/codigo/roca_motor.py`): `>@0.xx` também funciona; use `zoom=1.6..2.2 foco=x,y` (plano fechado), cartela `pal=sangue placa="..." placa_y=900` e troca de `pal`/`fundo`. Sem zoom lento (push agora é 0). 2 a 4 planos por frase, o clima de medo pede um pouco menos que o Nino.
+- Alvo medido (`python3 motor/energia/medir_movimento.py video.mp4`): motor 50-70 cortes/min; Roça 25-40/min. Nunca balanço, drift, tremor de câmera ou zoom contínuo (dono passou mal com isso).
+- Refazer um vídeo já narrado NÃO gasta crédito: reescreva só as linhas `>` e rode `motor.py render` de novo (a narração em producao/ID é reaproveitada).
+
+## Dicas de retenção (22/12, para os roteiros das 4 contas)
+1. A coisa estranha já acontecendo no 1º segundo, com a pergunta/regra escrita na tela (placa no topo).
+2. Uma virada ou pergunta nova a cada 10-15 s (marque no roteiro: "só que", "foi aí que").
+3. Quando houver pergunta, que se responda com UMA palavra (A ou B, sim ou não, um nome). Onde ela fica (falada ou só na legenda/comentário) segue o teste do roteirista.md, que vence esta dica (retenção cai na despedida/pergunta falada).
+5. Abertura: 2+ trocas de cena nos 3 primeiros segundos (IG: 21% de pulos contra 26,6% sem troca). Na Roça só 19-45% chegam aos 3 s: corte já no 1º segundo.
+4. Comparar retenção do ritmo novo (vídeos de 22/12 em diante) com os antigos: o Analista faz isso na segunda 28/12.
