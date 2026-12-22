@@ -10,6 +10,7 @@
 
 ## Dados
 - `dados/metricas.json` (hoje) e `dados/historico.csv` (diário, por vídeo e por conta, inclusive `tiktok@<conta>` das contas novas via Zernio).
+- `dados/retencao_youtube.json`: em que segundo, frase e cena as pessoas saem (`quedas_inicio_e_meio`, `quedas_final`, `segurou`). Só YouTube, uns 3 dias depois do post. No Instagram use `pularam_pct` e `tempo_medio_s`. Diga toda semana a frase que mais perdeu e a que mais segurou, e o resultado do teste de final sem despedida.
 - `agenda/fila.json` para saber título, tema, horário e data de cada vídeo.
 - Regra de medida: cada vídeo comparado às **72 h**; taxas = seguidores, comentários, envios e curtidas **por mil views**; mediana da conta como base.
 

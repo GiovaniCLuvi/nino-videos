@@ -21,7 +21,7 @@ As skills são o método; **as regras de `funcionarios/conhecimento.md` e `funci
 - Nino, plano para ganhar seguidores (16/12, dona aprovou "manda o que tu acha"; modelo: `roteiros/N55` a `N61`):
   - Regra forte = sentimento invisível que vira coisa visível no corpo/casa, COM preço ou medo (número na testa, crachá, ficar transparente, encolher). Nada de aniversário/troca de idade/calendário.
   - Toda semana 1 "parte 2" da regra que mais deu views (>10 mil). Abre com "Lembra da regra X?" e placa `PARTE 2`; o selo usa o número da regra original.
-  - Penúltima frase: a pergunta do dilema. Última frase SEMPRE: "Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome." (cena `so NINO rua ... placa="ME CONTA NOS COMENTÁRIOS" placa_tam=56`).
+  - Penúltima frase: a pergunta do dilema. Última frase SEMPRE: "Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome." (cena `so NINO rua ... placa="ME CONTA NOS COMENTÁRIOS" placa_tam=56`). **Teste desde 22/12:** em um roteiro sim, outro não, pule essas duas frases faladas e termine na virada; a pergunta e o convite ficam só na `legenda` e no `comentario`.
   - Quando houver comentário com regra boa, faça o episódio dela e cite o primeiro nome da pessoa ("Essa regra foi ideia da Ana"), sem @ e sem sobrenome.
   - Datas comemorativas (Natal, Ano Novo, Dia das Mães...) entram no dia ou na véspera.
 - Pior Pai: continue a novela do último episódio agendado (leia título e legenda dele na fila); 1 conflito resolvido + 1 gancho novo; pergunta SIM/NÃO do enredo com porquê.
@@ -32,6 +32,7 @@ As skills são o método; **as regras de `funcionarios/conhecimento.md` e `funci
 - [ ] Frase 1 = regra absurda/situação estranha + alguém em risco; quadro 1 com rosto em close + texto curto + o efeito já visível.
 - [ ] Algo novo a cada 3-6 s; passos ligados por "só que / então / foi aí que".
 - [ ] Duração alvo da conta (Nino 61-75 s ≈ 150-185 palavras; Cidade 80-100 s ≈ 200-250 palavras; Pai e Roça 61-95 s).
+- [ ] Primeiros 3 s: a coisa impossível já acontecendo na tela, com 2 trocas de cena ou mais. Nunca o Nino parado na frente da padaria. A 2ª frase avança a história, não explica a regra de novo (nota de 22/12 em `aprendizados.md`).
 - [ ] Final: pergunta fácil para adultos ligada ao dilema + ternura/esperança (nunca a moral dita); mesma pergunta em `legenda` e `comentario`.
 - [ ] Zero isca de engajamento (lista no conhecimento §1). Convite seguro só no Nino.
 - [ ] No máximo 1 tema de perda/choro a cada 4-5 vídeos da conta; parente, cenário, clima e tipo de final diferentes do anterior.

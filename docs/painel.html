@@ -85,6 +85,8 @@ details{margin-top:8px}summary{cursor:pointer;color:var(--mut);font-size:14px}
       <div class="grid" id="met" style="margin-top:8px"></div>
       <h2>Últimos vídeos</h2>
       <div id="vids"></div>
+      <h2>Em que segundo as pessoas saem</h2>
+      <div id="ret"></div>
       <h2>Voz e robô</h2>
       <div class="grid" id="extra"></div>
     </section>
@@ -237,6 +239,19 @@ function renderMet(m,hist){
     return `<tr><td>${l?`<a href="${esc(l)}" target="_blank" rel="noopener">${esc(ti)}</a>`:esc(ti)}<div class="muted" style="font-size:12.5px">${u?esc((CONTAS[u]||{nome:'@'+u}).nome)+' · ':''}${REDE[r]} · ${esc(fCurto.format(new Date(t)))}</div></td><td class="r">${num(v.views)}</td><td class="r">${num(v.likes)}</td></tr>`}).join('')}</tbody></table></div>`:'<div class="card">Sem vídeos nas métricas.</div>';
 }
 
+function renderRet(d){
+  const seg=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+  const vs=Object.entries(d.videos||{}).filter(([,v])=>(v.pontos||[]).length).sort((a,b)=>Date.parse(b[1].data)-Date.parse(a[1].data));
+  const linhas=(t,l)=>(l||[]).length?`<div class="sub" style="margin-top:8px"><b>${t}</b></div>`+l.map(b=>`<div style="margin-top:4px;font-size:14px"><b>${seg(b.ini)}</b> ${esc(b.texto)}<div class="muted" style="font-size:12.5px">perdeu ${String(b.perdeu).replace('.',',')} pontos${b.cena?' · na tela: '+esc(b.cena):''}</div></div>`).join(''):'';
+  $('ret').innerHTML=vs.length?vs.map(([id,v],i)=>{
+    const W=300,H=70,mx=Math.max(100,...v.pontos.map(p=>p.audienceWatchRatio*100));
+    const pts=v.pontos.map(p=>[(p.r*W).toFixed(1),(H-p.audienceWatchRatio*100/mx*H).toFixed(1)].join(',')).join(' ');
+    return `<details class="card" style="margin-bottom:8px" ${i?'':'open'}><summary style="cursor:pointer"><b>${esc(String(v.titulo).replace(/#\S+/g,'').trim())}</b> <span class="muted" style="font-size:12.5px">YouTube · ${num(v.views)} views · ${seg(v.duracao_s||0)}</span></summary>
+      <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Curva de público do começo ao fim" style="width:100%;height:70px;margin-top:10px"><polyline points="${pts}" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+      <div class="sub" style="display:flex;justify-content:space-between"><span>0:00</span><span>${seg(v.duracao_s||0)}</span></div>
+      ${linhas('Onde mais saíram, antes do final',v.quedas_inicio_e_meio)}${linhas('Onde mais saíram no final',v.quedas_final)}${linhas('O que mais segurou',v.segurou)}</details>`}).join('')+'<p class="sub">Só o YouTube entrega essa curva para o robô, uns 3 dias depois do post. Passa de 100 no começo porque conta quem vê de novo.</p>':'<div class="card muted">Sem curva ainda.</div>';
+}
+
 function renderExtra(cr,run){
   let h='';
   if(cr){
@@ -259,6 +274,7 @@ async function carregar(){
     $('upd').textContent='Atualizado agora, '+fCurto.format(new Date());
   }catch(e){$('upd').textContent='Não consegui ler a fila agora ('+e.message+'). Tente Atualizar.'}
   Promise.all([get('dados/metricas.json'),get('dados/historico.csv',true)]).then(([m,h])=>renderMet(m,h)).catch(()=>{$('met').innerHTML='<div class="card muted">Métricas indisponíveis agora.</div>'});
+  get('dados/retencao_youtube.json').then(renderRet).catch(()=>{$('ret').innerHTML='<div class="card muted">Curva indisponível agora.</div>'});
   const cr=await get('dados/creditos.json').catch(()=>null);
   const run=await fetch(API+'actions/runs?per_page=1').then(r=>r.ok?r.json():null).then(j=>j&&j.workflow_runs&&j.workflow_runs[0]).catch(()=>null);
   renderExtra(cr,run);

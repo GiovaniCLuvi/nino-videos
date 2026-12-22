@@ -2,6 +2,16 @@
 
 Semana mais nova no topo. Cada semana: números por conta, 3 REPETIR, 3 EVITAR, 1 experimento.
 
+## Nota de 22/12/2026: em que segundo as pessoas saem (curva do YouTube + 50 vídeos do Instagram)
+Fonte: `dados/retencao_youtube.json` (o robô refaz todo dia; painel, seção "Em que segundo as pessoas saem").
+- **Dado:** no Instagram, quem pula nos 3 primeiros segundos anda junto com as views (correlação -0,75 em 50 vídeos). Tema família não: mediana 6,0 mil com família (27 vídeos) contra 3,9 mil sem (23), diferença que pode ser acaso (p=0,61); densidade de palavras de família x views = 0,01. A pipa (441 mil) é de amizade e "O eco de domingo" (família) perdeu 35 pontos em 10 s.
+- **Dado:** abertura sem nenhuma troca de cena em 3 s: 26,6% pulam (16 vídeos). Com 2 ou mais: 21,0% (22 vídeos). Dentro de um mesmo lote a diferença não se confirma, então é indício forte, não prova. As Regras 51, 52 e 53 abriram quase iguais (Nino sorrindo parado na frente da padaria): 31% a 34%.
+- **Dado:** no YouTube, o meio da história quase não perde ninguém quando tem mistério ou coisa impossível na tela (0,1 ponto por segundo ou menos). As saídas se juntam nos 10 primeiros segundos e quando a história acaba e o Nino fala com quem assiste (moral, pergunta, "segue pra ver"): 3 a 12 pontos por segundo.
+- **Palpite a testar:** final colado na virada, sem moral nem despedida, melhora o % assistido. Parte da saída no fim é natural.
+- REPETIR: a coisa impossível já acontecendo e mudando na tela no 1º segundo, 2 trocas de cena ou mais até os 3 s.
+- EVITAR: abrir com o Nino parado na frente da padaria; explicar a regra de novo na 2ª e na 3ª frase ("Na mesma hora. Com a mesma voz. Pra rua inteira ouvir" custou 25 pontos).
+- EXPERIMENTO: em metade dos próximos roteiros do Nino, cortar a despedida falada e deixar pergunta e convite só na legenda e no comentário fixado. Comparar % assistido e comentários por mil views.
+
 ## Semana 14 a 20/12/2026 (Analista, rodada de domingo 20/12)
 - Nino: IG 2.910 seguidores (parado), Regras 51 e 52 ~1,5 mil views no IG, 30% pulam nos 3 s, tempo médio 26 s; TikTok 231 a 544; YouTube 224 inscritos, "A lei da Laurinha" 5,6 mil (76% assistido). Regras absurdas começaram na 54 (20/12): medir na próxima rodada contra 44 a 53.
 - Cidade Sem Regra: 11 seguidores. Melhores: ex na mesma rua 2.740, "uma vez por ano" 2.146, prato da sogra 1.230, Parte 2 troca de celular 1.089. Final A ou B ainda dá 0 a 1 comentário.
