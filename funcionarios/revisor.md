@@ -31,3 +31,5 @@ Abra a folha `/tmp/rev-<id>.jpg` (8 quadros: início, meio, fim) e confira:
 - Aprovado: siga para a fila. Anote os avisos no relato do Guardião.
 - Reprovado: conserte sem gerar voz de novo (re-render, ajuste de cena ou de legenda) e revise outra vez. Se precisar de voz nova, deixe para o dia seguinte e avise.
 - Registre: `python3 robo/funcionarios.py registrar revisor "<N aprovados, M reprovados: motivo>"`.
+
+- (22/12, Gio) Reprove se aparecer círculo vermelho, se a narração citar algo (careta, objeto, ação) que não aparece na tela naquele momento, ou se mulher parecer homem / adulto parecer criança.

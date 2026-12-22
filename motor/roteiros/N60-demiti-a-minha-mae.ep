@@ -41,7 +41,7 @@ A gente se atrasou. O pão queimou. A Lara foi pra escola de chinelo.
   > objeto despertador cor=verm s=1.6 placa="ATRASADOS" placa_y=470 placa_cor=verm placa_ini=0.02 som=relogio_tique:-30
   >@0.28 objeto pao_queimado s=4 som=fritura:-32@0.3 flash=540,960,0.0,0.8
   >@0.57 so LARA escola expr=vergonha segura=chinelo
-  >@0.76 so LARA escola expr=vergonha degraus=540,1500,1.8 circulo=540,1700,200,0.6
+  >@0.76 so LARA escola expr=vergonha degraus=540,1500,1.8
 Eu não achava o uniforme. Nem a lancheira. Nem a minha meia esquerda.
   > so NINO quarto_dia expr=medo anim=maos_rosto som=gaveta_fecha:-32
   >@0.28 objeto camisa_botao s=2.6 cor=azul pop=linha.interroga@820,600,0.6,0.05
@@ -66,7 +66,7 @@ Eu corri pro cartório. Recontratar pode. Mas tem uma condição.
 O filho tem que mandar um currículo. Pra vaga de filho.
   > so NINO cartorio expr=surpreso pop=linha.exclama@830,600,0.5,0.05
   >@0.33 objeto curriculo s=5
-  >@0.64 objeto curriculo s=5 placa="VAGA: FILHO" placa_y=470 placa_ini=0.02 degraus=540,960,1.4 circulo=540,470,300,0.5
+  >@0.64 objeto curriculo s=5 placa="VAGA: FILHO" placa_y=470 placa_ini=0.02 degraus=540,960,1.4
 Eu escrevi tudo o que eu sabia fazer. Coube em duas linhas.
   > so NINO quarto_noite expr=pensativo segura=caneta noite=0.3
   >@0.37 objeto curriculo s=5 empurra=540,960,1.1

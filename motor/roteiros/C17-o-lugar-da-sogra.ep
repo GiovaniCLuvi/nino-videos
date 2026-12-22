@@ -35,7 +35,7 @@ Esse ano, eu decidi ganhar. Fiz o pernil dela, do jeito dela, com a receita roub
   > so MARIDO cozinha_dia expr=bravo anim=maos_cintura placa="ESSE ANO EU GANHO" placa_y=470 placa_ini=0.02
   >@0.28 objeto carne s=3 flash=540,960,0.05,1.0 som=fritura:-32@0.3
   >@0.56 so MARIDO cozinha_dia expr=riso segura=receita
-  >@0.76 objeto receita s=3 circulo=540,960,280,0.2 placa="ROUBADA" placa_y=470 placa_ini=0.02
+  >@0.76 objeto receita s=3 placa="ROUBADA" placa_y=470 placa_ini=0.02
 Arrumei a casa. Comprei a flor que ela gosta. Até deixei ela ganhar no dominó.
   > lugar sala_estar degraus=540,1000,1.3 fx=brilhos
   >@0.20 objeto flores_mao s=6 flash=540,960,0.05,1.0

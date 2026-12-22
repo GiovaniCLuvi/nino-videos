@@ -30,7 +30,7 @@ Faz seis anos que ele passa reto pelo meu telhado.
 Na minha casa, todo ano tem a mesma briga. A farofa.
   > mesa sala_jantar MAE VO NINO MAE.expr=bravo VO.expr=bravo NINO.expr=sono
   >@0.30 dois MAE VO sala_jantar a.expr=bravo b.expr=bravo a.anim=aponta b.anim=aponta fx=impacto
-  >@0.76 objeto tigela s=2.6 cor=amarelo circulo=540,960,320,0.3 placa="A FAROFA" placa_y=470 placa_ini=0.02
+  >@0.76 objeto tigela s=2.6 cor=amarelo placa="A FAROFA" placa_y=470 placa_ini=0.02
 A da minha mãe tem uva-passa. A da minha vó, não. E ninguém cede.
   > so MAE cozinha_dia expr=riso anim=aponta pop=tigela@820,1250,1.2,0.05
   >@0.19 objeto tigela s=2.6 cor=rosa placa="COM UVA-PASSA" placa_y=470 placa_ini=0.02 flash=540,960,0.0,0.8
@@ -52,7 +52,7 @@ Dia dez. Dia vinte. A casa ficou num silêncio de biblioteca.
   >@0.69 so NINO sala_estar expr=triste anim=tapa_orelhas pop=linha.nuvem_balanca@540,480,1.0,0.05
 A minha vó comia olhando pro prato. A minha mãe lavava a louça de costas.
   > so VO sala_jantar expr=triste pop=prato@540,1450,1.4,0.05
-  >@0.25 objeto prato s=2.4 cor=creme circulo=540,960,280,0.3
+  >@0.25 objeto prato s=2.4 cor=creme
   >@0.52 so MAE cozinha_dia costas=sim som=louca:-34@0.53
   >@0.77 mesa sala_jantar MAE VO NINO MAE.costas=sim VO.expr=triste NINO.expr=triste noite=0.2 escuro=0.4
 Chegou a ceia. Vinte e três dias sem briga. Faltava uma noite.
@@ -92,7 +92,7 @@ Lá fora, o trenó passou reto. Sete anos.
   >@0.73 texto "7 ANOS" cor=roxo tam=120 pop=treno@540,1300,1.0,0.05
 Mas de manhã tinha um bilhete na porta: "Briga que termina em risada não conta. Ano que vem eu desço."
   > lugar casa_porta placa="DE MANHÃ" placa_y=470 placa_ini=0.02
-  >@0.18 lugar casa_porta degraus=540,900,1.7 pop=envelope@540,900,0.8,0.1 circulo=540,900,170,0.6
+  >@0.18 lugar casa_porta degraus=540,900,1.7 pop=envelope@540,900,0.8,0.1
   >@0.43 texto "BRIGA QUE TERMINA/EM RISADA NÃO CONTA" cor=verm tam=78 som=letra_plin:-30@0.44
   >@0.81 texto "ANO QUE VEM/EU DESÇO" cor=verm pop=treno@540,1300,1.0,0.05 flash=540,1300,0.05,1.0
 Na sua casa, qual é a briga que acontece todo Natal?

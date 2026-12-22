@@ -47,7 +47,7 @@ E visita, você sabe. A minha mãe passou a chamar ele de senhor.
   >@0.78 objeto xicara s=3.2 cor=creme flash=540,960,0.0,0.8 placa="SENHOR?!" placa_y=470 placa_ini=0.02
 Ele sentava no sofá de perna fechada, na própria sala.
   > so PAI sala_estar expr=vergonha sentado=sim
-  >@0.39 so PAI sala_estar expr=vergonha sentado=sim degraus=540,1250,1.6 circulo=540,1300,180,0.6
+  >@0.39 so PAI sala_estar expr=vergonha sentado=sim degraus=540,1250,1.6
   >@0.65 lugar sala_estar placa="NA PRÓPRIA SALA" placa_y=470 placa_ini=0.02 empurra=540,1100,1.1
 E faltava uma semana pro Natal. Visita não monta a árvore.
   > objeto arvore_natal s=1.5 cor=verde flash=540,700,0.05,1.1 placa="1 SEMANA PRO NATAL" placa_y=470 placa_ini=0.02
@@ -67,14 +67,14 @@ E o meu pai não conhecia mais a nossa. Então eu fiz um mapa.
   >@0.71 so NINO quarto_noite expr=serio anim=aponta noite=0.3
   >@0.85 objeto mapa_casa s=4 flash=540,960,0.0,1.0 som=papel_amassa:-30@0.86
 O degrau que range. A gaveta que trava. A hora que a Lara acorda com medo.
-  > lugar escada degraus=540,1400,1.7 circulo=540,1450,200,0.6 som=portao_range:-34@0.1
-  >@0.29 objeto gaveta_cima s=2.2 cor=creme circulo=540,960,280,0.4
+  > lugar escada degraus=540,1400,1.7 som=portao_range:-34@0.1
+  >@0.29 objeto gaveta_cima s=2.2 cor=creme
   >@0.61 so LARA quarto_noite expr=medo noite=0.4 anim=treme
 Ele estudou o mapa três noites seguidas. Que nem prova.
   > so PAI sala_noite expr=pensativo segura=mapa_casa noite=0.3
   >@0.31 texto "3 NOITES" cor=roxo tam=120 pop=lua_ic@540,1300,1.2,0.1
   >@0.52 so PAI sala_noite expr=pensativo segura=mapa_casa noite=0.3 degraus=540,1000,1.5
-  >@0.74 objeto prova s=2.0 cor=creme circulo=540,960,320,0.3
+  >@0.74 objeto prova s=2.0 cor=creme
 Na quarta noite, a Lara acordou gritando. Duas e dez da manhã.
   > lugar quarto_noite noite=0.5 placa="4ª NOITE" placa_y=470 placa_cor=roxo placa_ini=0.02
   >@0.29 so LARA quarto_noite expr=choro noite=0.4 anim=treme som=choro_crianca:-32@0.3
@@ -82,7 +82,7 @@ Na quarta noite, a Lara acordou gritando. Duas e dez da manhã.
 O meu pai chegou antes de mim. Pulou o degrau que range. Levou a lanterna certa.
   > anda PAI corredor_casa_noite de=d expr=serio
   >@0.27 so NINO_PIJ quarto_noite expr=surpreso noite=0.3 pop=linha.exclama@830,600,0.5,0.05
-  >@0.39 lugar escada_noite degraus=540,1400,1.7 circulo=540,1450,200,0.5
+  >@0.39 lugar escada_noite degraus=540,1400,1.7
   >@0.69 objeto lanterna s=2.2 cor=roxo flash=540,960,0.05,1.0
   >@0.85 dois PAI LARA quarto_noite a.segura=lanterna a.expr=calmo b.expr=choro noite=0.3
 E o crachá caiu no chão. Sozinho.

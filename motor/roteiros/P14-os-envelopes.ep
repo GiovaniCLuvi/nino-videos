@@ -16,6 +16,7 @@ comentario: Você mostrava os envelopes pra Rosana? Sim ou não?
 quando: 2026-12-23T18:00:00-03:00
 redes: tiktok
 tiktok_conta: opiorpai.darua
+pers: DUDA = DUDA tipo=marias vestido=sim oculos=nao
 ---
 Eu tô no corpo do seu Valdir, o pai que sumiu cinco anos. E hoje eu achei o motivo, debaixo da cama dele.
   > so VALDIR quarto_pai expr=surpreso placa="EP. 14" placa_y=470 placa_ini=0.02 flash=540,1000,0.02,1.0
@@ -25,7 +26,7 @@ Eu tô no corpo do seu Valdir, o pai que sumiu cinco anos. E hoje eu achei o mot
   >@0.84 lugar quarto_pai zoom=2.4 pop=linha.interroga@540,1250,0.8,0.05 escuro=0.3
 Uma caixa de sapato, fechada com fita. Escrito em cima: "Não abrir."
   > objeto caixa_mao s=3 som=fita_adesiva:-30@0.3
-  >@0.45 objeto caixa_mao s=3 degraus=540,960,1.4 circulo=540,960,300,0.2
+  >@0.45 objeto caixa_mao s=3 degraus=540,960,1.4
   >@0.74 texto "NÃO ABRIR." cor=verm tam=130 som=impacto:-30@0.76
 Eu abri. Tinha sessenta envelopes de correio, um pra cada mês. Todos vazios.
   > so VALDIR quarto_pai expr=surpreso anim=bracos_cima
@@ -36,7 +37,7 @@ Eu abri. Tinha sessenta envelopes de correio, um pra cada mês. Todos vazios.
 E um caderno com uma conta: mês, valor, e o nome da Rosana.
   > objeto caderno s=3 som=pagina:-30@0.1
   >@0.33 objeto contas s=2.6 degraus=540,960,1.4
-  >@0.66 objeto caderno s=3 circulo=540,960,260,0.2 placa="ROSANA" placa_y=470 placa_ini=0.02
+  >@0.66 objeto caderno s=3 placa="ROSANA" placa_y=470 placa_ini=0.02
 Fui perguntar pra Rosana se ela recebia dinheiro de alguém. Ela riu.
   > dois VALDIR ROSANA cozinha_dia a.expr=serio b.expr=serio
   >@0.45 objeto contas s=2.6 pop=linha.interroga@760,600,0.6,0.05

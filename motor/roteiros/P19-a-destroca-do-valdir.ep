@@ -16,6 +16,7 @@ comentario: Quer a temporada 3? Sim ou não?
 quando: 2026-12-28T18:00:00-03:00
 redes: tiktok
 tiktok_conta: opiorpai.darua
+pers: DUDA = DUDA tipo=marias vestido=sim oculos=nao
 ---
 Eu passei uma semana no corpo do seu Valdir, o pai que sumiu cinco anos. Hoje, às duas da manhã, a gente destrocou.
   > dois VALDIR DAVIH bar_esquina a.expr=serio b.expr=serio placa="FINAL DA TEMPORADA" placa_y=470 placa_ini=0.02 som=relogio_tique:-30 flash=540,1000,0.02,1.0
@@ -48,7 +49,7 @@ De manhã, eu passei na frente da casa amarela. O seu Valdir tava no portão. Pa
   >@0.25 lugar casa_porta degraus=540,900,1.3 placa="A CASA AMARELA" placa_y=470 placa_ini=0.02
   >@0.45 so VALDIR casa_porta expr=medo
   >@0.64 so VALDIR casa_porta expr=medo degraus=540,1000,1.6 fx=suor
-  >@0.80 objeto campainha s=3 circulo=540,960,240,0.2
+  >@0.80 objeto campainha s=3
 Quem abriu foi a Lu. Ela olhou pra ele e perguntou: "Você empurra o balanço?"
   > so LU casa_porta expr=calmo som=porta_abre:-30@0.1
   >@0.30 so LU casa_porta expr=calmo degraus=540,1100,1.5

@@ -24,7 +24,7 @@ Na minha rua, no dia vinte e oito de dezembro, dá pra devolver o ano. Numa loja
   >@0.33 so NINO rua expr=riso anim=aponta degraus=540,1000,1.4
   >@0.47 objeto caixa_mao s=2.8 cor=amarelo flash=540,960,0.0,1.0 placa="O ANO INTEIRO" placa_y=470 placa_ini=0.02
   >@0.65 lugar loja_horas empurra=540,1000,1.12 placa="LOJA DE DEVOLVER" placa_y=470 placa_ini=0.02
-  >@0.81 objeto papel_carimbo s=2.6 cor=creme placa="COM NOTA" placa_y=470 placa_ini=0.02 circulo=540,960,330,0.4
+  >@0.81 objeto papel_carimbo s=2.6 cor=creme placa="COM NOTA" placa_y=470 placa_ini=0.02
 Você põe o ano numa caixa, leva no balcão, e a moça te dá o dinheiro de volta. Em dias.
   > objeto caixa_mao s=2.8 cor=verde
   >@0.30 dois VENDEDORA NINO loja_horas a.expr=calmo b.expr=surpreso segura=caixa_mao
@@ -37,7 +37,7 @@ O meu pai levou dois mil e vinte e seis numa caixa de sapato. E a caixa tava pes
 Foi o ano que ele perdeu o emprego. E encolheu até caber na gaveta.
   > so PAI rua expr=triste cinza=1 escuro=0.4 placa="PERDEU O EMPREGO" placa_y=470 placa_cor=preto placa_ini=0.02
   >@0.49 so PAI_MINI cozinha_dia expr=vergonha s=0.45 flash=540,1400,0.0,0.8
-  >@0.71 so PAI_MINI cozinha_dia expr=vergonha s=0.45 degraus=540,1400,1.8 circulo=540,1400,170,0.6 som=gaveta_fecha:-30@0.8
+  >@0.71 so PAI_MINI cozinha_dia expr=vergonha s=0.45 degraus=540,1400,1.8 som=gaveta_fecha:-30@0.8
 A fila da loja dava a volta no quarteirão. Todo mundo com uma caixa.
   > grupo rua VIZ1 VIZ2 VIZ3 expr=triste segura=caixa_mao
   >@0.31 lugar rua afasta=540,1100,1.6 placa="A VOLTA NO QUARTEIRÃO" placa_y=470 placa_tam=60 placa_ini=0.02
@@ -46,7 +46,7 @@ O seu Jorge devolveu o ano da separação. A dona Neide devolveu o ano do joelho
   > so JORGE rua expr=triste segura=caixa_mao
   >@0.26 objeto aliancas s=2.4 cor=roxo pop=x_vermelho@540,960,1.2,0.1
   >@0.51 so NEIDE rua expr=triste segura=caixa_mao
-  >@0.77 objeto curativo s=2.6 cor=rosa circulo=540,960,280,0.2
+  >@0.77 objeto curativo s=2.6 cor=rosa
 Quando chegou a vez do meu pai, a moça abriu a caixa e começou a tirar as coisas.
   > texto "PRÓXIMO!" cor=verm tam=120
   >@0.39 dois VENDEDORA PAI loja_horas a.expr=serio b.expr=pensativo segura=caixa_mao
@@ -59,7 +59,7 @@ E aí a moça tirou um bolo. O primeiro bolo que o meu pai fez pra vender.
   > so VENDEDORA loja_horas expr=surpreso pop=linha.exclama@830,600,0.5,0.05
   >@0.29 objeto bolo s=2.6 cor=rosa flash=540,960,0.0,1.3 som=brilho:-30@0.3
   >@0.62 so PAI cozinha_dia expr=riso segura=bolo placa="O PRIMEIRO BOLO" placa_y=470 placa_ini=0.02
-  >@0.80 objeto bolo s=2.6 cor=amarelo degraus=540,960,1.4 circulo=540,960,320,0.6
+  >@0.80 objeto bolo s=2.6 cor=amarelo degraus=540,960,1.4
 E o sofá, com nós três no meio, que nem cabia antes.
   > objeto sofa_frente s=1.6 cor=azul flash=540,960,0.0,0.9
   >@0.27 grupo sala_estar MAE NINO PAI expr=riso fx=coracoes
@@ -77,7 +77,7 @@ Pegou a caixa de volta, agradeceu, e saiu da fila.
   >@0.46 so PAI loja_horas expr=riso anim=sim
   >@0.66 anda PAI rua de=e expr=aliviado segura=caixa_mao som=passos:-34~1.0
 Hoje a caixa fica em cima do armário. E toda vez que ele alcança, ele lembra que cresceu.
-  > lugar quarto_pai degraus=540,700,1.6 circulo=540,700,200,0.6 placa="HOJE" placa_y=470 placa_ini=0.02
+  > lugar quarto_pai degraus=540,700,1.6 placa="HOJE" placa_y=470 placa_ini=0.02
   >@0.42 so PAI quarto_pai expr=riso anim=aponta_cima
   >@0.72 so PAI quarto_pai expr=riso anim=bracos_cima flash=540,900,0.05,1.0 placa="ELE CRESCEU" placa_y=470 placa_ini=0.02
 Que ano você devolvia?

@@ -19,7 +19,7 @@ tiktok_conta: cidade.semregra
 Nessa cidade, todo presente de Natal vem com uma etiqueta. E nela aparece, de zero a cem, quanto a pessoa que deu te ama.
   > so ESPOSA sala_estar expr=surpreso segura=presente placa="ETIQUETA: 0 A 100" placa_y=470 placa_ini=0.02 som=brilho:-30 flash=540,960,0.02,1.0
   >@0.25 lugar sala_estar degraus=540,1000,1.3 fx=brilhos
-  >@0.47 objeto presente s=3 degraus=540,960,1.4 circulo=600,900,180,0.2
+  >@0.47 objeto presente s=3 degraus=540,960,1.4
   >@0.62 texto "0 A 100" cor=roxo tam=150
   >@0.78 objeto coracao_batendo s=3 flash=540,960,0.05,1.0 placa="QUANTO TE AMA" placa_y=470 placa_ini=0.02
 Não dá pra mentir. A etiqueta aparece sozinha quando você embrulha.
@@ -75,7 +75,7 @@ Até a etiqueta dar cem. Porque na sétima vez, ela embrulhou chorando.
   >@0.68 so ESPOSA quarto_mae expr=choro zoom=2.2 cinza=1
 E o meu quarenta tá lá na árvore, esperando ela abrir.
   > objeto arvore_natal s=2.4 degraus=540,900,1.4
-  >@0.30 objeto presente s=3 circulo=540,960,300,0.2 placa="O MEU 40" placa_y=470 placa_ini=0.02 som=relogio_tique:-30
+  >@0.30 objeto presente s=3 placa="O MEU 40" placa_y=470 placa_ini=0.02 som=relogio_tique:-30
   >@0.60 so ESPOSA sala_estar expr=feliz degraus=540,1000,1.4
 A: eu deixo ela abrir e ver o quarenta. A gente conversa de verdade.
   > texto "A)" l2="ELA VÊ O 40" cor=azul tam=110

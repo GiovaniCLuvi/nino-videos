@@ -58,10 +58,15 @@ Quando uma regra daqui cair por causa dos números, o Analista risca (`~~assim~~
 ## Ritmo de edição (dono aprovou 21/12 no Nino e mandou usar em TODAS as contas em 22/12)
 Medido no viral do Vitinho quadro a quadro (pesquisa/vitinho-quadro-a-quadro): 1 plano a cada ~1,3 s, nunca 1,5 s sem mudar nada, câmera NUNCA balança.
 - Motor (Nino, Cidade, Pior Pai): cabeçalho `energia: firme` + `pecas: ...,linha`. Cada frase falada tem 3 a 6 planos: `  > cena` e depois `  >@0.xx cena` (fração da frase, no começo de uma palavra; use as frações do tempos.json). Modelo: `motor/roteiros/N65B-a-linha-do-meu-pai-v4.ep` (Nino), `C15`, `P13` (outras contas).
-- Ferramentas de corte em qualquer `>`: `degraus=x,y,z` (zoom em 3 saltos), `zoom=`, `circulo=` (círculo vermelho no detalhe), `destaca=`, `cinza=1`/`escuro=` (momento triste), `flash=` (brilho na transformação), `pop=` e `voa=` (desenho entra na tela), `texto "A" l2="B"` (cartela de palavra-chave), `placa=` no topo (`placa_y=470`).
+- Ferramentas de corte em qualquer `>`: `degraus=x,y,z` (zoom em 3 saltos), `zoom=`, `destaca=`, `cinza=1`/`escuro=` (momento triste), `flash=` (brilho na transformação), `pop=` e `voa=` (desenho entra na tela), `texto "A" l2="B"` (cartela de palavra-chave), `placa=` no topo (`placa_y=470`).
 - Roça (silhueta, `formatos-novos/codigo/roca_motor.py`): `>@0.xx` também funciona; use `zoom=1.6..2.2 foco=x,y` (plano fechado), cartela `pal=sangue placa="..." placa_y=900` e troca de `pal`/`fundo`. Sem zoom lento (push agora é 0). 2 a 4 planos por frase, o clima de medo pede um pouco menos que o Nino.
 - Alvo medido (`python3 motor/energia/medir_movimento.py video.mp4`): motor 50-70 cortes/min; Roça 25-40/min. Nunca balanço, drift, tremor de câmera ou zoom contínuo (dono passou mal com isso).
 - Refazer um vídeo já narrado NÃO gasta crédito: reescreva só as linhas `>` e rode `motor.py render` de novo (a narração em producao/ID é reaproveitada).
+
+## Proibido e obrigatório (Gio, 22/12)
+- NUNCA usar o círculo vermelho (`circulo=`) em nenhuma conta: "sempre fica uma merda, totalmente fora do lugar". O motor agora ignora `circulo=`.
+- O que a narração fala tem que APARECER na tela no mesmo momento. Ex.: C15 falava de careta e sorriso feio e nenhum boneco fazia careta. Se não existe a expressão/peça, desenhe a peça nova ou troque a frase; nunca deixe a fala sem imagem correspondente.
+- Mulher tem que parecer mulher (cabelo comprido/vestido) e adulto não pode parecer criança. O estilo visual de Cidade e Pior Pai foi reprovado ("o desenho mesmo tá uma merda"); um estilo novo está sendo pesquisado.
 
 ## Dicas de retenção (22/12, para os roteiros das 4 contas)
 1. A coisa estranha já acontecendo no 1º segundo, com a pergunta/regra escrita na tela (placa no topo).
