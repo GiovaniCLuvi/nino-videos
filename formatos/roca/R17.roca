@@ -1,0 +1,63 @@
+titulo: O ESPANTALHO
+parte: 2
+saida: R17-na-roca-da-vo-o-espantalho-parte2.mp4
+musica: tenso@0 tenso@3 curioso@6 pad_triste@9 pad_quente@12
+ambiente: noite_grilos@6-13
+---
+Na roça da minha vó, meu primo virou o espantalho de costas pra casa. E alguma coisa subiu a estrada e entrou no quarto da vó.
+> pal=sangue fundo=casa,chao figs=homem@760:1.2:-1:parado placa="PARTE 2" placa_y=1700 tremor=0.03
+>@0.20 pal=noite fundo=chao figs=homem@540:1.3:-1:parado zoom=1.7 foco=540,800 placa="DE COSTAS PRA CASA" placa_y=1700
+>@0.52 pal=sangue fundo=chao,cerca fant=homem@400:1.5:0.45 placa="SUBIU A ESTRADA" placa_y=1700
+>@0.78 pal=sangue fundo=casa,chao zoom=1.5 foco=540,1100 placa="O QUARTO DA VÓ" placa_y=1700 placa_cor=ambar
+A gente correu pra casa. A porta do quarto tava trancada por dentro.
+> pal=noite fundo=chao,casa_longe figs=menino@420:1.0:1:andar,tiago@640:1.0:1:andar
+>@0.38 pal=lamp fundo=porta figs=menino@420:1.0:1:susto,tiago@640:1.0:-1:treme
+>@0.62 pal=lamp fundo=porta zoom=1.8 foco=760,1100 placa="TRANCADA POR DENTRO" placa_y=1700
+Lá dentro, a vó falava com alguém. Calma. Como quem conversa com visita.
+> pal=lamp fundo=parede som=cochicho:-30
+>@0.30 pal=lamp fundo=porta zoom=1.7 foco=760,1100 placa="A VÓ FALAVA" placa_y=1700
+>@0.62 pal=lamp placa="COMO QUEM FALA COM VISITA" placa_tam=66 placa_y=900
+"Você ainda não pode levar ninguém. Eu ainda não terminei de criar esses meninos."
+> pal=sangue fundo=porta placa="AINDA NÃO" placa_y=1700
+>@0.35 pal=sangue placa="NÃO PODE LEVAR NINGUÉM" placa_tam=75 placa_y=900
+>@0.58 pal=lamp fundo=porta zoom=1.8 foco=760,1100 placa="AINDA NÃO TERMINEI" placa_y=1700 placa_cor=ambar
+O Tiago chorava. Ele sabia que tinha sido culpa dele.
+> pal=lamp figs=tiago@470:2.3:1:close
+>@0.45 pal=sangue figs=tiago@470:2.3:1:close placa="CULPA DELE" placa_y=1700
+Então ele saiu correndo de volta pro milharal, no escuro, e girou o espantalho de frente pra casa de novo.
+> pal=noite fundo=porta_abre figs=tiago@600:1.0:1:andar
+>@0.30 pal=noite fundo=bananal,chao lua=820,380 figs=tiago@380:1.0:1:andar som=passos:-28@0.3~1.0
+>@0.55 pal=noite fundo=bananal,chao lua=820,380 figs=homem@540:1.3:-1:parado,tiago@380:1.0:1:aponta
+>@0.80 pal=noite fundo=bananal,chao lua=820,380 figs=homem@540:1.3:1:parado zoom=1.8 foco=540,800 placa="DE FRENTE PRA CASA" placa_y=1700 placa_cor=ambar
+No mesmo segundo, o vento voltou. O cachorro latiu. Os grilos cantaram.
+> pal=lua fundo=bananal_forte,chao lua=820,380 som=vento:-30
+>@0.40 pal=lua fundo=chao,cachorro_late lua=820,380 som=latido:-28@0.5 zoom=1.6 foco=760,1250
+>@0.70 pal=lua fundo=terreiro,chao lua=820,380 placa="OS GRILOS CANTARAM" placa_y=1700
+E a porta do quarto abriu sozinha.
+> pal=lamp fundo=porta
+>@0.45 pal=lamp fundo=porta_abre zoom=1.5 foco=760,1100 som=porta_abre:-26@0.5
+A vó tava sentada na cama, com o terço na mão. Sozinha. A janela, aberta.
+> pal=lamp fundo=quarto,cama,janela figs=vo@540:1.2:1:sentado
+>@0.40 pal=lamp figs=vo@470:2.3:1:close placa="COM O TERÇO" placa_y=1700 placa_cor=ambar
+>@0.62 pal=lamp fundo=quarto,cama figs=vo@540:1.2:1:sentado placa="SOZINHA" placa_y=1700
+>@0.75 pal=noite fundo=janela lua=820,380 zoom=1.5 foco=540,860 placa="A JANELA ABERTA" placa_y=1700
+Ela olhou pra gente e falou: "Não foi o vento que virou o espantalho todos esses anos."
+> pal=lamp figs=vo@470:2.3:1:close
+>@0.33 pal=lamp placa="NÃO FOI O VENTO" placa_tam=100 placa_y=900
+>@0.62 pal=noite fundo=bananal,chao lua=820,380 figs=homem@540:1.3:1:parado zoom=1.7 foco=540,800 placa="TODOS ESSES ANOS" placa_y=1700
+"Foi o vô de vocês. Ele prometeu que ia ficar de olho na casa até eu ir com ele."
+> pal=lamp fundo=quarto figs=vo@540:1.2:1:sentado placa="FOI O VÔ" placa_tam=90 placa_cor=ambar som=coro_anjo:-34
+>@0.25 pal=tarde fant=homem@540:1.3:0.5 placa="ELE PROMETEU" placa_y=1700 placa_cor=ambar
+>@0.55 pal=lua fundo=casa_luz,chao lua=820,380 zoom=1.4 foco=540,1100 placa="DE OLHO NA CASA" placa_y=1700
+>@0.78 pal=lamp figs=vo@470:2.3:1:close placa="ATÉ EU IR COM ELE" placa_y=1700 placa_cor=ambar
+De manhã, o chapéu de palha tava no pé da cama dela.
+> pal=manha fundo=quarto,cama
+>@0.40 pal=manha fundo=quarto,cama zoom=1.8 foco=400,1300 placa="O CHAPÉU DE PALHA" placa_y=1700 placa_cor=ambar
+O Tiago costurou um botão novo na camisa xadrez. E pediu desculpa pro espantalho, em voz alta.
+> pal=manha fundo=bananal,chao figs=homem@600:1.3:1:parado,tiago@380:1.0:1:parado
+>@0.25 pal=manha fundo=bananal,chao figs=homem@600:1.3:1:parado zoom=2.0 foco=600,950 placa="UM BOTÃO NOVO" placa_y=1700
+>@0.52 pal=manha fundo=bananal,chao figs=tiago@540:1.0:1:aponta zoom=1.8 foco=540,900 placa="DESCULPA" placa_y=1700 placa_cor=ambar
+>@0.80 pal=manha fundo=bananal,chao figs=homem@600:1.3:1:parado,tiago@380:1.0:1:abraco
+Na sua família, quem ficou de olho em vocês, mesmo depois de ir?
+> pal=lua fundo=bananal,casa_luz,chao lua=820,380
+>@0.45 pal=lua fundo=bananal,casa_luz,chao lua=820,380 zoom=1.5 foco=540,1100 placa="QUEM FICOU DE OLHO?" placa_y=1700 placa_cor=ambar
