@@ -1,6 +1,8 @@
 # Rodada de domingo 20/12/2026. Pior Pai temporada 2, ep. 17.
 id: P17
 saida: P17-acordei-como-o-pior-pai-ep17.mp4
+pecas: linha
+energia: firme
 voz: Will
 pers: DAVIH = pele=#C68A5E cabelo=#2B1B12 tipo=curto camisa=#3A6EA5 calca=#2E2E3A adulto=sim barba=#2B1B12 perna=longa
 musica: tenso@0 curioso@3 tenso@6 pad_triste@9 tenso@12
@@ -16,30 +18,67 @@ redes: tiktok
 tiktok_conta: opiorpai.darua
 ---
 Eu troquei de corpo com o seu Valdir pra ele reconquistar os três filhos. E na ceia de Natal, o mais velho descobriu tudo.
-  > so CAIO sala_jantar expr=bravo placa="EP. 17" placa_y=1700
+  > so CAIO sala_jantar expr=bravo placa="EP. 17" placa_y=470 placa_ini=0.02 flash=540,1000,0.02,1.0
+  >@0.20 dois VALDIR DAVIH rua a.expr=serio b.expr=serio placa="TROCAMOS DE CORPO" placa_y=470 placa_ini=0.02
+  >@0.45 grupo sala_jantar CAIO DUDA LU expr=serio placa="3 FILHOS" placa_y=470 placa_ini=0.02
+  >@0.66 objeto arvore_natal s=2.4 placa="NA CEIA" placa_y=470 placa_ini=0.02
+  >@0.80 so CAIO sala_jantar expr=bravo degraus=540,1000,1.6 som=impacto:-30@0.85
 Quem contou não foi a Duda. Foi a Bia, a filha do Rogério. Ela estuda na mesma escola que o Caio.
-  > dois BIA CAIO patio_escola a.expr=vergonha b.expr=surpreso som=escola_amb:-34
+  > so DUDA sala_estar expr=serio pop=x_vermelho@540,1000,1.2,0.2 placa="NÃO FOI A DUDA" placa_y=470 placa_ini=0.02
+  >@0.29 so BIA patio_escola expr=vergonha placa="FOI A BIA" placa_y=470 placa_ini=0.02 flash=540,1000,0.05,1.0
+  >@0.50 so ROGERIO rua expr=serio placa="FILHA DO ROGÉRIO" placa_y=470 placa_ini=0.02
+  >@0.77 dois BIA CAIO patio_escola a.expr=vergonha b.expr=surpreso som=escola_amb:-34
 Ela contou que o pai dela também tinha trocado de corpo comigo. E que voltou melhor.
-  > so BIA patio_escola expr=calmo fala="ELE VOLTOU MELHOR."
+  > so BIA patio_escola expr=calmo
+  >@0.30 so BIA patio_escola expr=calmo degraus=540,1000,1.5 placa="TAMBÉM TROCOU" placa_y=470 placa_ini=0.02
+  >@0.72 so BIA patio_escola zoom=2.0 expr=calmo fala="ELE VOLTOU MELHOR." fx=brilhos
 No dia seguinte, o Caio chamou os dois no quintal. Eu e o Valdir.
-  > grupo quintal CAIO VALDIR DAVIH expr=serio
+  > lugar quintal placa="NO DIA SEGUINTE" placa_y=470 placa_ini=0.02
+  >@0.29 so CAIO quintal expr=bravo anim=aponta
+  >@0.62 grupo quintal CAIO VALDIR DAVIH expr=serio
 Ele falou pro pai de verdade, no meu corpo: "Você não teve coragem nem de voltar no seu próprio corpo."
-  > so CAIO quintal zoom=1.8 expr=bravo fala="NEM NO SEU CORPO."
+  > so CAIO quintal expr=bravo anim=aponta
+  >@0.21 so DAVIH quintal expr=vergonha degraus=540,1000,1.5 placa="O PAI DE VERDADE" placa_y=470 placa_ini=0.02
+  >@0.43 so CAIO quintal zoom=1.8 expr=bravo fala="Você não teve coragem"
+  >@0.70 so CAIO quintal zoom=2.4 expr=bravo fala="NEM NO SEU CORPO." som=impacto:-30@0.8
 Eu fiquei do lado, no corpo dele, sem saber pra onde olhar. Era a briga mais estranha da minha vida.
   > so VALDIR quintal expr=vergonha
+  >@0.34 so VALDIR quintal expr=vergonha degraus=540,1000,1.6 fx=suor pop=linha.interroga@820,600,0.5,0.05
+  >@0.58 texto "A BRIGA" l2="MAIS ESTRANHA" cor=roxo tam=120
+  >@0.82 grupo quintal CAIO VALDIR DAVIH expr=serio degraus=540,1000,1.3
 O Valdir não respondeu. Ele tirou do bolso um papel dobrado.
-  > so DAVIH quintal expr=triste segura=folha
+  > so DAVIH quintal expr=triste
+  >@0.40 so DAVIH quintal expr=triste zoom=2.0 cinza=1
+  >@0.66 objeto folha s=3 flash=540,960,0.05,1.0 placa="UM PAPEL DOBRADO" placa_y=470 placa_ini=0.02
 Era o recibo da última dívida. Paga. Com data de ontem.
-  > texto "DÍVIDA PAGA" l2="ONTEM" cor=preto som=carimbo:-28
+  > objeto folha s=3 degraus=540,960,1.4 placa="O RECIBO" placa_y=470 placa_ini=0.02
+  >@0.43 texto "DÍVIDA" l2="PAGA" cor=verde tam=130 som=carimbo:-28@0.5 flash=540,800,0.05,1.2
+  >@0.66 texto "DATA:" l2="ONTEM" cor=preto tam=130
 "Agora eles não vêm mais atrás de vocês. Eu só voltei quando tive certeza."
-  > so DAVIH quintal expr=choro fala="AGORA É SEGURO."
+  > so DAVIH quintal expr=choro
+  >@0.50 so DAVIH quintal zoom=1.8 expr=choro fala="Eu só voltei"
+  >@0.70 so DAVIH quintal zoom=2.3 expr=choro fala="QUANDO TIVE CERTEZA."
 O Caio rasgou o recibo e jogou no chão.
-  > so CAIO quintal expr=bravo som=papel_amassa:-28
+  > so CAIO quintal expr=bravo
+  >@0.30 objeto folha s=3 som=papel_amassa:-28@0.32 pop=x_vermelho@540,960,1.2,0.05
+  >@0.62 so CAIO quintal expr=bravo degraus=540,1000,1.6 escuro=0.3
 "A gente não precisava de dinheiro. A gente precisava de pai." E entrou batendo a porta.
-  > so CAIO casa_porta expr=choro som=bate_porta:-26
+  > so CAIO quintal zoom=1.8 expr=choro fala="Não precisava de dinheiro."
+  >@0.42 so CAIO quintal zoom=2.4 expr=choro fala="PRECISAVA DE PAI."
+  >@0.69 so CAIO casa_porta expr=choro som=bate_porta:-26@0.85
+  >@0.86 lugar casa_porta zoom=1.5 cinza=1
 A Duda ficou. Ela catou os pedaços do recibo, um por um, e guardou no bolso.
-  > so DUDA quintal expr=triste
+  > so DUDA quintal expr=triste placa="A DUDA FICOU" placa_y=470 placa_ini=0.02
+  >@0.35 so DUDA quintal expr=triste degraus=540,1100,1.5
+  >@0.59 objeto folha s=3 placa="PEDAÇO POR PEDAÇO" placa_y=470 placa_ini=0.02
+  >@0.80 so DUDA quintal expr=triste zoom=1.8 fx=coracoes
 Faltam dois dias pro brinde da destroca. E o Caio não quer o pai de volta.
-  > texto "FALTAM 2 DIAS" cor=preto som=relogio_tique:-30
+  > texto "FALTAM" l2="2 DIAS" cor=verm tam=130 som=relogio_tique:-30
+  >@0.38 objeto despertador s=3 placa="A DESTROCA" placa_y=470 placa_ini=0.02
+  >@0.58 so CAIO sala_noite expr=bravo degraus=540,1000,1.5 noite=0.3
+  >@0.80 so CAIO sala_noite expr=bravo zoom=2.4 noite=0.3 cinza=1
 Você acha que o Caio tá certo em não perdoar? Sim ou não? O episódio 18 sai amanhã.
-  > so VALDIR quintal expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50
+  > so CAIO sala_noite expr=bravo placa="O CAIO TÁ CERTO?" placa_y=470 placa_ini=0.02
+  >@0.40 so DAVIH quintal expr=triste degraus=540,1000,1.4
+  >@0.56 so VALDIR quintal expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50
+  >@0.70 texto "EP. 18" l2="AMANHÃ" cor=verm tam=120

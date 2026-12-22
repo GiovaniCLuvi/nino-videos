@@ -1,6 +1,8 @@
 # Rodada de domingo 20/12/2026. Pior Pai temporada 2, ep. 19.
 id: P19
 saida: P19-acordei-como-o-pior-pai-ep19.mp4
+pecas: linha
+energia: firme
 voz: Will
 pers: DAVIH = pele=#C68A5E cabelo=#2B1B12 tipo=curto camisa=#3A6EA5 calca=#2E2E3A adulto=sim barba=#2B1B12 perna=longa
 musica: tenso@0 curioso@3 quente@6 pad_triste@9 quente@12 leve@15
@@ -16,32 +18,69 @@ redes: tiktok
 tiktok_conta: opiorpai.darua
 ---
 Eu passei uma semana no corpo do seu Valdir, o pai que sumiu cinco anos. Hoje, às duas da manhã, a gente destrocou.
-  > dois VALDIR DAVIH bar_esquina a.expr=serio b.expr=serio placa="FINAL DA TEMPORADA" placa_y=1700 som=relogio_tique:-30
+  > dois VALDIR DAVIH bar_esquina a.expr=serio b.expr=serio placa="FINAL DA TEMPORADA" placa_y=470 placa_ini=0.02 som=relogio_tique:-30 flash=540,1000,0.02,1.0
+  >@0.30 texto "1 SEMANA" l2="NO CORPO DELE" cor=roxo tam=110
+  >@0.58 objeto despertador s=3 placa="2H DA MANHÃ" placa_y=470 placa_ini=0.02
+  >@0.80 texto "DESTROCOU" cor=verm tam=130 som=impacto:-30@0.82 flash=540,800,0.05,1.2
 O Tonhão serviu os dois copos e falou: "Dessa vez, quem decide se volta é você, Valdir."
-  > so TONHAO bar_esquina zoom=1.8 expr=serio fala="QUEM DECIDE É VOCÊ."
+  > so TONHAO bar_esquina expr=serio
+  >@0.22 objeto copo s=3 flash=540,960,0.05,0.9 placa="DOIS COPOS" placa_y=470 placa_ini=0.02
+  >@0.40 so TONHAO bar_esquina zoom=1.8 expr=serio fala="Dessa vez,"
+  >@0.56 so TONHAO bar_esquina zoom=2.3 expr=serio fala="QUEM DECIDE É VOCÊ."
 Ele podia ficar no meu corpo. Os filhos já gostavam mais de mim.
-  > so DAVIH bar_esquina expr=pensativo
+  > so VALDIR bar_esquina expr=pensativo placa="PODIA FICAR" placa_y=470 placa_ini=0.02
+  >@0.43 grupo sala_estar CAIO DUDA LU expr=feliz fx=coracoes
+  >@0.75 so VALDIR bar_esquina expr=triste zoom=2.0 cinza=1
 Ele olhou pro copo um tempão. E brindou.
-  > dois VALDIR DAVIH bar_esquina a.expr=calmo b.expr=calmo segura=copo som=impacto:-28
+  > objeto copo s=3 degraus=540,960,1.5
+  >@0.44 so VALDIR bar_esquina expr=pensativo zoom=2.2 escuro=0.3
+  >@0.68 dois VALDIR DAVIH bar_esquina a.expr=calmo b.expr=calmo segura=copo som=impacto:-28@0.7 flash=540,900,0.0,1.1
 Eu acordei na minha cama, do lado da Cláudia. Com as minhas mãos de novo.
   > so DAVIH quarto_mae expr=aliviado som=despertador:-30
+  >@0.40 so DAVIH quarto_mae expr=aliviado degraus=540,1000,1.5 placa="A MINHA CAMA" placa_y=470 placa_ini=0.02
+  >@0.66 so DAVIH quarto_mae expr=feliz anim=bracos_cima fx=brilhos placa="MINHAS MÃOS" placa_y=470 placa_ini=0.02
 A Cláudia acordou, olhou pra mim e falou: "Bem-vindo de volta. Você ronca igual antes."
-  > so CLAUDIA quarto_mae expr=riso fala="BEM-VINDO DE VOLTA."
+  > so CLAUDIA quarto_mae expr=sono
+  >@0.38 so CLAUDIA quarto_mae zoom=1.8 expr=riso fala="BEM-VINDO DE VOLTA."
+  >@0.68 so CLAUDIA quarto_mae zoom=2.2 expr=riso fala="Você ronca igual antes." fx=coracoes
 De manhã, eu passei na frente da casa amarela. O seu Valdir tava no portão. Parado. Com medo de tocar a campainha.
-  > so VALDIR casa_porta expr=medo
+  > lugar rua placa="DE MANHÃ" placa_y=470 placa_ini=0.02
+  >@0.25 lugar casa_porta degraus=540,900,1.3 placa="A CASA AMARELA" placa_y=470 placa_ini=0.02
+  >@0.45 so VALDIR casa_porta expr=medo
+  >@0.64 so VALDIR casa_porta expr=medo degraus=540,1000,1.6 fx=suor
+  >@0.80 objeto campainha s=3 circulo=540,960,240,0.2
 Quem abriu foi a Lu. Ela olhou pra ele e perguntou: "Você empurra o balanço?"
-  > so LU casa_porta zoom=1.8 expr=calmo fala="EMPURRA O BALANÇO?"
+  > so LU casa_porta expr=calmo som=porta_abre:-30@0.1
+  >@0.30 so LU casa_porta expr=calmo degraus=540,1100,1.5
+  >@0.55 so LU casa_porta zoom=2.0 expr=calmo fala="EMPURRA O BALANÇO?"
 Ele falou que sim. E ela segurou a mão dele.
-  > dois VALDIR LU casa_porta a.expr=choro b.expr=feliz
+  > so VALDIR casa_porta expr=choro fala="Empurro."
+  >@0.40 dois VALDIR LU casa_porta a.expr=choro b.expr=feliz fx=coracoes
+  >@0.70 dois VALDIR LU casa_porta a.expr=choro b.expr=feliz degraus=600,1250,1.8
 A Duda trouxe o café que ele fez. Tava horrível. Ela bebeu tudo.
   > so DUDA cozinha_dia expr=riso segura=xicara
+  >@0.35 objeto xicara s=3 placa="HORRÍVEL" placa_y=470 placa_ini=0.02
+  >@0.70 so DUDA cozinha_dia expr=riso segura=xicara degraus=540,1000,1.5 fx=coracoes placa="BEBEU TUDO" placa_y=470 placa_ini=0.02
 O Caio não saiu do quarto. Mas, de tarde, a bola apareceu no portão. Sozinha.
-  > objeto bola casa_porta zoom=1.6 som=bola_chute:-30
+  > lugar quarto_dia placa="O CAIO NÃO SAIU" placa_y=470 placa_ini=0.02
+  >@0.40 lugar casa_porta placa="DE TARDE" placa_y=470 placa_ini=0.02
+  >@0.60 objeto bola s=3 som=bola_chute:-30@0.62 flash=540,960,0.05,1.0
+  >@0.85 texto "SOZINHA." cor=roxo tam=140
 Ele ficou chutando a bola no muro até escurecer. E o Caio olhando pela janela.
-  > dois VALDIR CAIO quintal_rua a.expr=feliz b.expr=pensativo som=bola_chute:-30
+  > so VALDIR quintal_rua expr=feliz segura=bola som=bola_chute:-30@0.15
+  >@0.36 lugar quintal_rua noite=0.3 degraus=540,1000,1.3 placa="ATÉ ESCURECER" placa_y=470 placa_ini=0.02
+  >@0.62 so CAIO quarto_noite expr=pensativo
+  >@0.80 so CAIO quarto_noite expr=pensativo degraus=540,1000,1.6 fx=coracoes
 E a Rosana colou no recibo rasgado da dívida um bilhete: "Aqui ninguém precisa mais fugir."
-  > objeto bilhete cozinha_dia zoom=1.6 placa="NINGUÉM PRECISA FUGIR" placa_tam=50
+  > so ROSANA cozinha_dia expr=calmo
+  >@0.24 objeto folha s=3 placa="O RECIBO RASGADO" placa_y=470 placa_ini=0.02
+  >@0.54 objeto bilhete s=3 flash=540,960,0.05,1.0
+  >@0.62 texto "AQUI NINGUÉM" l2="PRECISA FUGIR" cor=verde tam=100
 À noite, o Tonhão me mandou mensagem. "Tem mais um pai na fila. E esse é da sua família."
-  > so TONHAO bar_esquina expr=serio segura=celular som=notificacao:-28
+  > so DAVIH sala_noite expr=pensativo noite=0.3
+  >@0.24 objeto celular s=3 som=notificacao:-28@0.25 flash=540,960,0.05,1.0
+  >@0.42 so TONHAO bar_esquina expr=serio segura=celular fala="Tem mais um pai na fila."
+  >@0.70 texto "É DA SUA" l2="FAMÍLIA" cor=verm tam=120 som=impacto:-28@0.72
 Fim da segunda temporada. Você quer a terceira? Sim ou não?
-  > so DAVIH rua_noite expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50
+  > texto "FIM DA" l2="2ª TEMPORADA" cor=roxo tam=110
+  >@0.40 so DAVIH rua_noite expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50 placa="QUER A 3ª?" placa_y=470 placa_ini=0.02

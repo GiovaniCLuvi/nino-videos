@@ -1,6 +1,8 @@
 # Rodada de domingo 20/12/2026. Pior Pai temporada 2, ep. 16.
 id: P16
 saida: P16-acordei-como-o-pior-pai-ep16.mp4
+pecas: linha
+energia: firme
 voz: Will
 pers: DAVIH = pele=#C68A5E cabelo=#2B1B12 tipo=curto camisa=#3A6EA5 calca=#2E2E3A adulto=sim barba=#2B1B12 perna=longa
 musica: quente@0 curioso@3 tenso@6 pad_triste@9 quente@12
@@ -16,28 +18,67 @@ redes: tiktok
 tiktok_conta: opiorpai.darua
 ---
 Eu tô no corpo do seu Valdir, o pai que sumiu cinco anos. E na noite de Natal eu fiz uma loucura: chamei o Valdir de verdade pra casa dele.
-  > so VALDIR sala_jantar expr=serio placa="NOITE DE NATAL" placa_y=1700 som=coro_anjo:-34
+  > so VALDIR sala_jantar expr=serio placa="EP. 16" placa_y=470 placa_ini=0.02 flash=540,1000,0.02,1.0
+  >@0.21 so DAVIH rua expr=serio placa="O PAI QUE SUMIU" placa_y=470 placa_ini=0.02
+  >@0.41 objeto arvore_natal s=2.4 som=coro_anjo:-34 placa="NOITE DE NATAL" placa_y=470 placa_ini=0.02
+  >@0.60 texto "UMA" l2="LOUCURA" cor=verm tam=130
+  >@0.72 so VALDIR sala_jantar expr=medo degraus=540,1000,1.5 segura=celular
+  >@0.86 so DAVIH rua_noite expr=surpreso flash=540,1000,0.05,1.0
 Ele veio no meu corpo, de camisa azul, e ficou do lado de fora, olhando pela janela.
   > so DAVIH quintal_rua_noite expr=triste
+  >@0.33 so DAVIH quintal_rua_noite expr=triste degraus=540,1100,1.4 circulo=540,1250,230,0.2 placa="CAMISA AZUL" placa_y=470 placa_ini=0.02
+  >@0.66 lugar quintal_rua_noite degraus=540,800,1.5 placa="PELA JANELA" placa_y=470 placa_ini=0.02
 Lá dentro, a Rosana pôs a mesa. O Caio tava com o carrinho de madeira no bolso.
-  > grupo sala_jantar ROSANA CAIO DUDA expr=calmo segura=prato
+  > mesa sala_jantar placa="LÁ DENTRO" placa_y=470 placa_ini=0.02
+  >@0.26 grupo sala_jantar ROSANA CAIO DUDA expr=calmo
+  >@0.48 so CAIO sala_jantar expr=serio degraus=540,1100,1.5
+  >@0.61 objeto carro_ic s=3 flash=540,960,0.05,1.0 placa="NO BOLSO" placa_y=470 placa_ini=0.02
 A Lu levantou pra pegar o refrigerante e viu o homem na janela.
-  > so LU sala_jantar expr=surpreso som=impacto:-30
+  > so LU sala_jantar expr=feliz segura=copo
+  >@0.36 objeto copo_suco s=3
+  >@0.58 so LU sala_jantar expr=surpreso zoom=1.8 som=impacto:-30@0.6 pop=linha.exclama@820,600,0.5,0.05
+  >@0.80 so DAVIH quintal_rua_noite expr=triste zoom=1.8 noite=0.2
 Ela não teve medo. Ela abriu a porta e falou: "Moço, você tá com fome?"
-  > so LU casa_porta zoom=1.8 expr=calmo fala="TÁ COM FOME?"
+  > so LU casa_porta expr=calmo placa="SEM MEDO" placa_y=470 placa_ini=0.02
+  >@0.30 lugar casa_porta som=porta_abre:-30@0.32 degraus=540,900,1.3
+  >@0.53 so LU casa_porta zoom=1.8 expr=calmo fala="Moço,"
+  >@0.68 so LU casa_porta zoom=2.3 expr=calmo fala="TÁ COM FOME?"
 O Valdir, no meu corpo, se ajoelhou e chorou na frente dela. Ela nem sabia por quê.
   > dois DAVIH LU casa_porta a.expr=choro b.expr=surpreso
+  >@0.29 so DAVIH casa_porta expr=choro anim=chora zoom=1.6
+  >@0.55 so DAVIH casa_porta expr=choro zoom=2.4 cinza=1
+  >@0.72 so LU casa_porta expr=surpreso pop=linha.interroga@820,600,0.5,0.05
 A Rosana veio ver o que era. E reconheceu o jeito que ele chorava.
   > so ROSANA casa_porta expr=surpreso
+  >@0.43 so DAVIH casa_porta expr=choro zoom=2.0
+  >@0.62 so ROSANA casa_porta expr=surpreso degraus=540,1000,1.6 flash=540,1000,0.05,1.0
 Ela olhou pra ele, olhou pra mim, e falou baixinho: "Não é possível."
-  > so ROSANA casa_porta zoom=1.8 expr=medo fala="NÃO É POSSÍVEL."
+  > so ROSANA casa_porta expr=surpreso zoom=1.6
+  >@0.21 so DAVIH casa_porta expr=choro zoom=1.8
+  >@0.37 so VALDIR casa_porta expr=medo zoom=1.8 fx=suor
+  >@0.58 so ROSANA casa_porta zoom=2.2 expr=medo fala="NÃO É POSSÍVEL." som=impacto:-30@0.72
 Eu achei que ela ia gritar. Mas ela só pôs mais um prato na mesa.
-  > objeto prato sala_jantar zoom=1.6 som=louca:-32
+  > so VALDIR sala_jantar expr=medo fx=suor
+  >@0.40 so ROSANA sala_jantar expr=calmo
+  >@0.67 objeto prato s=3 som=louca:-32@0.7 flash=540,960,0.05,1.0 placa="+1 PRATO" placa_y=470 placa_ini=0.02
 E a gente jantou assim. Eu no corpo dele, ele no meu, e só a Rosana e a Duda sabendo.
   > grupo sala_jantar VALDIR DAVIH ROSANA DUDA LU expr=calmo
+  >@0.24 so VALDIR sala_jantar expr=serio placa="EU NO CORPO DELE" placa_y=470 placa_ini=0.02
+  >@0.45 so DAVIH sala_jantar expr=triste placa="ELE NO MEU" placa_y=470 placa_ini=0.02
+  >@0.65 grupo sala_jantar VALDIR DAVIH ROSANA DUDA LU expr=calmo destaca=540,1100,420,0.1 placa="SÓ ELAS SABEM" placa_y=470 placa_ini=0.02
 Na hora do brinde, o Caio tirou o carrinho do bolso e pôs na frente do meu corpo. Não do Valdir. Do meu.
-  > objeto carrinho sala_jantar zoom=1.6 som=brilho:-30
+  > mesa sala_jantar placa="O BRINDE" placa_y=470 placa_ini=0.02
+  >@0.21 so CAIO sala_jantar expr=serio degraus=540,1100,1.4
+  >@0.35 objeto carro_ic s=3 flash=540,960,0.05,1.0 som=brilho:-30@0.37
+  >@0.66 so VALDIR sala_jantar expr=surpreso zoom=1.8 placa="NÃO DO VALDIR" placa_y=470 placa_ini=0.02
+  >@0.85 texto "DO MEU" cor=verm tam=150 som=impacto:-30@0.86
 Ele olhou pro homem de camisa azul e falou: "Eu sei que foi você que fez."
-  > so CAIO sala_jantar zoom=1.8 expr=choro fala="FOI VOCÊ QUE FEZ."
+  > so CAIO sala_jantar expr=serio
+  >@0.25 so DAVIH sala_jantar expr=surpreso zoom=1.8
+  >@0.49 so CAIO sala_jantar zoom=2.0 expr=choro fala="FOI VOCÊ QUE FEZ."
+  >@0.78 so CAIO sala_jantar zoom=2.6 expr=choro cinza=1
 Como o Caio descobriu? Você acha que a Duda contou? Sim ou não? O episódio 17 sai amanhã.
-  > so VALDIR sala_jantar expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50
+  > so CAIO sala_jantar expr=serio pop=linha.interroga@820,600,0.5,0.05 placa="COMO ELE DESCOBRIU?" placa_y=470 placa_ini=0.02
+  >@0.27 so DUDA sala_jantar expr=serio degraus=540,1000,1.5 circulo=540,1000,180,0.2
+  >@0.59 so VALDIR sala_jantar expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50
+  >@0.72 texto "EP. 17" l2="AMANHÃ" cor=verm tam=120

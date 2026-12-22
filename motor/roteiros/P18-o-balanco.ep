@@ -1,6 +1,8 @@
 # Rodada de domingo 20/12/2026. Pior Pai temporada 2, ep. 18.
 id: P18
 saida: P18-acordei-como-o-pior-pai-ep18.mp4
+pecas: linha
+energia: firme
 voz: Will
 pers: DAVIH = pele=#C68A5E cabelo=#2B1B12 tipo=curto camisa=#3A6EA5 calca=#2E2E3A adulto=sim barba=#2B1B12 perna=longa
 musica: curioso@0 tenso@3 quente@6 pad_triste@9 tenso@12
@@ -16,30 +18,69 @@ redes: tiktok
 tiktok_conta: opiorpai.darua
 ---
 Eu tô no corpo do seu Valdir, o pai que sumiu cinco anos. Amanhã, às duas da manhã, a gente destroca. E hoje foi o último dia.
-  > so VALDIR rua expr=pensativo placa="ÚLTIMO DIA" placa_y=1700 som=manha_rua:-34
+  > so VALDIR rua expr=pensativo placa="EP. 18" placa_y=470 placa_ini=0.02 som=manha_rua:-34 flash=540,1000,0.02,1.0
+  >@0.20 so DAVIH rua expr=serio placa="O PAI QUE SUMIU" placa_y=470 placa_ini=0.02
+  >@0.44 objeto despertador s=3 placa="AMANHÃ, 2H" placa_y=470 placa_ini=0.02
+  >@0.66 texto "A" l2="DESTROCA" cor=roxo tam=130
+  >@0.82 so VALDIR rua expr=triste degraus=540,1000,1.5 placa="ÚLTIMO DIA" placa_y=470 placa_ini=0.02
 Eu levei a Lu na praça. Ela pediu pra andar de balanço até o céu.
-  > so LU parquinho expr=riso som=risadas_criancas:-32
+  > dois VALDIR LU rua a.expr=feliz b.expr=feliz
+  >@0.30 lugar parquinho degraus=540,1000,1.3 placa="A PRAÇA" placa_y=470 placa_ini=0.02
+  >@0.55 so LU parquinho expr=riso anim=bracos_cima
+  >@0.80 so LU parquinho expr=riso fx=brilhos placa="ATÉ O CÉU" placa_y=470 placa_ini=0.02
 Eu empurrava, e ela gritava: "Mais alto, pai! Mais alto!"
-  > so LU parquinho zoom=1.8 expr=riso fala="MAIS ALTO, PAI!"
+  > so LU parquinho expr=riso som=risadas_criancas:-32
+  >@0.30 so VALDIR parquinho expr=feliz anim=bracos_cima
+  >@0.48 so LU parquinho zoom=1.8 expr=riso fala="MAIS ALTO, PAI!" flash=540,1000,0.05,1.0
+  >@0.75 so LU parquinho zoom=2.3 expr=riso fala="MAIS ALTO!" fx=brilhos
 Na volta, ela perguntou: "Pai, você vai embora de novo?"
   > dois VALDIR LU rua a.expr=triste b.expr=calmo
+  >@0.42 so LU rua zoom=1.8 expr=triste fala="Você vai embora de novo?"
 Eu não quis mentir. Falei que o pai dela ia ficar. Mas que ele ia estar um pouco diferente.
   > so VALDIR rua expr=triste
+  >@0.20 so VALDIR rua expr=triste degraus=540,1000,1.5 placa="NÃO QUIS MENTIR" placa_y=470 placa_ini=0.02
+  >@0.50 texto "ELE VAI" l2="FICAR" cor=verde tam=130
+  >@0.75 texto "UM POUCO" l2="DIFERENTE" cor=roxo tam=110
 Ela pensou e falou: "Tudo bem. Desde que ele empurre o balanço igual você."
-  > so LU rua zoom=1.8 expr=feliz fala="IGUAL VOCÊ."
+  > so LU rua expr=pensativo pop=linha.interroga@820,600,0.5,0.05
+  >@0.28 so LU rua zoom=1.8 expr=feliz fala="Tudo bem."
+  >@0.55 so LU rua zoom=2.3 expr=feliz fala="IGUAL VOCÊ." fx=coracoes
+  >@0.80 so VALDIR rua expr=choro zoom=2.0
 De noite, eu fui no meu corpo, na minha casa, ensinar o Valdir a empurrar balanço. Sério.
-  > dois VALDIR DAVIH quintal_muro_noite a.expr=serio b.expr=pensativo
+  > lugar quintal_muro_noite placa="DE NOITE" placa_y=470 placa_ini=0.02
+  >@0.24 lugar casa_porta noite=0.3 placa="NA MINHA CASA" placa_y=470 placa_ini=0.02
+  >@0.48 dois VALDIR DAVIH quintal_muro_noite a.expr=serio b.expr=pensativo
+  >@0.82 texto "SÉRIO." cor=verm tam=140
 E a fazer café. E a falar obrigado. A Duda tinha me passado a lista.
-  > objeto caderninho quintal_muro_noite zoom=1.6 placa="LISTA DA DUDA" placa_tam=56
+  > objeto xicara s=3 flash=540,960,0.05,1.0 placa="FAZER CAFÉ" placa_y=470 placa_ini=0.02
+  >@0.24 texto "FALAR" l2="OBRIGADO" cor=verde tam=120
+  >@0.50 objeto caderninho s=3 degraus=540,960,1.4 placa="A LISTA DA DUDA" placa_y=470 placa_ini=0.02
+  >@0.76 so DUDA quintal expr=serio fx=brilhos
 Ele errava tudo. Empurrava forte demais, esquecia o açúcar, e pedia desculpa pra parede.
-  > so DAVIH quintal_muro_noite expr=vergonha anim=ombros
+  > so DAVIH quintal_muro_noite expr=vergonha placa="ERRAVA TUDO" placa_y=470 placa_ini=0.02
+  >@0.20 so DAVIH quintal_muro_noite expr=surpreso anim=bracos_cima placa="FORTE DEMAIS" placa_y=470 placa_ini=0.02
+  >@0.46 objeto xicara s=3 pop=x_vermelho@540,960,1.0,0.2 placa="SEM AÇÚCAR" placa_y=470 placa_ini=0.02
+  >@0.66 so DAVIH quintal_muro_noite expr=vergonha anim=ombros degraus=540,1000,1.5 fala="Desculpa, parede."
 Na hora de ir pro bar, a campainha tocou. Era o Caio.
-  > so CAIO casa_porta expr=serio som=campainha:-28
+  > lugar bar_esquina noite=0.3
+  >@0.34 lugar casa_porta noite=0.3 som=campainha:-28@0.4
+  >@0.74 so CAIO casa_porta expr=serio degraus=540,1000,1.5
 Ele não falou com o pai. Falou comigo. "Você vai voltar a ser você?"
-  > so CAIO casa_porta zoom=1.8 expr=triste fala="VOCÊ VAI VOLTAR?"
+  > so CAIO casa_porta expr=serio
+  >@0.36 so VALDIR casa_porta expr=surpreso zoom=1.8
+  >@0.55 so CAIO casa_porta zoom=2.0 expr=triste fala="VOCÊ VAI VOLTAR?"
 Eu disse que sim. Ele ficou quieto um tempão. E aí falou: "Então ensina ele a jogar bola. Eu nunca aprendi."
-  > so CAIO casa_porta expr=choro fala="ENSINA ELE A JOGAR BOLA."
+  > so VALDIR casa_porta expr=triste fala="Vou."
+  >@0.20 so CAIO casa_porta expr=triste degraus=540,1000,1.5
+  >@0.50 so CAIO casa_porta expr=choro zoom=2.0 fala="ENSINA ELE A JOGAR BOLA."
+  >@0.70 objeto bola s=3 flash=540,960,0.05,1.0
+  >@0.80 so CAIO casa_porta expr=choro zoom=2.4 cinza=1 placa="NUNCA APRENDI" placa_y=470 placa_ini=0.02
 Faltavam duas horas. E a gente foi pro campinho, os três, no escuro.
-  > grupo campinho CAIO VALDIR DAVIH expr=calmo segura=bola noite=0.4
+  > texto "FALTAM" l2="2 HORAS" cor=verm tam=130 som=relogio_tique:-30
+  >@0.40 lugar campinho noite=0.4 degraus=540,1000,1.3
+  >@0.68 grupo campinho CAIO VALDIR DAVIH expr=calmo segura=bola noite=0.4 placa="OS TRÊS" placa_y=470 placa_ini=0.02
 Você destrocava mesmo depois disso? Sim ou não? O episódio 19, o final, sai amanhã.
-  > so VALDIR campinho expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50 noite=0.4
+  > grupo campinho CAIO VALDIR DAVIH expr=calmo noite=0.4 placa="VOCÊ DESTROCAVA?" placa_y=470 placa_ini=0.02
+  >@0.42 so VALDIR campinho expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50 noite=0.4
+  >@0.57 texto "EP. 19" l2="O FINAL" cor=verm tam=120
+  >@0.84 texto "AMANHÃ" cor=roxo tam=140

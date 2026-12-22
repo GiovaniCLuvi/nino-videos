@@ -1,6 +1,8 @@
 # Rodada de domingo 20/12/2026. Pior Pai temporada 2, ep. 14.
 id: P14
 saida: P14-acordei-como-o-pior-pai-ep14.mp4
+pecas: linha
+energia: firme
 voz: Will
 pers: DAVIH = pele=#C68A5E cabelo=#2B1B12 tipo=curto camisa=#3A6EA5 calca=#2E2E3A adulto=sim barba=#2B1B12 perna=longa
 musica: curioso@0 tenso@3 curioso@6 pad_triste@9 tenso@12
@@ -16,28 +18,64 @@ redes: tiktok
 tiktok_conta: opiorpai.darua
 ---
 Eu tô no corpo do seu Valdir, o pai que sumiu cinco anos. E hoje eu achei o motivo, debaixo da cama dele.
-  > so VALDIR quarto_pai expr=surpreso placa="EP. 14" placa_y=1700
+  > so VALDIR quarto_pai expr=surpreso placa="EP. 14" placa_y=470 placa_ini=0.02 flash=540,1000,0.02,1.0
+  >@0.20 so DAVIH rua expr=serio placa="O PAI QUE SUMIU" placa_y=470 placa_ini=0.02
+  >@0.42 texto "5 ANOS" cor=preto tam=140
+  >@0.62 lugar quarto_pai degraus=540,1300,1.5 placa="O MOTIVO" placa_y=470 placa_ini=0.02
+  >@0.84 lugar quarto_pai zoom=2.4 pop=linha.interroga@540,1250,0.8,0.05 escuro=0.3
 Uma caixa de sapato, fechada com fita. Escrito em cima: "Não abrir."
-  > objeto caixa_velha quarto_pai zoom=1.6 som=fita_adesiva:-30
+  > objeto caixa_mao s=3 som=fita_adesiva:-30@0.3
+  >@0.45 objeto caixa_mao s=3 degraus=540,960,1.4 circulo=540,960,300,0.2
+  >@0.74 texto "NÃO ABRIR." cor=verm tam=130 som=impacto:-30@0.76
 Eu abri. Tinha sessenta envelopes de correio, um pra cada mês. Todos vazios.
-  > texto "60 ENVELOPES" l2="TODOS VAZIOS" cor=preto som=impacto:-28
+  > so VALDIR quarto_pai expr=surpreso anim=bracos_cima
+  >@0.16 objeto envelope s=3 flash=540,960,0.1,1.0
+  >@0.30 texto "60" l2="ENVELOPES" cor=preto tam=150
+  >@0.57 objeto envelope s=3 placa="UM POR MÊS" placa_y=470 placa_ini=0.02
+  >@0.78 texto "TODOS" l2="VAZIOS" cor=verm tam=130 som=impacto:-28@0.8
 E um caderno com uma conta: mês, valor, e o nome da Rosana.
-  > objeto caderno quarto_pai zoom=1.6 som=pagina:-30
+  > objeto caderno s=3 som=pagina:-30@0.1
+  >@0.33 objeto contas s=2.6 degraus=540,960,1.4
+  >@0.66 objeto caderno s=3 circulo=540,960,260,0.2 placa="ROSANA" placa_y=470 placa_ini=0.02
 Fui perguntar pra Rosana se ela recebia dinheiro de alguém. Ela riu.
-  > so ROSANA cozinha_dia expr=riso
+  > dois VALDIR ROSANA cozinha_dia a.expr=serio b.expr=serio
+  >@0.45 objeto contas s=2.6 pop=linha.interroga@760,600,0.6,0.05
+  >@0.82 so ROSANA cozinha_dia expr=riso degraus=540,1000,1.4
 "Todo mês chega um envelope sem nome. Eu achava que era o meu irmão, que mora em São Paulo."
-  > so ROSANA cozinha_dia zoom=1.8 expr=calmo fala="ERA O MEU IRMÃO."
+  > so ROSANA cozinha_dia expr=calmo fala="Todo mês chega um envelope."
+  >@0.30 objeto envelope s=3 placa="SEM NOME" placa_y=470 placa_ini=0.02
+  >@0.62 so ROSANA cozinha_dia zoom=1.8 expr=calmo fala="Era o meu irmão."
+  >@0.82 lugar rua placa="SÃO PAULO" placa_y=470 placa_ini=0.02
 Não era o irmão. Era o Valdir. Por cinco anos, ele mandou dinheiro escondido.
-  > texto "ERA O VALDIR" cor=preto som=impacto:-28
+  > texto "NÃO ERA" l2="O IRMÃO" cor=preto tam=120
+  >@0.22 so DAVIH rua expr=serio degraus=540,1000,1.6 flash=540,1000,0.05,1.1 placa="ERA O VALDIR" placa_y=470 placa_ini=0.02 som=impacto:-28@0.25
+  >@0.62 objeto envelope s=3 fx=brilhos placa="5 ANOS ESCONDIDO" placa_y=470 placa_ini=0.02
 Eu fui direto no bar do Tonhão. O seu Valdir, no meu corpo, tava tomando café.
-  > dois DAVIH TONHAO bar_esquina a.expr=serio b.expr=serio som=bar_amb:-34
+  > so VALDIR rua expr=bravo segura=caderno
+  >@0.22 lugar bar_esquina placa="BAR DO TONHÃO" placa_y=470 placa_ini=0.02 som=bar_amb:-34
+  >@0.45 dois DAVIH TONHAO bar_esquina a.expr=serio b.expr=serio
+  >@0.80 so DAVIH bar_esquina expr=serio segura=xicara degraus=540,1000,1.4
 Eu mostrei o caderno. Ele ficou um tempão quieto. E aí contou.
-  > so DAVIH bar_esquina expr=triste
+  > dois VALDIR DAVIH bar_esquina a.expr=serio b.expr=surpreso segura=caderno
+  >@0.33 so DAVIH bar_esquina expr=triste zoom=1.8 cinza=1
+  >@0.76 so DAVIH bar_esquina expr=triste zoom=2.4 cinza=1 anim=suspira
 Ele perdeu o emprego, ficou devendo pra gente perigosa, e foi embora pra eles não baterem na porta da família.
-  > texto "FOI EMBORA" l2="PRA PROTEGER" cor=preto
-Trabalhou cinco anos numa obra em outro estado. Cada centavo ia pra casa amarela.
-  > so DAVIH bar_esquina expr=choro anim=maos_rosto
+  > so DAVIH garagem expr=triste segura=caixa_escritorio placa="PERDEU O EMPREGO" placa_y=470 placa_ini=0.02 cinza=1
+  >@0.26 texto "DEVENDO" l2="PRA GENTE PERIGOSA" cor=preto tam=91
+  >@0.52 anda DAVIH estrada de=d expr=triste noite=0.3
+  >@0.72 lugar casa_porta degraus=540,900,1.5 pop=x_vermelho@540,900,1.2,0.3
+Trabalhou cinco anos numa garagem em outro estado. Cada centavo ia pra casa amarela.
+  > lugar garagem placa="5 ANOS NUMA OBRA" placa_y=470 placa_ini=0.02
+  >@0.38 so DAVIH garagem expr=sono anim=suspira
+  >@0.57 objeto envelope s=3 flash=540,960,0.05,1.0
+  >@0.76 lugar casa_porta degraus=540,900,1.4 fx=coracoes placa="A CASA AMARELA" placa_y=470 placa_ini=0.02
 "Eu não mandei carta porque eu tinha vergonha. Pai que some não tem direito de escrever."
-  > so DAVIH bar_esquina zoom=1.8 expr=choro fala="EU TINHA VERGONHA."
+  > so DAVIH bar_esquina expr=choro anim=maos_rosto
+  >@0.33 so DAVIH bar_esquina zoom=1.8 expr=choro fala="EU TINHA VERGONHA."
+  >@0.50 texto "PAI QUE SOME" l2="NÃO ESCREVE" cor=preto tam=100
+  >@0.78 so DAVIH bar_esquina zoom=2.4 expr=choro escuro=0.4
 Você mostrava os envelopes pra Rosana, mesmo sem ele deixar? Sim ou não? O episódio 15 sai amanhã.
-  > so VALDIR rua expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50
+  > objeto envelope s=3 placa="VOCÊ MOSTRAVA?" placa_y=470 placa_ini=0.02
+  >@0.32 so ROSANA cozinha_dia expr=surpreso degraus=540,1000,1.4
+  >@0.60 so VALDIR rua expr=pensativo anim=ombros fala="Sim ou não?" fala_tam=50
+  >@0.74 texto "EP. 15" l2="AMANHÃ" cor=verm tam=120
