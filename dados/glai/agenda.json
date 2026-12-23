@@ -1,16 +1,16 @@
 {
  "dias_de_fila": 5,
  "ultimo_dia": "2026-12-26",
- "pendentes": 8,
- "postados": 12,
+ "pendentes": 7,
+ "postados": 13,
  "erros": 0,
  "proximo": {
-  "titulo": "Pedido fraco x pedido bom",
-  "quando": "2026-12-22T19:00:00-03:00",
-  "id": "glai-reel-06-prompt-ruim-bom"
+  "titulo": "5 configurações do WhatsApp Business",
+  "quando": "2026-12-23T12:00:00-03:00",
+  "id": "glai-007-whatsapp-business-config"
  },
  "alertas": [],
  "links_conferidos_em": "2026-12-21T13:56-03:00",
  "_leia": "Revisão da agenda da Glai (glai/agentes/revisor_agenda.py).",
- "atualizado": "2026-12-22T12:51-03:00"
+ "atualizado": "2026-12-22T22:20-03:00"
 }
