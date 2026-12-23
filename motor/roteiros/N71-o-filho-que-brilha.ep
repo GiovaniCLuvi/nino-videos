@@ -1,0 +1,63 @@
+# Regra 65 (janeiro/2027). Cenas em motor/pecas/encena2.py; gerado por gera_ep.py
+id: N71
+saida: N71-o-filho-que-brilha.mp4
+regra: 65
+voz: Jonas
+pecas: encena,natal,linha
+energia: firme
+musica: tenso@0 curioso@1 pad_triste@3 curioso@5 pad_triste@8 tenso@10 quente@12 leve@16
+titulo: O filho preferido brilha no escuro
+legenda: Regra nº 65: o filho preferido brilha no escuro. Lá em casa, quem brilhava era a minha irmã. Até eu ficar doente ✨
+legenda:
+legenda: Na sua casa, quem tá brilhando agora?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #nino
+comentario: Na sua casa, quem tá brilhando agora? ✨
+quando: 2027-01-05T18:00:00-03:00
+redes: instagram tiktok youtube
+---
+Na minha rua, o filho preferido brilha no escuro. Lá em casa, quem brilha é a minha irmã.
+  > encena n71_a som=magia_sobe:-30
+  >@0.56 encena n71_b som=brilho:-32
+Todo pai jura que não tem preferido. Aí acaba a luz.
+  > encena n71_jura
+  >@0.71 encena n71_acaba som=desliga:-28
+Na casa do Léo, quem brilha é o cachorro.
+  > encena n71_cao som=latido:-30
+A Lara nem usa abajur. E eu dormia do lado dela, olhando a minha mão no escuro. Nada. Nem um dedo.
+  > encena n71_mao som=noite_grilos:-36
+  >@0.58 encena n71_dedo
+Eu tentei de tudo. Tirei dez. Lavei o quintal. Fui dormir cedo só pra conferir. Nada.
+  > encena n71_dedo
+  >@0.22 encena n71_dez som=letra_plin:-30
+  >@0.35 encena n71_quintal som=vassoura:-32
+  >@0.55 encena n71_cedo som=ov_buzz:-34@0.6
+Então eu perguntei pra minha vó: "O meu pai brilhava?"
+  > encena n71_vo
+Ela riu. "Eu tive cinco filhos. Os cinco brilhavam. Um de cada vez."
+  > encena n71_vori som=risadinha:-34
+  >@0.15 encena n71_cinco som=plic:-32@0.2,plic:-32@0.4,plic:-32@0.6,plic:-32@0.8
+Eu não entendi nada.
+  > encena n71_nada
+Naquela semana, a Lara perdeu o medo de escuro. E o brilho dela foi sumindo.
+  > encena n71_some som=desliga:-34@0.7
+E na sexta eu fiquei doente. Quarenta de febre.
+  > encena n71_febre som=suspiro:-32
+De madrugada, eu acordei com uma luz na cara. Falei: "Apaga isso, Lara."
+  > encena n71_luz som=magia_sobe:-32
+Mas a Lara tava dormindo. Apagada.
+  > encena n71_laradorme som=ronco:-36
+A luz era minha. Do pé até o cabelo.
+  > encena n71_minha som=brilho:-28
+A minha mãe segurava uma mão. O meu pai segurava a outra. Os dois sem dormir.
+  > encena n71_maos som=coracao:-32
+Aí eu entendi. Não brilha o mais amado. Brilha quem tá precisando mais.
+  > encena n71_maos degraus=540,1350,1.4
+  >@0.21 encena n71_familia som=magia_sobe:-34@0.5
+De manhã a febre passou, e eu apaguei. Nunca fiquei tão feliz de ficar no escuro.
+  > encena n71_manha som=passaro_canto_triste:-40
+  >@0.48 encena n71_feliz
+Na sua casa, quem tá brilhando agora?
+  > pergunta "Na sua casa, quem/tá brilhando agora?" quarto_dia

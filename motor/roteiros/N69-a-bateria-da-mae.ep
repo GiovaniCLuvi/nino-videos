@@ -1,0 +1,68 @@
+# Regra 63 (janeiro/2027). Cenas em motor/pecas/encena2.py; gerado por gera_ep.py
+id: N69
+saida: N69-a-bateria-da-mae.mp4
+regra: 63
+voz: Jonas
+pecas: encena,natal,linha
+energia: firme
+musica: tenso@0 curioso@2 tenso@4 curioso@6 pad_triste@10 quente@12 leve@15 pad_quente@16
+titulo: A bateria da minha mãe tava em 4%
+legenda: Regra nº 63: toda mãe tem uma bateria na testa. A da minha apagou no meio da cozinha. E ninguém sabia carregar 🔋
+legenda:
+legenda: Quanto tá a bateria da sua mãe agora?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #nino
+comentario: Quanto tá a bateria da sua mãe agora? 🔋
+quando: 2027-01-03T18:00:00-03:00
+redes: instagram tiktok youtube
+---
+Na minha rua, toda mãe tem uma bateria na testa. A da minha tava em quatro por cento.
+  > encena n69_a som=ov_buzz:-34
+  >@0.36 encena n69_testa
+  >@0.80 encena n69_testa som=ov_notif:-32 degraus=440,1000,1.2
+E ela ainda tava fazendo o jantar.
+  > encena n69_janta som=fritura:-34
+Cada vez que alguém grita "mãe", a bateria cai.
+  > encena n69_regra som=ov_buzz:-34@0.5
+"Mãe, cadê a minha meia?" Três. "Mãe, tem pão?" Dois. "Amor, viu a minha chave?" Um.
+  > encena n69_p1 som=desliga:-32@0.6
+  >@0.39 encena n69_p2 som=desliga:-32@0.6
+  >@0.65 encena n69_p3 som=desliga:-32@0.6
+A minha mãe piscou, e apagou. Em pé, no meio da cozinha, com a colher na mão.
+  > encena n69_apaga som=ventilador_para:-30@0.4
+A casa inteira ficou em silêncio. Ninguém sabia onde ficava o carregador.
+  > encena n69_silencio som=relogio_tique:-34
+  >@0.47 encena n69_cabo
+Aliás, ninguém sabia onde ficava nada.
+  > encena n69_perdidos som=gaveta_fecha:-32
+O meu pai tentou café. Subiu um. A Lara tentou um desenho. Subiu dois.
+  > encena n69_cafe som=plic:-30@0.4
+  >@0.47 encena n69_desenho som=plic:-30@0.4
+Ela acordou, viu a pia cheia de louça, e apagou de novo.
+  > encena n69_pia som=louca:-30@0.2,ventilador_para:-32@0.7
+Aí eu liguei pra minha vó. "Vó, como é que carrega uma mãe?"
+  > encena n69_liga som=telefone:-34
+Ela ficou quieta. E falou: "Não sei, meu filho. Nunca ninguém perguntou."
+  > encena n69_vo_a
+  >@0.38 encena n69_vo_b som=suspiro:-32
+Então a gente mudou. O meu pai lavou a louça. E não avisou ninguém que lavou.
+  > encena n69_silencio
+  >@0.27 encena n69_lava som=louca:-32
+  >@0.60 encena n69_quieto
+A Lara achou a meia sozinha. E eu sentei do lado dela e falei: "Mãe, como foi o seu dia?"
+  > encena n69_meia som=letra_plin:-30
+  >@0.33 encena n69_pergunta
+Ela ia dizer "tudo bem". Parou. E contou. Por uma hora e meia.
+  > encena n69_quase
+  >@0.52 encena n69_conta som=plic:-32@0.25,plic:-32@0.5,plic:-32@0.75
+Quando ela terminou, a testa dela iluminava a cozinha. Setenta e um por cento.
+  > encena n69_luz som=magia_sobe:-28
+É o recorde da rua.
+  > encena n69_recorde som=torcida:-34
+E no domingo a gente foi todo mundo pra casa da minha vó. Com uma pergunta só.
+  > encena n69_vai som=campainha:-32
+  >@0.74 encena n69_dia som=brilho:-32@0.5
+Quanto tá a bateria da sua mãe agora?
+  > pergunta "Quanto tá a bateria/da sua mãe agora?" sala_estar

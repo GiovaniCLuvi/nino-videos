@@ -6,63 +6,57 @@ voz: Jonas
 pecas: natal,linha
 energia: firme
 musica: leve@0 tenso@1 curioso@3 pad_triste@6 tenso@8 curioso@10 tenso@13 quente@15 leve@16
-titulo: Visita na própria casa (crachá, parte 2)
-legenda: Regra nº 45, parte 2: quem entra sem bater vira visita por um mês. Dessa vez o crachá apareceu no meu pai. Dentro da casa dele 🪪
+titulo: Visita na própria casa
+legenda: Regra nº 45: quem entra sem bater vira visita por um mês. Dessa vez o crachá apareceu no meu pai. Dentro da casa dele 🪪
 legenda:
 legenda: Na sua casa, quem ia ganhar o crachá de visita?
 legenda:
 legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
 legenda:
-legenda: #aruadonino #historias #animacao #parte2 #nino
+legenda: #aruadonino #historias #animacao #nino
 comentario: Na sua casa, quem ia ganhar o crachá de visita? 👀
 quando: 2026-12-23T18:00:00-03:00
 redes: instagram tiktok
 ---
-Lembra da regra do crachá? Quem entra sem bater vira visita por um mês.
-  > so PRIMO sala_estar expr=riso segura=cracha:VISITA placa="PARTE 2" placa_y=470 placa_ini=0.02 som=pop:-30
-  >@0.18 objeto cracha:VISITA s=3.0 cor=amarelo flash=540,960,0.0,1.0
-  >@0.37 anda PRIMO casa_porta de=e expr=riso
-  >@0.62 so PRIMO sala_estar expr=vergonha segura=cracha:VISITA degraus=540,1000,1.4 placa="1 MÊS DE VISITA" placa_y=470 placa_ini=0.02
+Quem entra sem bater vira visita por um mês.
+  > encena n57_a som=impacto:-28@0.12
+  >@0.55 encena n57_b som=papel_amassa:-30@0.56
 Dessa vez, quem ganhou o crachá foi o meu pai. Dentro da casa dele.
-  > so NINO sala_estar expr=surpreso anim=aponta pop=linha.exclama@830,600,0.5,0.05
-  >@0.28 objeto cracha:VISITA s=3.0 cor=roxo flash=540,960,0.0,1.1
-  >@0.48 so PAI casa_porta expr=surpreso segura=cracha:VISITA ono="O QUÊ?!" som=impacto:-30
-  >@0.76 lugar casa_porta degraus=540,900,1.6 placa="NA PRÓPRIA CASA" placa_y=470 placa_ini=0.02
+  > encena n57_c
+  >@0.40 encena n57_foto
+  >@0.70 so PAI sala_estar expr=medo peito=encena.cracha degraus=540,1500,1.35 placa="NA PRÓPRIA CASA" placa_y=470 placa_ini=0.02 zoom=1.45
 Ele chegou do trabalho de madrugada e abriu a porta sem bater.
-  > objeto despertador cor=roxo s=1.6 placa="MADRUGADA" placa_y=470 placa_cor=roxo placa_ini=0.02 som=relogio_tique:-32@0.05
-  >@0.30 lugar casa_porta noite=0.5 empurra=540,900,1.12
-  >@0.54 anda PAI sala_noite de=d expr=sono som=porta_abre:-32
-  >@0.73 so PAI sala_noite expr=sono noite=0.3 pop=x_vermelho@540,520,1.0,0.05 placa="SEM BATER" placa_y=470 placa_cor=verm placa_ini=0.02
+  > lugar duas_casas_noite empurra=540,1100,1.12 placa="DE MADRUGADA" placa_y=470 placa_ini=0.02 som=relogio_tique:-32@0.05
+  >@0.34 anda PAI casa_porta de=e expr=sono noite=0.5 som=passos:-34
+  >@0.68 so PAI sala_noite expr=sono noite=0.2 placa="SEM BATER" placa_y=470 placa_ini=0.02 placa_cor=verm som=porta_abre:-32@0.69
 Ninguém entendeu. Quem mora na casa não precisa bater.
   > grupo sala_estar MAE NINO LARA expr=surpreso pop=linha.interroga@540,520,0.7,0.05
   >@0.40 so MAE sala_estar expr=pensativo zoom=2.4
   >@0.64 so LARA sala_estar expr=surpreso anim=ombros pop=linha.interroga@830,600,0.6,0.05
 A minha vó explicou: "Quem só aparece pra dormir, a casa acha que é visita."
   > so VO quarto_vo expr=serio anim=aponta_cima
-  >@0.31 so PAI_PIJ quarto_pai expr=sono noite=0.45 pop=linha.zzz_pula@740,640,1.2,0.05
+  >@0.31 so PAI_PIJ quarto_pai expr=sono noite=0.45 pop=linha.zzz_pula@740,640,1.2,0.05 peito=encena.cracha zoom=1.45
   >@0.67 so VO quarto_vo expr=serio fala="A casa acha que é visita." degraus=540,1000,1.25
 E visita, você sabe. A minha mãe passou a chamar ele de senhor.
   > so NINO sala_estar expr=pensativo anim=ombros
-  >@0.44 dois MAE PAI sala_estar a.expr=serio b.expr=vergonha fala_a="Aceita um cafezinho, senhor?"
-  >@0.78 objeto xicara s=3.2 cor=creme flash=540,960,0.0,0.8 placa="SENHOR?!" placa_y=470 placa_ini=0.02
+  >@0.34 dois MAE PAI sala_estar a.expr=serio b.expr=vergonha b.peito=encena.cracha fala_a="Aceita um cafezinho, senhor?"
+  >@0.78 so PAI sala_estar expr=surpreso peito=encena.cracha degraus=540,1500,1.35 placa="SENHOR?!" placa_y=470 placa_ini=0.02 zoom=1.45
 Ele sentava no sofá de perna fechada, na própria sala.
-  > so PAI sala_estar expr=vergonha sentado=sim
-  >@0.39 so PAI sala_estar expr=vergonha sentado=sim degraus=540,1250,1.6
-  >@0.65 lugar sala_estar placa="NA PRÓPRIA SALA" placa_y=470 placa_ini=0.02 empurra=540,1100,1.1
+  > encena n57_sofa
+  >@0.55 encena n57_sofa degraus=720,1150,1.5
 E faltava uma semana pro Natal. Visita não monta a árvore.
   > objeto arvore_natal s=1.5 cor=verde flash=540,700,0.05,1.1 placa="1 SEMANA PRO NATAL" placa_y=470 placa_ini=0.02
-  >@0.40 so PAI sala_estar expr=triste item=arvore_natal@820,1150,1.2
+  >@0.40 so PAI sala_estar expr=triste item=arvore_natal@820,1150,1.2 peito=encena.cracha zoom=1.45
   >@0.63 lugar sala_estar pop=arvore_natal@820,1330,2.2,0.0 cinza=1 escuro=0.5 placa="VISITA NÃO MONTA" placa_y=470 placa_cor=preto placa_ini=0.02
 Só o dono da casa pode tirar o crachá. A minha mãe tentou. Não caiu.
-  > texto "SÓ O DONO/DA CASA" cor=roxo tam=96 pop=cracha:VISITA@540,1300,1.4,0.1
-  >@0.55 dois MAE PAI sala_estar a.anim=aponta a.expr=pensativo b.expr=triste
-  >@0.85 so PAI sala_estar expr=triste segura=cracha:VISITA cinza=1 placa="NÃO CAIU" placa_y=470 placa_cor=preto placa_ini=0.02 som=apito_triste:-32@0.86
+  > so MAE sala_estar expr=serio anim=aponta_cima placa="SÓ O DONO DA CASA" placa_y=470 placa_ini=0.02
+  >@0.45 encena n57_b som=papel_amassa:-30@0.46
+  >@0.80 so PAI sala_estar expr=triste peito=encena.cracha cinza=1 placa="NÃO CAIU" placa_y=470 placa_ini=0.02 placa_cor=preto som=apito_triste:-32@0.81 zoom=1.45
 Porque o dono da casa não é quem paga as contas. É quem conhece ela.
-  > objeto contas s=2.0 cor=creme pop=x_vermelho@540,960,1.6,0.35
-  >@0.50 lugar sala_estar empurra=540,1000,1.12
-  >@0.68 texto "O DONO DA CASA/É QUEM CONHECE ELA" cor=preto tam=78 som=letra_plin:-30@0.69
+  > so PAI sala_estar expr=triste peito=encena.cracha segura=contas zoom=1.45
+  >@0.50 lugar sala_estar empurra=540,1000,1.12 placa="QUEM CONHECE ELA" placa_y=470 placa_ini=0.02
 E o meu pai não conhecia mais a nossa. Então eu fiz um mapa.
-  > so PAI sala_noite expr=pensativo noite=0.3 pop=linha.interroga@830,600,0.6,0.1
+  > so PAI sala_noite expr=pensativo noite=0.3 pop=linha.interroga@830,600,0.6,0.1 peito=encena.cracha zoom=1.45
   >@0.45 lugar corredor_casa_noite cinza=1 escuro=0.5
   >@0.71 so NINO quarto_noite expr=serio anim=aponta noite=0.3
   >@0.85 objeto mapa_casa s=4 flash=540,960,0.0,1.0 som=papel_amassa:-30@0.86
@@ -71,32 +65,25 @@ O degrau que range. A gaveta que trava. A hora que a Lara acorda com medo.
   >@0.29 objeto gaveta_cima s=2.2 cor=creme
   >@0.61 so LARA quarto_noite expr=medo noite=0.4 anim=treme
 Ele estudou o mapa três noites seguidas. Que nem prova.
-  > so PAI sala_noite expr=pensativo segura=mapa_casa noite=0.3
+  > so PAI sala_noite expr=pensativo segura=mapa_casa noite=0.3 peito=encena.cracha zoom=1.45
   >@0.31 texto "3 NOITES" cor=roxo tam=120 pop=lua_ic@540,1300,1.2,0.1
-  >@0.52 so PAI sala_noite expr=pensativo segura=mapa_casa noite=0.3 degraus=540,1000,1.5
+  >@0.52 so PAI sala_noite expr=pensativo segura=mapa_casa noite=0.3 degraus=540,1500,1.35 peito=encena.cracha zoom=1.45
   >@0.74 objeto prova s=2.0 cor=creme
 Na quarta noite, a Lara acordou gritando. Duas e dez da manhã.
   > lugar quarto_noite noite=0.5 placa="4ª NOITE" placa_y=470 placa_cor=roxo placa_ini=0.02
   >@0.29 so LARA quarto_noite expr=choro noite=0.4 anim=treme som=choro_crianca:-32@0.3
-  >@0.69 objeto despertador cor=roxo s=1.8 placa="2:10" placa_y=470 placa_cor=verm placa_ini=0.02 flash=540,960,0.0,0.8
+  >@0.69 encena n57_hora som=relogio_tique:-32@0.7
 O meu pai chegou antes de mim. Pulou o degrau que range. Levou a lanterna certa.
-  > anda PAI corredor_casa_noite de=d expr=serio
-  >@0.27 so NINO_PIJ quarto_noite expr=surpreso noite=0.3 pop=linha.exclama@830,600,0.5,0.05
-  >@0.39 lugar escada_noite degraus=540,1400,1.7
-  >@0.69 objeto lanterna s=2.2 cor=roxo flash=540,960,0.05,1.0
-  >@0.85 dois PAI LARA quarto_noite a.segura=lanterna a.expr=calmo b.expr=choro noite=0.3
+  > anda PAI corredor_casa_noite de=d expr=serio peito=encena.cracha
+  >@0.27 anda PAI escada_noite de=e expr=serio peito=encena.cracha som=whoosh:-34
+  >@0.62 so PAI corredor_casa_noite expr=serio segura=lanterna peito=encena.cracha zoom=1.45
+  >@0.82 dois PAI LARA quarto_noite a.segura=lanterna a.expr=calmo b.expr=choro noite=0.1 a.peito=encena.cracha a.peito=encena.cracha
 E o crachá caiu no chão. Sozinho.
-  > so PAI quarto_noite zoom=1.8 expr=surpreso noite=0.3 degraus=540,1000,1.4
-  >@0.29 objeto cracha:VISITA s=3.0 cor=roxo flash=540,960,0.05,1.3 som=plic:-28@0.3
-  >@0.73 so PAI quarto_noite expr=riso noite=0.3 fx=brilhos placa="SOZINHO" placa_y=470 placa_ini=0.02
+  > encena n57_cai som=plic:-28@0.4
+  >@0.73 so PAI quarto_noite expr=riso noite=0.1 fx=brilhos placa="SOZINHO" placa_y=470 placa_ini=0.02
 No dia seguinte, ele montou a árvore. E deixou a Lara colocar a estrela.
-  > lugar sala_estar placa="NO DIA SEGUINTE" placa_y=470 placa_ini=0.02
-  >@0.28 so PAI sala_estar expr=riso anim=bracos_cima item=arvore_natal@820,1150,1.2 flash=820,950,0.1,1.0
-  >@0.57 so LARA sala_estar expr=riso anim=bracos_cima pop=linha.exclama@830,600,0.5,0.05
-  >@0.80 grupo sala_estar PAI LARA NINO expr=riso PAI.anim=bracos_cima item=arvore_natal@540,1080,1.3 fx=brilhos flash=540,700,0.05,1.0
+  > so PAI sala_estar expr=riso anim=bracos_cima item=arvore_natal@820,1150,1.2 placa="NO DIA SEGUINTE" placa_y=470 placa_ini=0.02
+  >@0.38 encena n57_estrela som=brilho:-30@0.6
+  >@0.74 encena n57_estrela2 degraus=640,950,1.3
 Na sua casa, quem ia ganhar o crachá de visita?
   > pergunta "Na sua casa, quem ia/ganhar o crachá/de visita?" sala_estar
-Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome.
-  > so NINO rua expr=riso anim=acena placa="ME CONTA NOS COMENTÁRIOS" placa_tam=56 placa_ini=0.02 som=pop:-30
-  >@0.49 objeto cracha:VOCÊ s=3.0 cor=amarelo flash=540,960,0.0,1.0
-  >@0.81 so NINO rua expr=riso anim=aponta degraus=540,1000,1.35

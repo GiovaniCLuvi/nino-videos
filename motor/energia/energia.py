@@ -90,6 +90,14 @@ class Camera:
         res = (W / 2, H / 2, 1.0, W / 2, H / 2)
         fnb = self.v.blocos[k][2]
         sem_ator = not getattr(fnb, "atores", None) and not getattr(fnb, "partes", None)
+        fixos = getattr(fnb, "fixos", None)
+        if j > 0 and fixos and any(fixos):
+            ini, fim = self.v.blocos[k][0], self.v.blocos[k][1]
+            q = (t0 - ini) / max(1e-6, fim - ini)
+            n = max([0] + [i for i, f in enumerate(getattr(fnb, "partes", None) or [0]) if f <= q + 1e-4])
+            if n < len(fixos) and fixos[n]:
+                self.cache[chave] = res = (W / 2, 1100, 1.1 if j % 2 == 1 else 1.0, W / 2, 1100)
+                return res
         if FIRME[0] and j > 0:
             hs = [h for h in self.cabecas(k, t0 + 0.05) if -100 < h[0] < W + 100 and -100 < h[1] < H + 100]
             if hs:                                              # jump cut: punch-in parado no rosto (alterna close / medio)

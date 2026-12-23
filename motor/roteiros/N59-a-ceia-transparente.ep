@@ -19,36 +19,25 @@ quando: 2026-12-25T18:00:00-03:00
 redes: instagram tiktok
 ---
 Na minha rua, quem mexe no celular durante o jantar fica transparente.
-  > mesa sala_jantar NINO NINO.expr=surpreso item=celular_flutua@250,1250,1.4;celular_flutua@830,1250,1.4 som=ov_notif:-30 placa="CELULAR NA MESA?" placa_y=470 placa_ini=0.02
-  >@0.22 objeto celular s=2.6 cor=azul flash=540,960,0.0,0.9
-  >@0.48 lugar sala_jantar item=celular_flutua@540,1150,1.5 degraus=540,1150,1.6
-  >@0.68 so NINO sala_jantar expr=medo anim=maos_rosto pop=linha.exclama@830,600,0.5,0.05 placa="TRANSPARENTE" placa_y=470 placa_cor=azul placa_ini=0.02
+  > encena n59_a som=magia_sobe:-32
+  >@0.60 encena n59_b
 No Natal, a minha família inteira sumiu da mesa.
-  > mesa sala_jantar MAE VO PAI NINO expr=riso fx=brilhos
-  >@0.26 objeto arvore_natal s=1.5 cor=verde flash=540,700,0.0,1.0
-  >@0.54 lugar sala_jantar item=celular_flutua@250,1200,1.5;celular_flutua@540,1150,1.5;celular_flutua@830,1200,1.5 ono="CADÊ TODO MUNDO?" som=notificacao:-30@0.55
+  > encena n59_sumiu som=pop:-32@0.3
 Só ficaram os celulares boiando em cima das cadeiras. E os garfos mexendo sozinhos.
-  > objeto celular_flutua s=4 som=notificacao:-32
-  >@0.25 lugar sala_jantar item=celular_flutua@250,1200,1.5;celular_flutua@540,1150,1.5;celular_flutua@830,1200,1.5 degraus=540,1150,1.5
-  >@0.59 objeto garfo s=4 som=louca:-34@0.6
-  >@0.80 objeto garfo s=3 cor=roxo pop=garfo@300,700,1.2,0.05;garfo@780,1300,1.2,0.1
+  > encena n59_sozinho som=notificacao:-32
+  >@0.55 encena n59_sozinho degraus=250,1420,1.7 som=louca:-34@0.6
 Eu era o único que dava pra ver.
-  > so NINO sala_jantar zoom=1.8 expr=triste item=arvore_natal@860,1100,0.9
-  >@0.42 so NINO sala_jantar expr=triste destaca=540,1100,330,0.0 afasta=540,1100,1.5
+  > encena n59_sozinho degraus=540,1150,1.6
 Aqui a regra tem um detalhe: você some pelo tempo que ficou olhando a tela.
   > so NINO sala_jantar expr=serio anim=aponta_cima pop=linha.exclama@830,600,0.5,0.05
   >@0.26 texto "VOCÊ SOME PELO TEMPO/QUE OLHOU A TELA" cor=preto tam=78 som=letra_plin:-30@0.27
   >@0.68 objeto celular s=2.6 cor=azul pop=linha.relogio_corre@540,1450,0.8,0.05
 A minha prima ia voltar em dez minutos. A minha mãe, em uma hora.
-  > lugar sala_jantar item=celular_flutua@540,1150,1.6 placa="PRIMA" placa_y=470 placa_ini=0.02
-  >@0.30 texto "10 MINUTOS" cor=azul tam=110 pop=linha.relogio_corre@540,1300,1.0,0.05
-  >@0.60 lugar sala_jantar item=celular_flutua@540,1150,1.6 placa="MÃE" placa_y=470 placa_ini=0.02
-  >@0.79 texto "1 HORA" cor=roxo tam=120 pop=linha.relogio_corre@540,1300,1.0,0.05
+  > so PRIMA sala_jantar expr=calmo segura=celular placa="PRIMA: 10 MINUTOS" placa_y=470 placa_ini=0.02
+  >@0.55 so MAE sala_jantar expr=calmo segura=celular placa="MÃE: 1 HORA" placa_y=470 placa_ini=0.02
 E o meu pai, ninguém sabia. Ele tava transparente desde terça.
-  > lugar sala_jantar item=celular_flutua@540,1150,1.6 placa="PAI" placa_y=470 placa_ini=0.02 pop=linha.interroga@540,700,0.9,0.1
-  >@0.20 texto "???" cor=preto tam=150
-  >@0.47 so NINO sala_jantar expr=medo anim=treme som=impacto:-30@0.48 degraus=540,1000,1.4
-  >@0.71 texto "DESDE TERÇA" cor=verm tam=100 flash=540,960,0.0,1.0
+  > encena n59_a
+  >@0.47 so NINO sala_jantar expr=medo anim=treme som=impacto:-30@0.48 degraus=540,1000,1.4 placa="DESDE TERÇA" placa_y=470 placa_ini=0.02 placa_cor=verm
 Então eu peguei a caixa do panetone.
   > so NINO sala_jantar expr=serio anim=aponta
   >@0.37 objeto caixa_panetone s=4 som=papel_amassa:-30@0.38 flash=540,960,0.05,1.1
@@ -92,7 +81,3 @@ E o meu pai foi aparecendo, devagar. Ele tava ali o tempo todo. Só ninguém tin
   >@0.87 dois NINO PAI sala_jantar a.anim=abraco_d b.anim=abraco_e a.expr=riso b.expr=choro fx=coracoes
 Na sua família, quem ia sumir primeiro?
   > pergunta "Na sua família,/quem ia sumir/primeiro?" sala_estar
-Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome.
-  > so NINO rua expr=riso anim=acena placa="ME CONTA NOS COMENTÁRIOS" placa_tam=56 placa_ini=0.02 som=pop:-30
-  >@0.52 objeto caixa_panetone s=3.2 flash=540,960,0.0,1.0
-  >@0.83 so NINO rua expr=riso anim=aponta degraus=540,1000,1.35
