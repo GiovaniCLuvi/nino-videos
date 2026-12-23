@@ -2,6 +2,21 @@
 
 Semana mais nova no topo. Cada semana: números por conta, 3 REPETIR, 3 EVITAR, 1 experimento.
 
+## Nota de 23/12/2026: por que os vídeos novos caíram
+Instagram, mediana por jeito de produzir (dados/metricas.json, 23/12):
+
+| Jeito | Vídeos | Pulam em 3 s | Tempo assistido | Views |
+|---|---|---|---|---|
+| Cenas desenhadas para a história (cortes C, 24/11 a 06/12) | 25 | 21,3% | 39,7 s | 6.049 |
+| Regras 35 a 44 | 11 | 24,9% | 30,5 s | 7.106 |
+| Rua do Nino, dezembro | 7 | 25,5% | 35,4 s | 2.273 |
+| Motor com peças prontas (desde 18/12) | 6 | 29,9% | 27,3 s | 1.666 |
+
+- **Dado:** olhando os quadros, os campeões (pipa: 442 mil views, 16,6% pulam) abrem com a coisa impossível no corpo do personagem, num cenário. Os do motor abriam com Nino posando, ícone em fundo liso e cartão de texto.
+- **Palpite forte, não prova:** a conta também esfriou no período, então parte da queda pode não ser do desenho. O teste são os vídeos de 23 a 31/12, refeitos com abertura encenada e a MESMA história e voz. Comparar "pulam em 3 s" com 29,9%.
+- REPETIR: abertura encenada; objeto da regra preso ao corpo; história que funciona sozinha.
+- EVITAR: "parte 2", "lembra da regra", despedida falada.
+
 ## Nota de 22/12/2026: em que segundo as pessoas saem (curva do YouTube + 50 vídeos do Instagram)
 Fonte: `dados/retencao_youtube.json` (o robô refaz todo dia; painel, seção "Em que segundo as pessoas saem").
 - **Dado:** no Instagram, quem pula nos 3 primeiros segundos anda junto com as views (correlação -0,75 em 50 vídeos). Tema família não: mediana 6,0 mil com família (27 vídeos) contra 3,9 mil sem (23), diferença que pode ser acaso (p=0,61); densidade de palavras de família x views = 0,01. A pipa (441 mil) é de amizade e "O eco de domingo" (família) perdeu 35 pontos em 10 s.
