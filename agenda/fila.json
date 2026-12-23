@@ -3041,7 +3041,13 @@
       "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-22T21:07-03:00",
+          "id": "6b2b109bdd488c310c14e3a2",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "naroca.davo",
+          "link": null
         }
       }
     },
@@ -3185,13 +3191,27 @@
       "comentario": "Qual foi a mentira mais bonita que já te contaram? 🖤",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-22T21:08-03:00",
+          "id": "18385987516242106",
+          "link": "https://www.instagram.com/reel/DhRTaMlT5Jv/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-22T21:08-03:00",
+          "id": "6b2b10e9534037d3a9ac16ee",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         },
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-22T21:08-03:00",
+          "id": "GqL7m1IpGdY",
+          "link": "https://youtube.com/shorts/GqL7m1IpGdY",
+          "privacidade": "public"
         }
       }
     }
