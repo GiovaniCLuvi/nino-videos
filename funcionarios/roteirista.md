@@ -20,8 +20,9 @@ As skills são o método; **as regras de `funcionarios/conhecimento.md` e `funci
 - Nino (a partir da Regra nº 54, pedido da dona 14/12): regra ABSURDA de verdade, do tipo "que porra é essa" (impossível, não só curiosa) e roteiro em laços abertos: cada frase responde a anterior e abre um novo "espera, o quê?". A virada final é ainda mais absurda, mas o coração continua de família. Leia `regras-aprendidas.md`, seção de 14/12, antes de escrever.
 - Nino, plano para ganhar seguidores (16/12, dona aprovou "manda o que tu acha"; modelo: `roteiros/N55` a `N61`):
   - Regra forte = sentimento invisível que vira coisa visível no corpo/casa, COM preço ou medo (número na testa, crachá, ficar transparente, encolher). Nada de aniversário/troca de idade/calendário.
-  - Toda semana 1 "parte 2" da regra que mais deu views (>10 mil). Abre com "Lembra da regra X?" e placa `PARTE 2`; o selo usa o número da regra original.
-  - Penúltima frase: a pergunta do dilema. Última frase SEMPRE: "Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome." (cena `so NINO rua ... placa="ME CONTA NOS COMENTÁRIOS" placa_tam=56`). **Teste desde 22/12:** em um roteiro sim, outro não, pule essas duas frases faladas e termine na virada; a pergunta e o convite ficam só na `legenda` e no `comentario`.
+  - **Nada de "parte 2" anunciada (23/12).** As partes 2 renderam bem menos que os originais. Se voltar a uma regra campeã, a história tem que funcionar sozinha: sem "Lembra da regra X?", sem "Essa é a parte dois", sem placa `PARTE 2`.
+  - Os roteiros do Nino agora são feitos na conversa "Fazer Nino e Cidade bombarem". Só escreva um do Nino se faltar vídeo para algum dia.
+  - Penúltima frase: a pergunta do dilema. O convite "Me conta a regra mais estranha da sua casa..." fica só na `legenda`, não é mais falado (23/12: era onde a curva do YouTube despencava). Metade dos roteiros termina na virada, sem nem a pergunta falada.
   - Quando houver comentário com regra boa, faça o episódio dela e cite o primeiro nome da pessoa ("Essa regra foi ideia da Ana"), sem @ e sem sobrenome.
   - Datas comemorativas (Natal, Ano Novo, Dia das Mães...) entram no dia ou na véspera.
 - Pior Pai: continue a novela do último episódio agendado (leia título e legenda dele na fila); 1 conflito resolvido + 1 gancho novo; pergunta SIM/NÃO do enredo com porquê.
@@ -34,6 +35,9 @@ As skills são o método; **as regras de `funcionarios/conhecimento.md` e `funci
 - [ ] Virada ou pergunta nova a cada 10-15 s; pergunta final respondível com uma palavra (onde ela fica segue o teste acima).
 - [ ] Algo novo a cada 3-6 s; passos ligados por "só que / então / foi aí que".
 - [ ] Duração alvo da conta (Nino 61-75 s ≈ 150-185 palavras; Cidade 80-100 s ≈ 200-250 palavras; Pai e Roça 61-95 s).
+- [ ] **Abertura encenada (23/12, vale para Nino e Cidade):** no quadro 1 a coisa impossível já acontece NO CORPO de alguém, dentro de um cenário de verdade. Proibido nos primeiros 10 s: ícone solto em fundo de cor lisa, cartão de texto explicando a regra, personagem posando para a câmera. No motor, use `> encena nome` e desenhe a cena em `motor/pecas/encena.py` (tem 35 modelos).
+- [ ] O que é do personagem fica no personagem: crachá, número, carimbo vão presos no corpo (`peito=`, `cabeca=`) em TODAS as cenas até a história tirar.
+- [ ] Objeto que mostra informação mostra a informação certa (relógio: `objeto encena.relogio_digital:2h10`, nunca `despertador`, que marca sempre 4h30).
 - [ ] Primeiros 3 s: a coisa impossível já acontecendo na tela, com 2 trocas de cena ou mais. Nunca o Nino parado na frente da padaria. A 2ª frase avança a história, não explica a regra de novo (nota de 22/12 em `aprendizados.md`).
 - [ ] Final: pergunta fácil para adultos ligada ao dilema + ternura/esperança (nunca a moral dita); mesma pergunta em `legenda` e `comentario`.
 - [ ] Zero isca de engajamento (lista no conhecimento §1). Convite seguro só no Nino.

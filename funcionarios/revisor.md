@@ -18,6 +18,8 @@ Avisa: volume fora de -24 a -12 LUFS (os aprovados ficam em -21), pico alto, sil
 
 ## Passo 2, de olho (1 imagem só)
 Abra a folha `/tmp/rev-<id>.jpg` (8 quadros: início, meio, fim) e confira:
+- **Tire também os quadros de 0 s, 0,5 s, 1 s, 2 s e 3 s** (`ffmpeg -i v.mp4 -vf "fps=2,scale=222:-1,tile=9x3" -frames:v 1 a.jpg`). Reprove se neles houver ícone solto em fundo liso, cartão de texto explicando a regra, personagem parado posando, ou se a coisa impossível ainda não estiver no corpo de alguém.
+- A legenda queimada (altura ~1430) não tapa o objeto principal da cena; hora, número e placa batem com o que a voz diz.
 - Quadro 1 tem rosto/efeito estranho e texto curto (não é cenário vazio).
 - Legenda queimada legível, sem palavra cortada na borda, sem texto por cima do rosto.
 - Personagem certo da conta e mesmo visual dos episódios anteriores (Nino: cabelo cacheado castanho escuro, pele morena, camiseta preta, corrente prata, calça cinza escura).
