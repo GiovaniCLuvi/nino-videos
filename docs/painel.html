@@ -183,7 +183,7 @@ function render(){
   $('agenda').innerHTML=dias.length?dias.map(d=>{
     const nome=d===hk?'Hoje, '+fDia.format(new Date(d+'T15:00:00Z')):fDia.format(new Date(d+'T15:00:00Z'));
     return `<div class="day ${d===hk?'hoje':''}"><h3>${esc(nome[0].toUpperCase()+nome.slice(1))}</h3>${porDia[d].map(p=>{
-      const k=conta(p),c=CONTAS[k]||{nome:k,c:'var(--mut)'};const t=Date.parse(p.quando);
+      const k=conta(p),c=CONTAS[k]||{nome:k==='nino.youtube'?'Nino (YouTube)':k,c:'var(--mut)'};const t=Date.parse(p.quando);
       const st=Object.entries(p.redes||{}).filter(([r,v])=>!(r==='youtube'&&v.status!=='postado')).map(([r,v])=>{
         let [lab,cl]=ST[v.status]||[v.status,''];
         if(v.status==='pendente'&&t<agora-40*6e4){lab='atrasado';cl='warn'}
