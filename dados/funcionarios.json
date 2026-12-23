@@ -1,35 +1,35 @@
 {
  "_leia": "Gerado por robo/funcionarios.py. Lido pelo Escritório virtual e pelo painel.",
- "atualizado": "2026-12-22T14:40-03:00",
+ "atualizado": "2026-12-23T07:23-03:00",
  "fila": {
   "nino": {
    "nome": "Nino (A rua do Nino)",
-   "posts_pendentes": 18,
-   "dias_cobertos": 10,
+   "posts_pendentes": 16,
+   "dias_cobertos": 9,
    "ultimo_dia": "2026-12-31",
    "precisa_produzir": 0,
    "urgente": false
   },
   "cidade.semregra": {
    "nome": "Cidade Sem Regra",
-   "posts_pendentes": 7,
-   "dias_cobertos": 7,
+   "posts_pendentes": 6,
+   "dias_cobertos": 6,
    "ultimo_dia": "2026-12-28",
    "precisa_produzir": 0,
    "urgente": false
   },
   "opiorpai.darua": {
    "nome": "O Pior Pai da Rua",
-   "posts_pendentes": 7,
-   "dias_cobertos": 7,
+   "posts_pendentes": 6,
+   "dias_cobertos": 6,
    "ultimo_dia": "2026-12-28",
    "precisa_produzir": 0,
    "urgente": false
   },
   "naroca.davo": {
    "nome": "Na Roça da Vó",
-   "posts_pendentes": 7,
-   "dias_cobertos": 7,
+   "posts_pendentes": 6,
+   "dias_cobertos": 6,
    "ultimo_dia": "2026-12-28",
    "precisa_produzir": 0,
    "urgente": false
@@ -42,8 +42,8 @@
   "por_video": 800,
   "videos_que_cabem": 8,
   "renova": "2027-01-14",
-  "dias_ate_renovar": 23,
-  "orcamento_por_dia": 306,
+  "dias_ate_renovar": 22,
+  "orcamento_por_dia": 320,
   "nivel": "atencao",
   "lido_em": "2026-12-20T08:37:00-03:00"
  },
