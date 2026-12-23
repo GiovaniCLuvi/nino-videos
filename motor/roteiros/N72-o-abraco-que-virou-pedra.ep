@@ -1,0 +1,73 @@
+# Regra 66 (janeiro/2027). Cenas em motor/pecas/encena2.py; gerado por gera_ep.py
+id: N72
+saida: N72-o-abraco-que-virou-pedra.mp4
+regra: 66
+voz: Jonas
+pecas: encena,natal,linha
+energia: firme
+musica: tenso@0 pad_triste@1 curioso@4 tenso@7 pad_triste@9 quente@11 leve@13 pad_triste@15 pad_quente@17
+titulo: O abraço que virou pedra
+legenda: Regra nº 66: cada abraço que você nega vira uma pedra no bolso de quem pediu. O meu avô não consegue mais levantar da cadeira 🪨
+legenda:
+legenda: Quem te pediu um abraço e você disse depois?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #nino
+comentario: Quem te pediu um abraço e você disse depois? 🪨
+quando: 2027-01-06T18:00:00-03:00
+redes: instagram tiktok youtube
+---
+Na minha rua, cada abraço que você nega vira uma pedra no bolso de quem pediu.
+  > encena n72_a som=pedras_caem:-28@0.35
+  >@0.63 encena n72_b som=pedras_caem:-32
+O meu avô não consegue mais levantar da cadeira.
+  > encena n72_cadeira som=suspiro:-30
+O bolso dele arrasta no chão. O médico pesou: oitenta quilos de avô, cento e dez de pedra.
+  > encena n72_arrasta som=saco_arrasta:-30
+  >@0.33 encena n72_balanca som=ov_liga:-34
+  >@0.51 encena n72_conta
+E cada pedra tem um nome escrito. É o nome de quem disse não.
+  > encena n72_nomes som=pedras_caem:-34
+  >@0.56 encena n72_disse
+Eu fui tirando uma por uma. A do meu pai dizia: "Agora não, tô no telefone."
+  > encena n72_tira som=pedras_caem:-34
+  >@0.64 encena n72_paidiz
+A do meu tio era a maior de todas: "Homem não abraça homem."
+  > encena n72_tio som=impacto:-28
+  >@0.30 encena n72_tio2 som=impacto:-34
+  >@0.60 encena n72_tiodiz
+Tinha da minha prima. Do vizinho. Até do carteiro.
+  > encena n72_tres som=toc_balao:-32,toc_balao:-32@0.33,toc_balao:-32@0.66
+Eu fiquei com raiva de todo mundo. Aí eu achei uma pedrinha nova. De ontem.
+  > encena n72_raiva
+  >@0.47 encena n72_nova som=orbe:-32
+Tava escrito: Nino. "Agora não, vô. Tô jogando."
+  > encena n72_nino fixo=1 som=impacto:-30
+  >@0.44 encena n72_jogando
+Eu nem lembrava.
+  > encena n72_lembra som=coracao:-32
+Perguntei por que ele nunca reclamou. Ele falou: "Pedra, a gente acostuma."
+  > encena n72_tira
+  >@0.67 encena n72_costuma
+Eu larguei tudo e abracei ele. E a minha pedrinha virou areia. Só a minha.
+  > encena n72_abraca som=suspiro:-34
+  >@0.42 encena n72_areia som=queda_folhas:-28@0.3
+  >@0.85 encena n72_soa
+Então eu peguei o telefone, e liguei pra lista inteira.
+  > encena n72_liga som=telefone:-34
+No domingo, tinha fila no portão. O meu pai. A minha prima. O carteiro.
+  > encena n72_fila som=campainha:-32
+A cada abraço, uma pedra virava areia. A sala parecia uma praia.
+  > encena n72_f1 som=queda_folhas:-30@0.3
+  >@0.23 encena n72_f2 som=queda_folhas:-32@0.3
+  >@0.50 encena n72_f3 som=queda_folhas:-32@0.3
+  >@0.61 encena n72_praia som=rio:-36
+O último foi o meu tio. Ele parou na porta, e não entrava. O bolso dele também arrastava no chão.
+  > encena n72_tioporta som=passos:-34
+  >@0.61 encena n72_tiobolso som=saco_arrasta:-34
+Porque um dia ele também pediu. E foi o meu avô que disse não.
+  > encena n72_antes cinza=1
+Aí o meu avô levantou. Sozinho. E foi até ele.
+  > encena n72_levanta som=impacto:-30@0.35
+  >@0.70 encena n72_vaiate som=queda_folhas:-32@0.6

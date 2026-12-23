@@ -1,0 +1,70 @@
+# Regra 64 (janeiro/2027). Cenas em motor/pecas/encena2.py; gerado por gera_ep.py
+id: N70
+saida: N70-quem-deve-anda-de-costas.mp4
+regra: 64
+voz: Jonas
+pecas: encena,natal,linha
+energia: firme
+musica: tenso@0 curioso@1 leve@4 pad_triste@8 quente@10 curioso@11 tenso@14 pad_quente@17
+titulo: Ele anda de costas faz 40 anos
+legenda: Regra nº 64: quem deve um pedido de desculpa anda de costas. O seu Jorge anda faz 40 anos 🚶
+legenda:
+legenda: Pra quem você tá devendo uma desculpa?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #nino
+comentario: Pra quem você tá devendo uma desculpa? 🚶
+quando: 2027-01-04T18:00:00-03:00
+redes: instagram tiktok youtube
+---
+Na minha rua, quem deve um pedido de desculpa anda de costas.
+  > encena n70_a fixo=1 som=passos:-30
+  >@0.75 encena n70_b som=passos:-32
+O seu Jorge anda de costas faz quarenta anos.
+  > encena n70_b som=passos:-32
+  >@0.69 encena n70_40 som=relogio_tique:-34
+Ele vai na padaria de costas. Sobe a escada de costas. Dança de costas.
+  > encena n70_padaria som=passos:-32
+  >@0.42 encena n70_escada som=passos:-32
+  >@0.77 encena n70_danca som=palmas:-32
+Ninguém sabe pra quem ele deve. Ele fala que esqueceu.
+  > encena n70_quem som=orbe:-34
+Ontem eu levantei da cama, e bati na parede. Eu tava andando de costas.
+  > encena n70_acorda som=bate_porta:-28@0.55
+E eu sabia muito bem por quê. Eu chamei o Léo de burro, na frente da sala inteira.
+  > encena n70_acorda cinza=1
+  >@0.37 encena n70_burro som=risadas_criancas:-34
+Tentei disfarçar. Fui pra escola de ré. Entrei na sala errada. Duas vezes.
+  > encena n70_re som=passos:-32
+  >@0.54 encena n70_s1 som=porta_abre:-32
+  >@0.85 encena n70_s2
+Só que, de costas, você só enxerga o que deixou pra trás.
+  > encena n70_re
+  >@0.33 encena n70_atras
+E lá atrás tava o Léo. Sozinho, no recreio.
+  > encena n70_leo som=vento:-34
+Eu fui até ele. Demorou. De costas, tudo fica mais longe.
+  > encena n70_longe som=passos:-34
+Falei: "Desculpa." E as minhas pernas viraram na hora.
+  > encena n70_desculpa som=boing:-30@0.42
+O seu Jorge viu tudo do portão. E falou um nome: "Valdir."
+  > encena n70_viu
+Era o irmão dele. Moram na mesma rua. Quarenta anos sem se falar, por causa de um fusca.
+  > encena n70_irmaos
+  >@0.43 encena n70_fusca som=ov_corrida:-36
+O seu Jorge respirou fundo, e saiu andando. De costas, do jeito dele.
+  > encena n70_sai som=suspiro:-30
+  >@0.64 encena n70_vai som=passos:-32
+Só que, da outra ponta da rua, vinha outro velho. Também de costas.
+  > encena n70_outro som=passos:-32,orbe:-34@0.2
+O Valdir também devia.
+  > encena n70_devia
+Nenhum dos dois tava vendo. Até que bateram. Costas com costas, no meio da rua.
+  > encena n70_vai
+  >@0.35 encena n70_bate som=impacto:-26@0.62
+E os dois viraram ao mesmo tempo.
+  > encena n70_viram som=boing:-32@0.3
+  >@0.55 encena n70_abraco som=coro_anjo:-36
+Pra quem você tá devendo uma desculpa?
+  > pergunta "Pra quem você tá/devendo uma desculpa?" sala_estar

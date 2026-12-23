@@ -6,30 +6,25 @@ pecas: linha
 energia: firme
 voz: Jonas
 musica: curioso@0 pad_triste@2 tenso@4 leve@6 quente@9 quente@13 pad_quente@15
-titulo: A última aula (Regra 5, parte 2)
-legenda: Regra nº 5, parte 2: cada professor tem o tamanho do que te ensinou. No último dia da dona Marta, ela não cabia mais na escola 📏
+titulo: A última aula
+legenda: Regra nº 5: cada professor tem o tamanho do que te ensinou. No último dia da dona Marta, ela não cabia mais na escola 📏
 legenda:
 legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
 legenda:
-legenda: #aruadonino #historias #animacao #professor #parte2
+legenda: #aruadonino #historias #animacao #professor
 comentario: Qual professor é gigante pra você? Escreve o nome dele 📏
 quando: 2026-12-27T18:00:00-03:00
 redes: instagram tiktok youtube
 ---
-Na minha rua, cada professor tem o tamanho do que te ensinou. Essa é a parte dois.
-  > lugar escola placa="QUAL PROFESSOR É GIGANTE PRA VOCÊ?" placa_y=470 placa_tam=48 placa_ini=0.02 som=sinal_escola:-30
-  >@0.19 dois NINO PROFESSORA escola b.s=0.5 a.expr=riso b.expr=riso
-  >@0.39 dois NINO PROFESSORA escola b.s=1.35 a.expr=surpreso b.expr=riso flash=740,700,0.0,1.1
-  >@0.55 so PROFESSORA escola expr=riso s=0.55 degraus=540,1350,1.7
-  >@0.72 so NINO escola expr=riso anim=acena placa="PARTE 2" placa_y=470 placa_ini=0.02 flash=540,470,0.0,0.8
+Na minha rua, cada professor tem o tamanho do que te ensinou.
+  > encena n64_a som=pop:-30
+  >@0.50 encena n64_b som=magia_sobe:-30@0.5
 Pra minha turma, a dona Marta é do tamanho de uma caneta.
-  > lugar sala_aula empurra=540,1100,1.1 placa="DONA MARTA" placa_y=470 placa_ini=0.02
-  >@0.34 so PROFESSORA sala_aula expr=neutro s=0.55
-  >@0.55 objeto caneta s=5 som=pop:-30@0.56
+  > encena n64_mesa
+  >@0.58 encena n64_mesa degraus=540,1300,1.7 placa="TAMANHO DE CANETA" placa_y=470 placa_ini=0.02 placa_tam=60
 E sexta foi o último dia dela. Ela vai se aposentar.
-  > texto "SEXTA" cor=roxo tam=120 pop=linha.relogio_corre@540,1300,1.0,0.05
-  >@0.25 so PROFESSORA sala_aula expr=triste s=0.55 placa="ÚLTIMO DIA" placa_y=470 placa_ini=0.02
-  >@0.59 so PROFESSORA sala_aula expr=triste s=0.55 degraus=540,1350,1.7 escuro=0.4
+  > so PROFESSORA sala_aula expr=triste s=0.55 placa="ÚLTIMO DIA" placa_y=470 placa_ini=0.02
+  >@0.50 so PROFESSORA sala_aula expr=triste s=0.55 degraus=540,1350,1.7 escuro=0.4
 Ela arrumou a mesa sozinha e disse que ninguém ia lembrar dela.
   > so PROFESSORA sala_aula expr=triste segura=caixa_mao
   >@0.24 objeto caixa_mao s=2.6 cor=creme pop=x_vermelho@820,600,0.6,0.3 placa="SOZINHA" placa_y=470 placa_ini=0.02
@@ -68,12 +63,12 @@ Pro meu pai, que só aprendeu a ler com onze anos, ela batia no teto.
   >@0.80 dois PAI PROFESSORA patio_escola a.expr=choro b.expr=riso b.s=1.35 ono="GIGANTE!" afasta=600,1000,1.5
 No fim, ela tava tão grande que não cabia mais no pátio. Teve que ficar no meio da rua.
   > dois PAI PROFESSORA patio_escola b.s=1.35 a.expr=riso b.expr=riso
-  >@0.24 lugar patio_escola placa="GRANDE DEMAIS" placa_y=470 placa_ini=0.02 degraus=540,1100,1.6 som=vizinhos_oh:-32@0.25
+  >@0.24 encena n64_patio placa="GRANDE DEMAIS" placa_y=470 som=vizinhos_oh:-32@0.25
   >@0.52 so NINO patio_escola expr=surpreso anim=aponta_cima pop=linha.exclama@830,600,0.5,0.05
-  >@0.71 lugar rua placa="NO MEIO DA RUA" placa_y=470 placa_ini=0.02 empurra=540,1000,1.12
+  >@0.71 encena n64_rua placa="NO MEIO DA RUA" placa_y=470
 Aí chegou uma senhora de bengala, de noventa anos.
-  > anda VO rua de=e expr=riso segura=bengala
-  >@0.38 objeto bengala s=2.4 cor=creme
+  > encena n64_chega
+  >@0.38 so VO rua expr=riso segura=bengala degraus=540,1000,1.3
   >@0.60 texto "90 ANOS" cor=rosa tam=120
 Ela foi a professora da dona Marta, setenta anos atrás.
   > so VO rua expr=riso segura=bengala degraus=540,1000,1.4

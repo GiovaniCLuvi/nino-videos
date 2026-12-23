@@ -19,27 +19,21 @@ quando: 2026-12-22T18:00:00-03:00
 redes: instagram tiktok
 ---
 Na minha rua, toda criança nasce com um número na testa.
-  > so NINO rua zoom=1.8 expr=surpreso cabeca=testa_3 som=brilho:-30 placa="QUANTOS VOCÊ TEM?" placa_y=470 placa_ini=0.02
-  >@0.35 objeto bebe s=2.4 cor=rosa flash=540,960,0.05,1.0
-  >@0.65 so NINO rua expr=surpreso cabeca=testa_3 degraus=540,850,1.7
+  > encena n56_a som=brilho:-30
+  >@0.50 encena n56_b
 É quantos "eu te amo" ela ainda vai ouvir do pai. O meu tá em três.
-  > texto "EU TE AMO" cor=rosa tam=120 pop=coracao_ic@540,1300,1.4,0.05
-  >@0.32 so PAI sala_estar expr=riso anim=maos_peito fx=coracoes
-  >@0.54 so NINO rua expr=triste cabeca=testa_3
-  >@0.69 texto "3" cor=verm tam=200 flash=540,800,0.0,1.0
+  > encena n56_a
+  >@0.42 encena n56_c placa="SÓ 3" placa_y=470 placa_ini=0.02
 O do Léo tá em duzentos e dezessete. O pai dele fala até pro cachorro.
-  > so LEO rua expr=riso cabeca=testa_217
-  >@0.20 texto "217" cor=verde tam=200 flash=540,800,0.0,1.1
-  >@0.60 dois LEO NINO rua a.cabeca=testa_217 a.expr=riso b.cabeca=testa_3 b.expr=triste
-  >@0.80 objeto osso s=2.6 cor=amarelo som=latido:-34@0.81 fx=coracoes
+  > so LEO rua expr=riso cabeca=testa_217 degraus=540,850,1.5
+  >@0.60 dois LEO NINO rua a.cabeca=testa_217 a.expr=riso b.cabeca=testa_3 b.expr=triste som=latido:-34@0.81
 Quando eu fiz seis anos, o meu pai descobriu o meu número.
-  > objeto bolo s=2.4 cor=rosa placa="6 ANOS" placa_y=470 placa_ini=0.02
+  > encena n62_bolo placa="6 ANOS" placa_y=470 placa_ini=0.02
   >@0.45 so PAI sala_estar expr=surpreso som=impacto:-30@0.46 pop=linha.exclama@830,600,0.5,0.05
   >@0.71 so NINO sala_estar expr=riso cabeca=testa_3 degraus=540,850,1.7
 E daí em diante, ele parou de falar. Pra não gastar.
-  > so PAI sala_estar expr=serio anim=nega
-  >@0.37 so PAI sala_estar expr=serio pop=boca_zipada@540,1050,0.9,0.05 degraus=540,1000,1.5
-  >@0.68 texto "PRA NÃO" l2="GASTAR" cor=preto tam=110 cinza=1
+  > encena n56_c
+  >@0.45 so PAI sala_estar expr=serio anim=nega placa="PRA NÃO GASTAR" placa_y=470 placa_ini=0.02 placa_cor=preto
 Ele escrevia em papel. Deixava na lancheira. Mas papel não conta.
   > texto "EU TE AMO," l2="FILHO" cor=creme flash=540,960,0.02,0.8
   >@0.31 objeto lancheira s=5 som=papel_amassa:-32@0.32
@@ -78,12 +72,12 @@ Ninguém sabia. Quando o filho fala primeiro, o pai ganha mais um.
   >@0.30 texto "O FILHO FALA" l2="PRIMEIRO" cor=rosa tam=100
   >@0.69 so PAI cozinha_noite expr=choro anim=maos_peito fx=coracoes flash=540,1000,0.0,0.9
 Hoje eu tô em nove. E o meu pai fala toda noite, sem medo.
-  > so NINO rua expr=riso cabeca=testa_9 degraus=540,850,1.6 placa="HOJE" placa_y=470 placa_ini=0.02
+  > so NINO quarto_noite expr=riso cabeca=testa_9 degraus=540,850,1.6 placa="HOJE" placa_y=470 placa_ini=0.02
   >@0.32 dois NINO_PIJ PAI quarto_noite a.cabeca=testa_9 a.anim=abraco_d a.expr=riso b.anim=abraco_e b.expr=riso fx=coracoes
   >@0.66 so PAI quarto_noite expr=riso anim=maos_peito fx=coracoes noite=0.3 placa="SEM MEDO" placa_y=470 placa_ini=0.02
 Quando foi a última vez que você disse isso pro seu pai?
   > pergunta "Quando foi a última vez/que você disse isso/pro seu pai?" sala_estar
 Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome.
-  > so NINO rua expr=riso anim=acena cabeca=testa_9 placa="ME CONTA NOS COMENTÁRIOS" placa_tam=56 placa_ini=0.02 som=pop:-30
-  >@0.50 texto "EU TE AMO" cor=rosa tam=120 pop=coracao_ic@540,1300,1.4,0.05
-  >@0.82 so NINO rua expr=riso anim=aponta cabeca=testa_9 degraus=540,1000,1.35
+  > so NINO sala_estar expr=riso anim=acena cabeca=testa_9
+  >@0.50 dois NINO PAI sala_estar a.cabeca=testa_9 a.anim=abraco_d a.expr=riso b.anim=abraco_e b.expr=riso fx=coracoes
+  >@0.82 so NINO sala_estar expr=riso anim=aponta cabeca=testa_9 degraus=540,1000,1.35

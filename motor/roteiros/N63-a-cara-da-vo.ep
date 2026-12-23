@@ -6,35 +6,25 @@ pecas: linha
 energia: firme
 voz: Jonas
 musica: curioso@0 tenso@2 curioso@5 tenso@7 pad_triste@9 leve@11 quente@14 pad_quente@16
-titulo: A cara da vó (Regra 4, parte 2)
-legenda: Regra nº 4, parte 2: quem é comparado fica com a cara do outro. A minha vó não via a própria cara fazia 60 anos 🪞
+titulo: A cara da vó
+legenda: Regra nº 4: quem é comparado fica com a cara do outro. A minha vó não via a própria cara fazia 60 anos 🪞
 legenda:
 legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
 legenda:
-legenda: #aruadonino #historias #animacao #familia #parte2
+legenda: #aruadonino #historias #animacao #familia
 comentario: Com quem te comparavam quando você era criança? 🪞
 quando: 2026-12-26T18:00:00-03:00
 redes: instagram tiktok youtube
 ---
-Na minha rua, quem é comparado fica com a cara do outro. Essa é a parte dois.
-  > dois NINO PRIMO rua a.expr=surpreso b.expr=surpreso placa="COM QUEM TE COMPARAVAM?" placa_y=470 placa_tam=56 placa_ini=0.02 som=whoosh:-30
-  >@0.24 so NINO rua expr=surpreso anim=maos_rosto flash=540,1000,0.0,1.0
-  >@0.44 so PRIMO rua expr=surpreso anim=maos_rosto degraus=540,1000,1.4
-  >@0.66 so NINO rua expr=riso anim=acena placa="PARTE 2" placa_y=470 placa_ini=0.02 flash=540,470,0.0,0.8
-Na parte um, eu e o meu primo trocamos de cara, de tanto ouvir "por que você não é igual a ele?".
-  > dois NINO PRIMO rua a.expr=riso b.expr=riso placa="PARTE 1" placa_y=470 placa_ini=0.02
-  >@0.32 dois NINO PRIMO rua a.expr=surpreso b.expr=surpreso fx=brilhos flash=540,1000,0.0,1.2
-  >@0.56 so VO sala_estar expr=serio anim=aponta
-  >@0.72 texto "POR QUE VOCÊ NÃO É" l2="IGUAL A ELE?" cor=preto tam=84 som=impacto:-30@0.73
+Na minha rua, quem é comparado fica com a cara do outro.
+  > encena n63_a degraus=540,700,1.12 som=magia_sobe:-30@0.2
+  >@0.62 encena n63_b
 Esse Natal, quem começou a mudar foi a minha mãe.
-  > lugar sala_estar pop=arvore_natal@820,1330,2.2,0.0 flash=820,1050,0.05,1.0
-  >@0.36 so MAE sala_estar expr=triste
-  >@0.70 so MAE sala_estar expr=triste degraus=540,1000,1.5
+  > encena n63_mae som=magia_sobe:-32@0.4
+  >@0.62 encena n63_mae degraus=400,1000,1.4
 O nariz dela foi ficando igual ao da tia Rosana. Depois o cabelo.
-  > so MAE sala_estar zoom=1.7 expr=surpreso degraus=540,1050,1.7
-  >@0.33 so MAE sala_estar zoom=1.7 expr=surpreso flash=540,1060,0.0,0.8
-  >@0.45 so ROSANA sala_estar zoom=1.7 expr=neutro placa="TIA ROSANA" placa_y=470 placa_ini=0.02
-  >@0.69 so MAE sala_estar zoom=1.7 expr=surpreso anim=maos_rosto flash=540,850,0.05,1.0 pop=linha.exclama@830,600,0.5,0.05
+  > encena n63_nariz
+  >@0.66 encena n63_cabelo som=pop:-30@0.68
 Porque toda ligação da vó terminava igual: "Por que você não é organizada igual a sua irmã?"
   > objeto telefone_mao s=2.6 cor=roxo som=telefone:-32
   >@0.24 so VO sala_estar expr=serio segura=telefone_mao
@@ -77,11 +67,11 @@ Ninguém comparou ninguém. Nem o meu tio.
   >@0.37 so VO sala_jantar expr=serio pop=boca_zipada@820,600,0.9,0.05
   >@0.68 so TIO sala_jantar expr=pensativo anim=cruza pop=boca_zipada@820,600,0.9,0.05
 De madrugada, a minha mãe acordou com o nariz dela de volta.
-  > objeto despertador cor=roxo s=1.6 placa="MADRUGADA" placa_y=470 placa_cor=roxo placa_ini=0.02
+  > objeto encena.relogio_digital:3h20 cor=roxo s=2.4 placa="MADRUGADA" placa_y=470 placa_cor=roxo placa_ini=0.02
   >@0.31 so MAE quarto_mae expr=sono noite=0.4
   >@0.59 so MAE quarto_mae expr=riso anim=maos_rosto noite=0.3 flash=540,1060,0.02,1.0 degraus=540,1050,1.6
 Mas às seis da manhã, a vó me chamou no banheiro, chorando.
-  > objeto despertador cor=amarelo s=1.6 placa="6 DA MANHÃ" placa_y=470 placa_ini=0.02
+  > objeto encena.relogio_digital:6h00 cor=amarelo s=2.4 placa="6 DA MANHÃ" placa_y=470 placa_ini=0.02
   >@0.39 so NINO_PIJ quarto_noite expr=surpreso noite=0.2 pop=linha.exclama@830,600,0.5,0.05
   >@0.62 so VO quarto_vo expr=choro anim=maos_rosto
 Pela primeira vez em sessenta anos, a cara no espelho era a dela.

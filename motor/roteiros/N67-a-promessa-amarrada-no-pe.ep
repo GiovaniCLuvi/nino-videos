@@ -1,0 +1,70 @@
+# Regra 61 (janeiro/2027). Cenas em motor/pecas/encena2.py; gerado por gera_ep.py
+id: N67
+saida: N67-a-promessa-amarrada-no-pe.mp4
+regra: 61
+voz: Jonas
+pecas: encena,natal,linha
+energia: firme
+musica: tenso@0 curioso@1 leve@6 curioso@8 pad_triste@12 quente@14 leve@17
+titulo: A promessa amarrada no pé
+legenda: Regra nº 61: promessa que não é cumprida fica amarrada no seu pé. O meu pai arrasta uma esteira. Mas a que mais pesava era a menor 🪁
+legenda:
+legenda: Que promessa ia tá amarrada no seu pé?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #nino
+comentario: Que promessa ia tá amarrada no seu pé? 🪁
+quando: 2027-01-01T18:00:00-03:00
+redes: instagram tiktok youtube
+---
+Na minha rua, promessa que não é cumprida fica amarrada no seu pé.
+  > encena n67_a som=saco_arrasta:-30
+  >@0.71 encena n67_pe som=linha_puxao:-30
+O meu pai entrou em dois mil e vinte e sete arrastando uma esteira.
+  > encena n67_b som=porta_abre:-32
+  >@0.66 encena n67_a som=saco_arrasta:-32
+Era a academia. Ele promete desde dois mil e dezenove.
+  > encena n67_solta som=linha_puxao:-32
+  >@0.30 encena n67_pe
+Atrás da esteira vinha um violão. Atrás do violão, um curso de inglês inteiro.
+  > encena n67_fila som=violao_desafinado:-32@0.2,pagina:-32@0.55
+A minha mãe arrastava uma dieta. A minha vó, uma viagem pra praia.
+  > encena n67_mae som=saco_arrasta:-34
+  >@0.50 encena n67_vo som=saco_arrasta:-34
+E só tem um jeito de soltar: cumprir.
+  > encena n67_solta
+  >@0.78 encena n67_pe som=orbe:-32
+Então, no dia primeiro, às seis da manhã, a rua inteira saiu correndo. Com tudo no pé.
+  > encena n67_corrida som=despertador:-34
+  >@0.49 encena n67_corrida som=passos:-32,palmas:-36 degraus=540,1400,1.25
+Durou até as seis e dez.
+  > encena n67_caiu som=desliga:-30
+Aí eu fui contar as coisas do meu pai. E no fim da corda, lá atrás de tudo, tinha uma caixinha.
+  > encena n67_fila
+  >@0.46 encena n67_caixa som=orbe:-32
+Era a menor de todas. Eu tentei levantar. Nem mexeu.
+  > encena n67_caixa
+  >@0.42 encena n67_ergue som=impacto:-34@0.6
+O meu tio tentou. A gente tentou junto. Nada.
+  > encena n67_tio som=linha_puxao:-32
+A esteira pesava cem quilos. A caixinha pesava mais.
+  > encena n67_balanca som=impacto:-32@0.6
+Eu abri. Tinha uma pipa. E um papel: "Soltar com o Nino. Domingo."
+  > encena n67_abre som=porta_abre:-34,magia_sobe:-32@0.4
+  >@0.38 encena n67_papel som=pagina:-30
+Fazia quatro anos daquele domingo.
+  > encena n67_le cinza=1
+O meu pai leu e não falou nada. Pegou a pipa com uma mão, e a minha mão com a outra.
+  > encena n67_le
+  >@0.38 encena n67_maos som=suspiro:-32
+E foi arrastando tudo, a esteira, o violão, o inglês, até o campinho.
+  > encena n67_puxa som=saco_arrasta:-32
+Quando a pipa subiu, eu ouvi um barulho no chão. Era a corda. Ela arrebentou inteira.
+  > encena n67_voa fixo=1 som=vento:-32
+  >@0.38 encena n67_arrebenta som=linha_puxao:-28@0.2
+  >@0.78 encena n67_leve som=risadas_criancas:-34
+A esteira? A gente vendeu. Ele nem queria emagrecer.
+  > encena n67_vende fixo=1 som=registro:-30
+Que promessa ia tá amarrada no seu pé?
+  > pergunta "Que promessa ia tá/amarrada no seu pé?" sala_estar

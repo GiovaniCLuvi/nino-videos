@@ -1,0 +1,72 @@
+# Regra 62 (janeiro/2027). Cenas em motor/pecas/encena2.py; gerado por gera_ep.py
+id: N68
+saida: N68-o-nome-inteiro.mp4
+regra: 62
+voz: Jonas
+pecas: encena,natal,linha
+energia: firme
+musica: tenso@0 curioso@2 leve@5 curioso@11 quente@14 tenso@17
+titulo: Quando a mãe fala o nome inteiro
+legenda: Regra nº 62: quando a mãe fala o seu nome inteiro, você congela. E só derrete se confessar 🧊
+legenda:
+legenda: Qual foi a última vez que a sua mãe falou o seu nome inteiro?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #nino
+comentario: Qual foi a última vez que a sua mãe falou o seu nome inteiro? 🧊
+quando: 2027-01-02T18:00:00-03:00
+redes: instagram tiktok youtube
+---
+Na minha rua, quando a sua mãe fala o seu nome inteiro, você congela.
+  > encena n68_a fixo=1 som=janela_fecha:-34,rachadura:-28@0.3
+  >@0.88 encena n68_b som=dedo_vidro:-32
+Vira gelo mesmo. E só derrete se confessar o que fez.
+  > encena n68_b
+  >@0.42 encena n68_regra som=respingo:-30@0.6
+Ontem a minha gritou da janela: "Nino Augusto Ferreira da Silva!"
+  > encena n68_mae som=grito_abafado:-30
+Eu congelei no meio do gol. Com a perna pra cima.
+  > encena n68_gol_a som=rachadura:-30
+  >@0.69 encena n68_gol_b
+O problema é que eu não sabia qual das coisas ela tinha descoberto.
+  > encena n68_qual som=orbe:-34
+Comecei pela mais fraca. "Fui eu que comi o último pudim." Não derreteu nada.
+  > encena n68_gol_b
+  >@0.34 encena n68_c1 fixo=1 som=pop:-30
+  >@0.77 encena n68_gol_b som=ov_buzz:-34
+"Fui eu que quebrei o vaso. E colei com chiclete." Nada.
+  > encena n68_c2 fixo=1 som=vaso:-32
+  >@0.91 encena n68_gol_b som=ov_buzz:-34
+Os meus amigos foram sentando em volta. O Léo trouxe pipoca.
+  > encena n68_plateia som=passos:-34
+  >@0.67 encena n68_leo som=pop:-32
+"A prova de matemática tá embaixo do colchão." Nada.
+  > encena n68_c3 fixo=1 som=papel_amassa:-32
+  >@0.90 encena n68_gol_b som=ov_buzz:-34
+"O controle da televisão não sumiu. Eu esqueci ele no micro-ondas. Ligado." Nada!
+  > encena n68_c4 fixo=1 som=ov_notif:-34
+  >@0.94 encena n68_plateia som=vaia:-34
+Já tinha gente na janela. A dona Cida tava anotando.
+  > encena n68_janelas som=cochicho:-34
+  >@0.50 encena n68_cida som=risco_caneta:-30
+Aí eu olhei pro lado. O meu pai também tava congelado. No portão, com um pastel na mão.
+  > encena n68_pai som=orbe:-32
+Porque a minha vó também é mãe.
+  > encena n68_vo som=rachadura:-32
+Sete confissões depois, a minha mãe chegou. Com um papel da escola.
+  > encena n68_plateia
+  >@0.36 encena n68_chega som=passos:-32
+E leu: "Nino Augusto Ferreira da Silva. Primeiro lugar no concurso de redação."
+  > encena n68_le
+  >@0.51 encena n68_diploma som=letra_plin:-28
+Ela não tava brava. Ela tava lendo o diploma.
+  > encena n68_seria
+  >@0.44 encena n68_feliz som=brilho:-32
+O gelo derreteu na hora. Eu ri. O Léo riu. Ela não.
+  > encena n68_derrete som=respingo:-28,risadinha:-32@0.4
+  >@0.84 encena n68_seria som=desliga:-30
+"Que vaso?"
+  > encena n68_quevaso som=disco_risca:-32
+E aí ela falou o meu nome inteiro de novo.
+  > encena n68_fim som=rachadura:-28@0.25

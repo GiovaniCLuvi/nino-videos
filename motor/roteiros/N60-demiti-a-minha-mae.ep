@@ -19,26 +19,23 @@ quando: 2026-12-26T18:00:00-03:00
 redes: instagram tiktok
 ---
 Na minha rua, os filhos podem demitir os pais. Uma vez por ano. Eu demiti a minha mãe.
-  > so NINO rua expr=serio anim=aponta placa="FILHO DEMITE PAI" placa_y=470 placa_ini=0.02 som=whoosh:-30
-  >@0.29 objeto papel_carimbo s=2.6 cor=creme flash=540,960,0.02,1.0 som=carimbo:-28@0.3
-  >@0.56 texto "1 VEZ" l2="POR ANO" cor=roxo tam=120
-  >@0.77 so MAE_CASA cozinha_dia expr=surpreso placa="DEMITIDA" placa_cor=verm placa_y=470 placa_ini=0.02 som=carimbo:-26@0.78 degraus=540,1000,1.4
+  > encena n60_a fixo=1 som=carimbo:-26@0.08
+  >@0.42 encena n60_b som=passos:-34
+  >@0.72 encena n60_c som=carimbo:-26@0.73
 Foi por causa de um videogame. Ela me deixou de castigo, e eu fui no cartório.
-  > objeto controle_game s=3 cor=azul flash=540,960,0.02,1.0
-  >@0.43 so MAE_CASA sala_estar expr=bravo anim=aponta placa="DE CASTIGO" placa_y=470 placa_ini=0.02
-  >@0.74 so NINO cartorio expr=bravo segura=controle_game degraus=540,1000,1.4
+  > encena n60_castigo
+  >@0.68 encena n60_cartorio
 Carimbaram na hora. Mãe demitida, com aviso prévio de zero dias.
-  > lugar cartorio degraus=540,1100,1.6 som=carimbo:-26@0.1
-  >@0.32 texto "MÃE DEMITIDA" cor=verm tam=110 flash=540,800,0.0,1.0 som=carimbo:-26@0.33
-  >@0.52 texto "AVISO PRÉVIO" l2="0 DIAS" cor=preto tam=100
-  >@0.74 texto "0" cor=verm tam=220 pop=x_vermelho@540,800,1.6,0.05
+  > encena n60_cartorio som=carimbo:-26@0.1
+  >@0.32 encena n60_c som=carimbo:-26@0.33
+  >@0.60 encena n60_b placa="AVISO: 0 DIAS" placa_y=470 placa_ini=0.02
 No dia seguinte, ela não acordou ninguém. Sentou no sofá e leu um livro.
-  > objeto despertador cor=amarelo s=1.6 placa="NO DIA SEGUINTE" placa_y=470 placa_ini=0.02
+  > objeto encena.relogio_digital:9h15 cor=amarelo s=2.4 placa="NO DIA SEGUINTE" placa_y=470 placa_ini=0.02
   >@0.23 so NINO_PIJ quarto_noite expr=sono noite=0.2 pop=linha.zzz_pula@740,640,1.2,0.05
   >@0.55 so MAE_CASA sala_estar expr=calmo sentado=sim segura=caderno
   >@0.78 so MAE_CASA sala_estar expr=riso sentado=sim segura=caderno degraus=540,1050,1.4 fx=brilhos
 A gente se atrasou. O pão queimou. A Lara foi pra escola de chinelo.
-  > objeto despertador cor=verm s=1.6 placa="ATRASADOS" placa_y=470 placa_cor=verm placa_ini=0.02 som=relogio_tique:-30
+  > objeto encena.relogio_digital:7h40 cor=verm s=2.4 placa="ATRASADOS" placa_y=470 placa_cor=verm placa_ini=0.02 som=relogio_tique:-30
   >@0.28 objeto pao_queimado s=4 som=fritura:-32@0.3 flash=540,960,0.0,0.8
   >@0.57 so LARA escola expr=vergonha segura=chinelo
   >@0.76 so LARA escola expr=vergonha degraus=540,1500,1.8
@@ -92,7 +89,3 @@ Faz trinta dias. Eu ainda não achei a meia. Mas a louça tá limpa.
   >@0.74 so NINO cozinha_dia expr=riso anim=lava som=louca:-32@0.75 fx=brilhos
 Se você pudesse demitir alguém da sua família, quem seria?
   > pergunta "Se você pudesse demitir/alguém da sua família,/quem seria?" sala_estar
-Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome.
-  > so NINO rua expr=riso anim=acena placa="ME CONTA NOS COMENTÁRIOS" placa_tam=56 placa_ini=0.02 som=pop:-30
-  >@0.52 objeto papel_carimbo s=2.6 cor=creme flash=540,960,0.0,1.0
-  >@0.82 so NINO rua expr=riso anim=aponta degraus=540,1000,1.35
