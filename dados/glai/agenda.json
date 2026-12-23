@@ -1,16 +1,16 @@
 {
- "dias_de_fila": 4,
- "ultimo_dia": "2026-12-26",
+ "dias_de_fila": 5,
+ "ultimo_dia": "2026-12-27",
  "pendentes": 7,
- "postados": 13,
+ "postados": 14,
  "erros": 0,
  "proximo": {
-  "titulo": "5 configurações do WhatsApp Business",
-  "quando": "2026-12-23T12:00:00-03:00",
-  "id": "glai-007-whatsapp-business-config"
+  "titulo": "Fábrica de Vídeos com Claude",
+  "quando": "2026-12-23T15:00:00-03:00",
+  "id": "glai-011-fabrica-de-videos"
  },
  "alertas": [],
- "links_conferidos_em": "2026-12-21T13:56-03:00",
+ "links_conferidos_em": "2026-12-23T14:35-03:00",
  "_leia": "Revisão da agenda da Glai (glai/agentes/revisor_agenda.py).",
- "atualizado": "2026-12-23T04:25-03:00"
+ "atualizado": "2026-12-23T14:35-03:00"
 }

@@ -3,9 +3,9 @@
  "agentes": {
   "revisor": {
    "estado": "ok",
-   "resumo": "Agenda ok: 4 dia(s) de fila, próximo: 5 configurações do WhatsApp Business",
-   "em": "2026-12-23T04:25-03:00",
-   "dias_de_fila": 4
+   "resumo": "Agenda ok: 5 dia(s) de fila, próximo: Fábrica de Vídeos com Claude",
+   "em": "2026-12-23T14:35-03:00",
+   "dias_de_fila": 5
   },
   "analista": {
    "estado": "trabalhou",
@@ -26,8 +26,8 @@
   },
   "pesquisador": {
    "estado": "trabalhou",
-   "resumo": "Melhor do dia: Apesar dos apelos para desacelerar, a Anthropic, o Google e a OpenAI c",
-   "em": "2026-12-22T14:42-03:00",
+   "resumo": "Melhor do dia: Testamos ChatGPT, Gemini e Meta AI: veja os palpites das IAs para a Me",
+   "em": "2026-12-23T14:34-03:00",
    "noticias": 12
   },
   "radar": {
@@ -39,11 +39,11 @@
   },
   "observador": {
    "estado": "trabalhou",
-   "resumo": "Li 317 posts de 13 perfis; 83 fora da curva. Top: reel de @olhardigital (79.41x o normal)",
-   "em": "2026-12-22T14:42-03:00",
+   "resumo": "Li 315 posts de 13 perfis; 83 fora da curva. Top: reel de @kadubaracho (61.5x o normal)",
+   "em": "2026-12-23T14:35-03:00",
    "perfis": 13,
    "fora_da_curva": 83
   }
  },
- "atualizado": "2026-12-23T04:25-03:00"
+ "atualizado": "2026-12-23T14:35-03:00"
 }

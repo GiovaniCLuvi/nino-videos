@@ -55,9 +55,25 @@
   [
    "2026-12-22",
    4
+  ],
+  [
+   "2026-12-22",
+   4
+  ],
+  [
+   "2026-12-23",
+   4
+  ],
+  [
+   "2026-12-23",
+   4
+  ],
+  [
+   "2026-12-23",
+   4
   ]
  ],
- "posts": 17,
+ "posts": 20,
  "melhores": [
   {
    "titulo": "Reel 23h47",
@@ -98,14 +114,14 @@
    "nota": 1.0
   },
   {
-   "titulo": "Nano Banana 3",
-   "data": "2026-12-21T15:06:30+0000",
-   "link": "https://www.instagram.com/p/DhNwtO1iULx/",
+   "titulo": "5 coisas pra pedir pra IA",
+   "data": "2026-12-22T15:08:41+0000",
+   "link": "https://www.instagram.com/p/DhQVu-Imt8b/",
    "formato": "carrossel",
    "pilar": "",
-   "cta": "",
+   "cta": "PROMPTS",
    "alcance": 2,
-   "views": 6,
+   "views": 14,
    "curtidas": 1,
    "comentarios": 0,
    "salvos": 0,
@@ -178,20 +194,30 @@
  ],
  "grupos": {
   "formato": {
-   "reel": {
-    "posts": 6,
-    "alcance_medio": 2,
-    "nota_media": 0.1945
-   },
    "carrossel": {
-    "posts": 10,
-    "alcance_medio": 27,
-    "nota_media": 0.2101
+    "posts": 13,
+    "alcance_medio": 21,
+    "nota_media": 0.2001
+   },
+   "reel": {
+    "posts": 7,
+    "alcance_medio": 2,
+    "nota_media": 0.1667
    }
   },
   "pilar": {},
   "cta": {
    "WHATS": {
+    "posts": 2,
+    "alcance_medio": 1,
+    "nota_media": 0
+   },
+   "PROMPTS": {
+    "posts": 1,
+    "alcance_medio": 2,
+    "nota_media": 0.5
+   },
+   "KIT": {
     "posts": 1,
     "alcance_medio": 1,
     "nota_media": 0
@@ -206,6 +232,6 @@
  "recomendacoes": [],
  "comentarios_total": 1,
  "_leia": "Análise diária do @glai.ia (gerada por glai/agentes/analista.py).",
- "atualizado": "2026-12-22T14:42-03:00",
- "metricas_de": "2026-12-22T07:20-03:00"
+ "atualizado": "2026-12-23T14:34-03:00",
+ "metricas_de": "2026-12-23T14:20-03:00"
 }
