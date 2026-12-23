@@ -66,7 +66,8 @@ Medido no viral do Vitinho quadro a quadro (pesquisa/vitinho-quadro-a-quadro): 1
 ## Proibido e obrigatório (Gio, 22/12)
 - NUNCA usar o círculo vermelho (`circulo=`) em nenhuma conta: "sempre fica uma merda, totalmente fora do lugar". O motor agora ignora `circulo=`.
 - O que a narração fala tem que APARECER na tela no mesmo momento. Ex.: C15 falava de careta e sorriso feio e nenhum boneco fazia careta. Se não existe a expressão/peça, desenhe a peça nova ou troque a frase; nunca deixe a fala sem imagem correspondente.
-- Mulher tem que parecer mulher (cabelo comprido/vestido) e adulto não pode parecer criança. O estilo visual de Cidade e Pior Pai foi reprovado ("o desenho mesmo tá uma merda"); um estilo novo está sendo pesquisado.
+- Mulher tem que parecer mulher (cabelo comprido/vestido) e adulto não pode parecer criança. O desenho antigo (boneco do Nino) de Cidade e Pior Pai foi reprovado ("o desenho mesmo tá uma merda").
+- **Cidade Sem Regra, estilo novo aprovado pelo Gio em 23/12/2026** ("pode alterar nosso estilo para esse"): desenho adulto de ficção maluca (traço fino, olho grande com pupila minúscula, corpo magro, alienígenas na família), com personagens originais. Não produza Cidade com o motor `.ep`: use `/mnt/project-files/estilos-15/codigo/motor-estilos.tar.gz` (kit `multi_kit2.js`, episódios-modelo `e/c15r.js` e `e/c16.js`).
 
 ## Dicas de retenção (22/12, para os roteiros das 4 contas)
 1. A coisa estranha já acontecendo no 1º segundo, com a pergunta/regra escrita na tela (placa no topo).
