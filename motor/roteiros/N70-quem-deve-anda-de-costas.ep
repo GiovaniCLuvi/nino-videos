@@ -25,8 +25,8 @@ O seu Jorge anda de costas faz quarenta anos.
   > encena n70_b som=passos:-32
   >@0.69 encena n70_40 som=relogio_tique:-34
 Ele vai na padaria de costas. Sobe a escada de costas. Dança de costas.
-  > encena n70_padaria som=passos:-32
-  >@0.42 encena n70_escada som=passos:-32
+  > encena n70_padaria fixo=1 som=passos:-32
+  >@0.42 encena n70_escada fixo=1 som=passos:-32
   >@0.77 encena n70_danca som=palmas:-32
 Ninguém sabe pra quem ele deve. Ele fala que esqueceu.
   > encena n70_quem som=orbe:-34
@@ -36,11 +36,11 @@ E eu sabia muito bem por quê. Eu chamei o Léo de burro, na frente da sala inte
   > encena n70_acorda cinza=1
   >@0.37 encena n70_burro som=risadas_criancas:-34
 Tentei disfarçar. Fui pra escola de ré. Entrei na sala errada. Duas vezes.
-  > encena n70_re som=passos:-32
+  > encena n70_re fixo=1 som=passos:-32
   >@0.54 encena n70_s1 som=porta_abre:-32
   >@0.85 encena n70_s2
 Só que, de costas, você só enxerga o que deixou pra trás.
-  > encena n70_re
+  > encena n70_re fixo=1
   >@0.33 encena n70_atras
 E lá atrás tava o Léo. Sozinho, no recreio.
   > encena n70_leo som=vento:-34

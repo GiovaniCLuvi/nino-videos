@@ -19,7 +19,7 @@ quando: 2027-01-06T18:00:00-03:00
 redes: instagram tiktok youtube
 ---
 Na minha rua, cada abraço que você nega vira uma pedra no bolso de quem pediu.
-  > encena n72_a som=pedras_caem:-28@0.35
+  > encena n72_a fixo=1 som=pedras_caem:-28@0.35
   >@0.63 encena n72_b som=pedras_caem:-32
 O meu avô não consegue mais levantar da cadeira.
   > encena n72_cadeira som=suspiro:-30
@@ -38,7 +38,7 @@ A do meu tio era a maior de todas: "Homem não abraça homem."
   >@0.30 encena n72_tio2 som=impacto:-34
   >@0.60 encena n72_tiodiz
 Tinha da minha prima. Do vizinho. Até do carteiro.
-  > encena n72_tres som=toc_balao:-32,toc_balao:-32@0.33,toc_balao:-32@0.66
+  > encena n72_tres fixo=1 som=toc_balao:-32,toc_balao:-32@0.33,toc_balao:-32@0.66
 Eu fiquei com raiva de todo mundo. Aí eu achei uma pedrinha nova. De ontem.
   > encena n72_raiva
   >@0.47 encena n72_nova som=orbe:-32
@@ -52,7 +52,7 @@ Perguntei por que ele nunca reclamou. Ele falou: "Pedra, a gente acostuma."
   >@0.67 encena n72_costuma
 Eu larguei tudo e abracei ele. E a minha pedrinha virou areia. Só a minha.
   > encena n72_abraca som=suspiro:-34
-  >@0.42 encena n72_areia som=queda_folhas:-28@0.3
+  >@0.42 encena n72_areia fixo=1 som=queda_folhas:-28@0.3
   >@0.85 encena n72_soa
 Então eu peguei o telefone, e liguei pra lista inteira.
   > encena n72_liga som=telefone:-34

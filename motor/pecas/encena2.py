@@ -1143,10 +1143,11 @@ def areia(x, y, ini=0.0, n=60, larg=80):
     def f(cr, t, d):
         u = t - ini
         if u < 0: return
-        for i in range(n):
-            q = min(1.0, u * 1.3 - (i % 12) * .06)
-            if q <= 0: continue
-            px = x + ((i * 37) % (2 * larg)) - larg + 40 * math.sin(i) * q; circ(cr, px, y + q * q * (YR + 20 - y - (i % 5) * 6), 9 + i % 4, hexc(("#EBCB8B", "#D9B36A")[i % 2]), stroke=False)
+        for i in range(n * 2):
+            r1, r2, r3 = ((math.sin(i * a) * 43758.5453) % 1.0 for a in (12.9898, 78.233, 39.425))
+            q = min(1.0, max(0.0, u * 1.5 - r2 * .8))          # cada grao parte num momento e de um ponto do contorno da pedra
+            px = x + (r1 * 2 - 1) * larg * (.8 + .5 * q); py = y + (r3 * 2 - 1) * larg * .5
+            circ(cr, px, py + q * q * (YR + 14 + 16 * r3 - py), 6 + 6 * r2, hexc(("#EBCB8B", "#D9B36A", "#C99F55")[i % 3]), stroke=False)
         k = UP(t, ini + .3, ini + 1.2)
         if k > 0: ellipse(cr, x, YR + 24, 150 * k, 34 * k, hexc("#EBCB8B"), lw=5)
     return f

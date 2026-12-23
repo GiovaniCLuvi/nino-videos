@@ -22,13 +22,13 @@ Na minha rua, promessa que não é cumprida fica amarrada no seu pé.
   > encena n67_a som=saco_arrasta:-30
   >@0.71 encena n67_pe som=linha_puxao:-30
 O meu pai entrou em dois mil e vinte e sete arrastando uma esteira.
-  > encena n67_b som=porta_abre:-32
+  > encena n67_b fixo=1 som=porta_abre:-32
   >@0.66 encena n67_a som=saco_arrasta:-32
 Era a academia. Ele promete desde dois mil e dezenove.
   > encena n67_solta som=linha_puxao:-32
   >@0.30 encena n67_pe
 Atrás da esteira vinha um violão. Atrás do violão, um curso de inglês inteiro.
-  > encena n67_fila som=violao_desafinado:-32@0.2,pagina:-32@0.55
+  > encena n67_fila fixo=1 som=violao_desafinado:-32@0.2,pagina:-32@0.55
 A minha mãe arrastava uma dieta. A minha vó, uma viagem pra praia.
   > encena n67_mae som=saco_arrasta:-34
   >@0.50 encena n67_vo som=saco_arrasta:-34
@@ -41,25 +41,25 @@ Então, no dia primeiro, às seis da manhã, a rua inteira saiu correndo. Com tu
 Durou até as seis e dez.
   > encena n67_caiu som=desliga:-30
 Aí eu fui contar as coisas do meu pai. E no fim da corda, lá atrás de tudo, tinha uma caixinha.
-  > encena n67_fila
+  > encena n67_fila fixo=1
   >@0.46 encena n67_caixa som=orbe:-32
 Era a menor de todas. Eu tentei levantar. Nem mexeu.
   > encena n67_caixa
   >@0.42 encena n67_ergue som=impacto:-34@0.6
 O meu tio tentou. A gente tentou junto. Nada.
-  > encena n67_tio som=linha_puxao:-32
+  > encena n67_tio fixo=1 som=linha_puxao:-32
 A esteira pesava cem quilos. A caixinha pesava mais.
   > encena n67_balanca som=impacto:-32@0.6
 Eu abri. Tinha uma pipa. E um papel: "Soltar com o Nino. Domingo."
-  > encena n67_abre som=porta_abre:-34,magia_sobe:-32@0.4
+  > encena n67_abre fixo=1 som=porta_abre:-34,magia_sobe:-32@0.4
   >@0.38 encena n67_papel som=pagina:-30
 Fazia quatro anos daquele domingo.
   > encena n67_le cinza=1
 O meu pai leu e não falou nada. Pegou a pipa com uma mão, e a minha mão com a outra.
   > encena n67_le
-  >@0.38 encena n67_maos som=suspiro:-32
+  >@0.38 encena n67_maos fixo=1 som=suspiro:-32
 E foi arrastando tudo, a esteira, o violão, o inglês, até o campinho.
-  > encena n67_puxa som=saco_arrasta:-32
+  > encena n67_puxa fixo=1 som=saco_arrasta:-32
 Quando a pipa subiu, eu ouvi um barulho no chão. Era a corda. Ela arrebentou inteira.
   > encena n67_voa fixo=1 som=vento:-32
   >@0.38 encena n67_arrebenta som=linha_puxao:-28@0.2
