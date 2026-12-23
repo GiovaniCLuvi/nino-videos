@@ -2192,13 +2192,27 @@
       "comentario": "Na sua casa, quem ia ganhar o crachá de visita? 👀",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-23T18:07-03:00",
+          "id": "17878394523600417",
+          "link": "https://www.instagram.com/reel/DhTjlg7RQB2/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-23T18:08-03:00",
+          "id": "6b2c382fd8bb5ff75e4e0a74",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         },
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-23T18:08-03:00",
+          "id": "P4MQJNGSrLg",
+          "link": "https://youtube.com/shorts/P4MQJNGSrLg",
+          "privacidade": "public"
         }
       }
     },
@@ -2773,7 +2787,13 @@
       "comentario": "A, entregava a caixa, ou B, trocava o presente?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-23T18:08-03:00",
+          "id": "6b2c3843ca40c5f4a5a96b04",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       },
       "tiktok_conta": "cidade.semregra"
@@ -2899,7 +2919,13 @@
       "comentario": "Você mostrava os envelopes pra Rosana? Sim ou não?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-23T18:08-03:00",
+          "id": "6b2c3852ca40c5f4a5a96b53",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": null
         }
       },
       "tiktok_conta": "opiorpai.darua",
