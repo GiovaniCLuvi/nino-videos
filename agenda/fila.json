@@ -2473,7 +2473,11 @@
       "legenda": "O Muse apareceu no teu WhatsApp? Calma: ele não lê tuas conversas. Mas no Android tem uma permissão que vale desligar. Arrasta pra ver como e manda pra quem precisa.\n\nFontes: Tecnoblog (18/12/2026) e Idec/Tekimobile (16/12/2026).\n\n#whatsapp #muse #metaai #inteligenciaartificial #privacidade",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-24T12:10-03:00",
+          "id": "18205298854380859",
+          "link": "https://www.instagram.com/p/DhVer5QGSdV/",
+          "obs": "já estava postado (trava contra duplicado)"
         }
       }
     },
@@ -3298,7 +3302,11 @@
       "tiktok_conta": "nino.youtube",
       "redes": {
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-24T12:10-03:00",
+          "id": "506YrbolZCw",
+          "link": "https://youtube.com/shorts/506YrbolZCw",
+          "privacidade": "public"
         }
       }
     },
