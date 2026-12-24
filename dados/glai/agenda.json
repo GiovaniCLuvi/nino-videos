@@ -1,16 +1,16 @@
 {
  "dias_de_fila": 10,
  "ultimo_dia": "2027-01-02",
- "pendentes": 11,
- "postados": 16,
+ "pendentes": 10,
+ "postados": 17,
  "erros": 0,
  "proximo": {
-  "titulo": "O Muse lê tuas conversas?",
-  "quando": "2026-12-24T12:00:00-03:00",
-  "id": "glai-008-muse-whatsapp"
+  "titulo": "Mensagem de Natal pro cliente",
+  "quando": "2026-12-24T19:00:00-03:00",
+  "id": "glai-reel-08-mensagem-natal"
  },
  "alertas": [],
- "links_conferidos_em": "2026-12-23T14:35-03:00",
+ "links_conferidos_em": "2026-12-24T14:28-03:00",
  "_leia": "Revisão da agenda da Glai (glai/agentes/revisor_agenda.py).",
- "atualizado": "2026-12-24T12:00-03:00"
+ "atualizado": "2026-12-24T14:28-03:00"
 }

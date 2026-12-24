@@ -3,8 +3,8 @@
  "agentes": {
   "revisor": {
    "estado": "ok",
-   "resumo": "Agenda ok: 10 dia(s) de fila, próximo: O Muse lê tuas conversas?",
-   "em": "2026-12-24T12:00-03:00",
+   "resumo": "Agenda ok: 10 dia(s) de fila, próximo: Mensagem de Natal pro cliente",
+   "em": "2026-12-24T14:28-03:00",
    "dias_de_fila": 10
   },
   "analista": {
@@ -26,8 +26,8 @@
   },
   "pesquisador": {
    "estado": "trabalhou",
-   "resumo": "Melhor do dia: Testamos ChatGPT, Gemini e Meta AI: veja os palpites das IAs para a Me",
-   "em": "2026-12-23T14:34-03:00",
+   "resumo": "Melhor do dia: Faça ChatGPT, Claude e Gemini realizarem horas de pesquisa de mercado ",
+   "em": "2026-12-24T14:28-03:00",
    "noticias": 12
   },
   "radar": {
@@ -39,11 +39,11 @@
   },
   "observador": {
    "estado": "trabalhou",
-   "resumo": "Li 315 posts de 13 perfis; 83 fora da curva. Top: reel de @kadubaracho (61.5x o normal)",
-   "em": "2026-12-23T14:35-03:00",
+   "resumo": "Li 313 posts de 13 perfis; 89 fora da curva. Top: reel de @kadubaracho (47.5x o normal)",
+   "em": "2026-12-24T14:28-03:00",
    "perfis": 13,
-   "fora_da_curva": 83
+   "fora_da_curva": 89
   }
  },
- "atualizado": "2026-12-24T12:00-03:00"
+ "atualizado": "2026-12-24T14:28-03:00"
 }
