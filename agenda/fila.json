@@ -3728,6 +3728,21 @@
           "status": "pendente"
         }
       }
+    },
+    {
+      "id": "roca-t01-lamber",
+      "quando": "2026-12-24T14:55:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/T01-na-roca-da-vo-humanos-tambem-sabem-lamber.mp4",
+      "titulo": "Humanos também sabem lamber",
+      "legenda": "Toda noite ela descia a mão da cama e o cachorro lambia. Naquela noite ele estava trancado na sala 🐕🌙\n\nVocê ainda dorme com a mão pra fora da cama?\n\n#terror #historiasdeterror #creepypasta #medo #animação",
+      "comentario": "Você ainda dorme com a mão pra fora da cama?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
     }
   ]
 }
