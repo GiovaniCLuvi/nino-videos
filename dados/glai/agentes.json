@@ -3,9 +3,9 @@
  "agentes": {
   "revisor": {
    "estado": "ok",
-   "resumo": "Agenda ok: 4 dia(s) de fila, próximo: O Muse lê tuas conversas?",
-   "em": "2026-12-24T04:23-03:00",
-   "dias_de_fila": 4
+   "resumo": "Agenda ok: 10 dia(s) de fila, próximo: O Muse lê tuas conversas?",
+   "em": "2026-12-24T12:00-03:00",
+   "dias_de_fila": 10
   },
   "analista": {
    "estado": "trabalhou",
@@ -45,5 +45,5 @@
    "fora_da_curva": 83
   }
  },
- "atualizado": "2026-12-24T04:23-03:00"
+ "atualizado": "2026-12-24T12:00-03:00"
 }
