@@ -3111,7 +3111,13 @@
       "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-23T21:07-03:00",
+          "id": "6b2c6220731c0992b9a976df",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "naroca.davo",
+          "link": null
         }
       }
     },
@@ -3274,7 +3280,11 @@
       "tiktok_conta": "nino.youtube",
       "redes": {
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-23T21:07-03:00",
+          "id": "Nj_PrlDnyLI",
+          "link": "https://youtube.com/shorts/Nj_PrlDnyLI",
+          "privacidade": "public"
         }
       }
     },
