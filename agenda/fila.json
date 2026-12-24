@@ -2225,13 +2225,27 @@
       "comentario": "Qual é a briga que acontece todo Natal na sua casa? 🎄",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-24T18:07-03:00",
+          "id": "17970876767980664",
+          "link": "https://www.instagram.com/reel/DhWIRdCR7Gj/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-24T18:07-03:00",
+          "id": "6b2d897c43b6554507f9afd6",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         },
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-24T18:07-03:00",
+          "id": "QilyvwIq79A",
+          "link": "https://youtube.com/shorts/QilyvwIq79A",
+          "privacidade": "public"
         }
       }
     },
@@ -2814,7 +2828,13 @@
       "comentario": "A, contava pra família, ou B, guardava o segredo da sogra?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-24T18:07-03:00",
+          "id": "6b2d898f43b6554507f9b051",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       },
       "tiktok_conta": "cidade.semregra"
@@ -2947,7 +2967,13 @@
       "comentario": "Você levava o Valdir de verdade pra ver a Lu? Sim ou não?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-24T18:13-03:00",
+          "id": "6b2d89a143b6554507f9b0b6",
+          "estado": "publishing",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": null
         }
       },
       "tiktok_conta": "opiorpai.darua",
