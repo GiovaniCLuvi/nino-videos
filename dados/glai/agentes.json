@@ -3,8 +3,8 @@
  "agentes": {
   "revisor": {
    "estado": "ok",
-   "resumo": "Agenda ok: 10 dia(s) de fila, próximo: Mensagem de Natal pro cliente",
-   "em": "2026-12-24T14:28-03:00",
+   "resumo": "Agenda ok: 10 dia(s) de fila, próximo: Por que a IA inventa coisas",
+   "em": "2026-12-24T21:43-03:00",
    "dias_de_fila": 10
   },
   "analista": {
@@ -45,5 +45,5 @@
    "fora_da_curva": 89
   }
  },
- "atualizado": "2026-12-24T14:28-03:00"
+ "atualizado": "2026-12-24T21:43-03:00"
 }
