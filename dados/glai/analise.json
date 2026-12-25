@@ -83,9 +83,13 @@
   [
    "2026-12-24",
    4
+  ],
+  [
+   "2026-12-25",
+   4
   ]
  ],
- "posts": 23,
+ "posts": 24,
  "melhores": [
   {
    "titulo": "Reel 23h47",
@@ -206,19 +210,24 @@
  ],
  "grupos": {
   "formato": {
-   "carrossel": {
-    "posts": 14,
-    "alcance_medio": 20,
-    "nota_media": 0.1858
-   },
    "reel": {
-    "posts": 8,
+    "posts": 9,
     "alcance_medio": 2,
-    "nota_media": 0.1458
+    "nota_media": 0.1296
+   },
+   "carrossel": {
+    "posts": 15,
+    "alcance_medio": 19,
+    "nota_media": 0.1734
    }
   },
   "pilar": {},
   "cta": {
+   "VIDEO": {
+    "posts": 1,
+    "alcance_medio": 1,
+    "nota_media": 0
+   },
    "WHATS": {
     "posts": 2,
     "alcance_medio": 1,
@@ -241,9 +250,11 @@
    }
   }
  },
- "recomendacoes": [],
+ "recomendacoes": [
+  "No formato, 'carrossel' está indo melhor que 'reel' (15 x 9 posts). Faz mais 'carrossel'."
+ ],
  "comentarios_total": 1,
  "_leia": "Análise diária do @glai.ia (gerada por glai/agentes/analista.py).",
- "atualizado": "2026-12-24T14:28-03:00",
- "metricas_de": "2026-12-24T14:18-03:00"
+ "atualizado": "2026-12-25T14:25-03:00",
+ "metricas_de": "2026-12-25T07:20-03:00"
 }
