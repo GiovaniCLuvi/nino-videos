@@ -2258,13 +2258,27 @@
       "comentario": "Na sua família, quem ia sumir primeiro? 👻",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-25T18:08-03:00",
+          "id": "18000873420028061",
+          "link": "https://www.instagram.com/reel/DhYtPm7h70x/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-25T18:14-03:00",
+          "id": "6b2edb60ee4ff4e1f88f17bb",
+          "estado": "publishing",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         },
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-25T18:14-03:00",
+          "id": "ATZUmFQFKBA",
+          "link": "https://youtube.com/shorts/ATZUmFQFKBA",
+          "privacidade": "public"
         }
       }
     },
@@ -2851,7 +2865,13 @@
       "comentario": "A, mostrava a etiqueta, ou B, arrancava ela?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-25T18:19-03:00",
+          "id": "6b2edca400991fda98e7b7fa",
+          "estado": "publishing",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       },
       "tiktok_conta": "cidade.semregra"
@@ -2991,7 +3011,13 @@
       "comentario": "Você deixava o Valdir entrar na ceia? Sim ou não?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-25T18:21-03:00",
+          "id": "6b2edde6a8ad1e7536e0c004",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": "https://www.tiktok.com/@opiorpai.darua/video/7723354300323319048"
         }
       },
       "tiktok_conta": "opiorpai.darua",
