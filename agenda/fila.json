@@ -3988,6 +3988,21 @@
           "status": "pendente"
         }
       }
+    },
+    {
+      "id": "roca-t02-lamber",
+      "quando": "2026-12-27T12:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/T02-na-roca-da-vo-humanos-tambem-sabem-lamber-traco-roca.mp4",
+      "titulo": "Na roça da vó: Humanos também sabem lamber",
+      "legenda": "Ela achou que era o cachorro embaixo da cama. Mas ele passou a noite trancado na sala 🐕🌙\n\nVocê teria coragem de olhar embaixo da cama?\n\n#terror #roça #historiasdeterror #medo #causo",
+      "comentario": "Você teria coragem de olhar embaixo da cama?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
     }
   ]
 }
