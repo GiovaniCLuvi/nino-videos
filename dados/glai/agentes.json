@@ -3,8 +3,8 @@
  "agentes": {
   "revisor": {
    "estado": "ok",
-   "resumo": "Agenda ok: 8 dia(s) de fila, próximo: Por que a IA inventa coisas",
-   "em": "2026-12-26T03:17-03:00",
+   "resumo": "Agenda ok: 8 dia(s) de fila, próximo: Frase que deixa a IA mais honesta",
+   "em": "2026-12-26T13:38-03:00",
    "dias_de_fila": 8
   },
   "analista": {
@@ -26,8 +26,8 @@
   },
   "pesquisador": {
    "estado": "trabalhou",
-   "resumo": "Melhor do dia: Golpes de fim de ano: loja virtual falsa, Pix falso e WhatsApp clonado",
-   "em": "2026-12-25T14:25-03:00",
+   "resumo": "Melhor do dia: Como tirar o Muse do Instagram e do WhatsApp?",
+   "em": "2026-12-26T13:38-03:00",
    "noticias": 12
   },
   "radar": {
@@ -39,11 +39,11 @@
   },
   "observador": {
    "estado": "trabalhou",
-   "resumo": "Li 310 posts de 13 perfis; 86 fora da curva. Top: reel de @kadubaracho (48.5x o normal)",
-   "em": "2026-12-25T14:25-03:00",
+   "resumo": "Li 309 posts de 13 perfis; 95 fora da curva. Top: reel de @kadubaracho (37.25x o normal)",
+   "em": "2026-12-26T13:38-03:00",
    "perfis": 13,
-   "fora_da_curva": 86
+   "fora_da_curva": 95
   }
  },
- "atualizado": "2026-12-26T03:17-03:00"
+ "atualizado": "2026-12-26T13:38-03:00"
 }

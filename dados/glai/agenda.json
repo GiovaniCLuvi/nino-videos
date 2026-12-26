@@ -1,16 +1,16 @@
 {
  "dias_de_fila": 8,
  "ultimo_dia": "2027-01-02",
- "pendentes": 9,
- "postados": 18,
+ "pendentes": 8,
+ "postados": 19,
  "erros": 0,
  "proximo": {
-  "titulo": "Por que a IA inventa coisas",
-  "quando": "2026-12-26T12:00:00-03:00",
-  "id": "glai-009-por-que-ia-inventa"
+  "titulo": "Frase que deixa a IA mais honesta",
+  "quando": "2026-12-26T19:00:00-03:00",
+  "id": "glai-reel-09-ia-nao-sabe"
  },
  "alertas": [],
- "links_conferidos_em": "2026-12-24T14:28-03:00",
+ "links_conferidos_em": "2026-12-26T13:38-03:00",
  "_leia": "Revisão da agenda da Glai (glai/agentes/revisor_agenda.py).",
- "atualizado": "2026-12-26T03:17-03:00"
+ "atualizado": "2026-12-26T13:38-03:00"
 }
