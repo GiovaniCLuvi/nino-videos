@@ -2889,7 +2889,13 @@
       "comentario": "A, contava que lembrava dele, ou B, deixava ele conquistar de novo?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-26T18:07-03:00",
+          "id": "6b302c6dda6845857f32e237",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       },
       "tiktok_conta": "cidade.semregra"
@@ -3036,7 +3042,13 @@
       "comentario": "O Caio tá certo em não perdoar? Sim ou não?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-26T18:12-03:00",
+          "id": "6b302c7fda6845857f32e274",
+          "estado": "publishing",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": null
         }
       },
       "tiktok_conta": "opiorpai.darua",
@@ -3283,13 +3295,27 @@
       "comentario": "Com quem te comparavam quando você era criança? 🪞",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-26T18:13-03:00",
+          "id": "18035905820688711",
+          "link": "https://www.instagram.com/reel/DhbSlvqBuQS/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-26T18:16-03:00",
+          "id": "6b302e0180271277a36377c2",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": "https://www.tiktok.com/@nino.historia/video/7723723924814531892"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-26T18:16-03:00",
+          "id": "FNu0p5V3sa0",
+          "link": "https://youtube.com/shorts/FNu0p5V3sa0",
+          "privacidade": "public"
         }
       }
     },
