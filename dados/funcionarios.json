@@ -1,10 +1,10 @@
 {
  "_leia": "Gerado por robo/funcionarios.py. Lido pelo Escritório virtual e pelo painel.",
- "atualizado": "2026-12-26T07:23-03:00",
+ "atualizado": "2026-12-26T13:27-03:00",
  "fila": {
   "nino": {
    "nome": "Nino (A rua do Nino)",
-   "posts_pendentes": 21,
+   "posts_pendentes": 20,
    "dias_cobertos": 12,
    "ultimo_dia": "2027-01-06",
    "precisa_produzir": 0,
@@ -28,7 +28,7 @@
   },
   "naroca.davo": {
    "nome": "Na Roça da Vó",
-   "posts_pendentes": 3,
+   "posts_pendentes": 4,
    "dias_cobertos": 3,
    "ultimo_dia": "2026-12-28",
    "precisa_produzir": 0,
