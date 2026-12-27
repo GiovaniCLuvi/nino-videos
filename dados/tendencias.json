@@ -1,49 +1,57 @@
 {
- "data": "2026-12-27",
- "atualizado": "2026-12-27T07:58:00-03:00",
- "arquivo": "tendencias/2026-12-27.md",
- "temas": [
-  {
-   "conta": "nino",
-   "nota": 6,
-   "titulo": "Todo mundo dormiu depois do pavê",
-   "gancho": "Depois do pavê da tia, a família inteira apagou. Menos eu, que fingi que comi.",
-   "fonte": "https://www.tiktok.com/@signalost0/video/7722530458914852129"
-  },
-  {
-   "conta": "cidade.semregra",
-   "nota": 5,
-   "titulo": "O Google disse que eu morri",
-   "gancho": "Nessa cidade, o que o Google diz vale como cartório. Hoje ele disse que eu morri.",
-   "fonte": "https://quenty.com.br/resumo/26-dezembro-2026/mc-loma-esta-viva-boato-de-morte-no-natal-viraliza-apos-erro-do-google-e-vai-ao-top-3-do-twitter"
-  },
-  {
-   "conta": "nino",
-   "nota": 4,
-   "titulo": "A ceia vai até você",
-   "gancho": "O meu pai dirigiu o ônibus a noite toda. A ceia foi atrás dele.",
-   "fonte": "https://quenty.com.br/resumo/26-dezembro-2026/esposa-de-motorista-monta-ceia-de-natal-dentro-do-onibus-de-trabalho-do-marido-e-video-viraliza-na-internet"
-  },
-  {
-   "conta": "cidade.semregra",
-   "nota": 3,
-   "titulo": "O boneco da janela",
-   "gancho": "Nessa cidade, todo casal tem um boneco na janela que mostra como vai o casamento.",
-   "fonte": "https://quenty.com.br/resumo/26-dezembro-2026/bonecas-na-janela-para-espantar-passaros-fritam-ao-sol-e-viram-piada-em-onda-de-calor-no-brasil"
-  },
-  {
-   "conta": "nino",
-   "nota": 2,
-   "titulo": "A carta de quem já foi",
-   "gancho": "O vô morreu faz um ano. Ontem chegou uma carta dele.",
-   "fonte": "https://www.tiktok.com/@elsewhentheory/video/7722247365142433076"
-  },
-  {
-   "conta": "cidade.semregra",
-   "nota": 1,
-   "titulo": "O narrador da briga",
-   "gancho": "Nessa cidade, toda briga de casal tem um narrador oficial.",
-   "fonte": "https://quenty.com.br/resumo/26-dezembro-2026/guarda-de-carapicuiba-narra-perseguicao-a-moto-e-grita-vai-cair-gordao-video-viraliza-e-divide-opinioes"
+  "data": "2026-12-27",
+  "atualizado": "2026-12-27T07:58:00-03:00",
+  "arquivo": "tendencias/2026-12-27.md",
+  "temas": [
+    {
+      "conta": "nino",
+      "nota": 6,
+      "titulo": "Todo mundo dormiu depois do pavê",
+      "gancho": "Depois do pavê da tia, a família inteira apagou. Menos eu, que fingi que comi.",
+      "fonte": "https://www.tiktok.com/@signalost0/video/7722530458914852129"
+    },
+    {
+      "conta": "cidade.semregra",
+      "nota": 5,
+      "titulo": "O Google disse que eu morri",
+      "gancho": "Nessa cidade, o que o Google diz vale como cartório. Hoje ele disse que eu morri.",
+      "fonte": "https://quenty.com.br/resumo/26-dezembro-2026/mc-loma-esta-viva-boato-de-morte-no-natal-viraliza-apos-erro-do-google-e-vai-ao-top-3-do-twitter"
+    },
+    {
+      "conta": "nino",
+      "nota": 4,
+      "titulo": "A ceia vai até você",
+      "gancho": "O meu pai dirigiu o ônibus a noite toda. A ceia foi atrás dele.",
+      "fonte": "https://quenty.com.br/resumo/26-dezembro-2026/esposa-de-motorista-monta-ceia-de-natal-dentro-do-onibus-de-trabalho-do-marido-e-video-viraliza-na-internet"
+    },
+    {
+      "conta": "cidade.semregra",
+      "nota": 3,
+      "titulo": "O boneco da janela",
+      "gancho": "Nessa cidade, todo casal tem um boneco na janela que mostra como vai o casamento.",
+      "fonte": "https://quenty.com.br/resumo/26-dezembro-2026/bonecas-na-janela-para-espantar-passaros-fritam-ao-sol-e-viram-piada-em-onda-de-calor-no-brasil"
+    },
+    {
+      "conta": "nino",
+      "nota": 2,
+      "titulo": "A carta de quem já foi",
+      "gancho": "O vô morreu faz um ano. Ontem chegou uma carta dele.",
+      "fonte": "https://www.tiktok.com/@elsewhentheory/video/7722247365142433076"
+    },
+    {
+      "conta": "cidade.semregra",
+      "nota": 1,
+      "titulo": "O narrador da briga",
+      "gancho": "Nessa cidade, toda briga de casal tem um narrador oficial.",
+      "fonte": "https://quenty.com.br/resumo/26-dezembro-2026/guarda-de-carapicuiba-narra-perseguicao-a-moto-e-grita-vai-cair-gordao-video-viraliza-e-divide-opinioes"
+    }
+  ],
+  "roteirista": {
+    "data": "2026-12-27",
+    "escritos": [
+      "Cidade C22-C28 (29/12 a 04/01)",
+      "Pior Pai P20-P22 temporada 3 (29 a 31/12)",
+      "Roça R20-R21 O copo da porteira (29 e 30/12)"
+    ]
   }
- ]
 }
