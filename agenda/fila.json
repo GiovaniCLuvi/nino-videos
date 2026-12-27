@@ -2933,7 +2933,13 @@
       "comentario": "A, contava o segredo, ou B, deixava ele aparecer na testa?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-27T18:05-03:00",
+          "id": "6b317d88993a9a27dc8b254e",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       },
       "tiktok_conta": "cidade.semregra"
@@ -3142,7 +3148,13 @@
       "comentario": "Você destrocava mesmo assim? Sim ou não?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-27T18:05-03:00",
+          "id": "6b317d9b993a9a27dc8b258f",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": null
         }
       },
       "tiktok_conta": "opiorpai.darua",
@@ -3337,13 +3349,27 @@
       "comentario": "Qual professor é gigante pra você? Escreve o nome dele 📏",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-27T18:06-03:00",
+          "id": "17919174204487986",
+          "link": "https://www.instagram.com/reel/Dhd2nh3Bb1l/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-27T18:12-03:00",
+          "id": "6b317ded236bb9e789bb5281",
+          "estado": "publishing",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         },
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-27T18:12-03:00",
+          "id": "wx4zpl13eUQ",
+          "link": "https://youtube.com/shorts/wx4zpl13eUQ",
+          "privacidade": "public"
         }
       }
     },
