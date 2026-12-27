@@ -27,6 +27,13 @@ Fonte: `dados/retencao_youtube.json` (o robô refaz todo dia; painel, seção "E
 - EVITAR: abrir com o Nino parado na frente da padaria; explicar a regra de novo na 2ª e na 3ª frase ("Na mesma hora. Com a mesma voz. Pra rua inteira ouvir" custou 25 pontos).
 - EXPERIMENTO: em metade dos próximos roteiros do Nino, cortar a despedida falada e deixar pergunta e convite só na legenda e no comentário fixado. Comparar % assistido e comentários por mil views.
 
+## Semana 21 a 27/12/2026 (Analista, rodada de domingo 27/12)
+- Cidade Sem Regra: 12 seguidores. Os 7 da semana ficaram entre 426 e 532 views (Natal: sogra 447, etiqueta 469, amigo secreto do ex 484). O traço novo (desde 23/12) ainda não mudou o patamar. Os campeões continuam sendo casal + ciúme/ex: "ex na mesma rua" 2.754, "troca de celular" 2.165, "prato da sogra" 1.240, "casamento com validade" 1.237.
+- O Pior Pai da Rua: 10 seguidores, 128 a 503 views. Os melhores da temporada 2 têm o segredo do pai no 1º segundo ("já troquei de corpo" 503, "a caixa que o pai escondeu" 390).
+- Na Roça da Vó: 43 seguidores, 225 a 664 views; estilo 2 (desde 23/12) igual ao antigo. Partes 1 rodam mais que as partes 2 (vela 664 x 392, espantalho 599 x 359).
+- REPETIR: Cidade = regra sobre casal com segredo/ciúme e consequência visível; Roça = partes 1 com perigo claro no 1º segundo.
+- EVITAR: tema de data (Natal) na Cidade, que não passou da média; parte 2 da Roça que só explica.
+
 ## Semana 14 a 20/12/2026 (Analista, rodada de domingo 20/12)
 - Nino: IG 2.910 seguidores (parado), Regras 51 e 52 ~1,5 mil views no IG, 30% pulam nos 3 s, tempo médio 26 s; TikTok 231 a 544; YouTube 224 inscritos, "A lei da Laurinha" 5,6 mil (76% assistido). Regras absurdas começaram na 54 (20/12): medir na próxima rodada contra 44 a 53.
 - Cidade Sem Regra: 11 seguidores. Melhores: ex na mesma rua 2.740, "uma vez por ano" 2.146, prato da sogra 1.230, Parte 2 troca de celular 1.089. Final A ou B ainda dá 0 a 1 comentário.
