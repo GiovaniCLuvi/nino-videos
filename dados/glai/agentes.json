@@ -3,9 +3,9 @@
  "agentes": {
   "revisor": {
    "estado": "ok",
-   "resumo": "Agenda ok: 8 dia(s) de fila, próximo: Agentes de IA fizeram um casamento virtual",
-   "em": "2026-12-26T19:07-03:00",
-   "dias_de_fila": 8
+   "resumo": "Agenda ok: 7 dia(s) de fila, próximo: Agentes de IA fizeram um casamento virtual",
+   "em": "2026-12-27T11:53-03:00",
+   "dias_de_fila": 7
   },
   "analista": {
    "estado": "trabalhou",
@@ -45,5 +45,5 @@
    "fora_da_curva": 95
   }
  },
- "atualizado": "2026-12-26T19:07-03:00"
+ "atualizado": "2026-12-27T11:53-03:00"
 }
