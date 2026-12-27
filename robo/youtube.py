@@ -1,5 +1,6 @@
 """YouTube: envio de Shorts e métricas pela YouTube Data API v3."""
 import os
+from datetime import datetime, timedelta, timezone
 import requests
 from comum import segredo, app_id, checar
 
@@ -22,11 +23,37 @@ def _token(cofre):
     return r["access_token"]
 
 
+def _ja_postado(tk, titulo, horas=24):
+    """Trava contra vídeo duplicado: devolve o vídeo se o mesmo título já subiu nas últimas horas."""
+    h = {"Authorization": f"Bearer {tk}"}
+    try:
+        canal = checar(requests.get("https://www.googleapis.com/youtube/v3/channels",
+                                    params={"part": "contentDetails", "mine": "true"}, headers=h, timeout=60)).json()["items"][0]
+        itens = checar(requests.get("https://www.googleapis.com/youtube/v3/playlistItems",
+                                    params={"part": "snippet", "maxResults": 20,
+                                            "playlistId": canal["contentDetails"]["relatedPlaylists"]["uploads"]},
+                                    headers=h, timeout=60)).json().get("items", [])
+    except Exception as e:  # a conferência falhou: melhor postar do que ficar sem vídeo
+        print("   YouTube: não consegui conferir duplicado:", str(e)[:200])
+        return None
+    limite = datetime.now(timezone.utc) - timedelta(hours=horas)
+    for i in itens:
+        s = i["snippet"]
+        if s["title"].strip() == titulo.strip() and datetime.fromisoformat(s["publishedAt"].replace("Z", "+00:00")) > limite:
+            vid = s["resourceId"]["videoId"]
+            print("   YouTube: esse título já subiu, não vou repetir:", vid)
+            return {"id": vid, "link": f"https://youtube.com/shorts/{vid}", "obs": "já estava postado (trava contra duplicado)"}
+    return None
+
+
 def postar(cofre, post, arquivo, cfg):
     tk = _token(cofre)
     titulo = (post.get("titulo") or post["legenda"])[:95]
     if "#shorts" not in titulo.lower() and len(titulo) < 88:
         titulo += " #shorts"
+    ja = _ja_postado(tk, titulo)
+    if ja:
+        return ja
     corpo = {
         "snippet": {"title": titulo, "description": post.get("descricao_youtube", post["legenda"]),
                     "categoryId": "1", "defaultLanguage": "pt-BR", "defaultAudioLanguage": "pt-BR",

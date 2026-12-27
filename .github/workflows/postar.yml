@@ -20,6 +20,8 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # sempre a agenda mais nova: sem isto, um ciclo que esperou na fila lê a agenda de antes do ciclo anterior e posta tudo de novo
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
