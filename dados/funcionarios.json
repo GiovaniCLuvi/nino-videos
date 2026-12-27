@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por robo/funcionarios.py. Lido pelo Escritório virtual e pelo painel.",
- "atualizado": "2026-12-27T08:12-03:00",
+ "atualizado": "2026-12-27T08:50-03:00",
  "fila": {
   "nino": {
    "nome": "Nino (A rua do Nino)",
@@ -12,52 +12,52 @@
   },
   "cidade.semregra": {
    "nome": "Cidade Sem Regra",
-   "posts_pendentes": 2,
-   "dias_cobertos": 2,
-   "ultimo_dia": "2026-12-28",
-   "precisa_produzir": 1,
+   "posts_pendentes": 9,
+   "dias_cobertos": 9,
+   "ultimo_dia": "2027-01-04",
+   "precisa_produzir": 0,
    "urgente": false
   },
   "opiorpai.darua": {
    "nome": "O Pior Pai da Rua",
-   "posts_pendentes": 2,
-   "dias_cobertos": 2,
-   "ultimo_dia": "2026-12-28",
-   "precisa_produzir": 1,
+   "posts_pendentes": 5,
+   "dias_cobertos": 5,
+   "ultimo_dia": "2026-12-31",
+   "precisa_produzir": 0,
    "urgente": false
   },
   "naroca.davo": {
    "nome": "Na Roça da Vó",
-   "posts_pendentes": 3,
-   "dias_cobertos": 2,
-   "ultimo_dia": "2026-12-28",
-   "precisa_produzir": 1,
+   "posts_pendentes": 5,
+   "dias_cobertos": 4,
+   "ultimo_dia": "2026-12-30",
+   "precisa_produzir": 0,
    "urgente": false
   }
  },
  "creditos": {
   "limite": 40000,
-  "usado": 32998,
-  "restante": 7002,
+  "usado": 38884,
+  "restante": 1116,
   "por_video": 800,
-  "videos_que_cabem": 8,
+  "videos_que_cabem": 1,
   "renova": "2027-01-22",
   "dias_ate_renovar": 26,
-  "orcamento_por_dia": 269,
-  "nivel": "atencao",
-  "lido_em": "2026-12-27T08:15:00-03:00"
+  "orcamento_por_dia": 43,
+  "nivel": "critico",
+  "lido_em": "2026-12-27T09:00:00-03:00"
  },
  "agentes": {
   "guardiao": {
    "nome": "Guardião da fila",
-   "ultima": "2026-12-20T09:03-03:00",
-   "resumo": "Rodada de domingo: 4 contas na fila até 28/12",
+   "ultima": "2026-12-27T08:50-03:00",
+   "resumo": "12 vídeos na fila; faltam Pior Pai 01-04/01 e Roça 31/12-04/01 por crédito",
    "alerta": null
   },
   "roteirista": {
    "nome": "Roteirista",
-   "ultima": "2026-12-20T09:03-03:00",
-   "resumo": "25 roteiros: Cidade 14-21, Pior Pai 12-19, Roça 12-19, Nino Regra 59",
+   "ultima": "2026-12-27T08:50-03:00",
+   "resumo": "12 roteiros: Cidade 29/12-04/01, Pior Pai 29-31/12, Roça 29-30/12",
    "alerta": null
   },
   "analista": {
@@ -68,14 +68,14 @@
   },
   "revisor": {
    "nome": "Revisor",
-   "ultima": "2026-12-20T09:03-03:00",
-   "resumo": "25 vídeos aprovados",
+   "ultima": "2026-12-27T08:50-03:00",
+   "resumo": "12 vídeos aprovados, nenhum bloqueio",
    "alerta": null
   },
   "contador": {
    "nome": "Contador de créditos",
-   "ultima": "2026-12-27T08:12-03:00",
-   "resumo": "7.002 créditos restantes",
+   "ultima": "2026-12-27T08:50-03:00",
+   "resumo": "1.116 créditos restantes (renova 22/01)",
    "alerta": null
   }
  }

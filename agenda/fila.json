@@ -4130,6 +4130,95 @@
         }
       },
       "tiktok_conta": "cidade.semregra"
+    },
+    {
+      "id": "c28-a-cama-que-encolhe",
+      "quando": "2027-01-04T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/C28-a-cama-que-encolhe.mp4",
+      "titulo": "A cama que encolhe",
+      "legenda": "Nessa cidade, a cama do casal encolhe um pouquinho a cada mentira 🛏️📏\n\nQuantos dedos a sua cama já perdeu?\n\n#nessacidade #casal #humor #animação #cidadesemregra",
+      "comentario": "Quantos dedos a sua cama já perdeu?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "cidade.semregra"
+    },
+    {
+      "id": "p20-acordei-como-o-pior-pai-ep20",
+      "quando": "2026-12-29T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/P20-acordei-como-o-pior-pai-ep20.mp4",
+      "titulo": "Acordei como o pior pai, ep. 20 (temporada 3)",
+      "legenda": "Temporada 3. Dessa vez eu acordei no corpo do MEU pai. O que sumiu quando eu tinha um ano 😶\n\nVocê deixaria ele entrar? Parte 2 amanhã.\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "Você deixaria ele entrar?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
+    },
+    {
+      "id": "p21-acordei-como-o-pior-pai-ep21",
+      "quando": "2026-12-30T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/P21-acordei-como-o-pior-pai-ep21.mp4",
+      "titulo": "Acordei como o pior pai, ep. 21 (temporada 3)",
+      "legenda": "31 cartões de aniversário que o meu pai nunca mandou. E um bilhete escondido no último 💌\n\nDe quem é a culpa? Comenta.\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "De quem é a culpa?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
+    },
+    {
+      "id": "p22-acordei-como-o-pior-pai-ep22",
+      "quando": "2026-12-31T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/P22-acordei-como-o-pior-pai-ep22.mp4",
+      "titulo": "Acordei como o pior pai, ep. 22 (temporada 3)",
+      "legenda": "Virada do ano na porta da minha mãe, no corpo do meu pai. Ela abriu 🎆\n\nEla devia ter deixado ele chegar perto? Comenta.\n\n#novela #historia #animação #pai #anonovo",
+      "comentario": "Ela devia ter deixado ele chegar perto?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
+    },
+    {
+      "id": "roca-r20",
+      "quando": "2026-12-29T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R20-na-roca-da-vo-o-copo-da-porteira-parte1.mp4",
+      "titulo": "Na roça da vó: O copo da porteira (parte 1)",
+      "legenda": "Toda noite, às três da manhã, o cachorro late pra porteira. E a vó deixa um copo d'água no mourão 🥛🌙 Parte 1\n\nNa sua família, alguém deixa alguma coisa pra quem já foi?\n\n#terror #roça #causo #vó",
+      "comentario": "Você teria escondido o copo?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "roca-r21",
+      "quando": "2026-12-30T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R21-na-roca-da-vo-o-copo-da-porteira-parte2.mp4",
+      "titulo": "Na roça da vó: O copo da porteira (parte 2, final)",
+      "legenda": "Eu levei o copo até a porteira e esperei. Às três da manhã, ele veio beber 🥛🌙 Parte 2, final\n\nVocê teria coragem de esperar na porteira?\n\n#roça #causo #vó #saudade",
+      "comentario": "Você teria coragem de esperar na porteira?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
     }
   ]
 }
