@@ -1,22 +1,52 @@
 {
  "_leia": "Ideias do dia para o @glai.ia (pesquisador automático, sem IA paga). O Produtor escreve o post a partir daqui.",
- "data": "2026-12-26",
- "atualizado": "2026-12-26T13:38-03:00",
+ "data": "2026-12-27",
+ "atualizado": "2026-12-27T14:06-03:00",
  "sugestao_do_dia": {
   "tipo": "noticia",
-  "titulo": "Como tirar o Muse do Instagram e do WhatsApp?",
+  "titulo": "Google AI Pro vs ChatGPT Plus vs Claude Pro, preços 2027",
   "formato": "carrossel 7 slides",
-  "paleta": "whatsapp",
-  "cta": "WHATS",
-  "fonte": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGEzU1M2RWFNQ1ZITjFkZmxNbnZfRi1pM0dvM2hMMXN6V1dDYzBHTll5eDVGOHluNFJRUko2WGlZbWNMZlBvSVNjNEIyRm9lcGhqUmpqMWEweWlXa1VGaDdJN1ZsZnRhQmhjNEdXdkU5dkpGYlFHOU5WLUpwNDFBVkpCT3BGck0xNHF2QXhGYS0?oc=5"
+  "paleta": "claude",
+  "cta": "PROMPT",
+  "fonte": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdUFhUXZlVnBwZ2N1TkpXTG1haF9QOHhlZEhqSmxadTJMQkhDbnlnNjFpVEZzMWZaX3g5NGk0bDFZUkI1X2hxMEo2alFEMkRLUFl3VE1kd1dXX1llNFBXLUdXOGNxZzk1d3FDWFVwX0tMMGtVTlpPVnlNeFJzUm1SZGlxb19pODhPdFJJM1dxNEFRcGFwVFc2MS1mLU1qcWow?oc=5"
  },
  "noticias": [
+  {
+   "titulo": "Google AI Pro vs ChatGPT Plus vs Claude Pro, preços 2027",
+   "fonte": "Pasquale Pillitteri",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdUFhUXZlVnBwZ2N1TkpXTG1haF9QOHhlZEhqSmxadTJMQkhDbnlnNjFpVEZzMWZaX3g5NGk0bDFZUkI1X2hxMEo2alFEMkRLUFl3VE1kd1dXX1llNFBXLUdXOGNxZzk1d3FDWFVwX0tMMGtVTlpPVnlNeFJzUm1SZGlxb19pODhPdFJJM1dxNEFRcGFwVFc2MS1mLU1qcWow?oc=5",
+   "publicado": "2026-12-26T19:36-03:00",
+   "nota": 16,
+   "temas": [
+    "claude",
+    "openai",
+    "google"
+   ],
+   "paleta": "claude",
+   "cta": "PROMPT",
+   "gancho": "Google AI Pro vs ChatGPT Plus vs Claude Pro, preços 2027. Explicado em 7 slides, sem enrolação."
+  },
+  {
+   "titulo": "Gemini lidera logs de IA de hackers norte-coreanos, à frente do ChatGPT e do Claude",
+   "fonte": "Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IRTcxRWNJZWd4aXNUUm1leFBjQVU1LVJrUTJJLS1Fa2czd01qWlpXQ0xDaEpWMVlmMmlQekU3WXdvWHZfVkZ4MjJZSHBfWHBWbkhvRUt2aG1aNmk0ZFpoV2loaDlCTnN1dW1XT3lxUjJRSDRTdHhsSGpxdF9fOVE?oc=5",
+   "publicado": "2026-12-26T14:35-03:00",
+   "nota": 16,
+   "temas": [
+    "claude",
+    "openai",
+    "google"
+   ],
+   "paleta": "claude",
+   "cta": "PROMPT",
+   "gancho": "Gemini lidera logs de IA de hackers norte-coreanos, à frente do ChatGPT e do Claude. Explicado em 7 slides, sem enrolação."
+  },
   {
    "titulo": "Como tirar o Muse do Instagram e do WhatsApp?",
    "fonte": "Canaltech",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGEzU1M2RWFNQ1ZITjFkZmxNbnZfRi1pM0dvM2hMMXN6V1dDYzBHTll5eDVGOHluNFJRUko2WGlZbWNMZlBvSVNjNEIyRm9lcGhqUmpqMWEweWlXa1VGaDdJN1ZsZnRhQmhjNEdXdkU5dkpGYlFHOU5WLUpwNDFBVkpCT3BGck0xNHF2QXhGYS0?oc=5",
    "publicado": "2026-12-26T10:00-03:00",
-   "nota": 16,
+   "nota": 14,
    "temas": [
     "whatsapp",
     "instagram",
@@ -27,40 +57,10 @@
    "gancho": "Mudou no WhatsApp: Como tirar o Muse do Instagram e do WhatsApp?. O que isso muda pro seu negócio?"
   },
   {
-   "titulo": "Veja os números que o ChatGPT, Gemini e Meta AI indicaram para ganhar o prêmio da Mega da Virada",
-   "fonte": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOb0N1bU9SWXBqVS1LSm40eTFVSUtXZ1FiVVdzS3lLS291QXh2alNmLWVNcmJGSXRWcmxYWWdBcXRRN1Z4VktZQXVfY2xObVZzeWg0TmF2dngtdUJiY0d3akRyM3JfR1luZkhuV3RXMExMN041MEFyM0VZbHJSNTFWSklfang3V2h1aEF5MXJSNVhGSG5UUHVOalc5aXJpQ1F3ZjJpeURUVFhNYmQwVFRib18wSnRSbXdYMTZqdkV3Rzh1bnhWdzFGX2tHTWdscHlOdjM4RFR1MHdKQlB2UjNZd3RPNk9nOFRIRTVTbTRQLXhzeUNvYXQycl9PdTRidTlrSmU5dG1IQmN2dmVBYVE?oc=5",
-   "publicado": "2026-12-25T13:55-03:00",
-   "nota": 14,
-   "temas": [
-    "meta",
-    "openai",
-    "google"
-   ],
-   "paleta": "meta",
-   "cta": "PROMPTS",
-   "gancho": "Veja os números que o ChatGPT, Gemini e Meta AI indicaram para ganhar o prêmio da Mega da Virada. Explicado em 7 slides, sem enrolação."
-  },
-  {
-   "titulo": "Golpes de fim de ano: loja virtual falsa, Pix falso e WhatsApp clonado, e como o comércio do Amapá pode se proteger",
-   "fonte": "ConectAmapa",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTHdVWDlENnEyVTE5WkVsWUNzSTFXV3k3dkVMNnhNbWl1TkNLYTZ5TzI5X08wN1lJYjJDTURGTm1JZXNmOXpVaXpQdUJ4TTE0Q1c3SGFWaFYwNDJLdzJMVDBQZDBnZXhIYnR4QnE1Tl9MbzF2LXF0MUNaVjdRVlhCU3c1N2RwOXJnRGZpLTFSUGFyMmU1YWJyVmdMaUtDMHJHeXBrbHg2bWxqT3ZSaGgtd0hvVVZoWEMwU1p6MU5CQWN4WTBYcHY2dms0bHl0NVhVaEhj?oc=5",
-   "publicado": "2026-12-25T12:26-03:00",
-   "nota": 13,
-   "temas": [
-    "whatsapp",
-    "negocio",
-    "golpe"
-   ],
-   "paleta": "whatsapp",
-   "cta": "WHATS",
-   "gancho": "Mudou no WhatsApp: Golpes de fim de ano: loja virtual falsa, Pix falso e WhatsApp clonado, e como o comércio do Amapá pode se proteger. O que isso muda pro seu negócio?"
-  },
-  {
-   "titulo": "Meta é denunciada por embutir IA Muse no WhatsApp e no Instagram sem opção de remoção",
-   "fonte": "Por Dentro de Tudo",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOclE4NWE3YlJ6VE1EeWRjUDlMc0hYUXdNclF0R01OcVhfX3JfSktacWxzLVZ2dnEyTkpuc2IxZGtkYVF3N1Zqb0xSdXN5eF9vTnpCS3lqRng5dEY5Z1Y1RXNoZE1vNlBLNlB1dGNpa3BRVE9VeGpLc2Vic01DcXVCRXJxendVTWlFWGN6N256VDBPY2w4d0w2eFFzMDJFUnd4cnV1YmhrcVlFbm9iakVGbEZJamdoM3FI?oc=5",
-   "publicado": "2026-12-24T23:17-03:00",
+   "titulo": "Como desconectar o Muse, assistente de IA da Meta, do Instagram e do WhatsApp",
+   "fonte": "sentidohorario.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU3ZsbElpRVBpdnRaS2dqMTZjcnNrcE9CVzd6S0hyN3ZMNkF6Wjl4SUVOYTZLQ2IwRkx3aU9BVXpiMG1aMXpMVmhRNFJUSjhFYU5vaTlqaWhCb2hBY1Fwb3NZYU03UnFrQ0NPSDRMZmhneWM5MmR3blh5d19RcTMzUjhpRVdRNXFwX1p2NWYtcFl0MFR5VnRtbU15Q0FYYmJ0V0JEOXVNUFVvUQ?oc=5",
+   "publicado": "2026-12-26T13:49-03:00",
    "nota": 13,
    "temas": [
     "whatsapp",
@@ -69,27 +69,13 @@
    ],
    "paleta": "whatsapp",
    "cta": "WHATS",
-   "gancho": "Mudou no WhatsApp: Meta é denunciada por embutir IA Muse no WhatsApp e no Instagram sem opção de remoção. O que isso muda pro seu negócio?"
+   "gancho": "Mudou no WhatsApp: Como desconectar o Muse, assistente de IA da Meta, do Instagram e do WhatsApp. O que isso muda pro seu negócio?"
   },
   {
-   "titulo": "Muse Chega Ao WhatsApp: Entenda O ícone E Como Desativar O Agente De IA",
-   "fonte": "Portal & TV Gurupi",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3JRUGFWX3dfYnc0dEtzT1dXMk5PNzl1RzFPVUtzcXhEa0NDRjVpRFVxSXR6S182YVE5Sy1pMmM0ZHdfbVNBODh4RkFEemllcGdqdlZWSUxacVpJSUFMOHNaLTBrb1BnVnlzWFBSM2xBNUlNUE91Z0gyZE1FallrNXpPS09RZVN0SFR0VUdtVnJyNXo4YmpGZFNiUUIzeV9a?oc=5",
-   "publicado": "2026-12-26T08:03-03:00",
-   "nota": 12,
-   "temas": [
-    "whatsapp",
-    "meta"
-   ],
-   "paleta": "whatsapp",
-   "cta": "WHATS",
-   "gancho": "Mudou no WhatsApp: Muse Chega Ao WhatsApp: Entenda O ícone E Como Desativar O Agente De IA. O que isso muda pro seu negócio?"
-  },
-  {
-   "titulo": "ChatGPT e Claude dão conselhos médicos perigosos sob pressão, diz estudo de Harvard",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iY0VKS3BGWHhRc3lwWUMwVDV6QTFER0lyZ2F3a1FfN3hsNDBRYVUzcU9YMW9NejFYVzhyem9NUV9fZTExalI5Q2hXOHkzdVprUzcwenI3Y0V5Qy1lUzA2MTg0MWVjcEl2VElySzdxdHAtc05OeFFlMk92QUI?oc=5",
-   "publicado": "2026-12-26T07:33-03:00",
+   "titulo": "Claude Sonnet 5.6 vs GPT-6.2 Sol: Mesmo preço, 7× a fatura",
+   "fonte": "OrcaRouter",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBveUVlUXB1ejdmY2FQVEZyNmcyMjUzZzJKQm4yWjRESExFRWlQNmRnQk05eWljOGFoeWdVdnZFdTU3Nm9CTU0tUDNrQjlJMHBrX3JhSDhkbGJmcVdZQVlCM3ExbkNvcVcwRmdRN3lncGdrTkxB?oc=5",
+   "publicado": "2026-12-27T12:47-03:00",
    "nota": 12,
    "temas": [
     "claude",
@@ -97,13 +83,41 @@
    ],
    "paleta": "claude",
    "cta": "PROMPT",
-   "gancho": "ChatGPT e Claude dão conselhos médicos perigosos sob pressão, diz estudo de Harvard. Explicado em 7 slides, sem enrolação."
+   "gancho": "Claude Sonnet 5.6 vs GPT-6.2 Sol: Mesmo preço, 7× a fatura. Explicado em 7 slides, sem enrolação."
   },
   {
-   "titulo": "Por que o WhatsApp está bloqueando outros assistentes de inteligência artificial além do Muse?",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcTVVZG1QR25HZ0QyQy13dXhBYWp5Q2ZSdmpfNU9wM19XdWttVkJIY3V1NTh2aEFWUjZGZTlCRXFCRVZmTldmUVV4RTlDTTd2TzlNUEZvOXZMZ0M5MmlBbERkMEctRURMN2tPQk9hNEc4azNROUJ3QUlLU3NCanNDdHpvWjZOQVRYUkozWW82a01iZmlfcVF4a3VkZDZ1S1d1Ry1LMF9ySTZBeGs4VjVRZzVGNXpmdWxzWFh2UmtVS1duQ0VMOENrZlE4Y05jWVU1bW4yQXVmRU1wMlRnTDJvUlk4SDBnckhTMkVjM1hPdEVHX2w2eEE?oc=5",
-   "publicado": "2026-12-26T07:30-03:00",
+   "titulo": "Claude Sonnet 5.6 vs Gemini 4 Carbon: Preço, 3D, Pontuação",
+   "fonte": "OrcaRouter",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBabkFFOG43QjIzNzJaeV9nRzlCcUdfZkstRVNFWTl5U3JReVlCS19rd3paQnMyZkVXdS1BbEszOEx1Ry1RbVBTVEVTdDMxTGlLT3NYUTFyemF0QlZqanFRdzJsQmZLRFI1a1JBZjdWMFk0elZRUkZEVDV3?oc=5",
+   "publicado": "2026-12-27T12:46-03:00",
+   "nota": 12,
+   "temas": [
+    "claude",
+    "google"
+   ],
+   "paleta": "claude",
+   "cta": "PROMPT",
+   "gancho": "Claude Sonnet 5.6 vs Gemini 4 Carbon: Preço, 3D, Pontuação. Explicado em 7 slides, sem enrolação."
+  },
+  {
+   "titulo": "Mulher vendia atestados médicos falsos pelo WhatsApp, três deles por R$ 140 no Pix, e é condenada a 22 anos de prisão por 11 falsificações",
+   "fonte": "O Antagonista",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVVHa21zdVVvWDJQOHlSUU84ZVdzQzBtSTNScjBvVGJKV2RUcVFNcjBHclRYZHRuTVRGLVRXdmR4R3dvZWVianRQX3VULWdIN1VnanpRV2s3MVJlUzlKMWxwTDVyOS1aM2RtUmg3dl96X2pjWHdlSjR0dm5xOVE1dnl3anE5UEdkUVRaSFNfeVJxS2RVYlJpVFpmWDhaaV9WTmdyUFM0bDdJemNHaURqT2hDVFpQR3BzQ0cxUFpERTU?oc=5",
+   "publicado": "2026-12-27T09:33-03:00",
+   "nota": 12,
+   "temas": [
+    "whatsapp",
+    "negocio"
+   ],
+   "paleta": "whatsapp",
+   "cta": "WHATS",
+   "gancho": "Mudou no WhatsApp: Mulher vendia atestados médicos falsos pelo WhatsApp, três deles por R$ 140 no Pix, e é condenada a 22 anos de prisão por 11 falsificações. O que isso muda pro seu negócio?"
+  },
+  {
+   "titulo": "Muse chega ao WhatsApp no Brasil e põe a IA da Meta para comparar compras e reservas",
+   "fonte": "Revista Empreende",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVk2VDlqR09wVWptQ0ZrT0pTaDJvYkl0Vk40cWFUXzJtSzBfUERUa1RRZ0VLOHRLb3o5M2pXTU5FVUJlTnc3U282MXl0V2REYU9qenNSb0tIYWd1VnJsZFA4NVlIZ3JzOTFFQVJnMnJUZWN6ZnctNGtOWlJyMnd1dHcycFJTOXdvN2ROR2xiRHZlQWZvWFNVVWdfamxqaVZ1cnZOcmRpdWdLbExZbUtsdVV3dl9oVGtn?oc=5",
+   "publicado": "2026-12-27T08:15-03:00",
    "nota": 12,
    "temas": [
     "whatsapp",
@@ -111,80 +125,74 @@
    ],
    "paleta": "whatsapp",
    "cta": "WHATS",
-   "gancho": "Mudou no WhatsApp: Por que o WhatsApp está bloqueando outros assistentes de inteligência artificial além do Muse?. O que isso muda pro seu negócio?"
+   "gancho": "Mudou no WhatsApp: Muse chega ao WhatsApp no Brasil e põe a IA da Meta para comparar compras e reservas. O que isso muda pro seu negócio?"
   },
   {
-   "titulo": "ChatGPT e Gemini cedem à pressão do paciente em seis rodadas de teste",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYndQblJWRlNpaXp4b011OE9QZnJvZkNjbVhuZUIyMGtpQWhhWlVwLVNKbHVqeTBKaVhwTlpwSGpoNkVwVFhPcUdzOEtVLXZFdkx2bWszOUZDTjYxeGVSa1dfUENMZXQxZXVYVjJoWEJFZkZuN0NUYVVTMTBkS0hyWUVLYXZFUlBFdWJTcWZJUVdvU2J5YXYxMGR6a2VETWo0LVlVek5ZaVdaamN5Ul9ZTXhSaUdzSEE?oc=5",
-   "publicado": "2026-12-26T12:05-03:00",
-   "nota": 11,
+   "titulo": "ChatGPT, Claude e seu banco: quem responde quando agentes de IA fazem pagamentos",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNi1ZWDU5WE5DR25vdGhMZFdOckxjeUQyOGQ5dUI1UGJxLUJ5ejZkYV9VZEc1TWZldmVNZUxPUXVHb2UxY3ZGRHY3em9VcFpicmV0eFRKR3lHUFZCODJXeDJnQWJHcFZDeEdpTzNBVF92ZEJzVF9zOFlCN3ZIZzBFbk93RlFKUjJLVGx6amp1ZzFsNXp2bkp3dGF6bERZVkgzOVlzaTNxdHp5RnNSR1VPQkEyWjNra2RxYjEzbmhKZndsUQ?oc=5",
+   "publicado": "2026-12-27T06:34-03:00",
+   "nota": 12,
    "temas": [
-    "openai",
-    "google"
+    "claude",
+    "openai"
    ],
-   "paleta": "openai",
-   "cta": "PROMPTS",
-   "gancho": "ChatGPT e Gemini cedem à pressão do paciente em seis rodadas de teste. Explicado em 7 slides, sem enrolação."
+   "paleta": "claude",
+   "cta": "PROMPT",
+   "gancho": "ChatGPT, Claude e seu banco: quem responde quando agentes de IA fazem pagamentos. Explicado em 7 slides, sem enrolação."
   },
   {
-   "titulo": "Muse no WhatsApp: veja como desligar a IA da Meta e proteger seus dados",
-   "fonte": "MT HOJE",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYWVIMmU4UUVsdUstTjJFU3Q2Z0Z1anNHUVhJb1BoWUV4Y1Q5TC1uV2lCNE1jQmhCR0ZjaXVSWGx4dk96c2xucnVOQk14SzlLa2k4NUVTNGZQalNDT0VxanlrVzZDaFduS19fOHpET1E2NTJ4Sk0xOHh2WVIzeXBEa1JQNno3WWhnbWdPUmZUR1dsSWozbVBzNHpYT2UxbVRVX01LZlAyQ2ZYTVB2TWNLeS1B?oc=5",
-   "publicado": "2026-12-26T07:01-03:00",
-   "nota": 11,
-   "temas": [
-    "whatsapp",
-    "meta"
-   ],
-   "paleta": "whatsapp",
-   "cta": "WHATS",
-   "gancho": "Mudou no WhatsApp: Muse no WhatsApp: veja como desligar a IA da Meta e proteger seus dados. O que isso muda pro seu negócio?"
-  },
-  {
-   "titulo": "O Muse chegou ao WhatsApp; saiba como desativar o agente de IA da Meta",
-   "fonte": "Notícias ao Minuto Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVENpRFVwT3NpOHE1MGN4dHc3Z3N4eDVCWXFRSDFraG9YLW5JVzFWY1p1V1RvUFhTcDFnRzExcEV1UEJ2WFBjTHp2aVZzdDI5X1dHTktNVFZkWE5JeGQwUi1NbzFVNlJBU3ZMRGNRdVgxSmlTT2EySWdqMUFOMUtRUWczNUxaeFF5SHF5ODlfcTVtMGhzVkwtX09OQXIyOFZpWWgtdjdHMGo3OEJqcHpXWjJmLXZjU0liM1E?oc=5",
-   "publicado": "2026-12-26T06:15-03:00",
-   "nota": 11,
+   "titulo": "Muse chega ao WhatsApp: saiba como desativar o novo agente de inteligência artificial da Meta - São Carlos",
+   "fonte": "São Carlos no Toque",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZVRRZVFkS3RJTjFkbkFidkxsZ0NUR0xTQVp6V1RHRC03SUEwWUxkRW82RnBNY0hQZXFwTk9kcm5EczNnVWpKTkpZbnlSUjdEYmlaa3Z3dzZMcDVhdnduVklUUGE5clpYN1lkNUlKVnY2aUxYbG9FQU5RWGV2ZlQ5Z25kVDZ1TkJPV2xnXzVsVzAwa1RhRXF0Zm55elJWal82WG9ZOG1BWno1eWphYkJHMGtHZnQtbUtMUEdueFRWNNIBxAFBVV95cUxQZTloQTUyb0J3dWZISl9YdDdxNDQtc1NuUUlXSjBZdkJBN0VYaUVtQWg4UU1NUldMX0VCb1VMQXFvby1Fd3ljc0ZFdThHRjBwUE9hdS1jU09HT0RDTjVtYVhUNHo2eXN0cXRENUlSb29yOWpwTkJZN3Y4bXJrM2U5d1dkakduZ21oWlBuOVRqV1NpNUY4M0pZcXhEaW9WUTVHZzIzUWc2UG1zcGxreXRfWkRsQnpVTThyaExyTGNuTVlHV21i?oc=5",
+   "publicado": "2026-12-27T05:48-03:00",
+   "nota": 12,
    "temas": [
     "whatsapp",
     "meta"
    ],
    "paleta": "whatsapp",
    "cta": "WHATS",
-   "gancho": "Mudou no WhatsApp: O Muse chegou ao WhatsApp; saiba como desativar o agente de IA da Meta. O que isso muda pro seu negócio?"
+   "gancho": "Mudou no WhatsApp: Muse chega ao WhatsApp: saiba como desativar o novo agente de inteligência artificial da Meta - São Carlos. O que isso muda pro seu negócio?"
   },
   {
-   "titulo": "WhatsApp é investigado na Índia por bloquear agentes de IA rivais do Muse",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbGFUdzBOM2gtc3pFUVVfS00xVEMtc1ptRXZjYk5vMVB3SzZzTUhtNWtfLVJYYXFLbTdVM2lMc0tNemZtbWZKcDVzeXBhaXN2SklzaTJkQ0VwQjRsa0c3N1NjV1NyTTJGQWJSc3RfWjB0eTJRRHVqMHdHa1VqcjVTTW1fWjhQcG80VWE5bHJoMVNWRU9CelU3X1kwN1ZwQThQTlNwTk5rVFVUZk83bE1FRDZEZlQwWjloWkg1elFJRG5fSXFabjlB?oc=5",
-   "publicado": "2026-12-26T06:11-03:00",
-   "nota": 11,
+   "titulo": "NVIDIA quer criar os próximos rivais do Claude e do ChatGPT",
+   "fonte": "Mundo Conectado",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWGtjbzhQQlZCWEs2YS1QamdIR2M1Z3U4X3RJckFndTk2N0lrREZ4clRvaXZlZ0dqWDRrUUxLbFVtQ053MEdZOUx3ZmsydkpVcTZUNm8weFFVaEVRNjREVWZRMmIxUTdmeE9hVlp4Z3VwUXJoU0VUWExvY1lqQUlTVUxYZ3djeE5BbWtiQVhQWlRoYTV6U1lJY2dET1M0Yzk5QTdQdzVaajZDeFRF?oc=5",
+   "publicado": "2026-12-26T22:09-03:00",
+   "nota": 12,
    "temas": [
-    "whatsapp",
-    "meta"
+    "claude",
+    "openai"
    ],
-   "paleta": "whatsapp",
-   "cta": "WHATS",
-   "gancho": "Mudou no WhatsApp: WhatsApp é investigado na Índia por bloquear agentes de IA rivais do Muse. O que isso muda pro seu negócio?"
+   "paleta": "claude",
+   "cta": "PROMPT",
+   "gancho": "NVIDIA quer criar os próximos rivais do Claude e do ChatGPT. Explicado em 7 slides, sem enrolação."
   },
   {
-   "titulo": "Claude Opus 5.6 lidera o índice de inteligência com menos da metade do custo por tarefa do Fable 5.2",
-   "fonte": "news.lavx.hu",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSkc4bTJfbmY5aEVMdkVjU1FCNVc5bDJ2VHZGZGFGNW5qS3RUbGp6VzVEMDNraDlUd1NxWE5MdDVtVWNYUGxqVG9EcHNwMkZ6emE3cUtsRDYyZHd6bGs4Y3BkbXNXN0NhTklDMEwweENqSWloOHc4RGhpdjUtbEVHLUxwT1IzbFY2d1d0N25qS1pLRXgwWlp4ZkJsb3NPODBCb3M2WmFEOWZ6aDBPSW9YQWNUNTY4Y3VvWjNpYTdVY1Vtd25oX01CQUJ0Ykt4dmVl?oc=5",
-   "publicado": "2026-12-26T01:01-03:00",
-   "nota": 11,
+   "titulo": "O recorte competitivo entre a família GPT-6 Astra, da OpenAI, e a linha Claude 5.6, da Anthropic",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSGNORHdnVVY1cHJ3VmlybDg2V2o1TXo5UGNEMUJzQzVXeWNLU2Y2NHBpQWxWSEUtSE1wckQtN0N5ZXIyUFpwa2NaUHRSc3owSzBWM0czMHZsRkJYZzhOWWx6TC01VEllanZWSnNRbHZWY2MzNEloSnRidFppTE9NQWpHTU5UVHdTWVVCT2hhQUF3M0VWQVJwajdWcGNTUmZiekJ6bC1RT0pkaU1tSVVEck1RYlQ4eDFlSmxUUHl2Y0tLQQ?oc=5",
+   "publicado": "2026-12-26T20:56-03:00",
+   "nota": 12,
    "temas": [
-    "meta",
-    "claude"
+    "claude",
+    "openai"
    ],
-   "paleta": "meta",
-   "cta": "PROMPTS",
-   "gancho": "Claude Opus 5.6 lidera o índice de inteligência com menos da metade do custo por tarefa do Fable 5.2. Explicado em 7 slides, sem enrolação."
+   "paleta": "claude",
+   "cta": "PROMPT",
+   "gancho": "O recorte competitivo entre a família GPT-6 Astra, da OpenAI, e a linha Claude 5.6, da Anthropic. Explicado em 7 slides, sem enrolação."
   }
  ],
  "pautas_evergreen": [
+  {
+   "titulo": "Robô que posta no Instagram sozinho (de graça)",
+   "pilar": "bastidor",
+   "formato": "reel",
+   "cta": "PROMPT",
+   "paleta": "neutra",
+   "gancho": "Montei com o Claude e o GitHub. Mostro o escritório dos robôs."
+  },
   {
    "titulo": "Teste: tu sabe usar IA? 5 perguntas",
    "pilar": "curiosidade",
@@ -200,14 +208,6 @@
    "cta": "PROMPTS",
    "paleta": "claude",
    "gancho": "Tira foto, manda, recebe a planilha."
-  },
-  {
-   "titulo": "Prompt pra responder avaliação negativa com educação",
-   "pilar": "ia-pratica",
-   "formato": "carrossel",
-   "cta": "PROMPTS",
-   "paleta": "claude",
-   "gancho": "Cliente reclamou no Google? Antes de responder no calor, usa isso."
   }
  ],
  "falhas": []

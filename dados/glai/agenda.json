@@ -1,16 +1,16 @@
 {
  "dias_de_fila": 7,
  "ultimo_dia": "2027-01-02",
- "pendentes": 7,
- "postados": 20,
+ "pendentes": 6,
+ "postados": 21,
  "erros": 0,
  "proximo": {
-  "titulo": "Agentes de IA fizeram um casamento virtual",
-  "quando": "2026-12-27T12:00:00-03:00",
-  "id": "glai-012-agentes-casamento-virtual"
+  "titulo": "Perguntei pra 3 IAs qual é a melhor",
+  "quando": "2026-12-27T19:00:00-03:00",
+  "id": "glai-reel-10-3-ias"
  },
  "alertas": [],
- "links_conferidos_em": "2026-12-26T13:38-03:00",
+ "links_conferidos_em": "2026-12-27T14:06-03:00",
  "_leia": "Revisão da agenda da Glai (glai/agentes/revisor_agenda.py).",
- "atualizado": "2026-12-27T11:53-03:00"
+ "atualizado": "2026-12-27T14:06-03:00"
 }
