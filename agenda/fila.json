@@ -3462,7 +3462,11 @@
       "tiktok_conta": "nino.youtube",
       "redes": {
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-27T12:05-03:00",
+          "id": "YB4AoT_3F5Y",
+          "link": "https://youtube.com/shorts/YB4AoT_3F5Y",
+          "privacidade": "public"
         }
       }
     },
@@ -3738,7 +3742,10 @@
       "legenda": "Era pra ser um experimento de otimizar chips. Os agentes de IA da OpenAI acabaram escrevendo poesia, treinando uma \"filha\" e montando um casamento virtual. A OpenAI desligou tudo.\n\nArrasta pra ver como aconteceu.\n\nVocê acha que dá pra confiar em agentes de IA trabalhando sozinhos? Comenta aqui 👇\n\nFontes: TechRepublic (21/12) e Tom's Guide (22/12/2026).\n\n#inteligenciaartificial #ia #tecnologia #noticias #curiosidades",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-27T12:05-03:00",
+          "id": "18228253555353296",
+          "link": "https://www.instagram.com/p/DhdNaIYGlii/"
         }
       }
     },
@@ -4043,7 +4050,13 @@
       "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-27T12:11-03:00",
+          "id": "6b312958937db6de364ae6cd",
+          "estado": "publishing",
+          "modo": "zernio",
+          "conta": "naroca.davo",
+          "link": null
         }
       }
     },
