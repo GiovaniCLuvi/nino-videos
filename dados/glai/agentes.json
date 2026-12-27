@@ -3,8 +3,8 @@
  "agentes": {
   "revisor": {
    "estado": "ok",
-   "resumo": "Agenda ok: 7 dia(s) de fila, próximo: Perguntei pra 3 IAs qual é a melhor",
-   "em": "2026-12-27T14:06-03:00",
+   "resumo": "Agenda ok: 7 dia(s) de fila, próximo: Saiu o Claude 5.6",
+   "em": "2026-12-27T19:59-03:00",
    "dias_de_fila": 7
   },
   "analista": {
@@ -45,5 +45,5 @@
    "fora_da_curva": 87
   }
  },
- "atualizado": "2026-12-27T14:06-03:00"
+ "atualizado": "2026-12-27T19:59-03:00"
 }
