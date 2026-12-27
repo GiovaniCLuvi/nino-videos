@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por robo/funcionarios.py. Lido pelo Escritório virtual e pelo painel.",
- "atualizado": "2026-12-27T07:21-03:00",
+ "atualizado": "2026-12-27T08:12-03:00",
  "fila": {
   "nino": {
    "nome": "Nino (A rua do Nino)",
@@ -37,15 +37,15 @@
  },
  "creditos": {
   "limite": 40000,
-  "usado": 32958,
-  "restante": 7042,
+  "usado": 32998,
+  "restante": 7002,
   "por_video": 800,
   "videos_que_cabem": 8,
-  "renova": "2027-01-14",
-  "dias_ate_renovar": 18,
-  "orcamento_por_dia": 391,
+  "renova": "2027-01-22",
+  "dias_ate_renovar": 26,
+  "orcamento_por_dia": 269,
   "nivel": "atencao",
-  "lido_em": "2026-12-20T08:37:00-03:00"
+  "lido_em": "2026-12-27T08:15:00-03:00"
  },
  "agentes": {
   "guardiao": {
@@ -62,8 +62,8 @@
   },
   "analista": {
    "nome": "Analista",
-   "ultima": "2026-12-20T09:03-03:00",
-   "resumo": "Semana 14-20/12 em aprendizados.md",
+   "ultima": "2026-12-27T08:12-03:00",
+   "resumo": "Semana 21-27/12 em aprendizados.md",
    "alerta": null
   },
   "revisor": {
@@ -74,8 +74,8 @@
   },
   "contador": {
    "nome": "Contador de créditos",
-   "ultima": "2026-12-20T09:03-03:00",
-   "resumo": "7.042 créditos restantes, renova 14/01",
+   "ultima": "2026-12-27T08:12-03:00",
+   "resumo": "7.002 créditos restantes",
    "alerta": null
   }
  }
