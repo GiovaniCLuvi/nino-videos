@@ -1,57 +1,49 @@
 {
-  "data": "2026-12-27",
-  "atualizado": "2026-12-27T07:58:00-03:00",
-  "arquivo": "tendencias/2026-12-27.md",
-  "temas": [
-    {
-      "conta": "nino",
-      "nota": 6,
-      "titulo": "Todo mundo dormiu depois do pavê",
-      "gancho": "Depois do pavê da tia, a família inteira apagou. Menos eu, que fingi que comi.",
-      "fonte": "https://www.tiktok.com/@signalost0/video/7722530458914852129"
-    },
-    {
-      "conta": "cidade.semregra",
-      "nota": 5,
-      "titulo": "O Google disse que eu morri",
-      "gancho": "Nessa cidade, o que o Google diz vale como cartório. Hoje ele disse que eu morri.",
-      "fonte": "https://quenty.com.br/resumo/26-dezembro-2026/mc-loma-esta-viva-boato-de-morte-no-natal-viraliza-apos-erro-do-google-e-vai-ao-top-3-do-twitter"
-    },
-    {
-      "conta": "nino",
-      "nota": 4,
-      "titulo": "A ceia vai até você",
-      "gancho": "O meu pai dirigiu o ônibus a noite toda. A ceia foi atrás dele.",
-      "fonte": "https://quenty.com.br/resumo/26-dezembro-2026/esposa-de-motorista-monta-ceia-de-natal-dentro-do-onibus-de-trabalho-do-marido-e-video-viraliza-na-internet"
-    },
-    {
-      "conta": "cidade.semregra",
-      "nota": 3,
-      "titulo": "O boneco da janela",
-      "gancho": "Nessa cidade, todo casal tem um boneco na janela que mostra como vai o casamento.",
-      "fonte": "https://quenty.com.br/resumo/26-dezembro-2026/bonecas-na-janela-para-espantar-passaros-fritam-ao-sol-e-viram-piada-em-onda-de-calor-no-brasil"
-    },
-    {
-      "conta": "nino",
-      "nota": 2,
-      "titulo": "A carta de quem já foi",
-      "gancho": "O vô morreu faz um ano. Ontem chegou uma carta dele.",
-      "fonte": "https://www.tiktok.com/@elsewhentheory/video/7722247365142433076"
-    },
-    {
-      "conta": "cidade.semregra",
-      "nota": 1,
-      "titulo": "O narrador da briga",
-      "gancho": "Nessa cidade, toda briga de casal tem um narrador oficial.",
-      "fonte": "https://quenty.com.br/resumo/26-dezembro-2026/guarda-de-carapicuiba-narra-perseguicao-a-moto-e-grita-vai-cair-gordao-video-viraliza-e-divide-opinioes"
-    }
-  ],
-  "roteirista": {
-    "data": "2026-12-27",
-    "escritos": [
-      "Cidade C22-C28 (29/12 a 04/01)",
-      "Pior Pai P20-P22 temporada 3 (29 a 31/12)",
-      "Roça R20-R21 O copo da porteira (29 e 30/12)"
-    ]
+ "data": "2026-12-28",
+ "atualizado": "2026-12-28T08:02:00-03:00",
+ "arquivo": "tendencias/2026-12-28.md",
+ "temas": [
+  {
+   "conta": "nino",
+   "nota": 6,
+   "titulo": "O meu irmão já nasceu sabendo tudo",
+   "gancho": "O meu irmão nasceu ontem e já corrigiu a minha tabuada.",
+   "fonte": "https://www.tiktok.com/@story.king1234/video/7723097135637384462"
+  },
+  {
+   "conta": "cidade.semregra",
+   "nota": 5,
+   "titulo": "Tudo volta do jeito que você deu",
+   "gancho": "Nessa cidade, tudo volta do jeito que você deu. Ela jogou o anel no chão.",
+   "fonte": "https://quenty.com.br/resumo/27-dezembro-2026/cliente-joga-dinheiro-no-chao-para-pagar-a-conta-e-garcom-devolve-o-troco-do-mesmo-jeito-video-viraliza-e-divide"
+  },
+  {
+   "conta": "nino",
+   "nota": 4,
+   "titulo": "Quem levanta a parede manda na casa",
+   "gancho": "A minha vó assentou o piso da sala sozinha. Agora a casa é dela.",
+   "fonte": "https://quenty.com.br/resumo/27-dezembro-2026/vovo-da-obra-aos-71-anos-alaide-assenta-piso-e-faz-massa-sozinha-em-video-de-neto-com-256-milhoes-de-views"
+  },
+  {
+   "conta": "cidade.semregra",
+   "nota": 3,
+   "titulo": "A Defesa Civil avisa antes da briga",
+   "gancho": "Nessa cidade, a Defesa Civil manda alerta antes da briga do casal.",
+   "fonte": "https://quenty.com.br/resumo/27-dezembro-2026/redemoinho-no-mar-tempestade-de-areia-e-mar-invadindo-a-orla-em-sc-viram-piada-nacional"
+  },
+  {
+   "conta": "nino",
+   "nota": 2,
+   "titulo": "Quem come o prato do vô",
+   "gancho": "Toda noite a vó serve o prato do vô. E toda manhã o prato está vazio.",
+   "fonte": "https://www.tiktok.com/@gilgamesh5317/video/7722813353416051990"
+  },
+  {
+   "conta": "cidade.semregra",
+   "nota": 1,
+   "titulo": "A assistente ganhou um rosto",
+   "gancho": "Nessa cidade, a assistente do celular ganhou um rosto. E é o rosto da vizinha.",
+   "fonte": "https://quenty.com.br/resumo/27-dezembro-2026/el-gato-cria-o-rosto-do-claude-para-as-lives-e-a-internet-pergunta-se-o-calor-das-10-da-noite-e-culpa-da-ia"
   }
+ ]
 }
