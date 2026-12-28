@@ -1,10 +1,10 @@
 {
  "_leia": "Gerado por robo/funcionarios.py. Lido pelo Escritório virtual e pelo painel.",
- "atualizado": "2026-12-28T07:22-03:00",
+ "atualizado": "2026-12-28T17:54-03:00",
  "fila": {
   "nino": {
    "nome": "Nino (A rua do Nino)",
-   "posts_pendentes": 15,
+   "posts_pendentes": 14,
    "dias_cobertos": 10,
    "ultimo_dia": "2027-01-06",
    "precisa_produzir": 0,
