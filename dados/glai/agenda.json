@@ -1,16 +1,16 @@
 {
  "dias_de_fila": 6,
  "ultimo_dia": "2027-01-02",
- "pendentes": 5,
- "postados": 22,
+ "pendentes": 4,
+ "postados": 23,
  "erros": 0,
  "proximo": {
-  "titulo": "Saiu o Claude 5.6",
-  "quando": "2026-12-28T12:00:00-03:00",
-  "id": "glai-013-claude-5-6"
+  "titulo": "O Brasil usa mais IA que o mundo",
+  "quando": "2026-12-29T12:00:00-03:00",
+  "id": "glai-014-brasil-usa-mais-ia"
  },
  "alertas": [],
  "links_conferidos_em": "2026-12-27T14:06-03:00",
  "_leia": "Revisão da agenda da Glai (glai/agentes/revisor_agenda.py).",
- "atualizado": "2026-12-28T07:33-03:00"
+ "atualizado": "2026-12-28T18:06-03:00"
 }
