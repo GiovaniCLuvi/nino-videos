@@ -3,9 +3,9 @@
  "agentes": {
   "revisor": {
    "estado": "ok",
-   "resumo": "Agenda ok: 7 dia(s) de fila, próximo: Saiu o Claude 5.6",
-   "em": "2026-12-27T19:59-03:00",
-   "dias_de_fila": 7
+   "resumo": "Agenda ok: 6 dia(s) de fila, próximo: Saiu o Claude 5.6",
+   "em": "2026-12-28T07:33-03:00",
+   "dias_de_fila": 6
   },
   "analista": {
    "estado": "trabalhou",
@@ -45,5 +45,5 @@
    "fora_da_curva": 87
   }
  },
- "atualizado": "2026-12-27T19:59-03:00"
+ "atualizado": "2026-12-28T07:33-03:00"
 }
