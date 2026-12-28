@@ -2956,7 +2956,13 @@
       "comentario": "A, rasgava o contrato, ou B, cumpria a promessa?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-28T18:19-03:00",
+          "id": "6b32cef34f6281b4b3a2ae62",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": "https://www.tiktok.com/@cidade.semregra/video/7724463826699078932"
         }
       },
       "tiktok_conta": "cidade.semregra"
@@ -3075,13 +3081,27 @@
       "comentario": "Que ano você devolvia? 📦",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-28T18:19-03:00",
+          "id": "18197734741410052",
+          "link": "https://www.instagram.com/reel/DhgbWgHBYRq/",
+          "obs": "já estava postado (trava contra duplicado)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-28T18:19-03:00",
+          "id": "6b32cf4d7bff9bd148ca37e1",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": "https://www.tiktok.com/@nino.historia/video/7724464179662376199"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-28T18:19-03:00",
+          "id": "ewOf5Ef2P_4",
+          "link": "https://youtube.com/shorts/ewOf5Ef2P_4",
+          "obs": "já estava postado (trava contra duplicado)"
         }
       }
     },
@@ -3178,7 +3198,13 @@
       "comentario": "Quer a temporada 3? Sim ou não?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-28T18:19-03:00",
+          "id": "6b32cf617bff9bd148ca385a",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": "https://www.tiktok.com/@opiorpai.darua/video/7724464292166110482"
         }
       },
       "tiktok_conta": "opiorpai.darua",
