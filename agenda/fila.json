@@ -2173,13 +2173,27 @@
       "comentario": "Quando foi a última vez que você disse \"eu te amo\" pro seu pai?",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-29T18:07-03:00",
+          "id": "17934311703203036",
+          "link": "https://www.instagram.com/reel/DhjAOqGhszb/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-29T18:11-03:00",
+          "id": "6b3420fb566829a9b86e5599",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": "https://www.tiktok.com/@nino.historia/video/7724835517824519476"
         },
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-29T18:11-03:00",
+          "id": "023NEtCpcAU",
+          "link": "https://youtube.com/shorts/023NEtCpcAU",
+          "privacidade": "public"
         }
       }
     },
@@ -4195,7 +4209,13 @@
       "comentario": "Você chamava a ex pra provar que tá vivo, ou ficava morto?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-29T18:11-03:00",
+          "id": "6b3421e8ce5465193abbe91d",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       },
       "tiktok_conta": "cidade.semregra"
@@ -4293,7 +4313,13 @@
       "comentario": "Você deixaria ele entrar?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-29T18:15-03:00",
+          "id": "6b3421f756324d9a34107110",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": "https://www.tiktok.com/@opiorpai.darua/video/7724836605873097990"
         }
       },
       "tiktok_conta": "opiorpai.darua",
