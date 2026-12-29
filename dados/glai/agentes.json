@@ -3,14 +3,14 @@
  "agentes": {
   "revisor": {
    "estado": "ok",
-   "resumo": "Agenda ok: 5 dia(s) de fila, próximo: O Brasil usa mais IA que o mundo",
-   "em": "2026-12-29T00:40-03:00",
+   "resumo": "Agenda ok: 5 dia(s) de fila, próximo: A sua IA conversa com a IA dos seus amigos",
+   "em": "2026-12-29T15:18-03:00",
    "dias_de_fila": 5
   },
   "analista": {
    "estado": "trabalhou",
-   "resumo": "4 seguidores, +0 em 7 dias. Melhor post: Reel 23h47",
-   "em": "2026-12-21T13:56-03:00"
+   "resumo": "4 seguidores, +0 em 7 dias. Melhor post: Agentes de IA fizeram um casamento virtu",
+   "em": "2026-12-29T15:17-03:00"
   },
   "dm": {
    "estado": "pausado",
@@ -26,8 +26,8 @@
   },
   "pesquisador": {
    "estado": "trabalhou",
-   "resumo": "Melhor do dia: Google AI Pro vs ChatGPT Plus vs Claude Pro, preços 2027",
-   "em": "2026-12-27T14:06-03:00",
+   "resumo": "Melhor do dia: ChatGPT, Gemini, Claude ou Copilot: qual IA usar em cada tarefa do seu",
+   "em": "2026-12-29T15:17-03:00",
    "noticias": 12
   },
   "radar": {
@@ -39,11 +39,11 @@
   },
   "observador": {
    "estado": "trabalhou",
-   "resumo": "Li 309 posts de 13 perfis; 87 fora da curva. Top: reel de @kadubaracho (37.38x o normal)",
-   "em": "2026-12-27T14:06-03:00",
+   "resumo": "Li 307 posts de 13 perfis; 79 fora da curva. Top: reel de @kadubaracho (19.25x o normal)",
+   "em": "2026-12-29T15:18-03:00",
    "perfis": 13,
-   "fora_da_curva": 87
+   "fora_da_curva": 79
   }
  },
- "atualizado": "2026-12-29T00:40-03:00"
+ "atualizado": "2026-12-29T15:18-03:00"
 }

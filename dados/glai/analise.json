@@ -103,10 +103,45 @@
   [
    "2026-12-27",
    4
+  ],
+  [
+   "2026-12-28",
+   4
+  ],
+  [
+   "2026-12-28",
+   4
+  ],
+  [
+   "2026-12-29",
+   4
+  ],
+  [
+   "2026-12-29",
+   4
   ]
  ],
- "posts": 26,
+ "posts": 30,
  "melhores": [
+  {
+   "titulo": "Agentes de IA fizeram um casamento virtual",
+   "data": "2026-12-27T15:05:54+0000",
+   "link": "https://www.instagram.com/p/DhdNaIYGlii/",
+   "formato": "carrossel",
+   "pilar": "",
+   "cta": "",
+   "alcance": 1,
+   "views": 4,
+   "curtidas": 1,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "seguidores_ganhos": null,
+   "taxa_salvar": 0.0,
+   "taxa_enviar": 0.0,
+   "taxa_curtir": 1.0,
+   "nota": 1.0
+  },
   {
    "titulo": "Reel 23h47",
    "data": "2026-12-20T15:06:22+0000",
@@ -144,25 +179,6 @@
    "taxa_enviar": 0.0,
    "taxa_curtir": 1.0,
    "nota": 1.0
-  },
-  {
-   "titulo": "5 coisas pra pedir pra IA",
-   "data": "2026-12-22T15:08:41+0000",
-   "link": "https://www.instagram.com/p/DhQVu-Imt8b/",
-   "formato": "carrossel",
-   "pilar": "",
-   "cta": "PROMPTS",
-   "alcance": 2,
-   "views": 14,
-   "curtidas": 1,
-   "comentarios": 0,
-   "salvos": 0,
-   "envios": 0,
-   "seguidores_ganhos": null,
-   "taxa_salvar": 0.0,
-   "taxa_enviar": 0.0,
-   "taxa_curtir": 0.5,
-   "nota": 0.5
   }
  ],
  "piores": [
@@ -226,15 +242,15 @@
  ],
  "grupos": {
   "formato": {
-   "reel": {
-    "posts": 10,
-    "alcance_medio": 2,
-    "nota_media": 0.1167
-   },
    "carrossel": {
-    "posts": 16,
-    "alcance_medio": 18,
-    "nota_media": 0.1626
+    "posts": 19,
+    "alcance_medio": 15,
+    "nota_media": 0.2159
+   },
+   "reel": {
+    "posts": 11,
+    "alcance_medio": 2,
+    "nota_media": 0.1364
    }
   },
   "pilar": {},
@@ -267,10 +283,10 @@
   }
  },
  "recomendacoes": [
-  "No formato, 'carrossel' está indo melhor que 'reel' (16 x 10 posts). Faz mais 'carrossel'."
+  "No formato, 'carrossel' está indo melhor que 'reel' (19 x 11 posts). Faz mais 'carrossel'."
  ],
  "comentarios_total": 1,
  "_leia": "Análise diária do @glai.ia (gerada por glai/agentes/analista.py).",
- "atualizado": "2026-12-27T14:06-03:00",
- "metricas_de": "2026-12-27T07:18-03:00"
+ "atualizado": "2026-12-29T15:17-03:00",
+ "metricas_de": "2026-12-29T15:04-03:00"
 }

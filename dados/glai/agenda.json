@@ -1,16 +1,16 @@
 {
  "dias_de_fila": 5,
  "ultimo_dia": "2027-01-02",
- "pendentes": 4,
- "postados": 23,
+ "pendentes": 3,
+ "postados": 24,
  "erros": 0,
  "proximo": {
-  "titulo": "O Brasil usa mais IA que o mundo",
-  "quando": "2026-12-29T12:00:00-03:00",
-  "id": "glai-014-brasil-usa-mais-ia"
+  "titulo": "A sua IA conversa com a IA dos seus amigos",
+  "quando": "2026-12-30T12:00:00-03:00",
+  "id": "glai-015-muse-network"
  },
  "alertas": [],
- "links_conferidos_em": "2026-12-27T14:06-03:00",
+ "links_conferidos_em": "2026-12-29T15:18-03:00",
  "_leia": "Revisão da agenda da Glai (glai/agentes/revisor_agenda.py).",
- "atualizado": "2026-12-29T00:40-03:00"
+ "atualizado": "2026-12-29T15:18-03:00"
 }
