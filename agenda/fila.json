@@ -3998,7 +3998,11 @@
       "tiktok_conta": "nino.youtube",
       "redes": {
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-29T15:14-03:00",
+          "id": "vyPMmzZDtmI",
+          "link": "https://youtube.com/shorts/vyPMmzZDtmI",
+          "privacidade": "public"
         }
       }
     },
