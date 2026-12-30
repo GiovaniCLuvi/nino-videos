@@ -3,8 +3,8 @@
  "agentes": {
   "revisor": {
    "estado": "ok",
-   "resumo": "Agenda ok: 4 dia(s) de fila, próximo: A sua IA conversa com a IA dos seus amigos",
-   "em": "2026-12-30T04:27-03:00",
+   "resumo": "Agenda ok: 4 dia(s) de fila, próximo: 3 metas de 2027 que a IA te ajuda a cumprir",
+   "em": "2026-12-30T12:33-03:00",
    "dias_de_fila": 4
   },
   "analista": {
@@ -45,5 +45,5 @@
    "fora_da_curva": 79
   }
  },
- "atualizado": "2026-12-30T04:27-03:00"
+ "atualizado": "2026-12-30T12:33-03:00"
 }

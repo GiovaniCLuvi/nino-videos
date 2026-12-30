@@ -1,16 +1,16 @@
 {
  "dias_de_fila": 4,
  "ultimo_dia": "2027-01-02",
- "pendentes": 3,
- "postados": 24,
+ "pendentes": 2,
+ "postados": 25,
  "erros": 0,
  "proximo": {
-  "titulo": "A sua IA conversa com a IA dos seus amigos",
-  "quando": "2026-12-30T12:00:00-03:00",
-  "id": "glai-015-muse-network"
+  "titulo": "3 metas de 2027 que a IA te ajuda a cumprir",
+  "quando": "2026-12-31T12:00:00-03:00",
+  "id": "glai-016-metas-2027-com-ia"
  },
  "alertas": [],
  "links_conferidos_em": "2026-12-29T15:18-03:00",
  "_leia": "Revisão da agenda da Glai (glai/agentes/revisor_agenda.py).",
- "atualizado": "2026-12-30T04:27-03:00"
+ "atualizado": "2026-12-30T12:33-03:00"
 }
