@@ -1,22 +1,67 @@
 {
  "_leia": "Ideias do dia para o @glai.ia (pesquisador automático, sem IA paga). O Produtor escreve o post a partir daqui.",
- "data": "2026-12-29",
- "atualizado": "2026-12-29T15:17-03:00",
+ "data": "2026-12-30",
+ "atualizado": "2026-12-30T14:59-03:00",
  "sugestao_do_dia": {
   "tipo": "noticia",
-  "titulo": "ChatGPT, Gemini, Claude ou Copilot: qual IA usar em cada tarefa do seu dia de trabalho",
+  "titulo": "VEJA OS NÚMEROS SUGERIDOS PELO CHATGPT, GEMINI E CLAUDE PARA A MEGA DA VIRADA",
   "formato": "carrossel 7 slides",
   "paleta": "claude",
   "cta": "PROMPT",
-  "fonte": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONWlrUnRqYXUtTUg4cVFaVXFYYldhREJmaFFwWWZJNHZtNXVMQVlfbnIzM2V5UkNENndfQmtsbG4wYkY5OE9vd2F1N3pEYTFlSDQzX1I4akNsekZDbF9yVXctVlZwT2xCM1ZlNG9MR280czRiR244VG1NUk5HNm9kT3dtY3NoRk5UbWM3ckVwWFhNcGt1VUFPODctNDZ4bFNsXzRlQk83NEZaQmluNHNJYXlzRzFPcTlJU1owQ0hJNzJ0N3kw?oc=5"
+  "fonte": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2J4Y0N1ZWwxTWl1WVJ3VzBqMVlZcTNOLVB1RldGcEJnTTgzcjdpZzF0dC1hXzFXTkdfVXgtVmN4SGNMVEkyRTRLRUZjcy1OX0RRY1ZZYTc1bmdUN1gySzc4SjR6T0RITHFZbmtjLXZ5MW1VakdZVmdiajhMUzZfbU9mYy1RSkt4cEVNNlV2dTlTNHVaS29GeVo0Mll4TTAyY0pGcVctTGRfYnBINGo5SjFhUTRpVF9YaTk1b1JMcjVxQQ?oc=5"
  },
  "noticias": [
+  {
+   "titulo": "VEJA OS NÚMEROS SUGERIDOS PELO CHATGPT, GEMINI E CLAUDE PARA A MEGA DA VIRADA",
+   "fonte": "PORTAL CAMPO BELO",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2J4Y0N1ZWwxTWl1WVJ3VzBqMVlZcTNOLVB1RldGcEJnTTgzcjdpZzF0dC1hXzFXTkdfVXgtVmN4SGNMVEkyRTRLRUZjcy1OX0RRY1ZZYTc1bmdUN1gySzc4SjR6T0RITHFZbmtjLXZ5MW1VakdZVmdiajhMUzZfbU9mYy1RSkt4cEVNNlV2dTlTNHVaS29GeVo0Mll4TTAyY0pGcVctTGRfYnBINGo5SjFhUTRpVF9YaTk1b1JMcjVxQQ?oc=5",
+   "publicado": "2026-12-30T14:38-03:00",
+   "nota": 16,
+   "temas": [
+    "claude",
+    "openai",
+    "google"
+   ],
+   "paleta": "claude",
+   "cta": "PROMPT",
+   "gancho": "VEJA OS NÚMEROS SUGERIDOS PELO CHATGPT, GEMINI E CLAUDE PARA A MEGA DA VIRADA. Explicado em 7 slides, sem enrolação."
+  },
+  {
+   "titulo": "Como tirar o Muse do WhatsApp e do Instagram? Apagar o aplicativo não encerra o acesso, e cada rede tem um caminho para desconectar",
+   "fonte": "Super Rádio Tupi",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV0pUdi1DQ1Bac1drSDdJbUpfT0pqY1kybHoxQ0FzenFqWlJ5Qy1wMzFyWXBxQ0VSTjdQS2hSUVZ4VHN2WnJMclBHUnVENm5EaTg0VWFFWFVqYmRtUGlTWVkyd0FTX1plSkprY1VJa0NXYnNCYlBsUDQxVzMxeWpTaTJrNUZycGhQUGdSd0c2eGZ5WmMyLUdRRUJ2TQ?oc=5",
+   "publicado": "2026-12-30T04:10-03:00",
+   "nota": 16,
+   "temas": [
+    "whatsapp",
+    "instagram",
+    "meta"
+   ],
+   "paleta": "whatsapp",
+   "cta": "WHATS",
+   "gancho": "Mudou no WhatsApp: Como tirar o Muse do WhatsApp e do Instagram? Apagar o aplicativo não encerra o acesso, e cada rede tem um caminho para desconectar. O que isso muda pro seu negócio?"
+  },
+  {
+   "titulo": "Cuidado com falha grave no WhatsApp: Golpistas podem invadir qualquer grupo fechado e enviar golpes — falha já tem quase 1 ano e Meta não resolve",
+   "fonte": "Seletronic",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2bGJaVWI2ZElEMUxtbURranVyU0dScW9JdEVTNlp6Y1N0aklvUXlIVWYtRFFLeDd3THFpTlRRY1ZsTWZvcTV0RWxOTDlLS1ZqamhCRENYcjdEVFNibmRHOGE1UjhWUklKZlI1YzIzTQ?oc=5",
+   "publicado": "2026-12-29T16:18-03:00",
+   "nota": 14,
+   "temas": [
+    "whatsapp",
+    "meta",
+    "golpe"
+   ],
+   "paleta": "whatsapp",
+   "cta": "WHATS",
+   "gancho": "Mudou no WhatsApp: Cuidado com falha grave no WhatsApp: Golpistas podem invadir qualquer grupo fechado e enviar golpes — falha já tem quase 1 ano e Meta não resolve. O que isso muda pro seu negócio?"
+  },
   {
    "titulo": "ChatGPT, Gemini, Claude ou Copilot: qual IA usar em cada tarefa do seu dia de trabalho",
    "fonte": "Exame",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONWlrUnRqYXUtTUg4cVFaVXFYYldhREJmaFFwWWZJNHZtNXVMQVlfbnIzM2V5UkNENndfQmtsbG4wYkY5OE9vd2F1N3pEYTFlSDQzX1I4akNsekZDbF9yVXctVlZwT2xCM1ZlNG9MR280czRiR244VG1NUk5HNm9kT3dtY3NoRk5UbWM3ckVwWFhNcGt1VUFPODctNDZ4bFNsXzRlQk83NEZaQmluNHNJYXlzRzFPcTlJU1owQ0hJNzJ0N3kw?oc=5",
    "publicado": "2026-12-29T13:03-03:00",
-   "nota": 16,
+   "nota": 14,
    "temas": [
     "claude",
     "openai",
@@ -31,7 +76,7 @@
    "fonte": "Folha Vitória",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOblJmQlBsaVEwMXhCX3V5ZDZ2bmEwSjNpQm9qR1J6UWVKdkNxdDlRN0pTVHVQM05rZHB2OXZGWjJudG9MMDFxZTY5ektKX1ZjRkkteGZ5Nk5iZ0JNQmZtR3o2NnRLeno3RGFKbl81eERiS0c5UjZaR1RQQzhqZTdsMy0xbDBDZ3REUmFkYnV6SVAxX3c5?oc=5",
    "publicado": "2026-12-29T12:02-03:00",
-   "nota": 16,
+   "nota": 14,
    "temas": [
     "whatsapp",
     "instagram",
@@ -42,55 +87,66 @@
    "gancho": "Mudou no WhatsApp: Como tirar o Muse do WhatsApp e do Instagram? Veja o que dá para desativar e o que a Meta não deixa. O que isso muda pro seu negócio?"
   },
   {
-   "titulo": "Caveo conecta conta PJ e contabilidade a assistentes de IA como ChatGPT, Claude e Gemini via protocolo MCP",
-   "fonte": "Startupi",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMGRUSGhMY2VKNjBNTFB2d3JTNmdyR1NaejdpQWJWTjRycTc2eTU2QkUtajNuLUsxQV9Cckt4cDRocmEyblJIUWhLSTVLVng2bjY2b1ZBWGJsaTNwbXZ1M1l4VHIyd29fN0hvcy1yUEhsZFkxWVhkRVF2dzRXZFhUZDF6amtEbWc?oc=5",
-   "publicado": "2026-12-29T04:57-03:00",
-   "nota": 16,
+   "titulo": "WhatsApp Business vai perder funções de vendas; veja o que muda no app",
+   "fonte": "TechTudo",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQkdMSmFENU5aVzZKSkoxYTlvcGlpcnZReC14U3ZlTHRKLUZ1eG9lRnc2QWtLbkF2N3NqbHhqMjZ1WW9ZT042VDZHQm1XVklEbXJMejJTTWhiQ3BSanVEMWs2N1I1SGFoRnAycEhFdlFiQXY0am5GNnBQVnZBZVhrVUdaM09qYVVZcmNRMHpPeDd4Y0xCemZBNi05R1pxcG9XZ2FoRm9TbnNYMmgza3dZUWtLM01WT3JiN3R1NmVIcUtXSTAzLUHSAdQBQVVfeXFMUF9QLVFoOVVSVHJScENDa2o2a29vOWVZc0F6bGlXeVMtSU5TT1RKMU5qRTUyZHJCZnV6b0QxOXFKenhyLXpqenEyMEJXWnFraWhpZ29CMkI2X0x0ejlLcWUxaTVuM1Y0MzFQUlBKMjZKME9ia3B5TFI1RFZ5TWFSTkExR3lfOGV1aEVrZ2pETE1udUlkSTEwdERHVmszYXVndHA5ZzZDUGlHVHI5X0xOQkF5MGFrSDZiN2poZlJkdF83VzF3ZVJYQlFUTmU0VEFoR1NjNkc?oc=5",
+   "publicado": "2026-12-30T11:18-03:00",
+   "nota": 13,
    "temas": [
-    "claude",
-    "openai",
-    "google"
+    "whatsapp",
+    "negocio"
    ],
-   "paleta": "claude",
-   "cta": "PROMPT",
-   "gancho": "Caveo conecta conta PJ e contabilidade a assistentes de IA como ChatGPT, Claude e Gemini via protocolo MCP. Explicado em 7 slides, sem enrolação."
+   "paleta": "whatsapp",
+   "cta": "WHATS",
+   "gancho": "Mudou no WhatsApp: WhatsApp Business vai perder funções de vendas; veja o que muda no app. O que isso muda pro seu negócio?"
   },
   {
-   "titulo": "Pesquisa testa ChatGPT, Gemini e Claude e encontra falhas em conselhos médicos",
-   "fonte": "Fast Company Brasil",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzQwd0ZoTnZuUzZCc2JjbHhQZjd5bTlnM2VPMWNEYzVwQXdJOG1DMjl3aENSSWZxR2g5ZEsteWxNVGJoUnBOV0czdmpHbUJ4SEpmM2xlMEdnZS1NWkpGdnZZTkpXa09rT0ZCeklDYWlzcFRGMUhjR3ZlZTFQR1hPckVNY0c3TGh0cFVXdlotd08wSGhCMWQ2cFBxUllrazg3MlMxRzcxOA?oc=5",
-   "publicado": "2026-12-28T15:22-03:00",
-   "nota": 16,
+   "titulo": "Juceb lança central de atendimento pelo WhatsApp; veja como funciona",
+   "fonte": "A TARDE",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPME9JZm1Qa19oV0dqY3lxc19LYk5QX1Z3LWlFTWZlTnJyUmFiblcwdmJSdjdYY2V3Y2RVcjF4bWltTVlhVmFvZnZ3M3lHa0N4NkhROFRDNFAyU2tQOEI2OWxSLWVvbW85d0RtZTk3RUZ4WHhiVUZmWEt5RUtDblFKLTc5dThoNEF3bElsaEtuaXNxaGxPRUk5S1Q5YUU3VkthSTI3LVN30gGuAUFVX3lxTE1udzlSSXNwajQ2bE56UXFxRDhyVmpfbFh4TDNYNjJSNXFLeURtR21DUlFvNkVGcmxMQ3BzS1NYTERIQlNxS1lEdk9scURBMlBNLWZlcWJERURVMUd5QzFKMnNkamdiUWxDVUExY3duNnJpb1dZUGNnTkpkZm9MYUtORWdaWkNFSjJ3SnBaQlF0TTFDSmRXdTdTNkNZUTRZbk13TVJpdWdDZzRVM18tUQ?oc=5",
+   "publicado": "2026-12-29T20:27-03:00",
+   "nota": 13,
    "temas": [
-    "claude",
-    "openai",
-    "google"
+    "whatsapp",
+    "negocio"
    ],
-   "paleta": "claude",
-   "cta": "PROMPT",
-   "gancho": "Pesquisa testa ChatGPT, Gemini e Claude e encontra falhas em conselhos médicos. Explicado em 7 slides, sem enrolação."
+   "paleta": "whatsapp",
+   "cta": "WHATS",
+   "gancho": "Mudou no WhatsApp: Juceb lança central de atendimento pelo WhatsApp; veja como funciona. O que isso muda pro seu negócio?"
   },
   {
-   "titulo": "Mega da Virada 2026/2027: veja palpites do ChatGPT, Gemini e Claude para ganhar R$ 1 bilhão",
-   "fonte": "Ache Concursos",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXlxamhwWUh5d2s5aWs0STIwaTM1TzJRck1sRzA2bUY4U2wzZEdVQkFsTFZ4Zi1SOVhjb2Z0MThhb2pKQ0ZXanVVSmNLWkQ3WDRLQTNMdHlscHM0UXY4bnhTOFY0SDJZRm5Za2lpa21jRVpudEl3ZG9XaC11VzZLWFYwSHpJdm91MS0wOVFzS0VuRXlONXNiUmx0MlFQV3g4bnhtWXJ3?oc=5",
-   "publicado": "2026-12-28T09:46-03:00",
-   "nota": 14,
+   "titulo": "Lojas MM faz 40% das vendas pelo WhatsApp",
+   "fonte": "allconnected.media",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nXzNCZzVtOXRQYnZ3eENMY0RpUVk0RFViQWFBdVoxUnFvWDhTd0xvMU1oYkx2aWllNksxV3NfSGxSZ3AwVUwzWjJQaGtrUnVUWGVVR29pdmZCb3YwOUJQcDZlMjBQNnBwT1F6UVlpbVZQVEp0ekJR?oc=5",
+   "publicado": "2026-12-30T12:10-03:00",
+   "nota": 12,
    "temas": [
-    "claude",
-    "openai",
-    "google"
+    "whatsapp",
+    "negocio"
    ],
-   "paleta": "claude",
-   "cta": "PROMPT",
-   "gancho": "Mega da Virada 2026/2027: veja palpites do ChatGPT, Gemini e Claude para ganhar R$ 1 bilhão. Explicado em 7 slides, sem enrolação."
+   "paleta": "whatsapp",
+   "cta": "WHATS",
+   "gancho": "Mudou no WhatsApp: Lojas MM faz 40% das vendas pelo WhatsApp. O que isso muda pro seu negócio?"
   },
   {
-   "titulo": "Como remover o Muse do WhatsApp? Veja o passo a passo",
-   "fonte": "Surgiu",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ25mekhFS1VDSGRSeE5lQ2RYTGxiVGViaFoxMHgxdjZLQ3Bhdk9VUE5PUXlNTlZIU1E2RkV1OGo5YjU0TmZQZ0pPbl90Z2Z1YkVOMmlsc2hDZDV1X0JLV2JPTlgyUEFmLW9NWkp0d1NWWmtMQWlKeFZUMXU3WndCMC1MRkhJYTZGeEFIM0FiWQ?oc=5",
-   "publicado": "2026-12-29T12:24-03:00",
+   "titulo": "IA no WhatsApp: o que as empresas devem considerar antes de automatizar o atendimento",
+   "fonte": "Contadores.cnt.br",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYVQ4SDJhNDdKMklpQ0pkOFlzQVJzem00Vzk1bUxpeUtIMVJ0aVp2TXgxMERpQTliUnIxbGlNMjZMTVl5U1FDRGh3Z2tzcDBVcWxjMTBSZEs3RzFUUEJwbDY3R0JnYW9iamNlN01zSS04LVdHbzJldWdKWFJHUUdqRUpZYy1FT3J6bU9FdGpwVk9hLWNBRkFHdVNkM085RHV5dkQwemVZVFR0SXFwRjAwSTdkUVQzRWtweVJZc2p2QjREODBHZFM3OFdtV1J3dk40SWZtREhnNTBxVVBuSXo0c2xYQk91OGc?oc=5",
+   "publicado": "2026-12-30T08:46-03:00",
+   "nota": 12,
+   "temas": [
+    "whatsapp",
+    "negocio"
+   ],
+   "paleta": "whatsapp",
+   "cta": "WHATS",
+   "gancho": "Mudou no WhatsApp: IA no WhatsApp: o que as empresas devem considerar antes de automatizar o atendimento. O que isso muda pro seu negócio?"
+  },
+  {
+   "titulo": "“Boneco” aos saltos no WhatsApp: o que é o Muse e para que serve?",
+   "fonte": "Idealista",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUmhJNl9kQ0ljM2p0WU9ESUYzMDR1amlsSnFMVXVoSW1DOU1KWkxrQUxhaDFTal9jbjFzRkFBLVVscTFMZ1FqenpVUmtPa1FLSmJJRnJ4WDNaWUhWanMtb3YwOWVvT1p6Q2ZCaTExU2dSUFUxS0VFYm91YVVWa2VkYTRQWDJ5Y3hOejBSaDFaYUFUN2xrVVV1VWVpUnFIZjhxdTNYSVhUM0dhYUExcjdsLVB1Tk5nVGtFVUFSQ0lPVFZhNUVXcDJz?oc=5",
+   "publicado": "2026-12-30T05:07-03:00",
    "nota": 12,
    "temas": [
     "whatsapp",
@@ -98,91 +154,35 @@
    ],
    "paleta": "whatsapp",
    "cta": "WHATS",
-   "gancho": "Mudou no WhatsApp: Como remover o Muse do WhatsApp? Veja o passo a passo. O que isso muda pro seu negócio?"
+   "gancho": "Mudou no WhatsApp: “Boneco” aos saltos no WhatsApp: o que é o Muse e para que serve?. O que isso muda pro seu negócio?"
   },
   {
-   "titulo": "Sete pesquisadores dizem sob juramento que OpenAI e Anthropic afrouxaram a segurança da IA",
-   "fonte": "Painel Político",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQXJjaGZnNzFrQThucmJoelVMckg0M28xY0hTRUt4angtV0cxTGM0NWNSZkpsa2p1YUhLWnJwZ0pDQm16TjNWaTJTWHVUc2V6UGxLVHlLMDR4akVZT3BXUncxTTY2QVV4cEtjUHlINXIzb3NKd3VSalpsdmJXbXRLb18zaHljWHBlZW92bGpMeC1vSGdXOEE?oc=5",
-   "publicado": "2026-12-29T09:56-03:00",
+   "titulo": "TOTVS e Vitafor elevam vendas no WhatsApp em 90% na Black Friday com IA conversacional",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3YzWXBBV0pTNkdQUVFWY3FMY2pOd3k4VHNCU1R2OVVZRm1CTWF5ZkRNTWZ1b21zcUFwWVBZdTdKMVMyVG43cldjUkFJNVRpS2o1djk3aVUyZ1BxYkxySnA3cG85Zlg4NXZlel9rbU5EYUdYSm1GcFNOeGpvRGZ3VGY4bk9hY2dLc1ZyYThlTmhXNUo1bW5MRGNWNlVYYW5BVzNyVEdFdXRuZlg2NEs1bWEzclBOVXM?oc=5",
+   "publicado": "2026-12-29T16:15-03:00",
    "nota": 12,
    "temas": [
-    "claude",
-    "openai"
+    "whatsapp",
+    "negocio"
    ],
-   "paleta": "claude",
-   "cta": "PROMPT",
-   "gancho": "Sete pesquisadores dizem sob juramento que OpenAI e Anthropic afrouxaram a segurança da IA. Explicado em 7 slides, sem enrolação."
+   "paleta": "whatsapp",
+   "cta": "WHATS",
+   "gancho": "Mudou no WhatsApp: TOTVS e Vitafor elevam vendas no WhatsApp em 90% na Black Friday com IA conversacional. O que isso muda pro seu negócio?"
   },
   {
-   "titulo": "Microsoft anuncia integração de agentes de IA da OpenAI e Anthropic",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUHJ5OXYtY1E5Qkt6Z1I1VHdqUXlYbElPUjZkX1diV2xIcEpvQjMyYVlPN1U0M2l5R3BiblYybzdtVk9IWjVNNFRaYnJZS3Q2N2ZRSU1MZTZxMWFqaF9XVDU5c0ducFBRNHFYRXdnR0tnRm1UWHM2alM0cFpXei0zUWhOclZRM3EzTzJWa05xMW9Dc1cwMVVDSlFQMDVaekNCd1JyajhuZFIyV0lDdGxUSGU2Skd5WkE?oc=5",
-   "publicado": "2026-12-28T22:30-03:00",
-   "nota": 12,
-   "temas": [
-    "claude",
-    "openai"
-   ],
-   "paleta": "claude",
-   "cta": "PROMPT",
-   "gancho": "Microsoft anuncia integração de agentes de IA da OpenAI e Anthropic. Explicado em 7 slides, sem enrolação."
-  },
-  {
-   "titulo": "SpaceX prepara estreia do Grok 4.8 com arquitetura looped para superar Gemini e Claude",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbElMTXQ5NjFGOXZLdk1IMGhsMHAxWG9sUXM0eFk2ZFJITS04c3NlUmRZeDRNeWpza0FWYi1qZlFiVGVUS2JwQWVzZWd2RDVFNVMxc05zZ1lESnZfR25mLUNhMmNBVTRzU3pVY0c4dmdPUXVCV3AtR3h4VjlnTlBBb1VqMV95Yk5nakM2dEZFZkd6TWlSY2VvdGNkWTZuVmpwVzdR?oc=5",
-   "publicado": "2026-12-28T21:35-03:00",
-   "nota": 12,
-   "temas": [
-    "claude",
-    "google"
-   ],
-   "paleta": "claude",
-   "cta": "PROMPT",
-   "gancho": "SpaceX prepara estreia do Grok 4.8 com arquitetura looped para superar Gemini e Claude. Explicado em 7 slides, sem enrolação."
-  },
-  {
-   "titulo": "Microsoft integra Claude ao Copilot e cita expectativa de chegada do ChatGPT",
-   "fonte": "viva.com.br",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjlOTmtROFZjenUyNU9SV01naGtRS2ZDVmpsNHJ0LTB0TmVLcFNQQTZHbXFEa3JObVdXbkg2dHJnZDdBZVlxcHdVVjRtejYtbDFtS3I2SkJYVHQxeGtZc1BmcWdKajlLc3R5TUVpbUp5MUptVC01TFhGc09VYkRwMHJ3ZUV6cVFfUjNEWEppc2JnbEhKR0V3WDZmcFZmclk2Zi1zb3hCbnVxMnNNdy1FeGZ3?oc=5",
-   "publicado": "2026-12-28T17:55-03:00",
-   "nota": 12,
-   "temas": [
-    "claude",
-    "openai"
-   ],
-   "paleta": "claude",
-   "cta": "PROMPT",
-   "gancho": "Microsoft integra Claude ao Copilot e cita expectativa de chegada do ChatGPT. Explicado em 7 slides, sem enrolação."
-  },
-  {
-   "titulo": "Anthropic encerra teste de prevenção a fraudes após preocupações com privacidade",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTHg1Q0E4eGtkQ1dJUUF2c0E5OHZucU5qNEVCSFBncGxRYUhNY29vV3lKZGptWHk2bGFyQlhLVlBBRm9VWnNrOFRLYVZOVDNEbXhHMDBSM09tRi0tRElGbkM4WE1zU2EtN1EwQmIyTC0zWXhrWDFZMTIwbEJ4SnIxUW85U2hTV2xqRm9QRC11MzdSdmY5WjNxVDhGOHJjQ0N0Y1RaU08zdVRQbnM5aEp6Z0RiV2JEeHZneURlLTRBcUtqQ2hTdHNmbE0zSzlYUdIB3AFBVV95cUxPdW9xLTdhVk9za1FHcmFrVklodFZxM0ZjU3Q0S0pyc2czWjFWUm9FZXJTeTFzdWpVQlItbjBybmR1RmllaWhpZFI0emxkSlhVSEFPckpRaFBmd0ZzSWozMGUyWS1UR0haa1lROVU3NzdpN3Vac1JHamJJa1A0YmFET0pQekdYclBnUDFXNUtVTUUteTNveDd5NVZLUjdKYm9IYmRDRy1leE9QZ1ZKUXR6dGxMdkZGbDl4MnVORFRacnF3ZUE4T0NtQnRaZ1NhRDJxeU1iSHR5TW12WHJ6?oc=5",
-   "publicado": "2026-12-29T13:44-03:00",
+   "titulo": "Golpe usa cobranças e ameaça de corte para pressionar clientes da Nio no WhatsApp",
+   "fonte": "www.tecstudio.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTFdSakU0TTIyZzVONUtJcG02dHhkNTlqMlQ4cTlpbHYzWk9kY3dwV2ZMQnJRWXE1TU03S1pkdXJCTmktdmY4UWxNa0l6ZmhkbUdZcHBVVHczaG1UdjRDUGU1R0JHYXdrSkdWRTFEZmY2bEhGYWZfYnBJZmR1VEJROG9heXVHMzk3REdBWkpCS2tCRVloX1lTbFJwTUVhQU1DTWt5dFlhREVWdURueXZwSUx5c2xwTGE5bUE?oc=5",
+   "publicado": "2026-12-30T14:48-03:00",
    "nota": 11,
    "temas": [
-    "claude",
+    "whatsapp",
     "golpe"
    ],
-   "paleta": "claude",
-   "cta": "PROMPT",
-   "gancho": "Alerta: Anthropic encerra teste de prevenção a fraudes após preocupações com privacidade. Como não cair:"
-  },
-  {
-   "titulo": "Anthropic remove Umber Finch após reação negativa à coleta de metadados do Claude",
-   "fonte": "news.lavx.hu",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT2hUdGNLWHlGNVI4TEtsUkdJNkhub010R18xaFZSQ3o2YlZvb2NYcS10R1BORVhScUs4MlFtemhsZFo5OGw0ZW93VXBGd3RjMW9yeG5WZHhDV3pHTWNtUmNOQjJnZ1hoVDYyYXVKN1YzWWc0dkc1SmFKVFU5MjhEenFuZWZyRm5OVTVFRTlRTld5RVpSSjY1VjFkRU9jYkNYNmpkLVpza21kSXpXLURGUnRtbmRzdmM?oc=5",
-   "publicado": "2026-12-28T21:16-03:00",
-   "nota": 11,
-   "temas": [
-    "meta",
-    "claude"
-   ],
-   "paleta": "meta",
-   "cta": "PROMPTS",
-   "gancho": "Anthropic remove Umber Finch após reação negativa à coleta de metadados do Claude. Explicado em 7 slides, sem enrolação."
+   "paleta": "whatsapp",
+   "cta": "WHATS",
+   "gancho": "Mudou no WhatsApp: Golpe usa cobranças e ameaça de corte para pressionar clientes da Nio no WhatsApp. O que isso muda pro seu negócio?"
   }
  ],
  "pautas_evergreen": [

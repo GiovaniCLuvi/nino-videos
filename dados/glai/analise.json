@@ -119,9 +119,17 @@
   [
    "2026-12-29",
    4
+  ],
+  [
+   "2026-12-30",
+   4
+  ],
+  [
+   "2026-12-30",
+   4
   ]
  ],
- "posts": 30,
+ "posts": 31,
  "melhores": [
   {
    "titulo": "Agentes de IA fizeram um casamento virtual",
@@ -287,6 +295,6 @@
  ],
  "comentarios_total": 1,
  "_leia": "Análise diária do @glai.ia (gerada por glai/agentes/analista.py).",
- "atualizado": "2026-12-29T15:17-03:00",
- "metricas_de": "2026-12-29T15:04-03:00"
+ "atualizado": "2026-12-30T14:59-03:00",
+ "metricas_de": "2026-12-30T14:42-03:00"
 }
