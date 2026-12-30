@@ -4070,7 +4070,11 @@
       "tiktok_conta": "nino.youtube",
       "redes": {
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-30T15:04-03:00",
+          "id": "0ceAYkNxrpg",
+          "link": "https://youtube.com/shorts/0ceAYkNxrpg",
+          "privacidade": "public"
         }
       }
     },
