@@ -2305,13 +2305,27 @@
       "comentario": "Se você pudesse demitir alguém da sua família, quem seria? 😅",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-30T18:06-03:00",
+          "id": "17900407185686848",
+          "link": "https://www.instagram.com/reel/Dhlk6NOCgFi/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-30T18:11-03:00",
+          "id": "6b35723a5b343a01f41d9e0c",
+          "estado": "publishing",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         },
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-30T18:11-03:00",
+          "id": "-W2m3gmqAu0",
+          "link": "https://youtube.com/shorts/-W2m3gmqAu0",
+          "privacidade": "public"
         }
       }
     },
@@ -4253,7 +4267,13 @@
       "comentario": "Boneco derretido de verdade ou sorriso trocado toda noite?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-30T18:11-03:00",
+          "id": "6b35737c372521269d3edaef",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": null
         }
       },
       "tiktok_conta": "cidade.semregra"
@@ -4358,7 +4378,13 @@
       "comentario": "De quem é a culpa?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-30T18:15-03:00",
+          "id": "6b35738bec4d104dd93d1b49",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": "https://www.tiktok.com/@opiorpai.darua/video/7725207764565331221"
         }
       },
       "tiktok_conta": "opiorpai.darua",
