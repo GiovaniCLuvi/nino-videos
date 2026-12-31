@@ -1,12 +1,12 @@
 {
  "_leia": "Gerado por robo/funcionarios.py. Lido pelo Escritório virtual e pelo painel.",
- "atualizado": "2026-12-31T09:13-03:00",
+ "atualizado": "2026-12-31T15:00-03:00",
  "fila": {
   "nino": {
    "nome": "Nino (A rua do Nino)",
-   "posts_pendentes": 9,
-   "dias_cobertos": 7,
-   "ultimo_dia": "2027-01-06",
+   "posts_pendentes": 12,
+   "dias_cobertos": 11,
+   "ultimo_dia": "2027-01-10",
    "precisa_produzir": 0,
    "urgente": false
   },
@@ -20,32 +20,32 @@
   },
   "opiorpai.darua": {
    "nome": "O Pior Pai da Rua",
-   "posts_pendentes": 1,
-   "dias_cobertos": 1,
-   "ultimo_dia": "2026-12-31",
-   "precisa_produzir": 2,
-   "urgente": true
+   "posts_pendentes": 5,
+   "dias_cobertos": 5,
+   "ultimo_dia": "2027-01-04",
+   "precisa_produzir": 0,
+   "urgente": false
   },
   "naroca.davo": {
    "nome": "Na Roça da Vó",
-   "posts_pendentes": 0,
-   "dias_cobertos": 0,
-   "ultimo_dia": null,
-   "precisa_produzir": 3,
-   "urgente": true
+   "posts_pendentes": 5,
+   "dias_cobertos": 5,
+   "ultimo_dia": "2027-01-04",
+   "precisa_produzir": 0,
+   "urgente": false
   }
  },
  "creditos": {
   "limite": 40000,
-  "usado": 38884,
-  "restante": 1116,
+  "usado": 8839,
+  "restante": 31161,
   "por_video": 800,
-  "videos_que_cabem": 1,
-  "renova": "2027-01-22",
-  "dias_ate_renovar": 22,
-  "orcamento_por_dia": 51,
-  "nivel": "critico",
-  "lido_em": "2026-12-27T09:00:00-03:00"
+  "videos_que_cabem": 38,
+  "renova": "2027-01-31",
+  "dias_ate_renovar": 31,
+  "orcamento_por_dia": 1005,
+  "nivel": "atencao",
+  "lido_em": "2026-12-31T14:40:00-03:00"
  },
  "agentes": {
   "guardiao": {
