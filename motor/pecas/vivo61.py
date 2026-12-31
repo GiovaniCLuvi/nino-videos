@@ -121,7 +121,7 @@ def pernas():                                                                  #
     m = V(MAE, ate(-420, 270, 3.66, 4.06, True), 1750, 3.7, P(be=150, bd=150), idle=.2)
     b = lambda t: max(0, sen(k01(t, 4.22, 4.46) * 6.2832 * 1.5)) if t > T(4.22) else 0
     n = V(N, 770, 1750, 1.14, at((3.76, P(expr="feliz", olhar=(-.5, -.9))), (4.24, P(be=20, bd=20, expr="riso", olhar=(0, -.9)), .1)), vira=-1, amassa=lambda t, d: .14 * b(t))
-    def dedo(cr, t, d): k = ek(t, 4.00, 4.22); maozona(cr, 800, -330 + 990 * k + 30 * b(t), 1.35, 0, MAE["pele"], MAE["camisa"], dedos=(.05, 1.15, .08, .05), pol=.35, unha=UNHA)
+    def dedo(cr, t, d): k = ek(t, 4.00, 4.22); maozona(cr, 892, -330 + 990 * k + 30 * b(t), 1.35, 0, MAE["pele"], MAE["camisa"], dedos=(1.45, .08, .05, .05), pol=.35, leque=(0, .02, .05, .10), unha=UNHA)
     return plano(cen(S.cozinha12, "#4E7A72", .74), [fininho(m, .5), n, cen(dedo, "#241E38", 1.0)], cam=(540, 1130, 1.10))
 
 
@@ -397,7 +397,7 @@ def maos_gigantes():                                                           #
 @pl(24.47, "ov_sopro:-32@24.5", "tchibum:-24@24.84", clima="dentro")
 def abraca_dedo():                                                             # entao eles abracam um dedo so. e cai uma lagrima do tamanho deles
     h = 24.82
-    def dedo(cr, t, d): cen(lambda c, a, b: maozona(c, 640, 790 + 8 * sen(t * 5), 2.05, .02 * sen(t * 4), MAE["pele"], MAE["camisa"], dedos=(.05, 1.75, .10, .05), pol=.35, unha=UNHA), "#241E38", 1.0)(cr, t, d)
+    def dedo(cr, t, d): cen(lambda c, a, b: maozona(c, 762, 790 + 8 * sen(t * 5), 2.05, .02 * sen(t * 4), MAE["pele"], MAE["camisa"], dedos=(2.15, .10, .05, .05), pol=.35, leque=(0, .02, .05, .10), unha=UNHA), "#241E38", 1.0)(cr, t, d)
     n = V(N, 342, 1775, 1.14, P(be=62, ae=-30, bd=88, ad=4, frente=(True, True), expr="calmo", curva=9, cab=7), vira=1, sem=3.0, idle=.8); p = V(PAI, 742, 1672, .56, P(be=86, ae=8, bd=60, ad=-60, frente=(True, True), expr="calmo", curva=-8), sem=2.0, idle=.8, sombra=False)
     def banco(cr, t, d): [rrect(cr, q, 1690, 26, 112, 6, H("#8A5238"), lw=9) for q in (676, 806)]; rrect(cr, 648, 1668, 212, 40, 10, H("#C98350"), lw=10)
     def lagr(cr, t, d):
