@@ -1,0 +1,130 @@
+# Como animar um episódio no nível do Vitinho
+
+Receita tirada do estudo quadro a quadro de "A cidade das trocas" (o vídeo mais curtido dele, guardado em `/mnt/project-files/analise-vitinho/quadro-a-quadro/a-cidade-das-trocas.mp4`) e do episódio modelo **N70V3 "Quem deve anda de costas"**. Leia inteiro antes de animar qualquer episódio novo do Nino. O exemplo vivo de cada regra está em `pecas/vivo70c.py` (as cenas) e `pecas/cen70.py` (os lugares e objetos).
+
+Para começar rápido: copie `pecas/modelo_vivo.py`, troque o ID e escreva os planos.
+
+## 1. As metas (medir sempre)
+
+| O que | Vitinho | Nino antigo | N70V3 | Meta |
+|---|---|---|---|---|
+| trocas de imagem por minuto | 82 | 48 | 112 | 82 ou mais |
+| tela que muda por quadro (mediana) | 5,9% | 4,5% | 6,8% | 5 a 8% |
+| quadros quase parados | 2,1% | 8,2% | 1,9% | até 3% |
+| lugares diferentes em 70 s | uns 25 | uns 8 | mais de 30 | 25 ou mais |
+| volume (LUFS) | -19,5 | -21,3 | -19 | -19 |
+| cor (saturação / contraste) | .27 / 44 | .46 / 54 | .34 / 45 | perto do dele |
+
+## 2. As regras de cena
+
+1. **Uma ideia por plano.** Um corte a cada 0,7 s em média. Cada frase ganha de 4 a 7 planos, e cada pedaço da frase (3 ou 4 palavras) ganha o seu.
+2. **O que a voz fala aparece na tela**, na mesma hora da palavra. "Bati na parede" = parede, batida, marca do corpo na parede.
+3. **Ação em cadeia:** causa, efeito, reação. Cada pedaço dura de 0,2 a 0,4 s. Quem não está agindo fica quase parado, só respira e pisca.
+4. **Lugar próprio da história.** Nada de cenário genérico repetido: cada frase muda de lugar ou de tamanho de plano. Uma cor dominante por lugar, fundo com traço fino e claro.
+5. **Objeto próprio da história.** Invente 3 ou 4 objetos que voltam no vídeo (no N70: o espelhinho de mão, a foto rasgada, o fusca, a gangorra). Plante no começo e resolva no fim.
+6. **Piada visual em toda frase séria.** As pantufas saem andando sozinhas, a placa pula de 50 m para 900 km, a árvore cresce enquanto ele demora, a placa "Rua da Amizade" entorta quando os irmãos batem a janela, a fumaça de cada casa vai para um lado.
+7. **Alterne os tamanhos:** aberto, médio, close do rosto, um olho só, só os pés, só a mão, visto de cima, por cima do ombro, tela dividida, silhueta, dentro do espelho. Dois planos seguidos nunca com o mesmo tamanho.
+8. **Câmera parada.** Nunca balança, desliza nem treme (dá enjoo no Gio). Para aproximar: corte seco, ou 2 a 3 cortes seguidos cada vez mais perto. Quem se mexe é o desenho.
+9. **Boca só mexe em quem fala** (Nino olhando pra câmera, ou o personagem dono da frase entre aspas). Abre uma vez por sílaba forte, segura a forma e fecha nas pausas.
+10. **Cada batida tem som no mesmo quadro** (`som_no_quadro: sim`). Música uns 23 dB abaixo da voz, efeito sempre abaixo da voz enquanto alguém fala.
+11. **Nenhum cenário pobre.** Se sobra parede, chão ou céu liso, falta coisa da história ali: número na porta, vaso, telha, sombra, placa, gente na janela. Rode `ferramentas/vazio.py` e enriqueça os cenários do topo da lista (close de olho, boca e silhueta podem ser lisos).
+12. **As datas batem.** Quem tinha 10 anos em 1986 aparece criança, jovem, grisalho e velho conforme o ano que está na tela.
+
+## 3. O banco de ideias (escolha uma por plano)
+
+| Ideia | Quando usar | Ferramenta (em `palco.py`) |
+|---|---|---|
+| braço entra pela borda e faz a ação | listas, objetos, escrever, carimbar | `braco_entra` |
+| um olho gigante com o reflexo dentro | culpa, lembrança, choro | `olhao(..., reflexo=)` |
+| só a boca, com a palavra saindo em letras | palavra forte, nome dito | `bocao` |
+| fundo de raios | virada, vitória, objeto importante | `raios`, `estouro`, `papelada` |
+| tela dividida | dois personagens fazendo igual | `divide` |
+| silhueta, depois a cor volta | revelar quem é | `silhueta(ator, cor, k)` |
+| todo mundo cinza, um colorido | solidão, destaque (no lugar do círculo vermelho) | `cinzento` |
+| a cor nasce de um ponto e toma a tela | perdão, solução | `iris(cena_a, cena_b, ...)` |
+| girar feito pião | virar, transformar | `girando` |
+| batida | impacto | `pancada`, `riscos`, `poeira_pe` |
+| visto de cima | encontro na rua | `cen70.de_cima` |
+| estrada que some no horizonte com tudo o que passou | "o que deixou pra trás" | `cen70.estrada` |
+| chão que estica | "fica mais longe" | `cen70.amarelinha` |
+| dia e noite passando, árvore crescendo | "demorou" | `cen70.passa_dia(vel, cresce=)` |
+| contador de anos rolando e os personagens envelhecendo | "quarenta anos" | `quarenta_anos` em `vivo70c.py` |
+| objeto vazio | falta de alguém | assento vazio, retrato faltando na parede |
+| reencontro com todos no fim | última cena | `multidao`, atores já vistos |
+
+## 4. Enquadramento (tela 1080 x 1920)
+
+- A legenda ocupa y 1380 a 1490. **Rosto e objeto principal acima de y 1360.**
+- O selo "REGRA Nº" fica em y 195 a 270 até 2,2 s (`regra_ate`).
+- `cam=(x, y, z)`: ponto do cenário que fica no centro da tela, e o zoom. Na tela: `540 + (X - x) * z`, `960 + (Y - y) * z`.
+- Rosto do boneco: `y_pes - 610 * s` (adulto) ou `y_pes - 465 * s` (criança). Meia cabeça: 124·s adulto, 130·s criança, mais uns 35·s de cabelo.
+- `plano(..., livre=True)` deixa a câmera passar da borda do cenário. Sem isso ela trava e empurra o assunto para baixo da legenda. Os lugares precisam ter uns 300 px de folga dos lados e em cima.
+- Dois adultos lado a lado sem tampar rosto: pelo menos 260·s entre eles.
+- Perspectiva de verdade: tamanho e posição caem com `1 / (1 + distância)`, tudo na mesma conta (estrada, árvores, faixas da grama).
+
+## 5. O boneco (o que ele sabe fazer)
+
+- `V(L, x, y, s, pose, ...)`: respira, pisca, olha em volta. Se `x` muda, ele anda sem escorregar.
+- **Vira de lado sozinho** quando anda ou olha para o lado. Para mandar: `giro=0` (de frente) a `giro=.95` (três quartos). `giro_c` é só o corpo. `vira=-1` espelha.
+- Andar de costas: `andar=lambda t, d: -t * 3 - .01` com o olhar para o lado de onde veio. De costas para a câmera: `costas=True`.
+- `at((t, POSE), (t, POSE, duração))`: trilha de poses no relógio do vídeo. Comece com a antecipação (encolhe) e só então a ação.
+- Expressões: neutro feliz riso triste choro medo surpreso bravo pensativo vergonha calmo sono serio aliviado.
+- **Mão que alcança objeto:** `alcance(L, s, x, y, lado)` devolve os ângulos do braço para a mão cair em (x, y). Objeto preso na mão: `mao_d=` / `mao_e=` ou `mao(cr, lado)`. Nunca chute o ângulo.
+- **Ator criado dentro da função de cada quadro precisa de `sem=` fixo**, senão a piscada sorteia de novo e o olho treme.
+- Mulher sempre com cílios, brinco e cabelo comprido ou preso. Adulto com `adulto=True` (corpo maior, cabeça proporcional).
+
+## 6. O cabeçalho do roteiro (.ep)
+
+```
+pecas: encena,natal,linha,vivo
+energia: nao          (nada de zoom contínuo)
+soco: nao             (nada de tranco na câmera a cada corte)
+acende: sim           (a palavra falada acende na legenda)
+regra_ate: 2.2        (segundo em que o selo da regra sai)
+som_no_quadro: sim    (cada efeito é adiantado para a batida cair no quadro marcado)
+volume: -19           (LUFS do vídeo pronto)
+```
+
+Som de um plano: `"nome:ganho@segundo~duração"`, por exemplo `"bate_porta:-26@48.98"`. Os nomes estão em `CATALOGO.md`.
+
+## 7. Passo a passo
+
+1. **Tempos:** `producao/<ID>/tempos.json` tem o segundo de cada palavra. Tudo no roteiro usa o segundo do vídeo.
+2. **Lista de planos:** para cada frase, de 4 a 7 planos com palavra, lugar, ação em cadeia, objeto e som. Conferir se nenhum lugar se repete em seguida.
+3. **Lugares e objetos primeiro**, num arquivo só do episódio (modelo: `pecas/cen70.py`), de 20 a 30 funções. Olhar uma folha com todos antes de animar.
+4. **Cenas:** um arquivo por episódio (modelo: `pecas/vivo70c.py`), com `from palco import *`. Cada plano é uma função com `@pl(inicio, "som:ganho@segundo", clima=, cortes=[(segundo, camera)])`.
+5. **Olhar em folhas** logo depois de escrever cada frase: `python3 ferramentas/f3.py MODULO t0 t1 folha.jpg 3 300`.
+6. **Gerar e renderizar:** `gera()` escreve o `.ep`; depois `python3 motor.py checar X.ep` e `python3 motor.py render X.ep` (uns 3 minutos). **Um render por vez.** Esvaziar antes e ler depois `producao/<ID>/erros_render.log`: o motor engole erro de desenho em silêncio, e o log precisa terminar vazio.
+7. **Três rodadas** antes de mostrar (seção 8).
+
+## 8. As três rodadas (não mostrar ao Gio antes disso)
+
+**Rodada 1, números e lado a lado**
+- `ferramentas/mov.py video.mp4`: cortes, movimento e quadros parados. Comparar com a tabela da seção 1.
+- `ferramentas/quieto.py video.mp4 MODULO roteiro.ep`: quais planos estão parados demais.
+- `ferramentas/olhar.py novo.mp4 vitinho.mp4`: cor, brilho, contraste e detalhe.
+- `ferramentas/comparar.sh antigo novo vitinho saida.mp4`: as três colunas.
+
+**Rodada 2, olho de diretor**
+- `ferramentas/meio.py video.mp4 MODULO pasta`: um quadro de cada imagem do vídeo, 15 por folha. Em cada uma: a ideia se entende sem som? tem rosto tampado? alguém cortado? algo debaixo da legenda? mão longe do objeto? o objeto falado aparece?
+- `ferramentas/vazio.py video.mp4 MODULO`: cenários mais pobres, para enriquecer.
+- `ferramentas/stems.py roteiro.ep`: onde um efeito está cobrindo a voz.
+
+**Rodada 3, quadro a quadro**
+- `ferramentas/tira.sh video t0 duração .1 10 3 190 folha.jpg`: o vídeo inteiro a 10 quadros por segundo, em pedaços de 3 s. Boca, piscada, pé, batida, som.
+- `ferramentas/pulo1.py video.mp4`: defeito de um quadro só (tela preta, objeto que pula).
+
+Se em qualquer rodada aparecer algo em que o Vitinho ganha, **conserte e rode de novo**. Nunca entregar o vídeo com uma lista do que ainda falta.
+
+## 9. Erros que já aconteceram (e o conserto)
+
+- Boca abrindo e fechando o tempo todo parece defeito. Só na fala, com formas seguradas.
+- Todo mundo pulando ao mesmo tempo cansa e ninguém sabe para onde olhar.
+- Bonecos sempre de frente: ninguém entende quem anda de costas. Use o giro.
+- Som atrasado: arquivo de som com começo lento (vento, corte) batia até 1,6 s depois. `som_no_quadro: sim` resolve.
+- Efeito tão alto quanto a voz (choro, risada, porta): baixar para -25 dB ou menos quando alguém fala.
+- Quadro preto solto: `max()` numa lista vazia dentro do desenho. O `erros_render.log` mostra.
+- Sombra ou noite pintada com retângulo deixa uma faixa reta no céu. Pintar só o chão e os morros, e os objetos inteiros com `cr.mask`.
+- Texto encostando na borda da placa: conferir em tamanho grande.
+- Cenário de um episódio usado em outro é o que deixava os vídeos com cara de repetido.
+- Proibido: círculo vermelho de destaque, balanço de câmera, "me conta nos comentários" na tela, gente na frente da placa da padaria.
