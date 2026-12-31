@@ -89,7 +89,7 @@ def promete():                                                                  
     p = V(PAI, 400, 1660, 1.0, at((.93, P(bd=140, ad=16, be=24, expr="riso", olhar=(.2, -.2))), (1.36, P(bd=120, ad=30, be=40, expr="surpreso", olhar=(.2, .8)), .14), (1.55, P(bd=90, ad=60, be=80, ae=40, expr="medo", olhar=(0, .9), agacha=12), .10)), mao_d=taca, sem=1.0, idle=.2)
     cx, cy, rx, ry = 700, 800, 300, 170
     def f(cr, t, d):
-        p.desenhar(cr, t, d); a = topo(p, t, d, 12); cone(cr, a[0], a[1], .92, .08, "#E2553F"); ax, ay = pe(cr, -1); u = k01(t, 1.29, 1.50)
+        p.desenhar(cr, t, d); a = topo(p, t, d, 12); cone(cr, a[0], a[1], .92, .08, "#E2553F"); ax, ay = pe(cr, -1); u = k01(t, 1.29, 1.55)
         if u <= 0: k = pop_(t, .95); balao(cr, cx, cy, rx, ry, "EU|PROMETO!", (500, 1040), k, 86); return
         n, q = 72, []
         for i in range(n):
@@ -115,7 +115,7 @@ def chao_perto(cr, t, d):
 
 @pl(2.470, "ov_sopro:-28@2.49", "linha_puxao:-22@2.72~0.4", "ov_batida:-20@2.94", clima="dentro")
 def aperta():                                                                   # a corda da tres voltas no tornozelo e puxa
-    k = lambda t: ek(t, 2.90, 2.88); p = V(PAI, 640, 1250, 3.7, P(be=0, bd=0), idle=0, anda=False, sem=1.0, pernas_x=lambda t, d: (-34 * k(t), 0))
+    k = lambda t: ek(t, 2.90, 2.99); p = V(PAI, 640, 1250, 3.7, P(be=0, bd=0), idle=0, anda=False, sem=1.0, pernas_x=lambda t, d: (-34 * k(t), 0))
     def f(cr, t, d):
         fininho(p)(cr, t, d); x, y = pe(cr, -1); y -= 74; u = t - T(2.72); n = min(3, int(max(0, t - T(2.50)) / .065) + 1) if t > T(2.50) else 0; a = 1 + .22 * math.exp(-max(0, u) * 12) if u > 0 else 1.22
         if t < T(2.72): q = (t - T(2.470)) * 30; corda_(cr, [(1160, 500), (900, 640 + 60 * sen(q)), (x + 250 * math.cos(q), y - 60 + 60 * sen(q)), (x + 120, y + 10)], 44)

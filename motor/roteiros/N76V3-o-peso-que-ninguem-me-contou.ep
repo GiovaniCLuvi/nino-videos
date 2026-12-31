@@ -24,85 +24,85 @@ quando: 2027-01-10T18:00:00-03:00
 redes: instagram tiktok youtube
 ---
 Na minha rua, é proibido contar quanto pesa o que a pessoa tá carregando.
-  >@0.0000 encena vivo76.p00 som=manha_rua:-32@0.005~0.9,passos:-29@0.012~0.85,boing:-26@0.034~0.2,boing:-28@0.127~0.2,ov_sopro:-29@0.122~0.2
-  >@0.2433 encena vivo76.p01 som=ov_corte:-25@0.243~0.2,impacto:-22@0.263~0.3,carimbo:-25@0.263,ov_pisca:-29@0.292~0.2
-  >@0.3650 encena vivo76.p02 som=plic:-27@0.372,adesivo_plec:-24@0.404,toc_balao:-24@0.414,grito_abafado:-28@0.418~0.2
-  >@0.4550 encena vivo76.p03 som=plic:-26@0.462,ov_corrida:-28@0.467~0.4,relogio_tique:-28@0.535~0.25,linha_puxao:-24@0.574~0.2,ov_sopro:-25@0.584~0.2
-  >@0.6594 encena vivo76.p04 som=respingo:-26@0.667~0.3,chuveiro:-31@0.667~0.4,ronco:-26@0.774~0.4,passos:-28@0.886~0.45,ov_corte:-28@0.769~0.15,ov_corte:-28@0.881~0.15
+  >@0.0000 encena vivo76.p00 som=manha_rua:-32@0.007~0.9,passos:-29@0.014~0.85,boing:-26@0.043~0.2,boing:-28@0.118~0.2,ov_sopro:-29@0.114~0.2
+  >@0.2198 encena vivo76.p01 som=ov_corte:-25@0.220~0.2,impacto:-22@0.249~0.3,carimbo:-25@0.249,ov_pisca:-29@0.287~0.2
+  >@0.3797 encena vivo76.p02 som=plic:-27@0.389,adesivo_plec:-24@0.428,toc_balao:-24@0.440,grito_abafado:-28@0.444~0.2
+  >@0.4903 encena vivo76.p03 som=plic:-26@0.498,ov_corrida:-28@0.505~0.4,relogio_tique:-28@0.582~0.25,linha_puxao:-24@0.635~0.2,ov_sopro:-25@0.650~0.2
+  >@0.6981 encena vivo76.p04 som=respingo:-26@0.703~0.3,chuveiro:-31@0.703~0.4,ronco:-26@0.783~0.4,passos:-28@0.886~0.45,ov_corte:-28@0.778~0.15,ov_corte:-28@0.882~0.15
 Porque enquanto ela não sabe, ela aguenta.
-  >@0.0000 encena vivo76.p05 som=fita_adesiva:-23@0.022~0.3,adesivo_plec:-26@0.113,fita_adesiva:-27@0.185~0.2
-  >@0.3055 encena vivo76.p06 som=assobio_mao:-30@0.313~0.25,plic:-26@0.396,boing:-25@0.462~0.25,pop:-26@0.455
-  >@0.6655 encena vivo76.p07 som=ov_sopro:-25@0.669~0.35,apito_juiz:-34@0.680~0.1,palmas:-29@0.709~0.3
-  >@0.8327 encena vivo76.p08 som=grito_abafado:-26@0.840~0.35,rachadura:-30@0.851~0.2
+  >@0.0000 encena vivo76.p05 som=fita_adesiva:-23@0.027~0.3,adesivo_plec:-26@0.086,fita_adesiva:-27@0.144~0.2
+  >@0.2523 encena vivo76.p06 som=assobio_mao:-30@0.257~0.25,plic:-26@0.315,boing:-25@0.387~0.25,pop:-26@0.378
+  >@0.6667 encena vivo76.p07 som=ov_sopro:-25@0.671~0.35,apito_juiz:-34@0.685~0.1,palmas:-29@0.725~0.3
+  >@0.8514 encena vivo76.p08 som=grito_abafado:-26@0.856~0.35,rachadura:-30@0.869~0.2
 O seu Jair sobe a ladeira com uma geladeira nas costas. Ele acha que é a mochila.
-  >@0.0000 encena vivo76.p09 som=assobio_mao:-30@0.009~0.3,passos:-26@0.115~0.35,manha_rua:-34@0.009~0.8
-  >@0.1947 encena vivo76.p10 som=saco_arrasta:-28@0.199~0.5,passos:-28@0.199~0.7,vizinhos_oh:-31@0.252~0.4
-  >@0.3695 encena vivo76.p11 som=porta_abre:-25@0.385~0.25,colher_panela:-29@0.398~0.2,boing:-25@0.491~0.2,boing:-27@0.522~0.2,boing:-28@0.553~0.2,bate_porta:-28@0.456~0.2,risadinha:-28@0.595~0.25
-  >@0.6549 encena vivo76.p12 som=plic:-27@0.684,pop:-24@0.774,brilho:-29@0.783~0.3
-  >@0.8363 encena vivo76.p13 som=sinal_escola:-31@0.841~0.4,escola_amb:-32@0.850~0.6,risadinha:-28@0.927~0.25
+  >@0.0000 encena vivo76.p09 som=assobio_mao:-30@0.012~0.3,passos:-26@0.161~0.35,manha_rua:-34@0.012~0.8
+  >@0.2448 encena vivo76.p10 som=saco_arrasta:-28@0.249~0.5,passos:-28@0.249~0.7,vizinhos_oh:-31@0.301~0.4
+  >@0.3869 encena vivo76.p11 som=porta_abre:-25@0.408~0.25,colher_panela:-29@0.424~0.2,boing:-25@0.543~0.2,boing:-27@0.580~0.2,boing:-28@0.613~0.2,bate_porta:-28@0.499~0.2,risadinha:-28@0.660~0.25
+  >@0.7247 encena vivo76.p12 som=plic:-27@0.751,pop:-24@0.830,brilho:-29@0.832~0.3
+  >@0.8543 encena vivo76.p13 som=sinal_escola:-31@0.855~0.4,escola_amb:-32@0.862~0.6,risadinha:-28@0.935~0.25
 A dona Cida passeia com um cavalo no colo. Ninguém teve coragem de falar que não é um gato.
-  >@0.0000 encena vivo76.p14 som=cochicho:-28@0.014~0.5,letra_plin:-29@0.044~0.2,boing:-24@0.144~0.25,plic:-27@0.156,manha_rua:-34@0.004~1.0
-  >@0.2335 encena vivo76.p15 som=ov_sopro:-25@0.236~0.2,cavalo:-22@0.263~0.7,latido:-29@0.353~0.2,pop:-27@0.383,brilho:-29@0.407~0.3
-  >@0.4850 encena vivo76.p16 som=ov_pisca:-29@0.491~0.2,grito_abafado:-29@0.503~0.2,encaixe:-24@0.557,encaixe:-25@0.571,encaixe:-26@0.585
-  >@0.6128 encena vivo76.p17 som=coracao:-27@0.617~0.35,risco_caneta:-24@0.703~0.3,carimbo:-25@0.750
-  >@0.7764 encena vivo76.p18 som=gato:-26@0.782~0.25,pop:-24@0.866,gato:-22@0.872~0.35,vizinhos_oh:-28@0.932~0.35,brilho:-29@0.938~0.3
+  >@0.0000 encena vivo76.p14 som=cochicho:-28@0.013~0.5,letra_plin:-29@0.046~0.2,boing:-24@0.183~0.25,plic:-27@0.196,manha_rua:-34@0.004~1.0
+  >@0.2771 encena vivo76.p15 som=ov_sopro:-25@0.279~0.2,cavalo:-22@0.294~0.7,latido:-29@0.402~0.2,pop:-27@0.431,brilho:-29@0.458~0.3
+  >@0.5423 encena vivo76.p16 som=ov_pisca:-29@0.550~0.2,grito_abafado:-29@0.565~0.2,encaixe:-24@0.633,encaixe:-25@0.646,encaixe:-26@0.656
+  >@0.6750 encena vivo76.p17 som=coracao:-27@0.679~0.35,risco_caneta:-24@0.760~0.3,carimbo:-25@0.798
+  >@0.8231 encena vivo76.p18 som=gato:-26@0.825~0.25,pop:-24@0.873,gato:-22@0.877~0.35,vizinhos_oh:-28@0.933~0.35,brilho:-29@0.938~0.3
 E eu carrego a caixa de ferramentas do meu pai, faz cinco anos. Com uma mão só. Todo mundo para pra olhar. Eu achava que era o meu cabelo.
-  >@0.0000 encena vivo76.p19 som=passos:-26@0.004~0.7,rachadura:-26@0.051~0.2,rachadura:-26@0.073~0.2,impacto:-30@0.028~0.2
-  >@0.0941 encena vivo76.p20 som=gaveta_fecha:-28@0.097~0.2,ov_liga:-27@0.147~0.2,colher_panela:-26@0.155~0.3,impacto:-25@0.179~0.3,chaves:-27@0.162~0.4
-  >@0.2351 encena vivo76.p21 som=saco_arrasta:-28@0.238~0.3,suspiro:-28@0.249~0.3,plic:-25@0.278,brilho:-29@0.283~0.25
-  >@0.3181 encena vivo76.p22 som=plic:-25@0.322,plic:-25@0.348,plic:-25@0.374,plic:-25@0.400,carimbo:-24@0.426,passos:-31@0.323~1.0
-  >@0.4530 encena vivo76.p23 som=ov_pisca:-29@0.457~0.2,encaixe:-26@0.502,ov_sopro:-26@0.541~0.2,boing:-27@0.551~0.2
-  >@0.5730 encena vivo76.p24 som=disco_risca:-26@0.577~0.3,passos:-29@0.577~0.5,vizinhos_oh:-28@0.615~0.3
-  >@0.6485 encena vivo76.p25 som=saco_arrasta:-24@0.651~0.3,ov_corte:-28@0.675~0.2,vizinhos_oh:-28@0.682~0.2
-  >@0.7005 encena vivo76.p26 som=relogio_tique:-27@0.704~0.45,ov_pisca:-29@0.731~0.2
-  >@0.7710 encena vivo76.p27 som=ov_sopro:-28@0.781~0.2,assobio_mao:-30@0.800~0.3,brilho:-26@0.863~0.4,ventilador:-31@0.863~0.5,camera:-26@0.922~0.2,plic:-26@0.964
+  >@0.0000 encena vivo76.p19 som=passos:-26@0.004~0.7,rachadura:-26@0.069~0.2,rachadura:-26@0.088~0.2,impacto:-30@0.043~0.2
+  >@0.1085 encena vivo76.p20 som=gaveta_fecha:-28@0.111~0.2,ov_liga:-27@0.159~0.2,colher_panela:-26@0.166~0.3,impacto:-25@0.190~0.3,chaves:-27@0.174~0.4
+  >@0.2374 encena vivo76.p21 som=saco_arrasta:-28@0.240~0.3,suspiro:-28@0.254~0.3,plic:-25@0.280,brilho:-29@0.284~0.25
+  >@0.3084 encena vivo76.p22 som=plic:-25@0.311,plic:-25@0.345,plic:-25@0.380,plic:-25@0.415,carimbo:-24@0.450,passos:-31@0.312~1.0
+  >@0.4953 encena vivo76.p23 som=ov_pisca:-29@0.498~0.2,encaixe:-26@0.532,ov_sopro:-26@0.585~0.2,boing:-27@0.598~0.2
+  >@0.6289 encena vivo76.p24 som=disco_risca:-26@0.634~0.3,passos:-29@0.634~0.5,vizinhos_oh:-28@0.685~0.3
+  >@0.7232 encena vivo76.p25 som=saco_arrasta:-24@0.726~0.3,ov_corte:-28@0.750~0.2,vizinhos_oh:-28@0.757~0.2
+  >@0.7720 encena vivo76.p26 som=relogio_tique:-27@0.775~0.45,ov_pisca:-29@0.795~0.2
+  >@0.8261 encena vivo76.p27 som=ov_sopro:-28@0.834~0.2,assobio_mao:-30@0.851~0.3,brilho:-26@0.896~0.4,ventilador:-31@0.896~0.5,camera:-26@0.927~0.2,plic:-26@0.966
 Aí chegou um menino novo. Ele não sabia da regra.
-  >@0.0000 encena vivo76.p28 som=caminhao:-25@0.010~0.6,saco_arrasta:-28@0.049~0.2,portao_range:-27@0.082~0.3,pop:-23@0.193,boing:-26@0.206~0.2
-  >@0.3366 encena vivo76.p29 som=boing:-26@0.346~0.2,passos:-29@0.408~0.2,letra_plin:-27@0.474~0.25
-  >@0.5196 encena vivo76.p30 som=passos:-28@0.526~0.4,ov_pisca:-29@0.670~0.2,vaia:-32@0.680~0.4,assobio_mao:-30@0.807~0.2
+  >@0.0000 encena vivo76.p28 som=caminhao:-25@0.011~0.6,saco_arrasta:-28@0.069~0.2,portao_range:-27@0.116~0.3,pop:-23@0.207,boing:-26@0.215~0.2
+  >@0.3251 encena vivo76.p29 som=boing:-26@0.335~0.2,passos:-29@0.411~0.2,letra_plin:-27@0.487~0.25
+  >@0.5436 encena vivo76.p30 som=passos:-28@0.553~0.4,ov_pisca:-29@0.676~0.2,vaia:-32@0.691~0.4,assobio_mao:-30@0.836~0.2
 Olhou embaixo da caixa, e gritou: "Quinhentos quilos!"
-  >@0.0000 encena vivo76.p31 som=ov_sopro:-28@0.009~0.2,plic:-26@0.066,ov_liga:-28@0.107~0.2
-  >@0.2536 encena vivo76.p32 som=rachadura:-30@0.262~0.15,coracao:-27@0.294~0.4
-  >@0.4409 encena vivo76.p33 som=ov_sopro:-24@0.447~0.3,grito_abafado:-25@0.458~0.3,ov_corrida:-27@0.545~0.35
-  >@0.6599 encena vivo76.p34 som=grito_abafado:-21@0.666~0.35,trovao:-27@0.677~0.6,vaso:-23@0.764~0.35,asas_passaro:-25@0.821~0.35,disco_risca:-26@0.919~0.25
+  >@0.0000 encena vivo76.p31 som=ov_sopro:-28@0.011~0.2,plic:-26@0.053,ov_liga:-28@0.084~0.2
+  >@0.2235 encena vivo76.p32 som=rachadura:-30@0.229~0.15,coracao:-27@0.254~0.4
+  >@0.3659 encena vivo76.p33 som=ov_sopro:-24@0.372~0.3,grito_abafado:-25@0.383~0.3,ov_corrida:-27@0.464~0.35
+  >@0.5726 encena vivo76.p34 som=grito_abafado:-21@0.581~0.35,trovao:-27@0.595~0.6,vaso:-23@0.709~0.35,asas_passaro:-25@0.785~0.35,disco_risca:-26@0.899~0.25
 Ela caiu na hora. E eu não levantei mais. Nem com a rua inteira puxando.
-  >@0.0000 encena vivo76.p35 som=ov_corrida:-26@0.005~0.2,impacto:-17@0.064~0.6,trovao:-24@0.064~0.8,rachadura:-24@0.071~0.3,pedras_caem:-25@0.096~0.5,latido:-30@0.171~0.3
-  >@0.2688 encena vivo76.p36 som=grito_abafado:-26@0.278~0.3,saco_arrasta:-29@0.296~0.2,rachadura:-23@0.419~0.2,boing:-26@0.428~0.25,noite_grilos:-28@0.474~0.45,gato:-29@0.501~0.2
-  >@0.5900 encena vivo76.p37 som=linha_puxao:-24@0.597~0.25,saco_arrasta:-27@0.638~0.2,grito_abafado:-25@0.706~0.5,cavalo:-24@0.847~0.4,linha_puxao:-22@0.916~0.2,impacto:-24@0.943~0.3,vizinhos_oh:-27@0.938~0.3
+  >@0.0000 encena vivo76.p35 som=ov_corrida:-26@0.002~0.2,impacto:-17@0.062~0.6,trovao:-24@0.062~0.8,rachadura:-24@0.069~0.3,pedras_caem:-25@0.097~0.5,latido:-30@0.194~0.3
+  >@0.2947 encena vivo76.p36 som=grito_abafado:-26@0.304~0.3,saco_arrasta:-29@0.320~0.2,rachadura:-23@0.417~0.2,boing:-26@0.424~0.25,noite_grilos:-28@0.463~0.45,gato:-29@0.493~0.2
+  >@0.5931 encena vivo76.p37 som=linha_puxao:-24@0.601~0.25,saco_arrasta:-27@0.666~0.2,grito_abafado:-25@0.717~0.5,cavalo:-24@0.866~0.4,linha_puxao:-22@0.926~0.2,impacto:-24@0.952~0.3,vizinhos_oh:-27@0.947~0.3
 Fui brigar com o meu pai. "Por que você nunca me contou?"
-  >@0.0000 encena vivo76.p38 som=passos:-24@0.009~0.4,ov_sopro:-26@0.019~0.3,impacto:-22@0.186~0.3,bate_porta:-22@0.186~0.3,ov_corte:-29@0.148~0.15
-  >@0.2713 encena vivo76.p39 som=ov_pisca:-29@0.278~0.15,impacto:-31@0.281~0.15,encaixe:-26@0.356,vizinhos_oh:-32@0.366~0.2
-  >@0.4543 encena vivo76.p40 som=ov_sopro:-28@0.464~0.2,coracao:-28@0.603~0.4
-  >@0.7539 encena vivo76.p41 som=suspiro:-26@0.773~0.5,encaixe:-30@0.842
+  >@0.0000 encena vivo76.p38 som=passos:-24@0.011~0.4,ov_sopro:-26@0.022~0.3,impacto:-22@0.188~0.3,bate_porta:-22@0.188~0.3,ov_corte:-29@0.159~0.15
+  >@0.2410 encena vivo76.p39 som=ov_pisca:-29@0.247~0.15,impacto:-31@0.251~0.15,encaixe:-26@0.336,vizinhos_oh:-32@0.347~0.2
+  >@0.4380 encena vivo76.p40 som=ov_sopro:-28@0.446~0.2,coracao:-28@0.557~0.4
+  >@0.7343 encena vivo76.p41 som=suspiro:-26@0.749~0.5,encaixe:-30@0.823
 Ele olhou pro piano velho da esquina. "Porque um dia me contaram."
-  >@0.0000 encena vivo76.p42 som=ov_sopro:-30@0.011~0.2,plic:-29@0.108
-  >@0.1968 encena vivo76.p43 som=vento:-28@0.202~0.8,pombo:-27@0.296~0.3,violao_desafinado:-27@0.334~0.4,vento:-31@0.402~0.6,letra_plin:-29@0.410~0.2
-  >@0.5687 encena vivo76.p44 som=suspiro:-29@0.577~0.3,plic:-28@0.717,violao_acorde:-27@0.728~0.6
+  >@0.0000 encena vivo76.p42 som=ov_sopro:-30@0.013~0.2,plic:-29@0.094
+  >@0.1645 encena vivo76.p43 som=vento:-28@0.171~0.8,pombo:-27@0.277~0.3,violao_desafinado:-27@0.326~0.4,vento:-31@0.390~0.6,letra_plin:-29@0.397~0.2
+  >@0.5697 encena vivo76.p44 som=suspiro:-29@0.577~0.3,plic:-28@0.706,violao_acorde:-27@0.719~0.6
 Quando ele era menino, levava aquele piano nas costas, pra tocar na praça. Achava que era um violão.
-  >@0.0000 encena vivo76.p45 som=relogio_tique:-28@0.005~0.3,magia_sobe:-27@0.021~0.5,pop:-25@0.102,canarinho:-31@0.119~0.6
-  >@0.2488 encena vivo76.p46 som=passos:-27@0.252~1.4,violao_acorde:-26@0.366~0.5,risadas_criancas:-31@0.379~0.6
-  >@0.5431 encena vivo76.p47 som=violao_acorde:-24@0.558~0.5,festa_amb:-29@0.558~0.9,palmas:-28@0.652~0.5
-  >@0.7431 encena vivo76.p48 som=violao_acorde:-24@0.750~0.5,pop:-26@0.821,coro_anjo:-30@0.880~0.6,brilho:-28@0.886~0.4
+  >@0.0000 encena vivo76.p45 som=relogio_tique:-28@0.006~0.3,magia_sobe:-27@0.021~0.5,pop:-25@0.075,canarinho:-31@0.088~0.6
+  >@0.2155 encena vivo76.p46 som=passos:-27@0.220~1.4,violao_acorde:-26@0.316~0.5,risadas_criancas:-31@0.331~0.6
+  >@0.5293 encena vivo76.p47 som=violao_acorde:-24@0.544~0.5,festa_amb:-29@0.544~0.9,palmas:-28@0.634~0.5
+  >@0.7548 encena vivo76.p48 som=violao_acorde:-24@0.764~0.5,pop:-26@0.843,coro_anjo:-30@0.874~0.6,brilho:-28@0.881~0.4
 Aí alguém falou o peso. E ele nunca mais tocou.
-  >@0.0000 encena vivo76.p49 som=disco_risca:-27@0.010~0.25,cochicho:-26@0.094~0.3,ov_corrida:-28@0.195~0.3
-  >@0.3199 encena vivo76.p50 som=impacto:-18@0.350~0.5,violao_desafinado:-23@0.364~0.6,pedras_caem:-28@0.397~0.3
-  >@0.5185 encena vivo76.p51 som=passos:-29@0.532~1.3,canarinho:-32@0.532~0.25,chuva:-28@0.626~0.3,noite_grilos:-29@0.721~0.3,vento:-29@0.822~0.25,manha_rua:-32@0.909~0.25
+  >@0.0000 encena vivo76.p49 som=disco_risca:-27@0.010~0.25,cochicho:-26@0.104~0.3,ov_corrida:-28@0.192~0.3
+  >@0.2828 encena vivo76.p50 som=impacto:-18@0.316~0.5,violao_desafinado:-23@0.330~0.6,pedras_caem:-28@0.367~0.3
+  >@0.4983 encena vivo76.p51 som=passos:-29@0.512~1.3,canarinho:-32@0.512~0.25,chuva:-28@0.593~0.3,noite_grilos:-29@0.754~0.3,vento:-29@0.869~0.25,manha_rua:-32@0.936~0.25
 Nessa hora passou a minha mãe. Com a feira, o meu irmão, a roupa, e a casa inteira nas costas.
-  >@0.0000 encena vivo76.p52 som=suspiro:-30@0.005~0.3,impacto:-26@0.038~0.3,pedras_caem:-30@0.045~0.3,impacto:-22@0.104~0.4,vizinhos_oh:-29@0.118~0.3
-  >@0.1722 encena vivo76.p53 som=chinelo:-22@0.179~0.2,rachadura:-25@0.182~0.25,canarinho:-31@0.225~0.4
-  >@0.2964 encena vivo76.p54 som=ov_sopro:-28@0.300~0.2,saco_arrasta:-30@0.306~0.3,passos:-28@0.373~0.4
-  >@0.4487 encena vivo76.p55 som=risadinha:-25@0.455~0.4,boing:-27@0.459~0.2,passos:-28@0.528~0.4
-  >@0.5977 encena vivo76.p56 som=pop:-27@0.604,asas_passaro:-28@0.608~0.25,passos:-28@0.664~0.3
-  >@0.7169 encena vivo76.p57 som=ov_corrida:-29@0.722~0.2,impacto:-20@0.800~0.45,coro_anjo:-29@0.806~0.5,colher_panela:-29@0.906~0.2,suspiro:-31@0.949~0.2
+  >@0.0000 encena vivo76.p52 som=suspiro:-30@0.007~0.3,impacto:-26@0.043~0.3,pedras_caem:-30@0.050~0.3,impacto:-22@0.129~0.4,vizinhos_oh:-29@0.139~0.3
+  >@0.1750 encena vivo76.p53 som=chinelo:-22@0.178~0.2,rachadura:-25@0.182~0.25,canarinho:-31@0.209~0.4
+  >@0.2784 encena vivo76.p54 som=ov_sopro:-28@0.281~0.2,saco_arrasta:-30@0.288~0.3,passos:-28@0.348~0.4
+  >@0.4209 encena vivo76.p55 som=risadinha:-25@0.427~0.4,boing:-27@0.431~0.2,passos:-28@0.496~0.4
+  >@0.5647 encena vivo76.p56 som=pop:-27@0.571,asas_passaro:-28@0.576~0.25,passos:-28@0.640~0.3
+  >@0.6962 encena vivo76.p57 som=ov_corrida:-29@0.702~0.2,impacto:-20@0.786~0.45,coro_anjo:-29@0.794~0.5,colher_panela:-29@0.909~0.2,suspiro:-31@0.950~0.2
 Ela leu o número da caixa. Leu o número do piano. E levantou os dois.
-  >@0.0000 encena vivo76.p58 som=ov_sopro:-30@0.007~0.2,plic:-27@0.134,ov_pisca:-29@0.252~0.15
-  >@0.3750 encena vivo76.p59 som=vassoura:-27@0.384~0.4,brilho:-26@0.479~0.3,letra_plin:-22@0.545~0.4,suspiro:-31@0.618~0.25
-  >@0.6981 encena vivo76.p60 som=ov_sopro:-24@0.705~0.2,pedras_caem:-26@0.724~0.3,linha_puxao:-25@0.790~0.25,impacto:-20@0.870~0.4,vizinhos_oh:-24@0.880~0.45
+  >@0.0000 encena vivo76.p58 som=ov_sopro:-30@0.008~0.2,plic:-27@0.128,ov_pisca:-29@0.239~0.15
+  >@0.3729 encena vivo76.p59 som=vassoura:-27@0.383~0.4,brilho:-26@0.471~0.3,letra_plin:-22@0.527~0.4,suspiro:-31@0.604~0.25
+  >@0.6920 encena vivo76.p60 som=ov_sopro:-24@0.699~0.2,pedras_caem:-26@0.715~0.3,linha_puxao:-25@0.782~0.25,impacto:-20@0.867~0.4,vizinhos_oh:-24@0.878~0.45
 Eu falei: "Mãe, você não viu quanto pesa?"
-  >@0.0000 encena vivo76.p61 som=ov_corrida:-25@0.011~0.3,ov_corte:-28@0.123~0.15
-  >@0.2667 encena vivo76.p62 som=ov_pisca:-30@0.453~0.15,coracao:-29@0.291~0.4
-  >@0.6140 encena vivo76.p63 som=pop:-24@0.628,pop:-24@0.663,pop:-24@0.698,pop:-24@0.733,pop:-22@0.768,impacto:-27@0.811~0.2
+  >@0.0000 encena vivo76.p61 som=ov_corrida:-25@0.011~0.3,ov_corte:-28@0.110~0.15
+  >@0.2473 encena vivo76.p62 som=ov_pisca:-30@0.447~0.15,coracao:-29@0.271~0.4
+  >@0.5784 encena vivo76.p63 som=pop:-24@0.590,pop:-24@0.645,pop:-24@0.689,pop:-24@0.722,pop:-22@0.755,impacto:-27@0.795~0.2
 Ela falou: "Eu sempre soube."
-  >@0.0000 encena vivo76.p64 som=ov_sopro:-29@0.013~0.2,encaixe:-29@0.061,ov_sopro:-27@0.219~0.2
-  >@0.3728 encena vivo76.p65 som=coracao:-28@0.408~0.6,encaixe:-27@0.640,brilho:-27@0.675~0.3
-  >@0.7895 encena vivo76.p66 som=passos:-26@0.798~0.45,violao_acorde:-24@0.807~0.45
+  >@0.0000 encena vivo76.p64 som=ov_sopro:-29@0.015~0.2,encaixe:-29@0.056,ov_sopro:-27@0.214~0.2
+  >@0.3783 encena vivo76.p65 som=coracao:-28@0.417~0.6,encaixe:-27@0.564,brilho:-27@0.595~0.3
+  >@0.8187 encena vivo76.p66 som=passos:-26@0.829~0.45,violao_acorde:-24@0.829~0.45

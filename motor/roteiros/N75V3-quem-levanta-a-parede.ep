@@ -24,90 +24,90 @@ quando: 2027-01-09T18:00:00-03:00
 redes: instagram tiktok youtube
 ---
 Na minha rua, quem levanta a parede manda no cômodo.
-  >@0.0000 encena vivo75.p00 som=palmas:-28@0.016~0.35,saco_arrasta:-28@0.038~0.3,encaixe:-27@0.133,vizinhos_oh:-32@0.016~0.5
-  >@0.3165 encena vivo75.p01 som=encaixe:-24@0.332,encaixe:-24@0.367,encaixe:-24@0.402,encaixe:-26@0.443,encaixe:-26@0.481
-  >@0.5158 encena vivo75.p02 som=carimbo:-22@0.544,respingo:-29@0.547~0.2,brilho:-30@0.595~0.2
-  >@0.6582 encena vivo75.p03 som=palmas:-26@0.665~0.12,ov_interruptor:-23@0.674,linha_puxao:-27@0.722~0.25,assobio_mao:-30@0.785~0.15,saco_arrasta:-25@0.797~0.25,puf_penas:-26@0.848~0.3,encaixe:-26@0.918
+  >@0.0000 encena vivo75.p00 som=palmas:-28@0.022~0.35,saco_arrasta:-28@0.050~0.3,encaixe:-27@0.129,vizinhos_oh:-32@0.022~0.5
+  >@0.2673 encena vivo75.p01 som=encaixe:-24@0.283,encaixe:-24@0.318,encaixe:-24@0.355,encaixe:-26@0.403,encaixe:-26@0.443
+  >@0.4843 encena vivo75.p02 som=carimbo:-22@0.494,respingo:-29@0.497~0.2,brilho:-30@0.553~0.2
+  >@0.6258 encena vivo75.p03 som=palmas:-26@0.632~0.12,ov_interruptor:-23@0.645,linha_puxao:-27@0.704~0.25,assobio_mao:-30@0.774~0.15,saco_arrasta:-25@0.786~0.25,puf_penas:-26@0.840~0.3,encaixe:-26@0.912
 E quem levantou a nossa casa inteira foi a minha vó.
-  >@0.0000 encena vivo75.p04 som=encaixe:-28@0.014,encaixe:-28@0.049,encaixe:-27@0.091,ov_corrida:-29@0.031~0.6,encaixe:-27@0.160,encaixe:-27@0.209
-  >@0.2857 encena vivo75.p05 som=porta_abre:-30@0.293~0.3,adesivo_plec:-25@0.321,adesivo_plec:-25@0.362,adesivo_plec:-25@0.404,adesivo_plec:-25@0.453,adesivo_plec:-26@0.502,adesivo_plec:-26@0.551,brilho:-29@0.509~0.4
-  >@0.6481 encena vivo75.p06 som=ov_sopro:-27@0.662~0.2,pop:-24@0.746,coro_anjo:-28@0.753~0.7,brilho:-27@0.850~0.35
+  >@0.0000 encena vivo75.p04 som=encaixe:-28@0.015,encaixe:-28@0.057,encaixe:-27@0.088,ov_corrida:-29@0.034~0.6,encaixe:-27@0.137,encaixe:-27@0.179
+  >@0.2405 encena vivo75.p05 som=porta_abre:-30@0.244~0.3,adesivo_plec:-25@0.260,adesivo_plec:-25@0.298,adesivo_plec:-25@0.340,adesivo_plec:-25@0.393,adesivo_plec:-26@0.454,adesivo_plec:-26@0.515,brilho:-29@0.462~0.4
+  >@0.6450 encena vivo75.p06 som=ov_sopro:-27@0.660~0.2,pop:-24@0.725,coro_anjo:-28@0.729~0.7,brilho:-27@0.805~0.35
 Então a geladeira só abre pra ela. O sofá derruba quem põe o pé. E o chuveiro desliga em cinco minutos.
-  >@0.0000 encena vivo75.p07 som=grito_abafado:-29@0.012~0.4,rachadura:-31@0.029~0.2,grito_abafado:-28@0.080~0.4
-  >@0.1613 encena vivo75.p08 som=plic:-25@0.182,porta_abre:-24@0.188~0.3,impacto:-24@0.216~0.3,magia_sobe:-29@0.195~0.5,brilho:-28@0.270~0.35
-  >@0.3396 encena vivo75.p09 som=cavalo:-30@0.345~0.4,boing:-25@0.355,boing:-25@0.382,boing:-22@0.407,ov_sopro:-26@0.413~0.3
-  >@0.4737 encena vivo75.p10 som=chinelo:-28@0.487~0.2,latido:-31@0.545~0.25,linha_puxao:-27@0.565~0.2
-  >@0.6316 encena vivo75.p11 som=chuveiro:-29@0.633~0.62,registro:-24@0.744~0.3,desliga:-26@0.776
-  >@0.8098 encena vivo75.p12 som=despertador:-28@0.813~0.4,relogio_tique:-28@0.820~0.2,plic:-24@0.912,plic:-25@0.949
+  >@0.0000 encena vivo75.p07 som=grito_abafado:-29@0.011~0.4,rachadura:-31@0.022~0.2,grito_abafado:-28@0.055~0.4
+  >@0.1176 encena vivo75.p08 som=plic:-25@0.152,porta_abre:-24@0.157~0.3,impacto:-24@0.179~0.3,magia_sobe:-29@0.163~0.5,brilho:-28@0.241~0.35
+  >@0.3169 encena vivo75.p09 som=cavalo:-30@0.323~0.4,boing:-25@0.332,boing:-25@0.378,boing:-22@0.425,ov_sopro:-26@0.429~0.3
+  >@0.4875 encena vivo75.p10 som=chinelo:-28@0.497~0.2,latido:-31@0.552~0.25,linha_puxao:-27@0.567~0.2
+  >@0.6459 encena vivo75.p11 som=chuveiro:-29@0.647~0.62,registro:-24@0.746~0.3,desliga:-26@0.771
+  >@0.7994 encena vivo75.p12 som=despertador:-28@0.801~0.4,relogio_tique:-28@0.804~0.2,plic:-24@0.903,plic:-25@0.944
 O meu pai só manda no portão. Ele fala: "Abre." E o portão abre. É o orgulho da vida dele.
-  >@0.0000 encena vivo75.p13 som=ov_interruptor:-24@0.024,linha_puxao:-25@0.063~0.2,saco_arrasta:-28@0.070~0.2
-  >@0.1065 encena vivo75.p14 som=ov_corte:-29@0.110~0.2,carimbo:-24@0.223,brilho:-29@0.230~0.3
-  >@0.2984 encena vivo75.p15 som=chinelo:-30@0.304~0.2,suspiro:-28@0.372~0.3
-  >@0.4380 encena vivo75.p16 som=torcida:-33@0.442~0.3,impacto:-24@0.442~0.3
-  >@0.5375 encena vivo75.p17 som=portao_range:-25@0.555~0.6,portao:-26@0.558~0.5,coro_anjo:-30@0.607~0.7,brilho:-29@0.646~0.3
-  >@0.7330 encena vivo75.p18 som=vassoura:-29@0.740~0.5,brilho:-29@0.799~0.3
-  >@0.8551 encena vivo75.p19 som=suspiro:-26@0.862~0.4,coracao:-27@0.887~0.3,janela_fecha:-28@0.942~0.2
+  >@0.0000 encena vivo75.p13 som=ov_interruptor:-24@0.021,linha_puxao:-25@0.066~0.2,saco_arrasta:-28@0.076~0.2
+  >@0.1418 encena vivo75.p14 som=ov_corte:-29@0.145~0.2,carimbo:-24@0.257,brilho:-29@0.264~0.3
+  >@0.3351 encena vivo75.p15 som=chinelo:-30@0.339~0.2,suspiro:-28@0.394~0.3
+  >@0.4486 encena vivo75.p16 som=torcida:-33@0.452~0.3,impacto:-24@0.452~0.3
+  >@0.5617 encena vivo75.p17 som=portao_range:-25@0.582~0.6,portao:-26@0.583~0.5,coro_anjo:-30@0.624~0.7,brilho:-29@0.663~0.3
+  >@0.7571 encena vivo75.p18 som=vassoura:-29@0.764~0.5,brilho:-29@0.826~0.3
+  >@0.8918 encena vivo75.p19 som=suspiro:-26@0.897~0.4,coracao:-27@0.918~0.3,janela_fecha:-28@0.961~0.2
 Aí ele resolveu levantar um quartinho no quintal. Só pra ele mandar.
-  >@0.0000 encena vivo75.p20 som=ov_liga:-24@0.069~0.4,ov_interruptor:-22@0.155
-  >@0.2259 encena vivo75.p21 som=risco_caneta:-25@0.236~0.6,pop:-25@0.388,carimbo:-23@0.434
-  >@0.4924 encena vivo75.p22 som=saco_arrasta:-27@0.500~0.35,encaixe:-25@0.591,brilho:-28@0.602~0.35
-  >@0.7056 encena vivo75.p23 som=magia_sobe:-28@0.711~0.5,palmas:-30@0.838~0.4,coro_anjo:-29@0.723~0.7
+  >@0.0000 encena vivo75.p20 som=ov_liga:-24@0.074~0.4,ov_interruptor:-22@0.138
+  >@0.2031 encena vivo75.p21 som=risco_caneta:-25@0.212~0.6,pop:-25@0.357,carimbo:-23@0.409
+  >@0.4800 encena vivo75.p22 som=saco_arrasta:-27@0.486~0.35,encaixe:-25@0.563,brilho:-28@0.572~0.35
+  >@0.6677 encena vivo75.p23 som=magia_sobe:-28@0.686~0.5,palmas:-30@0.849~0.4,coro_anjo:-29@0.732~0.7
 A primeira parede caiu. A segunda caiu. A terceira caiu em cima do carro.
-  >@0.0000 encena vivo75.p24 som=assobio_mao:-31@0.007~0.3,rachadura:-25@0.135~0.3,pedras_caem:-30@0.166~0.2
-  >@0.2102 encena vivo75.p25 som=impacto:-21@0.254~0.4,pedras_caem:-24@0.259~0.4,puf_penas:-27@0.263~0.3,chaves:-31@0.301~0.2
-  >@0.3407 encena vivo75.p26 som=encaixe:-27@0.347,palmas:-31@0.356~0.15,asas_passaro:-31@0.405~0.2,rachadura:-26@0.431~0.1
-  >@0.4491 encena vivo75.p27 som=ov_sopro:-24@0.454~0.2,impacto:-20@0.498~0.4,pedras_caem:-27@0.502~0.3
-  >@0.5796 encena vivo75.p28 som=cochicho:-29@0.588~0.25,linha_puxao:-26@0.648~0.15,faisca:-29@0.666~0.15
-  >@0.6969 encena vivo75.p29 som=ov_sopro:-26@0.710~0.4,campainha:-31@0.781~0.15
-  >@0.8385 encena vivo75.p30 som=impacto:-19@0.841~0.5,cano_quebra:-25@0.843~0.4,despertador:-29@0.876~0.6
+  >@0.0000 encena vivo75.p24 som=assobio_mao:-31@0.009~0.3,rachadura:-25@0.109~0.3,pedras_caem:-30@0.133~0.2
+  >@0.1707 encena vivo75.p25 som=impacto:-21@0.217~0.4,pedras_caem:-24@0.222~0.4,puf_penas:-27@0.226~0.3,chaves:-31@0.264~0.2
+  >@0.3060 encena vivo75.p26 som=encaixe:-27@0.313,palmas:-31@0.322~0.15,asas_passaro:-31@0.392~0.2,rachadura:-26@0.430~0.1
+  >@0.4568 encena vivo75.p27 som=ov_sopro:-24@0.461~0.2,impacto:-20@0.506~0.4,pedras_caem:-27@0.510~0.3
+  >@0.5898 encena vivo75.p28 som=cochicho:-29@0.603~0.25,linha_puxao:-26@0.674~0.15,faisca:-29@0.694~0.15
+  >@0.7273 encena vivo75.p29 som=ov_sopro:-26@0.738~0.4,campainha:-31@0.789~0.15
+  >@0.8692 encena vivo75.p30 som=impacto:-19@0.871~0.5,cano_quebra:-25@0.874~0.4,despertador:-29@0.905~0.6
 Ele sentou no entulho, e falou: "Eu não mando nem em tijolo."
-  >@0.0000 encena vivo75.p31 som=puf_penas:-26@0.083~0.3,pedras_caem:-29@0.088~0.3,suspiro:-27@0.211~0.4,encaixe:-29@0.131
-  >@0.3957 encena vivo75.p32 som=encaixe:-29@0.404,pedras_caem:-32@0.425~0.2
-  >@0.5882 encena vivo75.p33 som=ov_buzz:-30@0.751~0.15,saco_arrasta:-28@0.767~0.2,impacto:-22@0.858~0.3,grito_abafado:-27@0.869~0.3
+  >@0.0000 encena vivo75.p31 som=puf_penas:-26@0.075~0.3,pedras_caem:-29@0.081~0.3,suspiro:-27@0.208~0.4,encaixe:-29@0.133
+  >@0.3524 encena vivo75.p32 som=encaixe:-29@0.361,pedras_caem:-32@0.383~0.2
+  >@0.5392 encena vivo75.p33 som=ov_buzz:-30@0.714~0.15,saco_arrasta:-28@0.747~0.2,impacto:-22@0.846~0.3,grito_abafado:-27@0.858~0.3
 De madrugada, eu ouvi um barulho lá fora. Toc. Toc. Toc.
-  >@0.0000 encena vivo75.p34 som=noite_grilos:-30@0.005~0.9,linha_puxao:-31@0.036~0.2,plic:-26@0.184
-  >@0.2416 encena vivo75.p35 som=ov_buzz:-34@0.251~0.1,relogio_tique:-31@0.287~0.3,encaixe:-28@0.371,encaixe:-29@0.423
-  >@0.4593 encena vivo75.p36 som=janela_fecha:-32@0.467~0.12,noite_grilos:-31@0.490~0.6,vento:-34@0.538~0.4
-  >@0.6316 encena vivo75.p37 som=encaixe:-20@0.648
-  >@0.7560 encena vivo75.p38 som=encaixe:-19@0.773,vento:-33@0.758~0.4
-  >@0.8804 encena vivo75.p39 som=encaixe:-22@0.897,chinelo:-29@0.933~0.2
+  >@0.0000 encena vivo75.p34 som=noite_grilos:-30@0.005~0.9,linha_puxao:-31@0.038~0.2,plic:-26@0.184
+  >@0.2418 encena vivo75.p35 som=ov_buzz:-34@0.255~0.1,relogio_tique:-31@0.297~0.3,encaixe:-28@0.365,encaixe:-29@0.423
+  >@0.4615 encena vivo75.p36 som=janela_fecha:-32@0.467~0.12,noite_grilos:-31@0.489~0.6,vento:-34@0.544~0.4
+  >@0.6511 encena vivo75.p37 som=encaixe:-20@0.668
+  >@0.7473 encena vivo75.p38 som=encaixe:-19@0.791,vento:-33@0.783~0.4
+  >@0.8489 encena vivo75.p39 som=encaixe:-22@0.871,chinelo:-29@0.915~0.2
 Era a minha vó, de lanterna na cabeça, levantando a parede dele. Escondida.
-  >@0.0000 encena vivo75.p40 som=ov_liga:-25@0.004~0.2,brilho:-29@0.083~0.5,risadinha:-31@0.116~0.3
-  >@0.2353 encena vivo75.p41 som=ov_interruptor:-24@0.254,ov_interruptor:-24@0.318,ov_liga:-28@0.377~0.2
-  >@0.5172 encena vivo75.p42 som=encaixe:-27@0.546,encaixe:-26@0.582,encaixe:-25@0.619,papel_amassa:-31@0.655~0.2,ronco:-28@0.728~0.5
-  >@0.8398 encena vivo75.p43 som=ov_interruptor:-23@0.842,noite_grilos:-31@0.846~0.7,ov_interruptor:-26@0.917
+  >@0.0000 encena vivo75.p40 som=ov_liga:-25@0.005~0.2,brilho:-29@0.060~0.5,risadinha:-31@0.085~0.3
+  >@0.2055 encena vivo75.p41 som=ov_interruptor:-24@0.224,ov_interruptor:-24@0.300,ov_liga:-28@0.360~0.2
+  >@0.4758 encena vivo75.p42 som=encaixe:-27@0.513,encaixe:-26@0.561,encaixe:-25@0.610,papel_amassa:-31@0.637~0.2,ronco:-28@0.709~0.5
+  >@0.8129 encena vivo75.p43 som=ov_interruptor:-23@0.815,noite_grilos:-31@0.820~0.7,ov_interruptor:-26@0.903
 Eu falei: "Vó, mas assim quem manda é a senhora."
-  >@0.0000 encena vivo75.p44 som=suspiro:-32@0.028~0.3,letra_plin:-31@0.126
-  >@0.2587 encena vivo75.p45 som=pop:-31@0.423
-  >@0.5615 encena vivo75.p46 som=magia_sobe:-26@0.574~0.4,plic:-28@0.681,plic:-28@0.713,plic:-28@0.744,brilho:-28@0.789~0.5
+  >@0.0000 encena vivo75.p44 som=suspiro:-32@0.027~0.3,letra_plin:-31@0.123
+  >@0.2700 encena vivo75.p45 som=pop:-31@0.457
+  >@0.6267 encena vivo75.p46 som=magia_sobe:-26@0.633~0.4,plic:-28@0.750,plic:-28@0.777,plic:-28@0.803,brilho:-28@0.850~0.5
 Ela me deu o último tijolo. "Então põe você."
-  >@0.0000 encena vivo75.p47 som=sopro_velas:-32@0.026~0.2,brilho:-29@0.245~0.5,pop:-30@0.473
-  >@0.6227 encena vivo75.p48 som=saco_arrasta:-27@0.802~0.2,encaixe:-21@0.875,magia_sobe:-26@0.883~0.35
+  >@0.0000 encena vivo75.p47 som=sopro_velas:-32@0.027~0.2,brilho:-29@0.203~0.5,pop:-30@0.441
+  >@0.5938 encena vivo75.p48 som=saco_arrasta:-27@0.813~0.2,encaixe:-21@0.883,magia_sobe:-26@0.891~0.35
 De manhã, o quartinho tava de pé. O meu pai até chorou.
-  >@0.0000 encena vivo75.p49 som=canarinho:-31@0.011~0.5,papagaio:-60@0.011~0.05,manha_rua:-32@0.011~0.8
-  >@0.2360 encena vivo75.p50 som=brilho:-27@0.264~0.5,coro_anjo:-32@0.270~0.6,vaso:-23@0.466~0.4,vizinhos_oh:-31@0.517~0.4
-  >@0.6376 encena vivo75.p51 som=respingo:-26@0.663~0.5,choro_crianca:-32@0.671~0.4,respingo:-27@0.888~0.4
+  >@0.0000 encena vivo75.p49 som=canarinho:-31@0.012~0.5,papagaio:-60@0.012~0.05,manha_rua:-32@0.012~0.8
+  >@0.2313 encena vivo75.p50 som=brilho:-27@0.259~0.5,coro_anjo:-32@0.266~0.6,vaso:-23@0.453~0.4,vizinhos_oh:-31@0.516~0.4
+  >@0.6281 encena vivo75.p51 som=respingo:-26@0.650~0.5,choro_crianca:-32@0.659~0.4,respingo:-27@0.891~0.4
 Ele estufou o peito, parou na frente da porta, e falou: "Abre."
-  >@0.0000 encena vivo75.p52 som=linha_puxao:-28@0.066~0.35,pop:-23@0.180,assobio_mao:-31@0.184~0.15,encaixe:-24@0.227
-  >@0.3333 encena vivo75.p53 som=chinelo:-24@0.350~0.15,chinelo:-24@0.392~0.15,vizinhos_oh:-32@0.444~0.3
-  >@0.6950 encena vivo75.p54 som=ov_sopro:-24@0.709~0.5
-  >@0.8652 encena vivo75.p55 som=ov_sopro:-22@0.870~0.25,impacto:-20@0.946~0.3
+  >@0.0000 encena vivo75.p52 som=linha_puxao:-28@0.056~0.35,pop:-23@0.195,assobio_mao:-31@0.197~0.15,encaixe:-24@0.232
+  >@0.3173 encena vivo75.p53 som=chinelo:-24@0.333~0.15,chinelo:-24@0.376~0.15,vizinhos_oh:-32@0.429~0.3
+  >@0.6880 encena vivo75.p54 som=ov_sopro:-24@0.704~0.5
+  >@0.8587 encena vivo75.p55 som=ov_sopro:-22@0.864~0.25,impacto:-20@0.944~0.3
 A porta nem se mexeu.
-  >@0.0000 encena vivo75.p56 som=linha_puxao:-29@0.074~0.3,encaixe:-27@0.296,encaixe:-28@0.356,noite_grilos:-27@0.519~0.6
+  >@0.0000 encena vivo75.p56 som=linha_puxao:-29@0.078~0.3,encaixe:-27@0.299,encaixe:-28@0.377,noite_grilos:-27@0.604~0.6
 Aí eu falei baixinho, atrás dele: "Abre." E ela abriu.
-  >@0.0000 encena vivo75.p57 som=cochicho:-30@0.183~0.4,passos:-33@0.013~0.3
-  >@0.3743 encena vivo75.p58 som=cochicho:-31@0.458~0.3
-  >@0.6073 encena vivo75.p59 som=plic:-29@0.628,plic:-29@0.660,plic:-29@0.691,plic:-29@0.723
-  >@0.7618 encena vivo75.p60 som=magia_sobe:-25@0.775~0.3,porta_abre:-24@0.832~0.4,coro_anjo:-29@0.848~0.6,pop:-25@0.848
+  >@0.0000 encena vivo75.p57 som=cochicho:-30@0.161~0.4,passos:-33@0.016~0.3
+  >@0.3133 encena vivo75.p58 som=cochicho:-31@0.418~0.3
+  >@0.5570 encena vivo75.p59 som=plic:-29@0.589,plic:-29@0.633,plic:-29@0.680,plic:-29@0.728
+  >@0.7848 encena vivo75.p60 som=magia_sobe:-25@0.801~0.3,porta_abre:-24@0.858~0.4,coro_anjo:-29@0.870~0.6,pop:-25@0.870
 Ele entrou feito um rei. Deu até tchau pra gente.
-  >@0.0000 encena vivo75.p61 som=passos:-29@0.027~0.5,coro_anjo:-31@0.128~0.5,palmas:-30@0.349~0.4
-  >@0.5201 encena vivo75.p62 som=porta_abre:-31@0.530~0.15,risadinha:-30@0.748~0.3
+  >@0.0000 encena vivo75.p61 som=passos:-29@0.025~0.5,coro_anjo:-31@0.112~0.5,palmas:-30@0.348~0.4
+  >@0.5507 encena vivo75.p62 som=porta_abre:-31@0.558~0.15,risadinha:-30@0.790~0.3
 E foi aí que eu olhei pro portão. E depois, pra janela da minha vó.
-  >@0.0000 encena vivo75.p63 som=desliga:-31@0.171,relogio_tique:-31@0.049~0.4
-  >@0.2634 encena vivo75.p64 som=papel_amassa:-28@0.332~0.4,magia_sobe:-26@0.390~0.35
-  >@0.4683 encena vivo75.p65 som=ov_pisca:-29@0.566~0.4,suspiro:-31@0.488~0.3
-  >@0.6561 encena vivo75.p66 som=gaveta_fecha:-33@0.688~0.2,brilho:-28@0.829~0.5,plic:-29@0.932
+  >@0.0000 encena vivo75.p63 som=desliga:-31@0.193,relogio_tique:-31@0.058~0.4
+  >@0.2622 encena vivo75.p64 som=papel_amassa:-28@0.326~0.4,magia_sobe:-26@0.392~0.35
+  >@0.4784 encena vivo75.p65 som=ov_pisca:-29@0.582~0.4,suspiro:-31@0.499~0.3
+  >@0.6772 encena vivo75.p66 som=gaveta_fecha:-33@0.706~0.2,brilho:-28@0.850~0.5,plic:-29@0.934
 Faz quinze anos que ela fala baixinho também.
-  >@0.0000 encena vivo75.p67 som=pagina:-26@0.007~0.15,pagina:-26@0.105~0.15,pagina:-26@0.200~0.15
-  >@0.2947 encena vivo75.p68 som=cochicho:-28@0.421~0.35,plic:-29@0.533,plic:-29@0.575
-  >@0.6386 encena vivo75.p69 som=portao_range:-27@0.667~0.5,brilho:-28@0.754~0.5,pop:-30@0.849
+  >@0.0000 encena vivo75.p67 som=pagina:-26@0.013~0.15,pagina:-26@0.226~0.15,pagina:-26@0.360~0.15
+  >@0.4468 encena vivo75.p68 som=cochicho:-28@0.523~0.35,plic:-29@0.641,plic:-29@0.691
+  >@0.7629 encena vivo75.p69 som=portao_range:-27@0.796~0.5,brilho:-28@0.850~0.5,pop:-30@0.909
