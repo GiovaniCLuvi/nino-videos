@@ -58,4 +58,4 @@ if '-v' in sys.argv:
 for f in F:
     q = f['p0']
     if abs(dif[q]) > .2: print(f"  frase '{f['texto'][:38]}' antes {W[q][1]:.2f} -> agora {novo[q][1]:.2f}")
-json.dump(novo, open(f'/root/w/alinha_{ID}.json', 'w'), ensure_ascii=False)
+json.dump(novo, open(f'/tmp/alinha_{ID}.json', 'w'), ensure_ascii=False)

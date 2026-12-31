@@ -1,0 +1,109 @@
+# Regra 67 (07/01/2027). Ideia de 26/12 (ranking 31/12, 1o lugar). Voz ainda por gravar.
+id: N73V
+saida: N73V3-a-etiqueta-que-eu-nao-tenho.mp4
+regra: 67
+regra_ate: 2.2
+voz: Jonas
+pecas: encena,natal,linha,vivo
+energia: nao
+soco: nao
+acende: sim
+som_no_quadro: sim
+volume: -19
+musica: curioso@0 leve@1 tenso@4 curioso@7 tenso@9 pad_triste@11 quente@13 leve@16
+titulo: A etiqueta que eu não tenho (Regra 67)
+legenda: Regra nº 67: todo mundo da minha rua nasce com uma etiqueta no pescoço, dizendo o que vai ser. Eu nasci sem nenhuma 🏷️
+legenda:
+legenda: Qual etiqueta colaram em você quando era criança?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #nino
+comentario: Qual etiqueta colaram em você quando era criança? 🏷️
+quando: 2027-01-07T18:00:00-03:00
+redes: instagram tiktok youtube
+---
+Na minha rua, todo mundo nasce com uma etiqueta no pescoço, dizendo o que vai ser.
+  >@0.0000 encena vivo73.p00 som=choro_bebe:-24@0.000~0.5,whoosh:-27@0.006~0.2,plic:-25@0.029,choro_bebe:-30@0.115~0.4
+  >@0.2049 encena vivo73.p01 som=rachadura:-29@0.213~0.2,pop:-25@0.262,canarinho:-28@0.279~0.5,plic:-27@0.332
+  >@0.4508 encena vivo73.p02 som=passos:-28@0.459~0.5,manha_rua:-33@0.455~1.2,cochicho:-27@0.582~0.5
+  >@0.7254 encena vivo73.p03 som=ov_batida:-26@0.730,ov_batida:-25@0.814,ov_batida:-23@0.900,ov_sopro:-29@0.906~0.3
+A do Léo diz: chorão. Ele chora até quando ganha sorvete.
+  >@0.0000 encena vivo73.p04 som=suspiro:-29@0.011~0.4,flip_celular:-26@0.144
+  >@0.2647 encena vivo73.p05 som=choro_crianca:-26@0.273~0.6,chuveiro:-29@0.278~0.6,ov_sopro:-28@0.305~0.2
+  >@0.4465 encena vivo73.p06 som=chaves:-32@0.460~0.3,brilho:-26@0.599~0.4
+  >@0.7273 encena vivo73.p07 som=choro_crianca:-25@0.738~0.9,respingo:-27@0.767~0.5,rio:-31@0.754~0.9
+A da Lara diz: mandona. Ela manda até na diretora.
+  >@0.0000 encena vivo73.p08 som=apito_juiz:-28@0.030~0.4,passos:-28@0.098~0.4,flip_celular:-26@0.202
+  >@0.3056 encena vivo73.p09 som=ov_batida:-25@0.315,apito_juiz:-28@0.404~0.15,passos:-27@0.326~0.6
+  >@0.5193 encena vivo73.p10 som=porta_abre:-31@0.528~0.3,encaixe:-28@0.593,papel_amassa:-32@0.647~0.3
+  >@0.7715 encena vivo73.p11 som=giz_escreve:-24@0.777~0.7,relogio_tique:-31@0.795~0.6
+A do meu primo diz: esperto. E ele não deixa ninguém esquecer.
+  >@0.0000 encena vivo73.p12 som=vassoura:-30@0.016~0.9,brilho:-26@0.225~0.4
+  >@0.3187 encena vivo73.p13 som=ov_liga:-25@0.324~0.3,torcida:-30@0.339~0.6,ov_pisca:-29@0.391~0.3
+  >@0.5078 encena vivo73.p14 som=ov_interruptor:-24@0.526,maquina:-32@0.534~0.6,noite_grilos:-34@0.513~0.7
+  >@0.7047 encena vivo73.p15 som=torcida:-29@0.710~0.9,ov_buzz:-31@0.715~0.5,ov_buzz:-29@0.858~0.4
+Eu nasci sem nenhuma. Até o cachorro da rua tem.
+  >@0.0000 encena vivo73.p16 som=monitor:-31@0.010~0.5,ov_pisca:-29@0.085~0.3
+  >@0.2136 encena vivo73.p17 som=plic:-27@0.237,suspiro:-30@0.322~0.35
+  >@0.4576 encena vivo73.p18 som=latido:-25@0.478~0.3,chaves:-30@0.559~0.3,manha_rua:-34@0.464~0.9
+  >@0.8237 encena vivo73.p19 som=plic:-26@0.878,grito_abafado:-33@0.898~0.25
+Na escola, a professora nem sabe onde me sentar. Tem a fila dos bagunceiros, a fila dos quietos, e eu.
+  >@0.0000 encena vivo73.p20 som=ov_notif:-28@0.009~0.3,ov_buzz:-24@0.063~0.35
+  >@0.1350 encena vivo73.p21 som=papel_amassa:-29@0.157~0.4,pagina:-27@0.242
+  >@0.3422 encena vivo73.p22 som=cochicho:-29@0.345~0.7,encaixe:-30@0.361
+  >@0.4678 encena vivo73.p23 som=risadas_criancas:-28@0.471~1.4,boing:-27@0.502~0.3,ov_corrida:-29@0.581~0.3,bola_chute:-26@0.662
+  >@0.7159 encena vivo73.p24 som=relogio_tique:-28@0.722~1.1
+  >@0.9105 encena vivo73.p25 som=porta_abre:-30@0.912~0.2,suspiro:-29@0.942~0.3
+Porque sem etiqueta, ninguém sabe o que você vai ser. Nem você.
+  >@0.0000 encena vivo73.p26 som=magia_sobe:-29@0.020~0.8,brilho:-28@0.148~0.4
+  >@0.3402 encena vivo73.p27 som=orbe:-30@0.345~0.35,tomada:-29@0.448~0.2,ov_batida:-23@0.570,ov_batida:-24@0.637
+  >@0.8056 encena vivo73.p28 som=pop:-28@0.816,boing:-31@0.864~0.25
+Então eu fui procurar a minha. No berço velho. Embaixo da cama. Na gaveta das fotos.
+  >@0.0000 encena vivo73.p29 som=fita_adesiva:-31@0.008~0.2,ov_interruptor:-23@0.091,ov_liga:-31@0.095~0.3
+  >@0.2038 encena vivo73.p30 som=passos:-29@0.210~0.5,noite_grilos:-35@0.208~0.7
+  >@0.3410 encena vivo73.p31 som=whoosh:-29@0.356~0.2,whoosh:-29@0.423~0.2,racao:-30@0.347~0.9
+  >@0.5429 encena vivo73.p32 som=saco_arrasta:-31@0.547~0.4,pop:-28@0.625,boing:-31@0.674~0.2
+  >@0.7562 encena vivo73.p33 som=gaveta_fecha:-26@0.770,papel_amassa:-29@0.842~0.4,pagina:-26@0.891
+E na foto do dia em que eu nasci, ela tava lá. No meu pescoço.
+  >@0.0000 encena vivo73.p34 som=pagina:-27@0.008,brilho:-29@0.075~0.4
+  >@0.2938 encena vivo73.p35 som=camera:-23@0.332,choro_bebe:-30@0.405~0.3
+  >@0.4948 encena vivo73.p36 som=whoosh:-30@0.503~0.2,brilho:-26@0.631~0.4
+  >@0.7397 encena vivo73.p37 som=plic:-27@0.786,ov_batida:-27@0.822
+Na foto seguinte, sumiu. E a minha mãe tava com um papelzinho amassado na mão.
+  >@0.0000 encena vivo73.p38 som=pagina:-25@0.045
+  >@0.2564 encena vivo73.p39 som=puf_penas:-26@0.276~0.3,pop:-25@0.276
+  >@0.3932 encena vivo73.p40 som=assobio_mao:-31@0.457~0.7,whoosh:-31@0.395~0.2
+  >@0.6453 encena vivo73.p41 som=papel_amassa:-25@0.660~0.5,ov_batida:-26@0.767,boing:-30@0.882~0.25
+Eu perguntei. Ela ficou vermelha, e abriu a bolsa.
+  >@0.0000 encena vivo73.p42 som=passos:-29@0.009~0.25,vaso:-30@0.158~0.3
+  >@0.2887 encena vivo73.p43 som=ov_sopro:-30@0.330~0.3,vento:-27@0.455~0.5,apito_juiz:-31@0.461~0.4
+  >@0.6726 encena vivo73.p44 som=gaveta_fecha:-29@0.682~0.2,fita_adesiva:-25@0.723~0.35,magia_sobe:-30@0.807~0.5
+Lá no fundo, guardada faz onze anos, tava a minha etiqueta.
+  >@0.0000 encena vivo73.p45 som=saco_arrasta:-31@0.013~0.6,chaves:-29@0.097~0.4
+  >@0.2461 encena vivo73.p46 som=papel_amassa:-27@0.259~0.3,papel_amassa:-26@0.380~0.3,ov_batida:-25@0.495,relogio_tique:-31@0.275~1.2
+  >@0.6335 encena vivo73.p47 som=brilho:-27@0.647~0.4,coro_anjo:-33@0.654~0.9,papel_amassa:-25@0.814~0.4
+"Teimoso igual ao pai."
+  >@0.0000 encena vivo73.p48 som=carimbo:-22@0.035,carimbo:-22@0.329
+  >@0.5175 encena vivo73.p49 som=ov_batida:-27@0.552,saco_arrasta:-28@0.615~0.5
+Ela arrancou no primeiro dia. Falou que quem ia escrever a minha era eu. Com a minha letra.
+  >@0.0000 encena vivo73.p50 som=linha_puxao:-24@0.022~0.3,rachadura:-25@0.056~0.25,choro_bebe:-32@0.084~0.3
+  >@0.1543 encena vivo73.p51 som=ronco:-29@0.158~0.8,papel_amassa:-27@0.171~0.35,gaveta_fecha:-30@0.227~0.2
+  >@0.3383 encena vivo73.p52 som=passos:-33@0.344~0.2,brilho:-31@0.409~0.4
+  >@0.5000 encena vivo73.p53 som=pagina:-28@0.506,risco_caneta:-30@0.606~0.2,plic:-28@0.656
+  >@0.7825 encena vivo73.p54 som=risco_caneta:-22@0.796~0.85,brilho:-28@0.948~0.4
+Aí eu olhei pro pescoço dela. Também não tinha nada.
+  >@0.0000 encena vivo73.p55 som=pop:-31@0.119,ov_corrida:-31@0.257~0.2
+  >@0.5643 encena vivo73.p56 som=plic:-27@0.583,pop:-25@0.734,suspiro:-31@0.821~0.3
+A dela, quem arrancou foi a minha vó.
+  >@0.0000 encena vivo73.p57 som=violao_acorde:-31@0.012~0.8,choro_bebe:-33@0.095~0.4
+  >@0.3951 encena vivo73.p58 som=linha_puxao:-24@0.416~0.3,rachadura:-25@0.547~0.25,whoosh:-27@0.597~0.25
+  >@0.8066 encena vivo73.p59 som=plic:-26@0.860
+Ontem nasceu o meu irmão. A etiqueta dele veio enorme.
+  >@0.0000 encena vivo73.p60 som=choro_bebe:-28@0.015~0.4,letra_plin:-31@0.121~0.4
+  >@0.2818 encena vivo73.p61 som=risadinha:-28@0.303~0.4
+  >@0.4727 encena vivo73.p62 som=fita_adesiva:-26@0.506~0.6,ov_batida:-27@0.655,papel_amassa:-28@0.667~0.4
+  >@0.7970 encena vivo73.p63 som=ov_corrida:-28@0.806~0.4,passos:-28@0.818~0.5,vizinhos_oh:-30@0.848~0.4
+E ela tá meio solta.
+  >@0.0000 encena vivo73.p64 som=linha_puxao:-28@0.109~0.25,plic:-26@0.303
+  >@0.4424 encena vivo73.p65 som=ov_corte:-31@0.455~0.2,plic:-27@0.715,risadinha:-31@0.545~0.3

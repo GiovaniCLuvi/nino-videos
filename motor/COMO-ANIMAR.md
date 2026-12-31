@@ -156,3 +156,34 @@ Se em qualquer rodada aparecer algo em que o Vitinho ganha, **conserte e rode de
 - **Quem abraça de costas não pode ter cabelo branco** quando o abraçado tem barba ou bigode branco: vira uma barba gigante.
 - **Tempo da voz se mede, não se adivinha:** `ferramentas/escuta.py ID --grava` (compara com a voz do Jonas). Os tempos antigos erravam até 7 s.
 - **Episódio sem voz ainda:** `ferramentas/rascunha_voz.py roteiro.ep ID` faz os tempos de rascunho com o ritmo real do Jonas (acerta o total em uns 3 s). Anima em cima deles e, quando a voz chegar, `escuta.py` + `reloja2.py` passam os planos para o tempo certo.
+
+## 12. Lições dos episódios N73 a N76 (animados antes de ter voz)
+
+- **Render sem voz:** `ferramentas/mudo.py ID` grava uma narração calada do tamanho certo. O `som.py` percebe a voz calada, não tenta normalizar e deixa o volume em -25 LUFS. Quando a voz chegar, é só trocar o `narracao.wav`.
+- **Espaço entre trocas de imagem:** `ferramentas/vaos2.py vivoNN .72 <segundos>` conta também os cortes feitos dentro da cena (`if t < T(x) - 1e-3`). Deixar no máximo 0,72 s sem trocar de imagem.
+- **Medir só depois do fim do render.** O `rend_*.txt` termina em "== erros". Antes disso o arquivo leve ainda é o antigo.
+- **Movimento sem mexer na câmera:** raios girando (`gira` de .4 a .6, com contraste), nuvens e pássaros sempre andando, toldo, roupa no varal, fumaça, carga balançando no passo. Foto parada de verdade conta como quadro congelado: ponha algo andando na frente.
+- **Carga em cima da cabeça:** `cabeca()` não conta `agacha`, `pulo` nem `inclina`. Use `alto76(v, t, d)` (em `vivo76.py`), que conta agacha e pulo. O campo `alcance=1.4` a `2.2` na pose estica os braços até a carga.
+- **Coisa na mão perto do rosto:** faça a conta antes. Meia cabeça = 130·s (criança) ou 124·s (adulto). A borda do objeto tem de ficar fora disso.
+- **Mão levantada tampa boca e olho.** Braço esticado por ângulo (`be`/`bd`) é mais seguro que `alcance()` perto do rosto. Dedo na boca: mão em (26·s, -328·s).
+- **Gotas de suor:** use `suor(v)` (dos dois lados). `gotas()` no alto da cabeça parece flor azul no cabelo.
+- **Continuidade da carga:** se a pessoa aparece carregando dez coisas no plano aberto, o close dela também mostra as coisas. Desenhe a pessoa com a carga numa função só (`mae_` em `vivo76.py`) e mude só o tamanho.
+- **Construção que alguém carrega precisa de correia e balanço**, senão parece um prédio lá atrás.
+- **Grito com barba:** `grito76` pinta em volta da boca com a cor da barba.
+- **Pose repetida:** as poses são dicionários com todas as chaves. Escreva `P(**dict(CINTURA, expr="riso"))` ou `apt_(150, 1, be=24)`. Chave repetida dá erro e o desenho some.
+- **Pegadinhas do Python daqui:** `from cenNN import *` não traz nome que começa com `_`; `corda()` só aceita cor em texto (`"#8A5238"`); no olho gigante (`olhao`) o reflexo recebe só `(cr, t)`; `chuta=(lado, dx, dy)`.
+- **Letra Q em palavra grande:** a letra seguinte tampa o rabinho dela e vira "O". Conferir a palavra em tamanho grande.
+- **Sombra gigante** cobrindo gente: escureça a tela toda de uma vez ou use o desenho da coisa. Faixa reta parece defeito.
+- **Coisa pesada caindo cai do lado da pessoa, nunca em cima de criança.** O piano que esmagava o menino ficava estranho; caindo ao lado dele, com ele pulando de susto, a cena se explica sozinha.
+- **Olhar o vídeo em três pontos de cada cena:** `meio.py` com 0.12, 0.45 e 0.85. O começo da cena mostra legenda em cima de rosto e desenho que ainda não chegou no lugar.
+- **No corte para perto, refaça a conta da legenda** (ela ocupa y 1380 a 1490). O que a voz cita naquela hora (a nota 10 da prova, a palavra da etiqueta, os olhos de quem está triste) tem de cair acima de y 1360. Quase sempre basta somar 80 a 120 no segundo número da câmera do corte.
+- **Contagem que passa rápido:** o último número é o que a voz diz. Ele entra junto com a palavra e fica até ela acabar. No N67 a placa parava em 2020 enquanto a voz dizia "dois mil e dezenove".
+
+## 13. Quando a voz chegar num episódio que já está animado
+
+1. `python3 motor.py texto roteiros/X.base.ep` dá o texto. Gerar a voz do Jonas uma vez só e salvar em `producao/ID/narracao_bruta.mp3`.
+2. `producao/ID/tempos_antigo.json` tem de ser a cópia do tempo de rascunho (`tempos.json` de antes da voz). Nos N73 a N76 essa cópia já está feita.
+3. `python3 palavras_local.py ID roteiros/X.base.ep` e `python3 motor.py prep roteiros/X.base.ep` trocam a narração calada pela voz e refazem o `tempos.json`.
+4. `ferramentas/escuta.py ID -v --grava` põe cada palavra no tempo real.
+5. `ferramentas/reloja2.py vivoNN ID plano.json` (plano vazio: `{"fora":[],"cenas":{},"corta":{}}`) passa as cenas para o tempo novo; depois `encosta.py vivoNN ID` e `fora.py vivoNN`. Conferir à mão números que parecem tempo e não são, como `3.14` perto do segundo 3.
+6. `ferramentas/gera.sh vivoNN`, `previa.sh` nas cenas que mudaram muito de tamanho, `vaos2.py`, um render (`rend.sh`), `meio.py`, `mov.py`, `quieto.py` e o `robo/revisor.py`.
