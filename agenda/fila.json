@@ -4486,6 +4486,111 @@
           "status": "pendente"
         }
       }
+    },
+    {
+      "id": "roca-r24",
+      "quando": "2027-01-02T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R24-na-roca-da-vo-o-radio-do-vo-parte1.mp4",
+      "titulo": "Na roça da vó: O rádio do vô (parte 1)",
+      "legenda": "O rádio da minha vó não tem pilha. E toda noite, às onze, ele liga sozinho 📻 Parte 1\n\nDe quem você acha que era a cama?\n\n#roça #causo #vó #terror #rádio",
+      "comentario": "De quem você acha que era a cama vazia?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "roca-r25",
+      "quando": "2027-01-03T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R25-na-roca-da-vo-o-radio-do-vo-parte2.mp4",
+      "titulo": "Na roça da vó: O rádio do vô (parte 2)",
+      "legenda": "Eu joguei o rádio no chão. Ele não quebrou. Ele ligou com a voz do meu avô 📻 Parte 2\n\nSe fosse a sua vó, você deixaria ela ir?\n\n#roça #causo #vó #terror #rádio",
+      "comentario": "Se fosse a sua vó, você deixaria ela ir?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "roca-r26",
+      "quando": "2027-01-04T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R26-na-roca-da-vo-o-radio-do-vo-parte3.mp4",
+      "titulo": "Na roça da vó: O rádio do vô (parte 3, final)",
+      "legenda": "Eu pedi pro vô me levar no lugar da vó. Ele respondeu pelo rádio 📻 Parte 3 (final)\n\nVocê acredita que eles voltam pra visitar?\n\n#roça #causo #vó #terror #rádio",
+      "comentario": "Você acredita que eles voltam pra visitar?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
+    },
+    {
+      "id": "p23-acordei-como-o-pior-pai-ep23",
+      "quando": "2027-01-01T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/P23-acordei-como-o-pior-pai-ep23.mp4",
+      "titulo": "Acordei como o pior pai, ep. 23 (temporada 3)",
+      "legenda": "Meu pai pediu mais um dia no meu corpo. E me mandou no lugar dele numa reunião 🪑\n\nVocê daria mais um dia pra ele? Comenta.\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "Você daria mais um dia pra ele?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
+    },
+    {
+      "id": "p24-acordei-como-o-pior-pai-ep24",
+      "quando": "2027-01-02T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/P24-acordei-como-o-pior-pai-ep24.mp4",
+      "titulo": "Acordei como o pior pai, ep. 24 (temporada 3)",
+      "legenda": "Meu pai levou o MEU corpo no médico. O exame dizia uma coisa que eu escondia de todo mundo 🩺\n\nVocê contaria pra alguém? Comenta.\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "Você contaria pra alguém?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
+    },
+    {
+      "id": "p25-acordei-como-o-pior-pai-ep25",
+      "quando": "2027-01-03T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/P25-acordei-como-o-pior-pai-ep25.mp4",
+      "titulo": "Acordei como o pior pai, ep. 25 (temporada 3)",
+      "legenda": "Meia-noite no bar onde tudo começou. A gente ia destrocar. Mas o meu pai não queria sair 🍺\n\nVocê deixaria ele ficar? Comenta.\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "Você deixaria ele ficar?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
+    },
+    {
+      "id": "p26-acordei-como-o-pior-pai-ep26",
+      "quando": "2027-01-04T18:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/P26-acordei-como-o-pior-pai-ep26.mp4",
+      "titulo": "Acordei como o pior pai, ep. 26 (final da temporada 3)",
+      "legenda": "O cartão número 32 o meu pai entregou em mão. E no fim, a Bia acordou estranha 🎂\n\nQuer a temporada 4? Comenta.\n\n#novela #historia #animação #pai #plottwist",
+      "comentario": "Quer a temporada 4?",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      },
+      "tiktok_conta": "opiorpai.darua",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
     }
   ]
 }
