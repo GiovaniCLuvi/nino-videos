@@ -4471,6 +4471,21 @@
           "status": "pendente"
         }
       }
+    },
+    {
+      "id": "roca-r23",
+      "quando": "2027-01-01T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R23-na-roca-da-vo-o-galo-da-meia-noite-parte2.mp4",
+      "titulo": "Na roça da vó: O galo da meia-noite (parte 2, final)",
+      "legenda": "O galo cantou pro homem sem sombra. E de manhã não tinha nenhuma marca 🐓🌑 Parte 2 (final)\n\nNa sua família, tem algum bicho que avisa alguma coisa?\n\n#roça #causo #vó #terror #lenda",
+      "comentario": "Na sua família, tem algum bicho que avisa alguma coisa?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
     }
   ]
 }
