@@ -80,6 +80,14 @@ def main():
         for w, pw in zip(ws, pes):
             d = (b - a) * pw / T
             words.append({"text": w, "type": "word", "start": round(t, 3), "end": round(t + d * 0.92, 3)}); t += d
+    # 31/12/2026: o casamento por pausas errava ate 7 s (N69, N71). O tempo final vem da propria voz.
+    try:
+        sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "ferramentas")); import escuta
+        ini, fim, nota = escuta.ouve(str(mp3), [w["text"] for w in words]); pior = max(abs(w["start"] - float(a)) for w, a in zip(words, ini))
+        for w, a, b in zip(words, ini, fim): w["start"], w["end"] = round(float(a), 3), round(float(b), 3)
+        print(f"tempo de cada palavra medido na voz (nota {nota:.1f}; o chute por pausas errava ate {pior:.2f} s)")
+    except Exception as e:
+        print("ATENCAO: escuta.py falhou, ficou o chute por pausas (pode sair fora do tempo):", e)
     (p / "words.json").write_text(json.dumps({"words": words}, ensure_ascii=False))
     print(f"{ID}: {n} frases, {len(meio)} pausas internas, fala {fala_ini:.2f}-{fala_fim:.2f}s")
 

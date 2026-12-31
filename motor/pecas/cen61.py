@@ -348,13 +348,13 @@ def portinhola(cr, ang=0.0, x=495, y=1236, w=330, h=324):
 
 
 # ================================================================ os dois empregos da mae
-def mercado(cr, t, d):
+def mercado(cr, t, d, placa=0):
     """o caixa do mercado, de dia."""
     ceu_(cr, "#FFF3D6", "#FFE3B0")
     for j in range(3):
         rrect(cr, -320, 520 + j * 220, 1740, 26, 2, H("#E9D3A6"), lw=7)
         for i in range(15): c = ("#E2553F", "#4FA3E3", "#F2C230", "#7DBB6A", "#F2879B", "#8E6BC9")[(i * 5 + j) % 6]; h = 90 + 34 * ((i + j) % 3); rrect(cr, -300 + i * 104, 520 + j * 220 - h, 78, h, 10, H(c), lw=6); rrect(cr, -290 + i * 104, 520 + j * 220 - h * .66, 58, h * .34, 4, (1, 1, 1), stroke=False, alfa=.8)
-    piso(cr, 1470, "#F4F1EA", "#CFE3EE"); rrect(cr, 300, 250, 480, 110, 18, H("#E2553F"), lw=9); texto(cr, "MERCADO", 540, 334, 84, (1, 1, 1)); [linha(cr, [(q, 0), (q, 250)], B.LINHA, 7) for q in (350, 730)]
+    piso(cr, 1470, "#F4F1EA", "#CFE3EE"); rrect(cr, 300, 250 + placa, 480, 110, 18, H("#E2553F"), lw=9); texto(cr, "MERCADO", 540, 334 + placa, 84, (1, 1, 1)); [linha(cr, [(q, 0), (q, 250 + placa)], B.LINHA, 7) for q in (350, 730)]
 
 
 def esteira(cr, t, d, v=260):

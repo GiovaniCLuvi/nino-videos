@@ -24,95 +24,95 @@ quando: 2027-01-01T18:00:00-03:00
 redes: instagram tiktok youtube
 ---
 Na minha rua, promessa que não é cumprida fica amarrada no seu pé.
-  >@0.0000 encena vivo67.p00 som=saco_arrasta:-18@0.000~0.7,ov_batida:-26@0.056,ov_batida:-26@0.128
-  >@0.1863 encena vivo67.p01 som=pop:-28@0.194,linha_puxao:-24@0.296~0.4,ov_batida:-22@0.383
-  >@0.4389 encena vivo67.p02 som=risco_caneta:-24@0.464~0.2,risco_caneta:-24@0.510~0.2,risco_caneta:-23@0.556~0.2
-  >@0.6124 encena vivo67.p03 som=ov_sopro:-28@0.618,linha_puxao:-22@0.674~0.4,ov_batida:-20@0.725
-  >@0.7655 encena vivo67.p04 som=ov_batida:-29@0.837,saco_arrasta:-35@0.893~0.35
+  >@0.0000 encena vivo67.p00 som=saco_arrasta:-18@0.000~0.7,ov_batida:-26@0.059,ov_batida:-26@0.121
+  >@0.2385 encena vivo67.p01 som=pop:-28@0.246,linha_puxao:-24@0.338~0.4,ov_batida:-22@0.397
+  >@0.4410 encena vivo67.p02 som=risco_caneta:-24@0.472~0.2,risco_caneta:-24@0.531~0.2,risco_caneta:-23@0.587~0.2
+  >@0.6333 encena vivo67.p03 som=ov_sopro:-28@0.638~0.5,linha_puxao:-22@0.697~0.4,ov_batida:-20@0.754
+  >@0.7862 encena vivo67.p04 som=ov_batida:-29@0.849,saco_arrasta:-35@0.900~0.35
 O meu pai entrou em dois mil e vinte e sete arrastando uma esteira.
-  >@0.0000 encena vivo67.p05 som=porta_abre:-27@0.007~0.5,palmas:-33@0.093~0.6
-  >@0.2572 encena vivo67.p06 som=bar_amb:-38@0.257~1,impacto:-26@0.297,impacto:-26@0.363,impacto:-26@0.435,impacto:-24@0.514
-  >@0.5866 encena vivo67.p07 som=linha_puxao:-24@0.600~0.4,rachadura:-25@0.685~0.3,impacto:-17@0.794,vaso:-31@0.804
+  >@0.0000 encena vivo67.p05 som=porta_abre:-27@0.003~0.5,palmas:-33@0.092~0.6
+  >@0.2449 encena vivo67.p06 som=bar_amb:-38@0.245~1,impacto:-26@0.267~0.7,impacto:-26@0.330~0.7,impacto:-26@0.376~0.7,impacto:-24@0.449~0.7
+  >@0.5515 encena vivo67.p07 som=linha_puxao:-24@0.574~0.4,rachadura:-25@0.657~0.3,impacto:-17@0.746~0.7,vaso:-31@0.756
 Era a academia. Ele promete desde dois mil e dezenove.
-  >@0.0000 encena vivo67.p08 som=tomada:-24@0.014,ov_batida:-28@0.129
-  >@0.1803 encena vivo67.p09 som=ov_sopro:-27@0.212,adesivo_plec:-31@0.270
-  >@0.3399 encena vivo67.p10 som=pop:-28@0.365,ov_pisca:-29@0.576,ov_pisca:-29@0.604,ov_pisca:-29@0.632,ov_pisca:-29@0.659,ov_pisca:-29@0.687,ov_pisca:-29@0.715,ov_pisca:-29@0.743,apito_triste:-37@0.812~0.5
-  >@0.8187 encena vivo67.p11 som=pop:-31@0.828,pop:-31@0.863,pop:-31@0.898,pop:-31@0.934,linha_puxao:-32@0.972~0.2
+  >@0.0000 encena vivo67.p08 som=tomada:-24@0.006,ov_batida:-28@0.118
+  >@0.2045 encena vivo67.p09 som=ov_sopro:-27@0.258~0.5,adesivo_plec:-31@0.357
+  >@0.4459 encena vivo67.p10 som=pop:-28@0.471,ov_pisca:-29@0.685~0.4,ov_pisca:-29@0.712~0.4,ov_pisca:-29@0.740~0.4,ov_pisca:-29@0.768~0.4,ov_pisca:-29@0.796~0.4,ov_pisca:-29@0.823~0.4,ov_pisca:-29@0.851~0.4,apito_triste:-37@0.838~0.5
+  >@0.8427 encena vivo67.p11 som=pop:-31@0.850,pop:-31@0.885,pop:-31@0.920,pop:-31@0.955,linha_puxao:-32@0.975~0.2
 Atrás da esteira vinha um violão. Atrás do violão, um curso de inglês inteiro.
-  >@0.0000 encena vivo67.p12 som=saco_arrasta:-23@0.003~1.1,ov_batida:-29@0.125
-  >@0.2481 encena vivo67.p13 som=saco_arrasta:-27@0.253~0.5,violao_desafinado:-25@0.397~0.8
-  >@0.4739 encena vivo67.p14 som=caminhao:-27@0.476~0.7,ov_batida:-25@0.518,ov_batida:-22@0.564,ov_batida:-25@0.603
-  >@0.6208 encena vivo67.p15 som=giz_escreve:-29@0.627~0.3,escola_amb:-32@0.638~0.8,ov_batida:-30@0.735
-  >@0.8027 encena vivo67.p16 som=caminhao:-26@0.805~0.8,saco_arrasta:-25@0.814~0.8,vizinhos_oh:-30@0.858~0.6
+  >@0.0000 encena vivo67.p12 som=saco_arrasta:-23@0.000~1.1,ov_batida:-29@0.103
+  >@0.2248 encena vivo67.p13 som=saco_arrasta:-27@0.226~0.5,violao_desafinado:-25@0.409~0.8
+  >@0.4910 encena vivo67.p14 som=caminhao:-27@0.492~0.7,ov_batida:-25@0.521,ov_batida:-22@0.580,ov_batida:-25@0.629
+  >@0.6431 encena vivo67.p15 som=giz_escreve:-29@0.648~0.3,escola_amb:-32@0.659~0.8,ov_batida:-30@0.743
+  >@0.8059 encena vivo67.p16 som=caminhao:-26@0.809~0.8,saco_arrasta:-25@0.815~0.8,vizinhos_oh:-30@0.859~0.6
 A minha mãe arrastava uma dieta. A minha vó, uma viagem pra praia.
-  >@0.0000 encena vivo67.p17 som=passos:-29@0.013~0.4,linha_puxao:-22@0.124~0.4,chinelo:-25@0.189
-  >@0.3282 encena vivo67.p18 som=impacto:-25@0.341,vaso:-33@0.351
-  >@0.5226 encena vivo67.p19 som=chinelo:-28@0.533,chinelo:-28@0.588,ov_sopro:-31@0.619
-  >@0.6614 encena vivo67.p20 som=tchibum:-24@0.704,ov_batida:-27@0.810
-  >@0.8457 encena vivo67.p21 som=tchibum:-25@0.876,risadinha:-31@0.921~0.4
+  >@0.0000 encena vivo67.p17 som=passos:-29@0.008~0.4,linha_puxao:-22@0.083~0.4,chinelo:-25@0.153
+  >@0.2565 encena vivo67.p18 som=impacto:-25@0.264~0.7,vaso:-33@0.271
+  >@0.5206 encena vivo67.p19 som=chinelo:-28@0.528,chinelo:-28@0.601,ov_sopro:-31@0.648~0.5
+  >@0.6889 encena vivo67.p20 som=tchibum:-24@0.729,ov_batida:-27@0.824
+  >@0.8563 encena vivo67.p21 som=tchibum:-25@0.884,risadinha:-31@0.925~0.4
 E só tem um jeito de soltar: cumprir.
-  >@0.0000 encena vivo67.p22 som=ov_corte:-25@0.085,ov_batida:-20@0.115
-  >@0.2370 encena vivo67.p23 som=ov_corte:-26@0.248,ov_corte:-26@0.315,ov_corte:-26@0.382,racao:-24@0.404~0.3
-  >@0.4855 encena vivo67.p24 som=linha_puxao:-23@0.500~0.3,ov_buzz:-34@0.560
-  >@0.6376 encena vivo67.p25 som=torcida:-40@0.638,louca:-26@0.730,brilho:-26@0.745~0.4,pop:-27@0.849
+  >@0.0000 encena vivo67.p22 som=ov_corte:-25@0.063~0.45,ov_batida:-20@0.085
+  >@0.1723 encena vivo67.p23 som=ov_corte:-26@0.181~0.45,ov_corte:-26@0.236~0.45,ov_corte:-26@0.299~0.45,racao:-24@0.321~0.3
+  >@0.3690 encena vivo67.p24 som=linha_puxao:-23@0.384~0.3,ov_buzz:-34@0.502
+  >@0.6517 encena vivo67.p25 som=torcida:-40@0.652,louca:-26@0.753,brilho:-26@0.764~0.4,pop:-27@0.860
 Então, no dia primeiro, às seis da manhã, a rua inteira saiu correndo. Com tudo no pé.
-  >@0.0000 encena vivo67.p26 som=pagina:-20@0.153,brilho:-31@0.209~0.4
-  >@0.2857 encena vivo67.p27 som=despertador:-19@0.306~0.45
-  >@0.3907 encena vivo67.p28 som=porta_abre:-26@0.399~0.3,porta_abre:-28@0.434~0.3,canarinho:-32@0.395~0.6
-  >@0.5194 encena vivo67.p29 som=torcida:-33@0.523~0.6,apito_juiz:-24@0.632~0.3
-  >@0.6560 encena vivo67.p30 som=passos:-22@0.660~0.8,ov_corrida:-28@0.664~0.7
-  >@0.8184 encena vivo67.p31 som=ov_batida:-21@0.830,vaso:-28@0.854,louca:-28@0.890,ov_batida:-21@0.933,sinal_escola:-36@0.929~0.3
+  >@0.0000 encena vivo67.p26 som=pagina:-20@0.173,brilho:-31@0.214~0.4
+  >@0.2675 encena vivo67.p27 som=despertador:-19@0.276~0.45
+  >@0.3558 encena vivo67.p28 som=porta_abre:-26@0.361~0.3,porta_abre:-28@0.405~0.3,canarinho:-32@0.357~0.6
+  >@0.4960 encena vivo67.p29 som=torcida:-33@0.500~0.6,apito_juiz:-24@0.623~0.3
+  >@0.6437 encena vivo67.p30 som=passos:-22@0.647~0.8,ov_corrida:-28@0.651~0.7
+  >@0.8319 encena vivo67.p31 som=ov_batida:-21@0.847,vaso:-28@0.873,louca:-28@0.905,ov_batida:-21@0.940,sinal_escola:-36@0.938~0.3
 Durou até as seis e dez.
-  >@0.0000 encena vivo67.p32 som=apito_triste:-27@0.026~0.6,chinelo:-24@0.222,chinelo:-24@0.271,impacto:-23@0.344
-  >@0.4233 encena vivo67.p33 som=relogio_tique:-22@0.442~0.4,ronco:-28@0.698~0.5
+  >@0.0000 encena vivo67.p32 som=apito_triste:-27@0.019~0.6,chinelo:-24@0.167,chinelo:-24@0.204,impacto:-23@0.265~0.7
+  >@0.3321 encena vivo67.p33 som=relogio_tique:-22@0.346~0.4,ronco:-28@0.611~0.5
 Aí eu fui contar as coisas do meu pai. E no fim da corda, lá atrás de tudo, tinha uma caixinha.
-  >@0.0000 encena vivo67.p34 som=risco_caneta:-27@0.020~0.4
-  >@0.1146 encena vivo67.p35 som=ov_pisca:-26@0.116,ov_pisca:-26@0.172,ov_pisca:-25@0.227,ov_pisca:-25@0.282,ov_pisca:-24@0.337,ov_pisca:-24@0.392
-  >@0.4473 encena vivo67.p36 som=passos:-29@0.455~1.5,vento:-33@0.455~1.6
-  >@0.7762 encena vivo67.p37 som=noite_grilos:-33@0.776~1,ov_interruptor:-28@0.784,plic:-24@0.874
+  >@0.0000 encena vivo67.p34 som=risco_caneta:-27@0.017~0.4
+  >@0.0869 encena vivo67.p35 som=ov_pisca:-26@0.089~0.4,ov_pisca:-26@0.144~0.4,ov_pisca:-25@0.200~0.4,ov_pisca:-25@0.255~0.4,ov_pisca:-24@0.310~0.4,ov_pisca:-24@0.366~0.4
+  >@0.4127 encena vivo67.p36 som=passos:-29@0.417~1.5,vento:-33@0.417~1.6
+  >@0.8235 encena vivo67.p37 som=noite_grilos:-33@0.823~1,ov_interruptor:-28@0.828,plic:-24@0.881
 Era a menor de todas. Eu tentei levantar. Nem mexeu.
-  >@0.0000 encena vivo67.p38 som=ov_batida:-29@0.010,ov_batida:-25@0.051,ov_batida:-27@0.091,pop:-28@0.132,plic:-28@0.184
-  >@0.4235 encena vivo67.p39 som=ov_sopro:-31@0.438,racao:-31@0.496~0.6
-  >@0.7556 encena vivo67.p40 som=ov_sopro:-26@0.761,impacto:-24@0.842,pombo:-31@0.900~0.3
+  >@0.0000 encena vivo67.p38 som=ov_batida:-29@0.006,ov_batida:-25@0.034,ov_batida:-27@0.060,pop:-28@0.072,plic:-28@0.121
+  >@0.4644 encena vivo67.p39 som=ov_sopro:-31@0.474~0.5,racao:-31@0.511~0.6
+  >@0.7862 encena vivo67.p40 som=ov_sopro:-26@0.790~0.5,impacto:-24@0.862~0.7,pombo:-31@0.911~0.3
 O meu tio tentou. A gente tentou junto. Nada.
-  >@0.0000 encena vivo67.p41 som=ov_sopro:-29@0.016,rachadura:-25@0.148~0.4,whoosh:-24@0.292,impacto:-20@0.361
-  >@0.4055 encena vivo67.p42 som=vizinhos_oh:-33@0.435~0.6,linha_puxao:-23@0.495~0.6,linha_puxao:-23@0.660~0.4,chinelo:-29@0.705
-  >@0.8008 encena vivo67.p43 som=impacto:-23@0.831,papagaio:-60@0.825
+  >@0.0000 encena vivo67.p41 som=ov_sopro:-29@0.012~0.5,rachadura:-25@0.090~0.4,whoosh:-24@0.249,impacto:-20@0.338~0.7
+  >@0.3916 encena vivo67.p42 som=vizinhos_oh:-33@0.419~0.6,linha_puxao:-23@0.464~0.6,linha_puxao:-23@0.566~0.4,chinelo:-29@0.599
+  >@0.7566 encena vivo67.p43 som=impacto:-23@0.805~0.7,papagaio:-60@0.796
 A esteira pesava cem quilos. A caixinha pesava mais.
-  >@0.0000 encena vivo67.p44 som=ov_batida:-20@0.067,boing:-29@0.083~0.4,carimbo:-21@0.325
-  >@0.4904 encena vivo67.p45 som=impacto:-23@0.519,ov_corrida:-34@0.535~0.4,boing:-26@0.651~0.4,vaso:-29@0.651
-  >@0.7271 encena vivo67.p46 som=impacto:-22@0.772,whoosh:-23@0.782,passaro_canto_triste:-60@0.845
+  >@0.0000 encena vivo67.p44 som=ov_batida:-20@0.047,boing:-29@0.061~0.4,carimbo:-21@0.250
+  >@0.4892 encena vivo67.p45 som=impacto:-23@0.532~0.7,ov_corrida:-34@0.555~0.4,boing:-26@0.671~0.4,vaso:-29@0.671
+  >@0.7450 encena vivo67.p46 som=impacto:-22@0.784~0.7,whoosh:-23@0.795,passaro_canto_triste:-60@0.847
 Eu abri. Tinha uma pipa. E um papel: "Soltar com o Nino. Domingo."
-  >@0.0000 encena vivo67.p47 som=ov_buzz:-60@0.002,porta_abre:-25@0.050~0.4,brilho:-29@0.101~0.5
-  >@0.2198 encena vivo67.p48 som=magia_sobe:-28@0.228~0.6,ov_sopro:-28@0.279
-  >@0.4077 encena vivo67.p49 som=papel_amassa:-28@0.418,ov_sopro:-33@0.437
-  >@0.5263 encena vivo67.p50 som=risco_caneta:-27@0.540~0.4,risco_caneta:-27@0.698~0.4,risco_caneta:-26@0.823~0.35
-  >@0.9118 encena vivo67.p51 som=coracao:-26@0.922~0.4
+  >@0.0000 encena vivo67.p47 som=ov_buzz:-60@0.000,porta_abre:-25@0.037~0.4,brilho:-29@0.126~0.5
+  >@0.2361 encena vivo67.p48 som=magia_sobe:-28@0.241~0.6,ov_sopro:-28@0.274~0.5
+  >@0.4371 encena vivo67.p49 som=papel_amassa:-28@0.440,ov_sopro:-33@0.446~0.5
+  >@0.5775 encena vivo67.p50 som=risco_caneta:-27@0.598~0.4,risco_caneta:-27@0.746~0.4,risco_caneta:-26@0.874~0.35
+  >@0.9132 encena vivo67.p51 som=coracao:-26@0.945~0.4
 Fazia quatro anos daquele domingo.
-  >@0.0000 encena vivo67.p52 som=ov_pisca:-28@0.119,ov_pisca:-27@0.185,ov_pisca:-26@0.251,ov_pisca:-25@0.318
-  >@0.5008 encena vivo67.p53 som=relogio_tique:-24@0.511~0.9,suspiro:-31@0.791
+  >@0.0000 encena vivo67.p52 som=ov_pisca:-28@0.138~0.4,ov_pisca:-27@0.226~0.4,ov_pisca:-26@0.328~0.4,ov_pisca:-25@0.426~0.4
+  >@0.5954 encena vivo67.p53 som=relogio_tique:-24@0.605~0.9,suspiro:-31@0.821
 O meu pai leu e não falou nada. Pegou a pipa com uma mão, e a minha mão com a outra.
-  >@0.0000 encena vivo67.p54 som=papel_amassa:-31@0.009
-  >@0.2391 encena vivo67.p55 som=coracao:-24@0.244~0.5,plic:-26@0.340
-  >@0.3775 encena vivo67.p56 som=ov_sopro:-28@0.384,racao:-31@0.457~0.2,magia_sobe:-32@0.481~0.6
-  >@0.6498 encena vivo67.p57 som=adesivo_plec:-26@0.775,coracao:-25@0.788~0.4
-  >@0.8759 encena vivo67.p58 som=passos:-29@0.880~0.5
+  >@0.0000 encena vivo67.p54 som=papel_amassa:-31@0.007
+  >@0.2482 encena vivo67.p55 som=coracao:-24@0.250~0.5,plic:-26@0.364
+  >@0.4410 encena vivo67.p56 som=ov_sopro:-28@0.450~0.5,racao:-31@0.513~0.2,magia_sobe:-32@0.531~0.6
+  >@0.7197 encena vivo67.p57 som=adesivo_plec:-26@0.829,coracao:-25@0.840~0.4
+  >@0.8912 encena vivo67.p58 som=passos:-29@0.895~0.5
 E foi arrastando tudo, a esteira, o violão, o inglês, até o campinho.
-  >@0.0000 encena vivo67.p59 som=linha_puxao:-25@0.098~0.4,saco_arrasta:-27@0.115~0.5,ov_batida:-25@0.137
-  >@0.2332 encena vivo67.p60 som=saco_arrasta:-22@0.244~1.1,ov_batida:-26@0.360
-  >@0.4976 encena vivo67.p61 som=violao_desafinado:-24@0.511~0.5,ov_batida:-25@0.536,ov_batida:-25@0.588
-  >@0.6352 encena vivo67.p62 som=caminhao:-27@0.640~0.7,sinal_escola:-35@0.652~0.4,vizinhos_oh:-34@0.674~0.5
-  >@0.8029 encena vivo67.p63 som=passaro_canto_triste:-33@0.803~0.5,vento:-34@0.824~0.8
+  >@0.0000 encena vivo67.p59 som=linha_puxao:-25@0.065~0.4,saco_arrasta:-27@0.077~0.5,ov_batida:-25@0.092
+  >@0.1667 encena vivo67.p60 som=saco_arrasta:-22@0.174~1.1,ov_batida:-26@0.310
+  >@0.4589 encena vivo67.p61 som=violao_desafinado:-24@0.471~0.5,ov_batida:-25@0.503,ov_batida:-25@0.572
+  >@0.6189 encena vivo67.p62 som=caminhao:-27@0.622~0.7,sinal_escola:-35@0.637~0.4,vizinhos_oh:-34@0.669~0.5
+  >@0.8486 encena vivo67.p63 som=passaro_canto_triste:-33@0.849~0.5,vento:-34@0.862~0.8
 Quando a pipa subiu, eu ouvi um barulho no chão. Era a corda. Ela arrebentou inteira.
-  >@0.0000 encena vivo67.p64 som=passos:-26@0.005~0.7,risadas_criancas:-34@0.017~0.6
-  >@0.1681 encena vivo67.p65 som=magia_sobe:-27@0.172~0.7,vento:-30@0.183~0.7,asas_passaro:-32@0.245~0.4
-  >@0.3315 encena vivo67.p66 som=cano_quebra:-24@0.373~0.4
-  >@0.4349 encena vivo67.p67 som=rachadura:-22@0.443~0.4,cano_quebra:-25@0.493~0.3
-  >@0.7409 encena vivo67.p68 som=fita_adesiva:-60@0.741,impacto:-17@0.749,ov_buzz:-60@0.762,pedras_caem:-22@0.762~0.5
-  >@0.8650 encena vivo67.p69 som=palmas:-32@0.865~0.5,risadinha:-29@0.886~0.4
+  >@0.0000 encena vivo67.p64 som=passos:-26@0.002~0.7,risadas_criancas:-34@0.012~0.6
+  >@0.1043 encena vivo67.p65 som=magia_sobe:-27@0.107~0.7,vento:-30@0.124~0.7,asas_passaro:-32@0.223~0.4
+  >@0.2727 encena vivo67.p66 som=cano_quebra:-24@0.310~0.4
+  >@0.3595 encena vivo67.p67 som=rachadura:-22@0.366~0.4,cano_quebra:-25@0.395~0.3
+  >@0.7791 encena vivo67.p68 som=fita_adesiva:-60@0.779,impacto:-17@0.785~0.7,ov_buzz:-60@0.793,pedras_caem:-22@0.793~0.5
+  >@0.8729 encena vivo67.p69 som=palmas:-32@0.873~0.5,risadinha:-29@0.890~0.4
 A esteira? A gente vendeu. Ele nem queria emagrecer.
-  >@0.0000 encena vivo67.p70 som=ov_sopro:-31@0.015,carimbo:-18@0.356,registro:-26@0.369~0.4
-  >@0.4979 encena vivo67.p71 som=formiga:-60@0.498,racao:-26@0.569~0.3,racao:-27@0.678~0.3,boing:-31@0.788~0.4,risadinha:-30@0.820~0.4
+  >@0.0000 encena vivo67.p70 som=ov_sopro:-31@0.010~0.5,carimbo:-18@0.406,registro:-26@0.422~0.4
+  >@0.6234 encena vivo67.p71 som=formiga:-60@0.623,racao:-26@0.679~0.3,racao:-27@0.756~0.3,boing:-31@0.831~0.4,risadinha:-30@0.857~0.4
 Que promessa ia tá amarrada no seu pé?
-  >@0.0000 encena vivo67.p72 som=pop:-28@0.031
-  >@0.4922 encena vivo67.p73 som=linha_puxao:-27@0.649~0.3,saco_arrasta:-26@0.775~0.4
+  >@0.0000 encena vivo67.p72 som=pop:-28@0.021
+  >@0.5016 encena vivo67.p73 som=linha_puxao:-27@0.657~0.3,saco_arrasta:-26@0.790~0.4

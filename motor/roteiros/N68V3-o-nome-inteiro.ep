@@ -2,7 +2,7 @@
 id: N68V
 saida: N68V3-o-nome-inteiro.mp4
 regra: 62
-regra_ate: 2.2
+regra_ate: 1.9
 voz: Jonas
 pecas: encena,natal,linha,vivo
 energia: nao
@@ -24,91 +24,88 @@ quando: 2027-01-02T18:00:00-03:00
 redes: instagram tiktok youtube
 ---
 Na minha rua, quando a sua mãe fala o seu nome inteiro, você congela.
-  >@0.0000 encena vivo68.p00 som=saco_arrasta:-19@0.000~0.8,chinelo:-28@0.026,chinelo:-28@0.066
-  >@0.1257 encena vivo68.p01 som=dedo_vidro:-26@0.138~0.12,dedo_vidro:-26@0.157~0.12,dedo_vidro:-26@0.177~0.12
-  >@0.1959 encena vivo68.p02 som=janela_fecha:-24@0.201~0.4,ov_batida:-27@0.206,passaro_canto_triste:-60@0.212
-  >@0.3785 encena vivo68.p03 som=ov_sopro:-20@0.381
-  >@0.4341 encena vivo68.p04 som=grito_abafado:-29@0.437~0.4,janela_fecha:-60@0.437
-  >@0.5334 encena vivo68.p05 som=impacto:-20@0.536,impacto:-20@0.592,impacto:-18@0.662,rachadura:-22@0.678~0.5
-  >@0.7848 encena vivo68.p06 som=rachadura:-20@0.813~0.5
-  >@0.8761 encena vivo68.p07 som=rachadura:-23@0.879~0.2,rachadura:-23@0.920~0.2,impacto:-19@0.971
+  >@0.0000 encena vivo68.p00 som=saco_arrasta:-19@0.000~0.8,chinelo:-28@0.051,chinelo:-28@0.128
+  >@0.2041 encena vivo68.p01 som=janela_fecha:-24@0.212~0.4,ov_batida:-27@0.222,passaro_canto_triste:-60@0.408
+  >@0.3776 encena vivo68.p02 som=grito_abafado:-29@0.380~0.4
+  >@0.4923 encena vivo68.p03 som=impacto:-20@0.497~0.7,impacto:-20@0.554~0.7,impacto:-18@0.617~0.7,rachadura:-22@0.635~0.5
+  >@0.7092 encena vivo68.p04 som=rachadura:-20@0.770~0.5
+  >@0.8929 encena vivo68.p05 som=impacto:-19@0.923~0.7
 Vira gelo mesmo. E só derrete se confessar o que fez.
-  >@0.0000 encena vivo68.p08 som=racao:-22@0.011~0.4,respingo:-25@0.123
-  >@0.1961 encena vivo68.p09 som=racao:-24@0.216~0.3
-  >@0.3181 encena vivo68.p10 som=maquina:-24@0.323~0.6,desliga:-24@0.474,ov_pisca:-60@0.474
-  >@0.5475 encena vivo68.p11 som=pop:-24@0.604,rachadura:-20@0.665~0.4
-  >@0.7768 encena vivo68.p12 som=vaso:-25@0.784,respingo:-24@0.801,disco_risca:-60@0.865,risadinha:-30@0.899~0.3
+  >@0.0000 encena vivo68.p06 som=racao:-22@0.011~0.4,respingo:-25@0.126
+  >@0.2027 encena vivo68.p07 som=racao:-24@0.230~0.3
+  >@0.3781 encena vivo68.p08 som=maquina:-24@0.384~0.6,desliga:-24@0.542,ov_pisca:-60@0.542~0.4
+  >@0.6192 encena vivo68.p09 som=pop:-24@0.668,rachadura:-20@0.723~0.4
+  >@0.8247 encena vivo68.p10 som=vaso:-25@0.830,respingo:-24@0.844,disco_risca:-60@0.893,risadinha:-30@0.921~0.3
 Ontem a minha gritou da janela: "Nino Augusto Ferreira da Silva!"
-  >@0.0000 encena vivo68.p13 som=bola_chute:-24@0.033,bola_chute:-25@0.120,risadas_criancas:-34@0.016~0.5
-  >@0.2246 encena vivo68.p14 som=janela_fecha:-19@0.239,ov_sopro:-24@0.371~0.3
-  >@0.4753 encena vivo68.p15 som=impacto:-25@0.482,whoosh:-26@0.486
-  >@0.5588 encena vivo68.p16 som=impacto:-24@0.573,asas_passaro:-26@0.594~0.2,papel_amassa:-26@0.587
-  >@0.6703 encena vivo68.p17 som=janela_fecha:-22@0.698,janela_fecha:-22@0.726,janela_fecha:-22@0.754
-  >@0.7991 encena vivo68.p18 som=impacto:-23@0.848,ov_batida:-27@0.858
+  >@0.0000 encena vivo68.p11 som=bola_chute:-24@0.020,bola_chute:-25@0.100,risadas_criancas:-34@0.012~0.5
+  >@0.1870 encena vivo68.p12 som=janela_fecha:-19@0.196,ov_sopro:-24@0.289~0.3
+  >@0.4627 encena vivo68.p13 som=impacto:-25@0.471~0.7,whoosh:-26@0.473
+  >@0.5407 encena vivo68.p14 som=impacto:-24@0.556~0.7,asas_passaro:-26@0.581~0.2,papel_amassa:-26@0.574
+  >@0.6699 encena vivo68.p15 som=janela_fecha:-22@0.694,janela_fecha:-22@0.716,janela_fecha:-22@0.738
+  >@0.7752 encena vivo68.p16 som=impacto:-23@0.816~0.7,ov_batida:-27@0.826
 Eu congelei no meio do gol. Com a perna pra cima.
-  >@0.0000 encena vivo68.p19 som=rachadura:-19@0.028~0.6,ov_sopro:-28@0.168~0.3
-  >@0.2459 encena vivo68.p20 som=ov_pisca:-60@0.248,suspiro:-29@0.417
-  >@0.5525 encena vivo68.p21 som=plic:-26@0.599,boing:-30@0.713~0.3,ov_batida:-18@0.866,chinelo:-24@0.882
+  >@0.0000 encena vivo68.p17 som=rachadura:-19@0.028~0.6,ov_sopro:-28@0.164~0.3
+  >@0.2514 encena vivo68.p18 som=ov_pisca:-60@0.252~0.4,suspiro:-29@0.409
+  >@0.5112 encena vivo68.p19 som=plic:-26@0.577,boing:-30@0.713~0.3,ov_batida:-18@0.822,chinelo:-24@0.843
 O problema é que eu não sabia qual das coisas ela tinha descoberto.
-  >@0.0000 encena vivo68.p22 som=gaveta_fecha:-24@0.038,gaveta_fecha:-23@0.110,gaveta_fecha:-23@0.182,gaveta_fecha:-23@0.254,papel_amassa:-28@0.146
-  >@0.4458 encena vivo68.p23 som=carimbo:-24@0.458,carimbo:-24@0.530,carimbo:-24@0.602,carimbo:-24@0.673,ov_batida:-19@0.805
+  >@0.0000 encena vivo68.p20 som=gaveta_fecha:-24@0.014,gaveta_fecha:-23@0.090,gaveta_fecha:-23@0.192,gaveta_fecha:-23@0.242,papel_amassa:-28@0.141
+  >@0.4031 encena vivo68.p21 som=carimbo:-24@0.414,carimbo:-24@0.496,carimbo:-24@0.575,carimbo:-24@0.642,ov_batida:-19@0.752
 Comecei pela mais fraca. "Fui eu que comi o último pudim." Não derreteu nada.
-  >@0.0000 encena vivo68.p24 som=carimbo:-31@0.019,carimbo:-30@0.059,carimbo:-29@0.100,carimbo:-28@0.140,pop:-24@0.248
-  >@0.3258 encena vivo68.p25 som=porta_abre:-27@0.336~0.2,colher_panela:-26@0.478,racao:-25@0.498~0.3,risadinha:-60@0.565,pop:-28@0.633
-  >@0.7343 encena vivo68.p26 som=plic:-24@0.741,rachadura:-26@0.856~0.2
+  >@0.0000 encena vivo68.p22 som=carimbo:-31@0.000,carimbo:-30@0.036,carimbo:-29@0.066,carimbo:-28@0.093,pop:-24@0.175
+  >@0.2839 encena vivo68.p23 som=porta_abre:-27@0.293~0.2,colher_panela:-26@0.385,racao:-25@0.404~0.3,risadinha:-60@0.456,pop:-28@0.512
+  >@0.6628 encena vivo68.p24 som=plic:-24@0.669,rachadura:-26@0.757~0.2
 "Fui eu que quebrei o vaso. E colei com chiclete." Nada.
-  >@0.0000 encena vivo68.p27 som=bola_chute:-23@0.043,vaso:-23@0.240,pedras_caem:-27@0.333~0.3
-  >@0.4827 encena vivo68.p28 som=adesivo_plec:-24@0.520,adesivo_plec:-24@0.604,pop:-26@0.800
-  >@0.8519 encena vivo68.p29 som=puf_penas:-22@0.875
+  >@0.0000 encena vivo68.p25 som=bola_chute:-23@0.022,vaso:-23@0.154,pedras_caem:-27@0.213~0.3
+  >@0.4140 encena vivo68.p26 som=adesivo_plec:-24@0.452,adesivo_plec:-24@0.520,pop:-26@0.756
+  >@0.8385 encena vivo68.p27 som=puf_penas:-22@0.860
 Os meus amigos foram sentando em volta. O Léo trouxe pipoca.
-  >@0.0000 encena vivo68.p30 som=encaixe:-23@0.148,encaixe:-23@0.256,encaixe:-23@0.351,passos:-31@0.022~0.9
-  >@0.4825 encena vivo68.p31 som=encaixe:-24@0.538,risadinha:-30@0.513
-  >@0.6359 encena vivo68.p32 som=racao:-24@0.673~0.4,chinelo:-28@0.667,plic:-21@0.890,pop:-26@0.930
+  >@0.0000 encena vivo68.p28 som=encaixe:-23@0.091,encaixe:-23@0.198,encaixe:-23@0.259,passos:-31@0.015~0.9
+  >@0.3893 encena vivo68.p29 som=encaixe:-24@0.424,risadinha:-30@0.402
+  >@0.6091 encena vivo68.p30 som=racao:-24@0.655~0.4,chinelo:-28@0.649,plic:-21@0.869,pop:-26@0.915
 "A prova de matemática tá embaixo do colchão." Nada.
-  >@0.0000 encena vivo68.p33 som=giz_escreve:-25@0.084~0.14,giz_escreve:-25@0.155~0.14,giz_escreve:-25@0.226~0.14,carimbo:-22@0.320
-  >@0.4111 encena vivo68.p34 som=colher_panela:-60@0.439,papel_amassa:-25@0.478,queda_folhas:-60@0.596,ov_batida:-20@0.648,assobio_mao:-60@0.675
-  >@0.8053 encena vivo68.p35 som=racao:-28@0.833~0.3
+  >@0.0000 encena vivo68.p31 som=giz_escreve:-25@0.073~0.14,giz_escreve:-25@0.127~0.14,giz_escreve:-25@0.167~0.14,carimbo:-22@0.264
+  >@0.3579 encena vivo68.p32 som=colher_panela:-60@0.373,papel_amassa:-25@0.400,queda_folhas:-60@0.515,ov_batida:-20@0.545,assobio_mao:-60@0.588
+  >@0.7806 encena vivo68.p33 som=racao:-28@0.809~0.3
 "O controle da televisão não sumiu. Eu esqueci ele no micro-ondas. Ligado." Nada!
-  >@0.0000 encena vivo68.p36 som=whoosh:-26@0.021,whoosh:-26@0.059,whoosh:-26@0.098,ov_batida:-24@0.079,monitor:-60@0.161
-  >@0.2782 encena vivo68.p37 som=carimbo:-20@0.290,carimbo:-22@0.313,chinelo:-29@0.359
-  >@0.4135 encena vivo68.p38 som=porta_abre:-28@0.425~0.2,encaixe:-24@0.517,gaveta_fecha:-23@0.560,ov_buzz:-60@0.574
-  >@0.6362 encena vivo68.p39 som=ventilador:-28@0.639~0.9,faisca:-24@0.692,faisca:-23@0.738,despertador:-60@0.755
-  >@0.7962 encena vivo68.p40 som=ov_batida:-17@0.808,impacto:-19@0.808,fritura:-30@0.829~0.4
-  >@0.9068 encena vivo68.p41 som=rachadura:-19@0.917~0.3,ov_corrida:-60@0.920
+  >@0.0000 encena vivo68.p34 som=whoosh:-26@0.015,whoosh:-26@0.040,whoosh:-26@0.087,ov_batida:-24@0.062,monitor:-60@0.136
+  >@0.2297 encena vivo68.p35 som=carimbo:-20@0.239,carimbo:-22@0.256,chinelo:-29@0.290
+  >@0.3335 encena vivo68.p36 som=porta_abre:-28@0.347~0.2,encaixe:-24@0.439,gaveta_fecha:-23@0.473,ov_buzz:-60@0.479
+  >@0.5044 encena vivo68.p37 som=ventilador:-28@0.508~0.9,faisca:-24@0.561,faisca:-23@0.606,despertador:-60@0.623
+  >@0.6631 encena vivo68.p38 som=ov_batida:-17@0.682,impacto:-19@0.682~0.7,fritura:-30@0.718~0.4
+  >@0.8445 encena vivo68.p39 som=rachadura:-19@0.860~0.3,ov_corrida:-60@0.866~0.7
 Já tinha gente na janela. A dona Cida tava anotando.
-  >@0.0000 encena vivo68.p42 som=janela_fecha:-26@0.021~0.16,janela_fecha:-26@0.076~0.16,janela_fecha:-26@0.131~0.16,janela_fecha:-26@0.187~0.16,janela_fecha:-26@0.242~0.16,vizinhos_oh:-30@0.330~0.4
-  >@0.4854 encena vivo68.p43 som=risco_caneta:-24@0.524~0.5,ov_sopro:-60@0.687,papel_amassa:-24@0.706~0.4
+  >@0.0000 encena vivo68.p40 som=janela_fecha:-26@0.013~0.16,janela_fecha:-26@0.068~0.16,janela_fecha:-26@0.104~0.16,janela_fecha:-26@0.137~0.16,janela_fecha:-26@0.189~0.16,vizinhos_oh:-30@0.254~0.4
+  >@0.5215 encena vivo68.p41 som=risco_caneta:-24@0.557~0.5,ov_sopro:-60@0.720~0.5,papel_amassa:-24@0.739~0.4
 Aí eu olhei pro lado. O meu pai também tava congelado. No portão, com um pastel na mão.
-  >@0.0000 encena vivo68.p44 som=dedo_vidro:-23@0.086~0.4,coracao:-60@0.185
-  >@0.2445 encena vivo68.p45 som=impacto:-20@0.252,rachadura:-60@0.264,plic:-26@0.526
-  >@0.6108 encena vivo68.p46 som=portao_range:-28@0.625~0.4,latido:-28@0.743~0.2
-  >@0.8088 encena vivo68.p47 som=respingo:-60@0.819,adesivo_plec:-21@0.902,grito_abafado:-60@0.937
+  >@0.0000 encena vivo68.p42 som=dedo_vidro:-23@0.063~0.4,coracao:-60@0.123
+  >@0.2466 encena vivo68.p43 som=impacto:-20@0.251~0.7,rachadura:-60@0.257,plic:-26@0.534
+  >@0.6486 encena vivo68.p44 som=portao_range:-28@0.658~0.4,latido:-28@0.789~0.2
+  >@0.8277 encena vivo68.p45 som=respingo:-60@0.838,adesivo_plec:-21@0.919,grito_abafado:-60@0.945
 Porque a minha vó também é mãe.
-  >@0.0000 encena vivo68.p48 som=ov_batida:-24@0.047,ov_batida:-24@0.236,impacto:-24@0.392
-  >@0.5429 encena vivo68.p49 som=ov_corte:-60@0.660,impacto:-20@0.744,rachadura:-20@0.783~0.3
+  >@0.0000 encena vivo68.p46 som=ov_batida:-24@0.034,ov_batida:-24@0.136,impacto:-24@0.227~0.7
+  >@0.5426 encena vivo68.p47 som=ov_corte:-60@0.682~0.45,impacto:-20@0.773~0.7,rachadura:-20@0.795~0.3
 Sete confissões depois, a minha mãe chegou. Com um papel da escola.
-  >@0.0000 encena vivo68.p50 som=plic:-27@0.005,plic:-27@0.037,plic:-27@0.071,plic:-27@0.102,plic:-27@0.136,plic:-27@0.167,plic:-27@0.201
-  >@0.2327 encena vivo68.p51 som=noite_grilos:-29@0.238~0.4,ronco:-28@0.272~0.3
-  >@0.3529 encena vivo68.p52 som=chinelo:-20@0.382,chinelo:-20@0.431,impacto:-24@0.473
-  >@0.6327 encena vivo68.p53 som=papel_amassa:-21@0.661,vizinhos_oh:-30@0.735~0.3,coracao:-24@0.860~0.5
+  >@0.0000 encena vivo68.p48 som=plic:-27@0.003,plic:-27@0.034,plic:-27@0.067,plic:-27@0.098,plic:-27@0.132,plic:-27@0.163,plic:-27@0.197
+  >@0.2531 encena vivo68.p49 som=noite_grilos:-29@0.256~0.4,ronco:-28@0.306~0.3
+  >@0.4280 encena vivo68.p50 som=chinelo:-20@0.451,chinelo:-20@0.474,impacto:-24@0.497~0.7
+  >@0.7153 encena vivo68.p51 som=papel_amassa:-21@0.731,vizinhos_oh:-30@0.762~0.3,coracao:-24@0.855~0.5
 E leu: "Nino Augusto Ferreira da Silva. Primeiro lugar no concurso de redação."
-  >@0.0000 encena vivo68.p54 som=papel_amassa:-24@0.012,registro:-60@0.069
-  >@0.1037 encena vivo68.p55 som=impacto:-22@0.138,impacto:-22@0.207,impacto:-22@0.302,impacto:-22@0.420,rachadura:-27@0.142~0.2,rachadura:-27@0.210~0.2,rachadura:-27@0.305~0.2,rachadura:-27@0.423~0.2
-  >@0.4977 encena vivo68.p56 som=tomada:-60@0.507,coro_anjo:-30@0.545~0.6,palmas:-60@0.564
-  >@0.6728 encena vivo68.p57 som=carimbo:-23@0.717,carimbo:-23@0.804,vizinhos_oh:-28@0.892~0.4,racao:-24@0.935~0.4
+  >@0.0000 encena vivo68.p52 som=papel_amassa:-24@0.008,registro:-60@0.069
+  >@0.1604 encena vivo68.p53 som=impacto:-22@0.202~0.7,impacto:-22@0.286~0.7,impacto:-22@0.400~0.7,impacto:-22@0.488~0.7,rachadura:-27@0.206~0.2,rachadura:-27@0.290~0.2,rachadura:-27@0.404~0.2,rachadura:-27@0.491~0.2
+  >@0.5935 encena vivo68.p54 som=tomada:-60@0.602,coro_anjo:-30@0.636~0.6,palmas:-60@0.653
+  >@0.7467 encena vivo68.p55 som=carimbo:-23@0.768,carimbo:-23@0.834,vizinhos_oh:-28@0.893~0.4,racao:-24@0.935~0.4
 Ela não tava brava. Ela tava lendo o diploma.
-  >@0.0000 encena vivo68.p58 som=papel_amassa:-26@0.206,magia_sobe:-60@0.315
-  >@0.4311 encena vivo68.p59 som=vento:-60@0.431,risadinha:-60@0.509
+  >@0.0000 encena vivo68.p56 som=papel_amassa:-26@0.151,magia_sobe:-60@0.279
+  >@0.4733 encena vivo68.p57 som=vento:-60@0.430,risadinha:-60@0.527
 O gelo derreteu na hora. Eu ri. O Léo riu. Ela não.
-  >@0.0000 encena vivo68.p60 som=rachadura:-20@0.021~0.4,vaso:-24@0.147,respingo:-28@0.163,bola_chute:-27@0.172
-  >@0.3108 encena vivo68.p61 som=bola_chute:-60@0.327,impacto:-22@0.345,vizinhos_oh:-60@0.350,festa_amb:-27@0.354~0.5
-  >@0.4749 encena vivo68.p62 som=risadinha:-24@0.491~0.4
-  >@0.6048 encena vivo68.p63 som=risadas_criancas:-25@0.623~0.6,racao:-60@0.646
-  >@0.8054 encena vivo68.p64 som=noite_grilos:-27@0.817~0.6,disco_risca:-26@0.805~0.2
+  >@0.0000 encena vivo68.p58 som=rachadura:-20@0.016~0.4,vaso:-24@0.128,respingo:-28@0.137,bola_chute:-27@0.144
+  >@0.2258 encena vivo68.p59 som=bola_chute:-60@0.242,impacto:-22@0.258~0.7,vizinhos_oh:-60@0.349,festa_amb:-27@0.267~0.5
+  >@0.4484 encena vivo68.p60 som=risadinha:-24@0.461~0.4
+  >@0.6192 encena vivo68.p61 som=risadas_criancas:-25@0.630~0.6,racao:-60@0.646
+  >@0.8699 encena vivo68.p62 som=noite_grilos:-27@0.879~0.6,disco_risca:-26@0.870~0.2
 "Que vaso?"
-  >@0.0000 encena vivo68.p65 som=ov_corte:-60@0.057,boing:-60@0.180,ov_batida:-22@0.451
+  >@0.0000 encena vivo68.p63 som=ov_corte:-60@0.049~0.45,boing:-60@0.185,ov_batida:-22@0.370
 E aí ela falou o meu nome inteiro de novo.
-  >@0.0000 encena vivo68.p66 som=ov_corrida:-24@0.014~0.6,disco_risca:-60@0.014
-  >@0.3335 encena vivo68.p67 som=ov_sopro:-20@0.342
-  >@0.4579 encena vivo68.p68 som=impacto:-20@0.470,asas_passaro:-26@0.512~0.2
-  >@0.5574 encena vivo68.p69 som=impacto:-18@0.611,rachadura:-20@0.628~0.3,saco_arrasta:-60@0.885,chinelo:-27@0.761,chinelo:-27@0.827
+  >@0.0000 encena vivo68.p64 som=ov_corrida:-24@0.004~0.6,disco_risca:-60@0.004
+  >@0.3806 encena vivo68.p65 som=impacto:-20@0.401~0.7,asas_passaro:-26@0.468~0.2
+  >@0.5387 encena vivo68.p66 som=impacto:-18@0.604~0.7,rachadura:-20@0.621~0.3,saco_arrasta:-60@0.881,chinelo:-27@0.761,chinelo:-27@0.823
