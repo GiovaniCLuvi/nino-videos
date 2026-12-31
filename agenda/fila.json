@@ -4456,6 +4456,21 @@
           "link": null
         }
       }
+    },
+    {
+      "id": "roca-r22",
+      "quando": "2026-12-31T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R22-na-roca-da-vo-o-galo-da-meia-noite-parte1.mp4",
+      "titulo": "Na roça da vó: O galo da meia-noite (parte 1)",
+      "legenda": "O galo da minha vó só canta à meia-noite. Na virada, eu descobri por quê 🐓🌕 Parte 1\n\nVocê teria olhado pela janela?\n\n#roça #causo #vó #terror #anonovo",
+      "comentario": "Você teria olhado pela janela?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
     }
   ]
 }
