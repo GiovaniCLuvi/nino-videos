@@ -35,3 +35,18 @@ def troca_(*ks):
             if a == 0 or t >= T(a) - 1e-3: q = b
         q(cr, t, d)
     return f
+
+
+# expressoes a mais: cansada = olho a meio pau, boca reta; exausta = quase dormindo em pe
+B.EXPR["cansado"] = (10, -4, "palpebra", 1.0, "triste"); B.EXPR.setdefault("sorri_cansado", (9, -1, "palpebra", 1.0, "sorriso"))
+
+
+def raios_(ini, cor="#FFE58A", x=540, y=1000, alfa=.55, dur=.6):
+    """raios de alegria atras dos bonecos, por cima do cenario; ini em segundos do VIDEO."""
+    def f(cr, t, d):
+        u = t - T(ini)
+        if not 0 <= u: return
+        k = alfa * min(1, u / .08) * (1 if u < dur else max(0, 1 - (u - dur) / .3))
+        if k <= .01: return
+        for i in range(14): a = i * .4488 + t * .6; cr.new_path(); cr.move_to(x, y); cr.line_to(x + 1700 * math.cos(a), y + 1700 * sen(a)); cr.line_to(x + 1700 * math.cos(a + .21), y + 1700 * sen(a + .21)); cr.close_path(); cr.set_source_rgba(*hexc(cor), k); cr.fill()
+    return f
