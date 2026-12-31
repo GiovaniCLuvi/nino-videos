@@ -1,16 +1,16 @@
 {
  "dias_de_fila": 3,
  "ultimo_dia": "2027-01-02",
- "pendentes": 2,
- "postados": 26,
+ "pendentes": 1,
+ "postados": 27,
  "erros": 0,
  "proximo": {
-  "titulo": "3 metas de 2027 que a IA te ajuda a cumprir",
-  "quando": "2026-12-31T12:00:00-03:00",
-  "id": "glai-016-metas-2027-com-ia"
+  "titulo": "4 erros que todo mundo comete com IA",
+  "quando": "2027-01-02T12:00:00-03:00",
+  "id": "glai-017-erros-com-ia"
  },
  "alertas": [],
  "links_conferidos_em": "2026-12-29T15:18-03:00",
  "_leia": "Revisão da agenda da Glai (glai/agentes/revisor_agenda.py).",
- "atualizado": "2026-12-31T06:18-03:00"
+ "atualizado": "2026-12-31T19:45-03:00"
 }
