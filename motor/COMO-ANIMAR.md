@@ -144,3 +144,15 @@ Se em qualquer rodada aparecer algo em que o Vitinho ganha, **conserte e rode de
 - **Efeito sonoro embaixo da voz:** rodar `ferramentas/stems.py` depois do primeiro render e baixar todo efeito que passe da voz enquanto alguém fala.
 - **Um arquivo de cenas nunca importa o de outro episódio** (`vivo61` dentro do `vivo67`): os planos do outro entram na fila.
 - **Prévias em paralelo:** quando o módulo mudou, rodar uma prévia sozinha primeiro (ela regrava o `.ep`) e só depois as outras juntas.
+
+## 11. Lições dos episódios N61 (correção), N69, N71 e N72
+
+- **Mão apontando é sempre com o indicador.** Em `maozona`, `dedos=(indicador, médio, anelar, mindinho)`: o índice 0 fica do lado do polegar. Esticar só o índice 1 é o dedo do meio (aconteceu no N61 e foi trocado no dia do post). Use `dedos=(1.45, .08, .05, .05), leque=(0, .02, .05, .10)` e ande com a mão uns `93·s` para o indicador cair no alvo.
+- **Areia, água e pó escorrendo:** fio de beirada irregular com contorno na cor do próprio material (marrom para areia). Contorno preto reto parece tábua ou perna de mesa. Modelo: `cen72.escorre72`.
+- **Ninguém começa um plano de olho fechado.** Não pisque antes de 0,32 s do plano.
+- **`a.cabeca()` não conta o `agacha`:** some o desconto na mão quando o objeto vai preso na cabeça de quem está sentado.
+- **Boca só na fala:** se o plano mistura narração e fala do personagem, `fala=1.0 * (t > T(x))`.
+- **Close que anda:** depois de escolher a câmera, conte `960 + (topo da cabeça - y) * z`. Se der menos de 60, a cabeça encosta em cima.
+- **Quem abraça de costas não pode ter cabelo branco** quando o abraçado tem barba ou bigode branco: vira uma barba gigante.
+- **Tempo da voz se mede, não se adivinha:** `ferramentas/escuta.py ID --grava` (compara com a voz do Jonas). Os tempos antigos erravam até 7 s.
+- **Episódio sem voz ainda:** `ferramentas/rascunha_voz.py roteiro.ep ID` faz os tempos de rascunho com o ritmo real do Jonas (acerta o total em uns 3 s). Anima em cima deles e, quando a voz chegar, `escuta.py` + `reloja2.py` passam os planos para o tempo certo.
