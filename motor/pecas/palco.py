@@ -79,6 +79,11 @@ def mao(cr, lado=1):
     return cr.device_to_user(*B.MAOS[lado])
 
 
+def pe(cr, lado=1):
+    """onde esta o tornozelo do ULTIMO boneco desenhado (lado -1 ou 1), na coordenada do cenario."""
+    return cr.device_to_user(*B.PES[lado])
+
+
 def onde(a, t, lado=1, d=1.0):
     """posicao da mao de um ator no segundo t do plano, sem desenhar na tela (para por um objeto fixo ali)."""
     sf = cairo.RecordingSurface(cairo.CONTENT_COLOR_ALPHA, None); a.desenhar(cairo.Context(sf), t, d); return B.MAOS[lado]
@@ -203,14 +208,14 @@ def notas(x, y, n=5, cor="#FFFFFF", larg=380, alt=420):
     return f
 
 
-def gotas(x, y, ini=0.0, n=8, v=520, dur=.55, cor="#7CC4F2", tam=15):
-    """espirro de agua / suor."""
+def gotas(x, y, ini=0.0, n=8, v=520, dur=.55, cor="#7CC4F2", tam=15, sai=.07, leque=2.7):
+    """espirro de agua / suor: gota com rabinho, apontada pra onde vai. sai = quanto ja andou quando aparece (v * sai pixels; ponha o raio da cabeca pra nascer na beirada dela)."""
     def f(cr, t, d):
         u = t - ini
         if not 0 <= u < dur: return
         for i in range(n):
-            a = -1.57 + (i / (n - 1) - .5) * 2.7; q = .6 + .5 * abs(sen(i * 3.7)); X_, Y_ = x + v * q * math.cos(a) * u, y + v * q * sen(a) * u + 1150 * u * u; s = tam * (1 - u / dur * .5)
-            cr.new_path(); cr.arc(X_, Y_, s, 0, 6.3); B.fill_stroke(cr, hexc(cor), lw=5)
+            a = -1.57 + (i / (n - 1) - .5) * leque; q = .6 + .5 * abs(sen(i * 3.7)); r = v * sai + v * q * u; X_, Y_ = x + r * math.cos(a), y + r * sen(a) + 1150 * u * u; s = tam * (1 - u / dur * .5) * (.7 + .3 * (i % 2)); g = math.atan2(v * q * sen(a) + 2300 * u, v * q * math.cos(a))
+            cr.new_path(); cr.arc(X_, Y_, s, g - 1.9, g + 1.9); cr.line_to(X_ - 2.5 * s * math.cos(g), Y_ - 2.5 * s * sen(g)); cr.close_path(); B.fill_stroke(cr, hexc(cor), lw=5)
     return f
 
 

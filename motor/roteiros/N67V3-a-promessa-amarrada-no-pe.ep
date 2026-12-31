@@ -1,0 +1,118 @@
+# Regra 61 (janeiro/2027). Cenas em motor/pecas/encena2.py; gerado por gera_ep.py
+id: N67V
+saida: N67V3-a-promessa-amarrada-no-pe.mp4
+regra: 61
+regra_ate: 2.2
+voz: Jonas
+pecas: encena,natal,linha,vivo
+energia: nao
+soco: nao
+acende: sim
+som_no_quadro: sim
+volume: -19
+musica: tenso@0 curioso@1 leve@6 curioso@8 pad_triste@12 quente@14 leve@17
+titulo: A promessa amarrada no pé
+legenda: Regra nº 61: promessa que não é cumprida fica amarrada no seu pé. O meu pai arrasta uma esteira. Mas a que mais pesava era a menor 🪁
+legenda:
+legenda: Que promessa ia tá amarrada no seu pé?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #nino
+comentario: Que promessa ia tá amarrada no seu pé? 🪁
+quando: 2027-01-01T18:00:00-03:00
+redes: instagram tiktok youtube
+---
+Na minha rua, promessa que não é cumprida fica amarrada no seu pé.
+  >@0.0000 encena vivo67.p00 som=saco_arrasta:-18@0.000~0.7,ov_batida:-26@0.056,ov_batida:-26@0.128
+  >@0.1863 encena vivo67.p01 som=pop:-28@0.194,linha_puxao:-24@0.296~0.4,ov_batida:-22@0.383
+  >@0.4389 encena vivo67.p02 som=risco_caneta:-24@0.464~0.2,risco_caneta:-24@0.510~0.2,risco_caneta:-23@0.556~0.2
+  >@0.6124 encena vivo67.p03 som=ov_sopro:-28@0.618,linha_puxao:-22@0.674~0.4,ov_batida:-20@0.725
+  >@0.7655 encena vivo67.p04 som=ov_batida:-29@0.837,saco_arrasta:-35@0.893~0.35
+O meu pai entrou em dois mil e vinte e sete arrastando uma esteira.
+  >@0.0000 encena vivo67.p05 som=porta_abre:-27@0.007~0.5,palmas:-33@0.093~0.6
+  >@0.2572 encena vivo67.p06 som=bar_amb:-38@0.257~1,impacto:-26@0.297,impacto:-26@0.363,impacto:-26@0.435,impacto:-24@0.514
+  >@0.5866 encena vivo67.p07 som=linha_puxao:-24@0.600~0.4,rachadura:-25@0.685~0.3,impacto:-17@0.794,vaso:-31@0.804
+Era a academia. Ele promete desde dois mil e dezenove.
+  >@0.0000 encena vivo67.p08 som=tomada:-24@0.014,ov_batida:-28@0.129
+  >@0.1803 encena vivo67.p09 som=ov_sopro:-27@0.212,adesivo_plec:-31@0.270
+  >@0.3399 encena vivo67.p10 som=pop:-28@0.365,ov_pisca:-29@0.576,ov_pisca:-29@0.604,ov_pisca:-29@0.632,ov_pisca:-29@0.659,ov_pisca:-29@0.687,ov_pisca:-29@0.715,ov_pisca:-29@0.743,apito_triste:-37@0.812~0.5
+  >@0.8187 encena vivo67.p11 som=pop:-31@0.828,pop:-31@0.863,pop:-31@0.898,pop:-31@0.934,linha_puxao:-32@0.972~0.2
+Atrás da esteira vinha um violão. Atrás do violão, um curso de inglês inteiro.
+  >@0.0000 encena vivo67.p12 som=saco_arrasta:-23@0.003~1.1,ov_batida:-29@0.125
+  >@0.2481 encena vivo67.p13 som=saco_arrasta:-27@0.253~0.5,violao_desafinado:-25@0.397~0.8
+  >@0.4739 encena vivo67.p14 som=caminhao:-27@0.476~0.7,ov_batida:-25@0.518,ov_batida:-22@0.564,ov_batida:-25@0.603
+  >@0.6208 encena vivo67.p15 som=giz_escreve:-29@0.627~0.3,escola_amb:-32@0.638~0.8,ov_batida:-30@0.735
+  >@0.8027 encena vivo67.p16 som=caminhao:-26@0.805~0.8,saco_arrasta:-25@0.814~0.8,vizinhos_oh:-30@0.858~0.6
+A minha mãe arrastava uma dieta. A minha vó, uma viagem pra praia.
+  >@0.0000 encena vivo67.p17 som=passos:-29@0.013~0.4,linha_puxao:-22@0.124~0.4,chinelo:-25@0.189
+  >@0.3282 encena vivo67.p18 som=impacto:-25@0.341,vaso:-33@0.351
+  >@0.5226 encena vivo67.p19 som=chinelo:-28@0.533,chinelo:-28@0.588,ov_sopro:-31@0.619
+  >@0.6614 encena vivo67.p20 som=tchibum:-24@0.704,ov_batida:-27@0.810
+  >@0.8457 encena vivo67.p21 som=tchibum:-25@0.876,risadinha:-31@0.921~0.4
+E só tem um jeito de soltar: cumprir.
+  >@0.0000 encena vivo67.p22 som=ov_corte:-25@0.085,ov_batida:-20@0.115
+  >@0.2370 encena vivo67.p23 som=ov_corte:-26@0.248,ov_corte:-26@0.315,ov_corte:-26@0.382,racao:-24@0.404~0.3
+  >@0.4855 encena vivo67.p24 som=linha_puxao:-23@0.500~0.3,ov_buzz:-34@0.560
+  >@0.6376 encena vivo67.p25 som=torcida:-40@0.638,louca:-26@0.730,brilho:-26@0.745~0.4,pop:-27@0.849
+Então, no dia primeiro, às seis da manhã, a rua inteira saiu correndo. Com tudo no pé.
+  >@0.0000 encena vivo67.p26 som=pagina:-20@0.153,brilho:-31@0.209~0.4
+  >@0.2857 encena vivo67.p27 som=despertador:-19@0.306~0.45
+  >@0.3907 encena vivo67.p28 som=porta_abre:-26@0.399~0.3,porta_abre:-28@0.434~0.3,canarinho:-32@0.395~0.6
+  >@0.5194 encena vivo67.p29 som=torcida:-33@0.523~0.6,apito_juiz:-24@0.632~0.3
+  >@0.6560 encena vivo67.p30 som=passos:-22@0.660~0.8,ov_corrida:-28@0.664~0.7
+  >@0.8184 encena vivo67.p31 som=ov_batida:-21@0.830,vaso:-28@0.854,louca:-28@0.890,ov_batida:-21@0.933,sinal_escola:-36@0.929~0.3
+Durou até as seis e dez.
+  >@0.0000 encena vivo67.p32 som=apito_triste:-27@0.026~0.6,chinelo:-24@0.222,chinelo:-24@0.271,impacto:-23@0.344
+  >@0.4233 encena vivo67.p33 som=relogio_tique:-22@0.442~0.4,ronco:-28@0.698~0.5
+Aí eu fui contar as coisas do meu pai. E no fim da corda, lá atrás de tudo, tinha uma caixinha.
+  >@0.0000 encena vivo67.p34 som=risco_caneta:-27@0.020~0.4
+  >@0.1146 encena vivo67.p35 som=ov_pisca:-26@0.116,ov_pisca:-26@0.172,ov_pisca:-25@0.227,ov_pisca:-25@0.282,ov_pisca:-24@0.337,ov_pisca:-24@0.392
+  >@0.4473 encena vivo67.p36 som=passos:-29@0.455~1.5,vento:-33@0.455~1.6
+  >@0.7762 encena vivo67.p37 som=noite_grilos:-33@0.776~1,ov_interruptor:-28@0.784,plic:-24@0.874
+Era a menor de todas. Eu tentei levantar. Nem mexeu.
+  >@0.0000 encena vivo67.p38 som=ov_batida:-29@0.010,ov_batida:-25@0.051,ov_batida:-27@0.091,pop:-28@0.132,plic:-28@0.184
+  >@0.4235 encena vivo67.p39 som=ov_sopro:-31@0.438,racao:-31@0.496~0.6
+  >@0.7556 encena vivo67.p40 som=ov_sopro:-26@0.761,impacto:-24@0.842,pombo:-31@0.900~0.3
+O meu tio tentou. A gente tentou junto. Nada.
+  >@0.0000 encena vivo67.p41 som=ov_sopro:-29@0.016,rachadura:-25@0.148~0.4,whoosh:-24@0.292,impacto:-20@0.361
+  >@0.4055 encena vivo67.p42 som=vizinhos_oh:-33@0.435~0.6,linha_puxao:-23@0.495~0.6,linha_puxao:-23@0.660~0.4,chinelo:-29@0.705
+  >@0.8008 encena vivo67.p43 som=impacto:-23@0.831,papagaio:-60@0.825
+A esteira pesava cem quilos. A caixinha pesava mais.
+  >@0.0000 encena vivo67.p44 som=ov_batida:-20@0.067,boing:-29@0.083~0.4,carimbo:-21@0.325
+  >@0.4904 encena vivo67.p45 som=impacto:-23@0.519,ov_corrida:-34@0.535~0.4,boing:-26@0.651~0.4,vaso:-29@0.651
+  >@0.7271 encena vivo67.p46 som=impacto:-22@0.772,whoosh:-23@0.782,passaro_canto_triste:-60@0.845
+Eu abri. Tinha uma pipa. E um papel: "Soltar com o Nino. Domingo."
+  >@0.0000 encena vivo67.p47 som=ov_buzz:-60@0.002,porta_abre:-25@0.050~0.4,brilho:-29@0.101~0.5
+  >@0.2198 encena vivo67.p48 som=magia_sobe:-28@0.228~0.6,ov_sopro:-28@0.279
+  >@0.4077 encena vivo67.p49 som=papel_amassa:-28@0.418,ov_sopro:-33@0.437
+  >@0.5263 encena vivo67.p50 som=risco_caneta:-27@0.540~0.4,risco_caneta:-27@0.698~0.4,risco_caneta:-26@0.823~0.35
+  >@0.9118 encena vivo67.p51 som=coracao:-26@0.922~0.4
+Fazia quatro anos daquele domingo.
+  >@0.0000 encena vivo67.p52 som=ov_pisca:-28@0.119,ov_pisca:-27@0.185,ov_pisca:-26@0.251,ov_pisca:-25@0.318
+  >@0.5008 encena vivo67.p53 som=relogio_tique:-24@0.511~0.9,suspiro:-31@0.791
+O meu pai leu e não falou nada. Pegou a pipa com uma mão, e a minha mão com a outra.
+  >@0.0000 encena vivo67.p54 som=papel_amassa:-31@0.009
+  >@0.2391 encena vivo67.p55 som=coracao:-24@0.244~0.5,plic:-26@0.340
+  >@0.3775 encena vivo67.p56 som=ov_sopro:-28@0.384,racao:-31@0.457~0.2,magia_sobe:-32@0.481~0.6
+  >@0.6498 encena vivo67.p57 som=adesivo_plec:-26@0.775,coracao:-25@0.788~0.4
+  >@0.8759 encena vivo67.p58 som=passos:-29@0.880~0.5
+E foi arrastando tudo, a esteira, o violão, o inglês, até o campinho.
+  >@0.0000 encena vivo67.p59 som=linha_puxao:-25@0.098~0.4,saco_arrasta:-27@0.115~0.5,ov_batida:-25@0.137
+  >@0.2332 encena vivo67.p60 som=saco_arrasta:-22@0.244~1.1,ov_batida:-26@0.360
+  >@0.4976 encena vivo67.p61 som=violao_desafinado:-24@0.511~0.5,ov_batida:-25@0.536,ov_batida:-25@0.588
+  >@0.6352 encena vivo67.p62 som=caminhao:-27@0.640~0.7,sinal_escola:-35@0.652~0.4,vizinhos_oh:-34@0.674~0.5
+  >@0.8029 encena vivo67.p63 som=passaro_canto_triste:-33@0.803~0.5,vento:-34@0.824~0.8
+Quando a pipa subiu, eu ouvi um barulho no chão. Era a corda. Ela arrebentou inteira.
+  >@0.0000 encena vivo67.p64 som=passos:-26@0.005~0.7,risadas_criancas:-34@0.017~0.6
+  >@0.1681 encena vivo67.p65 som=magia_sobe:-27@0.172~0.7,vento:-30@0.183~0.7,asas_passaro:-32@0.245~0.4
+  >@0.3315 encena vivo67.p66 som=cano_quebra:-24@0.373~0.4
+  >@0.4349 encena vivo67.p67 som=rachadura:-22@0.443~0.4,cano_quebra:-25@0.493~0.3
+  >@0.7409 encena vivo67.p68 som=fita_adesiva:-60@0.741,impacto:-17@0.749,ov_buzz:-60@0.762,pedras_caem:-22@0.762~0.5
+  >@0.8650 encena vivo67.p69 som=palmas:-32@0.865~0.5,risadinha:-29@0.886~0.4
+A esteira? A gente vendeu. Ele nem queria emagrecer.
+  >@0.0000 encena vivo67.p70 som=ov_sopro:-31@0.015,carimbo:-18@0.356,registro:-26@0.369~0.4
+  >@0.4979 encena vivo67.p71 som=formiga:-60@0.498,racao:-26@0.569~0.3,racao:-27@0.678~0.3,boing:-31@0.788~0.4,risadinha:-30@0.820~0.4
+Que promessa ia tá amarrada no seu pé?
+  >@0.0000 encena vivo67.p72 som=pop:-28@0.031
+  >@0.4922 encena vivo67.p73 som=linha_puxao:-27@0.649~0.3,saco_arrasta:-26@0.775~0.4

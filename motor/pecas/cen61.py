@@ -11,7 +11,7 @@ def G(cr, k=0): return None
 def tg(t=0): return B.K.get("tg", t)
 
 
-def piso(cr, y, a, b, w=180, h=130, n=4):
+def piso(cr, y, a, b, w=180, h=130, n=7):
     """piso quadriculado visto de frente."""
     faixa(cr, y, a)
     for i in range(12):

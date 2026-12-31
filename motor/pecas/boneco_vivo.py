@@ -20,6 +20,7 @@ def linha(cr, pts, cor=None, lw=None, alfa=1.0):
 
 
 MAOS = {}                                                                # onde cada mao ficou no ultimo boneco desenhado (coordenada de tela)
+PES = {}                                                                 # e onde cada tornozelo ficou (para amarrar uma corda, por exemplo)
 _sapato_velho = _sapato
 
 
@@ -88,6 +89,7 @@ def _perna(cr, hx, hy, fx, fy, leg, legw, L, longa, dir_pe, giro, dobra, sentado
         _tubo(cr, pts, legw * 0.66, L["pele"])
         if not L["vestido"]:
             _tubo(cr, [(hx, hy), (hx + (kx - hx) * .8, hy + (ky - hy) * .8)], legw + 6, L["calca"])
+    PES["u"] = cr.user_to_device(fx, fy)
     cr.save(); cr.translate(fx, fy); cr.rotate(giro * (1 if dir_pe > 0 else -1)); _sapato(cr, 0, legw * 0.4, legw, L, dir_pe); cr.restore()
 
 
@@ -351,7 +353,7 @@ def _boneco(cr, x, y, s, t, L, andar=0.0, be=8, bd=8, ae=0, ad=0, olhar=(0, 0), 
                 fx += pernas_x[0 if lado < 0 else 1]
             if pe_vira:
                 dir_pe = pe_vira
-            _perna(cr, hx0, hy0_, fx, fy, leg, legw, L, longa_p, dir_pe, gira_pe, 1 if (andar and not fundo_z) or chuta else lado, sentado)
+            _perna(cr, hx0, hy0_, fx, fy, leg, legw, L, longa_p, dir_pe, gira_pe, 1 if (andar and not fundo_z) or chuta else lado, sentado); PES[lado] = PES["u"]
         if L["vestido"]:
             _bs = (math.sin(fase - 0.7) * 16 if andar else math.sin(t * 2.0 + semente) * 5) - quadril * 0.3
             cr.new_path(); cr.move_to(-tw * 0.46 + quadril, -hip - 40 - bob); cr.line_to(tw * 0.46 + quadril, -hip - 40 - bob)
