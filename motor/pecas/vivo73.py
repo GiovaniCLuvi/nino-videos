@@ -118,7 +118,7 @@ def chora_sorv_():                                                              
 
 
 # ==================================================================== 3. A da Lara diz: mandona. Ela manda ate na diretora
-@pl(8.62, "apito_juiz:-28@8.72~0.4", "passos:-28@8.95~0.4", "flip_celular:-26@9.30", cortes=[(9.15, (330, 1012, 1.75))])
+@pl(8.62, "apito_juiz:-28@8.72~0.4", "passos:-28@8.95~0.4", "flip_celular:-26@9.30", cortes=[(9.15, (330, 1150, 1.75))])
 def lara_():                                                                    # a Lara apita e o quarto inteiro entra em fila, com o pai no fim dela
     l = V(com_tag(LARA, "MANDONA", s=.72, verso=lambda t: t < T(9.36), k=lambda t: 1 if t < T(9.28) else max(.1, abs(math.cos(k01(t, 9.28, 9.46) * 3.1416)))), 262, 1660, 1.24, lambda t: P(**dict(CINTURA, expr="serio" if t < T(9.15) else "bravo", olhar=(.8, 0) if t < T(9.15) else (0, 0), cab=4 * sen(t * 8))), sem=1.0, anda=False)
     p = V(PAI, 930, 1640, 1.0, lambda t: P(be=6, bd=6, expr="medo", olhar=(-.8, .1), pulo=40 * abs(sen(k01(t, 8.7, 8.95) * 3.14))), sem=2.0, anda=False)
@@ -489,7 +489,7 @@ def camadas_():                                                                 
 def achou_():                                                                   # la no fundo, a bolinha de papel; ele desamassa
     n = V(NL, 540, 1500, 1.36, lambda t: P(**dict(_maos(N, 1.36, 96, -230), expr="surpreso", olhar=(0, .9), agacha=96)), sem=2.0, anda=False, sombra=False)
     def f(cr, t, d):
-        if t < T(49.30): cen(lambda cr, t, d: (dentro_bolsa73(cr, t, d, 2300), camada73(cr, 1330, "2016", "#7FC4B8", t)), "#3A1430", .8)(cr, t, d); n.desenhar(cr, t, d); brilho73(cr, 540, 1250, 460, .75); etiq_amassada73(cr, 540, 1240, 1.0, 0, rot=.05 * sen(t * 9)); [circ(cr, 540 + q * 110, 1280, 38, N["pele"], lw=9) for q in (-1, 1)]; pisca([(390, 1130), (700, 1110), (560, 1060)], 0, .4, 40)(cr, t, d); return
+        if t < T(49.30): cen(lambda cr, t, d: (dentro_bolsa73(cr, t, d, 2300), camada73(cr, 1225, "2016", "#7FC4B8", t)), "#3A1430", .8)(cr, t, d); n.desenhar(cr, t, d); brilho73(cr, 540, 1250, 460, .75); etiq_amassada73(cr, 540, 1240, 1.0, 0, rot=.05 * sen(t * 9)); [circ(cr, 540 + q * 110, 1280, 38, N["pele"], lw=9) for q in (-1, 1)]; pisca([(390, 1130), (700, 1110), (560, 1060)], 0, .4, 40)(cr, t, d); return
         raios("#5A2445", "#7A3560", 540, 800, .3)(cr, t, d); u = ek(t, 49.36, 49.74); brilho73(cr, 540, 820, 700, .5); etiq_amassada73(cr, 540, 760, 1.55, 0 if u < .08 else .55 + .45 * u, "TEIMOSO|IGUAL AO PAI", 0, t, True, True, 568); W = 150 + 240 * u; [(braco_entra(cr, 540 + l * 700, 2050, 540 + l * W, 990, N["camisa"], N["pele"], 128, .5), circ(cr, 540 + l * W, 960, 52, N["pele"], lw=11)) for l in (-1, 1)]
     return plano(None, [f], cam=(540, 1000, 1.10), livre=True)
 
@@ -630,7 +630,7 @@ def irmao_():                                                                   
 ROLO = ("MÉDICO", "CRAQUE", "CANTOR", "JUIZ", "GÊNIO", "RICO", "FELIZ")
 
 
-@pl(64.06, "fita_adesiva:-26@64.17~0.6", "ov_batida:-27@64.66", "papel_amassa:-28@64.7~0.4", cortes=[(64.60, (540, 1230, 1.36))])
+@pl(64.06, "fita_adesiva:-26@64.17~0.6", "ov_batida:-27@64.66", "papel_amassa:-28@64.7~0.4", cortes=[(64.60, (540, 1325, 1.36))])
 def desenrola_():                                                               # a etiqueta dele cai do berco e desenrola na nossa direcao: medico, craque, cantor, juiz...
     def f(cr, t, d):
         berco73(cr, 540, 1500, 1.0, frente=False); bebe73(cr, 540, 930, 1.22, t, "riso" if t < T(64.6) else "surpreso", tag=None, bracos=True, olhar=(0, .9), **_B); berco73(cr, 540, 1500, 1.0); k = k01(t, 64.10, 65.05); yf = 1030 + 1050 * k; W = lambda y: 118 + max(0, y - 1470) * .42; pts = [(540, y, W(y)) for y in [1030 + (yf - 1030) * i / 12 for i in range(13)]]; [linha(cr, [(464, 1022), (540, 1052), (616, 1022)], c, lw) for c, lw in ((B.LINHA, 17), (hexc(CORDAO), 8))]; fita73(cr, pts)
@@ -640,7 +640,7 @@ def desenrola_():                                                               
             if y + tam * .4 < yf - 30: texto(cr, w, 540, y + tam * .35, tam, hexc("#3A2A3A"))
             y += 80 * z ** 1.2
         rolinho73(cr, 540, yf, W(yf) + 8, 30 + 24 * (1 - k) + 14 * W(yf) / 118, t); circ(cr, 540, 1052, 17, hexc("#FFFDF4"), lw=7)
-    return plano(BEB, [f], cam=(540, 1130, 1.10), livre=True)
+    return plano(BEB, [f], cam=(540, 1185, 1.10), livre=True)
 
 
 @pl(65.13, "ov_corrida:-28@65.16~0.4", "passos:-28@65.2~0.5", "vizinhos_oh:-30@65.3~0.4")
@@ -659,7 +659,7 @@ def solta_():                                                                   
         for c, lw in ((B.LINHA, 34), (hexc(CORDAO), 17)): linha(cr, [(380, 780), (470, 870), (526 - 20 * u, 910)], c, lw); linha(cr, [(700, 780), (610, 870), (554 + 20 * u, 910)], c, lw); [linha(cr, [(540 + l * 18 * u, 914), (540 + l * (70 + 40 * u), 1000 + 20 * u), (540 + l * (110 + 20 * u) + s_(l), 1110 + 70 * u)], c, lw) for l in (-1, 1)]
         for l in (-1, 1): k = 1 - u; k > .08 and [(cr.new_path(), cr.save(), cr.translate(540 + l * (16 + 62 * k), 914 - 8 * k), cr.rotate(-l * .35), cr.scale(1, .62), cr.arc(0, 0, 60 * k, 0, 6.3), cr.restore(), cr.set_source_rgb(*c), cr.set_line_width(lw), cr.stroke()) for c, lw in ((B.LINHA, 34), (hexc(CORDAO), 17))]
         circ(cr, 540, 914 + 6 * u, 27 - 8 * u, hexc(CORDAO), lw=9); cr.save(); cr.translate(540, 1080 + 90 * u); cr.rotate(.10 * sen(t * 9) + .14 * u); fita73(cr, [(0, 0, 150), (0, 1200, 190)]); texto(cr, "MÉDICO", 0, 130, 66, hexc("#3A2A3A")); texto(cr, "CRAQUE", 0, 236, 66, hexc("#3A2A3A")); circ(cr, 0, 30, 20, hexc("#FFFDF4"), lw=9); cr.restore()
-    return plano(BEB, [f], cam=C0, livre=True)
+    return plano(BEB, [f], cam=(540, 1050, 1.0), livre=True)
 
 
 @pl(66.53, "ov_corte:-31@66.55~0.2", "plic:-27@66.98", "risadinha:-31@66.7~0.3", cortes=[(66.98, (540, 960, 1.0))])
