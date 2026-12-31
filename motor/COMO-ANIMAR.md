@@ -181,9 +181,15 @@ Se em qualquer rodada aparecer algo em que o Vitinho ganha, **conserte e rode de
 
 ## 13. Quando a voz chegar num episódio que já está animado
 
-1. `python3 motor.py texto roteiros/X.base.ep` dá o texto. Gerar a voz do Jonas uma vez só e salvar em `producao/ID/narracao_bruta.mp3`.
-2. `producao/ID/tempos_antigo.json` tem de ser a cópia do tempo de rascunho (`tempos.json` de antes da voz). Nos N73 a N76 essa cópia já está feita.
-3. `python3 palavras_local.py ID roteiros/X.base.ep` e `python3 motor.py prep roteiros/X.base.ep` trocam a narração calada pela voz e refazem o `tempos.json`.
-4. `ferramentas/escuta.py ID -v --grava` põe cada palavra no tempo real.
-5. `ferramentas/reloja2.py vivoNN ID plano.json` (plano vazio: `{"fora":[],"cenas":{},"corta":{}}`) passa as cenas para o tempo novo; depois `encosta.py vivoNN ID` e `fora.py vivoNN`. Conferir à mão números que parecem tempo e não são, como `3.14` perto do segundo 3.
-6. `ferramentas/gera.sh vivoNN`, `previa.sh` nas cenas que mudaram muito de tamanho, `vaos2.py`, um render (`rend.sh`), `meio.py`, `mov.py`, `quieto.py` e o `robo/revisor.py`.
+Feito nos N73 a N76 em 31/12: uns 30 minutos por episódio, sem mexer em desenho.
+
+1. `python3 motor.py texto roteiros/X.base.ep` dá o texto. Gerar a voz do Jonas uma vez só (cerca de 530 créditos) e baixar o mp3.
+2. `python3 ferramentas/voz.py ID X.base.ep voz.mp3` faz o resto do áudio: acha as palavras na voz crua, corta as pausas, acelera, mede de novo e grava o `tempos.json`. O tempo de rascunho fica guardado em `tempos_antigo.json`. O fim tem de dizer "frases OK" e a diferença mediana tem de ser de poucos milissegundos.
+3. Guardar uma cópia do `pecas/vivoNN.py` antes de mexer. `ferramentas/reloja2.py vivoNN ID plano.json` (plano vazio: `{"fora":[],"cenas":{},"corta":{}}`) passa as cenas para o tempo novo. Rodar sempre a partir da cópia de rascunho, nunca duas vezes em cima do mesmo arquivo. Depois `encosta.py vivoNN ID` e `fora.py vivoNN`.
+4. `ferramentas/invertidos.py vivoNN.py` tem de dar 0, e `ferramentas/esquecidos.py copia.py vivoNN.py` mostra tempo que ficou no valor do rascunho. No N76 o lençol da balança subia em vez de cair e a mão saía da boca em vez de tapar, porque só o fim do movimento não tinha andado. Nenhuma folha mostra isso sozinha: a cena parece certa e conta a história ao contrário. Tempo escrito sem o zero (`.50`), no primeiro segundo, também não anda.
+   `ferramentas/trocados.py copia.py vivoNN.py` mostra os números trocados que talvez não sejam tempo. Ler um por um: fase de seno (3.14, 6.28, 9.42), escala 1.0 e número inteiro (`48`) já enganaram.
+5. `ferramentas/duracoes.py copia.py vivoNN.py 1.25 TOTAL` mostra as cenas que esticaram ou encolheram. Cena parada por mais de .80 s ganha um corte novo de perto. Contagem com passo fixo dentro da cena (1, 2, 3, 4, 5) não anda com o reloja2: acertar à mão com a palavra, e o som junto.
+6. `ferramentas/tres.py vivoNN TOTAL` dá os tempos do meio de cada imagem. Fazer a prévia (`previa.sh`, a pasta tem de existir) só das cenas mexidas.
+7. No corte de perto, plaquinha e rosto descem para cima da legenda (y 1380 a 1490). Subir o segundo número da câmera levanta o desenho.
+8. `ferramentas/gera.sh vivoNN`, `vaos2.py`, um render (`rend.sh`), `meio.py` (com o caminho inteiro do vídeo, senão sai vazio), `mov.py`, `quieto.py` e o `robo/revisor.py`. Olhar todas as folhas (0.12 e 0.85) antes de pôr na fila.
+9. Na fila: copiar o `-leve.mp4` para `videos/motor/` do repositório, pôr o item em `agenda/fila.json` e rodar `ferramentas/falas.py ID vivoNN nome-do-video repo`, que grava o que é dito e o que aparece em cada frase. O robô usa isso para dizer em que frase o público sai.
