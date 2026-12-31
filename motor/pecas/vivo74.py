@@ -273,9 +273,9 @@ def some_():                                                                    
 
 @pl(18.06, "passos:-29@18.08~0.3", "papel_amassa:-27@18.46~0.25", "ov_batida:-25@18.48", "vassoura:-29@18.6~0.35", cortes=[(18.60, (650, 960, 1.62))])
 def cartaz_():                                                                  # o moco dos cartazes cola um ALUGA-SE bem em cima dele
-    p = V(PB, 640, 1660, 1.16, P(be=8, bd=8), sem=2.0, anda=False, sombra=False); L = dict(pessoa(7, True), camisa=hexc("#3E86D0"), estampa=None, tipo="bone", cabelo=hexc("#E2453B")); m = V(L, lambda t, d: -60 + 360 * ease(k01(t, 18.06, 18.36)), 1690, 1.14, lambda t: P(be=20, bd=40 + 56 * ek(t, 18.34, 18.46) + (8 * sen(t * 30) if t > T(18.6) else 0), ad=10, expr="feliz", olhar=(.8, 0)), sem=5.0, cad=2.4)
+    p = V(PB, 640, 1660, 1.16, P(be=8, bd=8), sem=2.0, anda=False, sombra=False); L = dict(pessoa(7, True), camisa=hexc("#3E86D0"), estampa=None, tipo="bone", cabelo=hexc("#E2453B")); m = V(L, lambda t, d: -60 + 280 * ease(k01(t, 18.06, 18.36)), 1690, 1.14, lambda t: P(be=20, bd=(40 + 56 * ek(t, 18.34, 18.46) if t < T(18.50) else 60 + 8 * sen(t * 30)), ad=10 if t < T(18.50) else 0, expr="feliz", olhar=(.8, 0)), sem=5.0, cad=2.4)
     def f(cr, t, d):
-        some74(cr, p, t, d, .13, (-.8, .3) if t < T(18.46) else (-.2, 1) if t < T(18.9) else (0, 0), 0 if t < T(18.44) or t > T(18.54) else 1); q = ek(t, 18.34, 18.46); x = -60 + 360 * ease(k01(t, 18.06, 18.36)); X_, Y_ = x + 230 + (640 - x - 230) * q, 1170 + 20 * (1 - q); cartaz74(cr, X_, Y_ + 20, .86 * bate_(t, 18.46, .10, 18), -.05 * (1 - q) - .03); m.desenhar(cr, t, d); t > T(18.46) and riscos(640, 1190, T(18.47), .22, 12, 240, 330, (1, 1, 1), 12)(cr, t, d)
+        some74(cr, p, t, d, .13, (-.8, .3) if t < T(18.46) else (-.2, 1) if t < T(18.9) else (0, 0), 0 if t < T(18.44) or t > T(18.54) else 1); q = ek(t, 18.34, 18.46); x = -60 + 280 * ease(k01(t, 18.06, 18.36)); X_, Y_ = x + 230 + (640 - x - 230) * q, 1170 + 20 * (1 - q); cartaz74(cr, X_, Y_ + 20, .86 * bate_(t, 18.46, .10, 18), -.05 * (1 - q) - .03); m.desenhar(cr, t, d); t > T(18.46) and riscos(640, 1190, T(18.47), .22, 12, 240, 330, (1, 1, 1), 12)(cr, t, d)
     return plano(MURO, [f], cam=(520, 1110, 1.06), livre=True)
 
 
