@@ -1,37 +1,37 @@
 {
  "_leia": "Gerado por robo/funcionarios.py. Lido pelo Escritório virtual e pelo painel.",
- "atualizado": "2026-12-30T14:45-03:00",
+ "atualizado": "2026-12-31T06:25-03:00",
  "fila": {
   "nino": {
    "nome": "Nino (A rua do Nino)",
-   "posts_pendentes": 10,
-   "dias_cobertos": 8,
+   "posts_pendentes": 9,
+   "dias_cobertos": 7,
    "ultimo_dia": "2027-01-06",
    "precisa_produzir": 0,
    "urgente": false
   },
   "cidade.semregra": {
    "nome": "Cidade Sem Regra",
-   "posts_pendentes": 6,
-   "dias_cobertos": 6,
+   "posts_pendentes": 5,
+   "dias_cobertos": 5,
    "ultimo_dia": "2027-01-04",
    "precisa_produzir": 0,
    "urgente": false
   },
   "opiorpai.darua": {
    "nome": "O Pior Pai da Rua",
-   "posts_pendentes": 2,
-   "dias_cobertos": 2,
+   "posts_pendentes": 1,
+   "dias_cobertos": 1,
    "ultimo_dia": "2026-12-31",
-   "precisa_produzir": 1,
-   "urgente": false
+   "precisa_produzir": 2,
+   "urgente": true
   },
   "naroca.davo": {
    "nome": "Na Roça da Vó",
-   "posts_pendentes": 1,
-   "dias_cobertos": 1,
-   "ultimo_dia": "2026-12-30",
-   "precisa_produzir": 2,
+   "posts_pendentes": 0,
+   "dias_cobertos": 0,
+   "ultimo_dia": null,
+   "precisa_produzir": 3,
    "urgente": true
   }
  },
@@ -42,8 +42,8 @@
   "por_video": 800,
   "videos_que_cabem": 1,
   "renova": "2027-01-22",
-  "dias_ate_renovar": 23,
-  "orcamento_por_dia": 49,
+  "dias_ate_renovar": 22,
+  "orcamento_por_dia": 51,
   "nivel": "critico",
   "lido_em": "2026-12-27T09:00:00-03:00"
  },
@@ -56,8 +56,8 @@
   },
   "roteirista": {
    "nome": "Roteirista",
-   "ultima": "2026-12-27T08:50-03:00",
-   "resumo": "12 roteiros: Cidade 29/12-04/01, Pior Pai 29-31/12, Roça 29-30/12",
+   "ultima": "2026-12-31T06:25-03:00",
+   "resumo": "31/12: 9 roteiros sem voz (Pior Pai P23-P26, Roça R22-R26), esperando crédito",
    "alerta": null
   },
   "analista": {
