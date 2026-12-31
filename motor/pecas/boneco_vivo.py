@@ -539,6 +539,7 @@ def _boneco(cr, x, y, s, t, L, andar=0.0, be=8, bd=8, ae=0, ad=0, olhar=(0, 0), 
         cr.move_to(cx_ - 7, ny - 2); cr.curve_to(cx_ - 4, ny + 7, cx_ + 4, ny + 7, cx_ + 7, ny - 2); cr.stroke()
     cr.save(); cr.translate(giro * 6, 0); _cabelo_giro(cr, L, hrx, hry, giro)
     _extra(cr, L, "cabeca", hrx=hrx, hry=hry, t=t); cr.restore()
+    if L.get("testa"): X0, w0 = gx(0); cr.save(); cr.translate(X0, -hry * .56); cr.scale(w0, 1); L["testa"](cr, t); cr.restore()          # coisa presa na testa (bateria do N69): f(cr, t do plano)
     cr.save(); cr.translate(cx_ * .76, 0); cr.scale(1 - .20 * vh, 1)
     _boca(cr, bc, hry * 0.6, 46 if not ad_ else 42, t, fala)
     if L["bigode"]:
