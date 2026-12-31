@@ -1,5 +1,8 @@
 # Motor de vídeo (um comando por vídeo)
 
+> **Episódio do Nino (desde 31/12/2026):** use o estilo novo aprovado pelo Gio. Leia `COMO-ANIMAR.md` antes de começar; o jeito antigo daqui para baixo vale só para texto, voz e montagem.
+
+
 Para fazer um vídeo novo, escreva só um roteiro `.ep`. O motor monta as cenas a partir da biblioteca, prepara a voz, mixa o som pela receita aprovada e coloca o vídeo na fila.
 **Não leia o código dos vídeos antigos.** Leia este arquivo e o `CATALOGO.md`, e use `roteiros/N52-as-flores-do-meu-pai.ep` como modelo.
 

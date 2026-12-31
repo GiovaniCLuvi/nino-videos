@@ -128,3 +128,19 @@ Se em qualquer rodada aparecer algo em que o Vitinho ganha, **conserte e rode de
 - Texto encostando na borda da placa: conferir em tamanho grande.
 - Cenário de um episódio usado em outro é o que deixava os vídeos com cara de repetido.
 - Proibido: círculo vermelho de destaque, balanço de câmera, "me conta nos comentários" na tela, gente na frente da placa da padaria.
+
+## 10. Lições dos episódios N61, N67 e N68
+
+**O que o Gio falou do N70 aprovado: "ainda acho que tem uma cena ou outra sem sentido".** Regra que saiu daí: cada imagem mostra as palavras que estão sendo ditas, e quem nunca viu a história entende na primeira olhada. Nada de piada solta. Saíram do N70, por exemplo, as pantufas andando sozinhas, o skate, o semáforo, o esqueleto, o pombo com sanduíche e o pato de borracha.
+
+- **Primeiro plano da frase = tempo do corte.** Ele começa no `corte` da frase em `tempos.json` (no máximo 0,03 s depois). Se passar, o motor segura a imagem anterior e avisa "continua…".
+- **Plano parado ganha movimento com motivo físico:** a esponja esfregando, o vapor, a respiração embaçando o vidro, o ponteiro tremendo. Nunca um enfeite mexendo por mexer.
+- **Suor e lágrima em forma de gota** (`gotas`, já corrigido em `palco.py`). Bolinha azul parece bolha de sabão.
+- **Mão segurando papel** = manga, punho e polegar por cima do papel. Papel colado na mão parece flutuar.
+- **Poeira e papel voando se desenham antes das pessoas**, para não tampar rosto.
+- **Boneco gigante** (só o pé, só o joelho): envolva em `fininho(q, .42)`, senão o contorno fica grosso demais. Mão gigante: `maozona`, com `rot=2.6` para o braço vir de baixo e da direita.
+- **Tela dividida:** cada metade centraliza o assunto no meio dela, não no meio da tela.
+- **Texto em placa, balão e etiqueta:** conferir a largura em tamanho grande; precisa sobrar uns 8% de cada lado.
+- **Efeito sonoro embaixo da voz:** rodar `ferramentas/stems.py` depois do primeiro render e baixar todo efeito que passe da voz enquanto alguém fala.
+- **Um arquivo de cenas nunca importa o de outro episódio** (`vivo61` dentro do `vivo67`): os planos do outro entram na fila.
+- **Prévias em paralelo:** quando o módulo mudou, rodar uma prévia sozinha primeiro (ela regrava o `.ep`) e só depois as outras juntas.
