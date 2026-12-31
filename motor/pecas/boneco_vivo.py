@@ -154,6 +154,7 @@ def _nuca_cabelo(cr, L, rx, ry, t):
 
 def _palpebra_k(t, semente):
     """0 aberto .. 1 fechado: fecha em 2 quadros, segura 1, abre em 3. Cada boneco pisca na sua hora."""
+    if t < .32: return 0.0                                                    # ninguem comeca um plano de olho fechado
     per = 2.3 + (semente * 0.77) % 1.5; u = (t + semente * 1.37) % per
     if int((t + semente * 1.37) / per) % 3 == 1 and u > 0.30:
         u -= 0.30                                                       # de vez em quando pisca duas vezes

@@ -391,6 +391,9 @@ def multidao(linhas, pose=None, expr="riso", adulto=False, pula=30, seed=0, vira
     return out
 
 
+CURTO = {"ov_liga": "~0.4", "ov_corte": "~0.45", "ov_pisca": "~0.4", "ov_corrida": "~0.7", "trovao": "~1.3", "brilho": "~0.5", "impacto": "~0.7", "latido": "~0.6", "ov_sopro": "~0.5"}      # som que fica zumbindo depois da pancada: corta sozinho quando o roteiro nao diz a duracao
+
+
 def grava(modulo, base_ep, saida_ep, troca, tempos, ident):
     """escreve o .ep (as falas do roteiro base + os planos daqui, com os sons no segundo certo)."""
     import re; from pathlib import Path
@@ -405,7 +408,7 @@ def grava(modulo, base_ep, saida_ep, troca, tempos, ident):
             ss = []
             for s in sons:
                 m = re.match(r"(\w+):(-\d+)@([\d.]+)(~[\d.]+)?", s); assert m, s
-                if m[1] in bib: ss.append(f"{m[1]}:{m[2]}@{max(0, (float(m[3]) - a) / (b - a)):.3f}{m[4] or ''}")
+                if m[1] in bib: ss.append(f"{m[1]}:{m[2]}@{max(0, (float(m[3]) - a) / (b - a)):.3f}{m[4] or CURTO.get(m[1], '')}")
                 else: falta.add(m[1])
             out.append(f"  >@{max(0, (ini - a) / (b - a)):.4f} encena {modulo}.{nome}" + (" som=" + ",".join(ss) if ss else ""))
     alvo = R / saida_ep; novo = cab + "---\n" + "\n".join(out) + "\n"
