@@ -2338,13 +2338,27 @@
       "comentario": "Na sua casa, quem ia bater no teto? 📏",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-31T18:07-03:00",
+          "id": "18150907354507196",
+          "link": "https://www.instagram.com/reel/DhoJ46BB5QU/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-31T18:12-03:00",
+          "id": "6b36c4149ce018d5c646088e",
+          "estado": "publishing",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         },
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-31T18:12-03:00",
+          "id": "vDk_IMtJNPk",
+          "link": "https://youtube.com/shorts/vDk_IMtJNPk",
+          "privacidade": "public"
         }
       }
     },
@@ -4377,7 +4391,13 @@
       "comentario": "Pra quem o seu corpo ia te levar à meia-noite?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-31T18:15-03:00",
+          "id": "6b36c5547e39d090811ae090",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": "https://www.tiktok.com/@cidade.semregra/video/7725579179231612181"
         }
       },
       "tiktok_conta": "cidade.semregra"
@@ -4489,7 +4509,13 @@
       "comentario": "Ela devia ter deixado ele chegar perto?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-31T18:20-03:00",
+          "id": "6b36c60aed26ec8fef230be2",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": "https://www.tiktok.com/@opiorpai.darua/video/7725579962132057352"
         }
       },
       "tiktok_conta": "opiorpai.darua",
