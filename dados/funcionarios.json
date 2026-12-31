@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por robo/funcionarios.py. Lido pelo Escritório virtual e pelo painel.",
- "atualizado": "2026-12-31T07:21-03:00",
+ "atualizado": "2026-12-31T09:13-03:00",
  "fila": {
   "nino": {
    "nome": "Nino (A rua do Nino)",
@@ -50,8 +50,8 @@
  "agentes": {
   "guardiao": {
    "nome": "Guardião da fila",
-   "ultima": "2026-12-30T09:14-03:00",
-   "resumo": "Roça sem vídeo a partir de 31/12: só 241 créditos de voz, não dá 1 episódio",
+   "ultima": "2026-12-31T09:13-03:00",
+   "resumo": "Pior Pai e Roça esperando crédito (225); episódios prontos sem voz",
    "alerta": null
   },
   "roteirista": {
