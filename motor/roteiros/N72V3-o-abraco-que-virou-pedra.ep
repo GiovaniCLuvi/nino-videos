@@ -1,0 +1,118 @@
+# Regra 66 (janeiro/2027). Cenas em motor/pecas/encena2.py; gerado por gera_ep.py
+id: N72V
+saida: N72V3-o-abraco-que-virou-pedra.mp4
+regra: 66
+regra_ate: 2.2
+voz: Jonas
+pecas: encena,natal,linha,vivo
+energia: nao
+soco: nao
+acende: sim
+som_no_quadro: sim
+volume: -19
+musica: tenso@0 pad_triste@1 curioso@4 tenso@7 pad_triste@9 quente@11 leve@13 pad_triste@15 pad_quente@17
+titulo: O abraço que virou pedra
+legenda: Regra nº 66: cada abraço que você nega vira uma pedra no bolso de quem pediu. O meu avô não consegue mais levantar da cadeira 🪨
+legenda:
+legenda: Quem te pediu um abraço e você disse depois?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #nino
+comentario: Quem te pediu um abraço e você disse depois? 🪨
+quando: 2027-01-06T18:00:00-03:00
+redes: instagram tiktok youtube
+---
+Na minha rua, cada abraço que você nega vira uma pedra no bolso de quem pediu.
+  >@0.0000 encena vivo72.p00 som=saco_arrasta:-27@0.004~0.8,pedras_caem:-30@0.020~0.5
+  >@0.1851 encena vivo72.p01 som=passos:-30@0.188~0.6
+  >@0.3436 encena vivo72.p02 som=ov_corte:-29@0.356~0.45,apito_triste:-31@0.425~0.4
+  >@0.5215 encena vivo72.p03 som=magia_sobe:-32@0.528~0.35,pedras_caem:-26@0.605~0.4
+  >@0.6830 encena vivo72.p04 som=ov_corrida:-33@0.685~0.15,impacto:-25@0.710~0.4,pedras_caem:-29@0.712~0.4
+  >@0.8037 encena vivo72.p05 som=saco_arrasta:-29@0.808~0.4,suspiro:-29@0.904~0.4
+O meu avô não consegue mais levantar da cadeira.
+  >@0.0000 encena vivo72.p06 som=ronco:-34@0.277~0.35,impacto:-24@0.441~0.4,canarinho:-31@0.457~0.12
+  >@0.5195 encena vivo72.p07 som=maquina:-30@0.535~0.5,linha_puxao:-27@0.746~0.2,impacto:-23@0.797~0.5,rachadura:-27@0.805~0.4
+O bolso dele arrasta no chão. O médico pesou: oitenta quilos de avô, cento e dez de pedra.
+  >@0.0000 encena vivo72.p08 som=ronco:-33@0.011~0.5,linha_puxao:-28@0.041~0.15,linha_puxao:-28@0.072~0.15
+  >@0.1091 encena vivo72.p09 som=saco_arrasta:-25@0.112~0.8,rachadura:-29@0.121~0.4,rachadura:-28@0.192~0.3
+  >@0.2381 encena vivo72.p10 som=grito_abafado:-31@0.257~0.4
+  >@0.3180 encena vivo72.p11 som=maquina:-31@0.333~0.55,ov_batida:-27@0.418,ov_buzz:-31@0.422~0.4
+  >@0.4900 encena vivo72.p12 som=impacto:-28@0.515~0.25,ov_notif:-29@0.548~0.3
+  >@0.7266 encena vivo72.p13 som=pedras_caem:-25@0.736~0.8,pedras_caem:-26@0.794~0.5,boing:-27@0.859~0.3,impacto:-25@0.865~0.4,ov_notif:-29@0.886~0.3
+E cada pedra tem um nome escrito. É o nome de quem disse não.
+  >@0.0000 encena vivo72.p14 som=pedras_caem:-31@0.005~0.25,ov_sopro:-27@0.140~0.45,brilho:-29@0.249~0.5
+  >@0.3584 encena vivo72.p15 som=pedras_caem:-28@0.369~0.5,plic:-28@0.442
+  >@0.5299 encena vivo72.p16 som=suspiro:-31@0.608~0.3,ov_corte:-27@0.782~0.45
+  >@0.8571 encena vivo72.p17 som=ov_corrida:-33@0.860~0.12,pedras_caem:-26@0.883~0.4,impacto:-26@0.894~0.35
+Eu fui tirando uma por uma. A do meu pai dizia: "Agora não, tô no telefone."
+  >@0.0000 encena vivo72.p18 som=saco_arrasta:-30@0.006~0.6,pop:-28@0.042,pop:-28@0.079,pop:-28@0.115,pop:-28@0.152
+  >@0.1616 encena vivo72.p19 som=ov_batida:-27@0.180,ov_batida:-27@0.216,ov_batida:-27@0.253,ov_batida:-27@0.289,ov_batida:-26@0.325
+  >@0.3616 encena vivo72.p20 som=pedras_caem:-31@0.370~0.2,coracao:-30@0.503~0.3
+  >@0.5919 encena vivo72.p21 som=ov_buzz:-33@0.596~0.3,gaveta_fecha:-31@0.604~0.2
+  >@0.7374 encena vivo72.p22 som=telefone:-31@0.745~0.5,apito_triste:-31@0.883~0.4,pedras_caem:-28@0.915~0.35
+A do meu tio era a maior de todas: "Homem não abraça homem."
+  >@0.0000 encena vivo72.p23 som=linha_puxao:-28@0.010~0.4,linha_puxao:-27@0.083~0.3,pop:-23@0.146
+  >@0.1902 encena vivo72.p24 som=impacto:-22@0.210~0.5,pedras_caem:-28@0.220~0.5
+  >@0.4927 encena vivo72.p25 som=ov_corte:-28@0.512~0.45,boing:-31@0.571~0.25,boing:-31@0.629~0.25
+  >@0.6829 encena vivo72.p26 som=torcida:-28@0.688~0.8,apito_juiz:-31@0.693~0.2
+  >@0.8829 encena vivo72.p27 som=impacto:-24@0.912~0.35,pedras_caem:-28@0.917~0.3
+Tinha da minha prima. Do vizinho. Até do carteiro.
+  >@0.0000 encena vivo72.p28 som=camera:-27@0.159~0.3,ov_notif:-29@0.219~0.3
+  >@0.3543 encena vivo72.p29 som=janela_fecha:-25@0.483~0.3,pedras_caem:-29@0.543~0.25
+  >@0.6225 encena vivo72.p30 som=ov_batida:-27@0.715,risco_caneta:-31@0.788~0.3,pedras_caem:-27@0.894~0.3
+Eu fiquei com raiva de todo mundo. Aí eu achei uma pedrinha nova. De ontem.
+  >@0.0000 encena vivo72.p31 som=trovao:-30@0.017~0.5,impacto:-28@0.030~0.2,impacto:-28@0.063~0.2,ov_sopro:-26@0.101~0.3
+  >@0.1646 encena vivo72.p32 som=passos:-32@0.173~0.7,ov_batida:-26@0.207,ov_batida:-26@0.266,ov_batida:-26@0.325,brilho:-30@0.367~0.35
+  >@0.4430 encena vivo72.p33 som=saco_arrasta:-28@0.447~0.35,plic:-22@0.544,plic:-25@0.574
+  >@0.5992 encena vivo72.p34 som=brilho:-28@0.637~0.6,ov_sopro:-31@0.722~0.4
+  >@0.7975 encena vivo72.p35 som=pagina:-26@0.810,pop:-25@0.873,plic:-25@0.920
+Tava escrito: Nino. "Agora não, vô. Tô jogando."
+  >@0.0000 encena vivo72.p36 som=ov_corrida:-33@0.012~0.15,risco_caneta:-30@0.104~0.12,risco_caneta:-30@0.150~0.12,risco_caneta:-30@0.196~0.12,impacto:-22@0.259~0.5
+  >@0.3401 encena vivo72.p37 som=coracao:-24@0.346~0.45
+  >@0.4928 encena vivo72.p38 som=ov_pisca:-33@0.501~0.2,ov_pisca:-33@0.571~0.2,ov_pisca:-33@0.663~0.2
+  >@0.7435 encena vivo72.p39 som=ov_notif:-27@0.813~0.3
+  >@0.8761 encena vivo72.p40 som=pedras_caem:-27@0.934~0.3
+Eu nem lembrava.
+  >@0.0000 encena vivo72.p41 som=ov_sopro:-31@0.055~0.2,impacto:-22@0.516~0.4,rachadura:-25@0.560~0.4
+Perguntei por que ele nunca reclamou. Ele falou: "Pedra, a gente acostuma."
+  >@0.0000 encena vivo72.p42 som=pedras_caem:-30@0.022~0.2,pedras_caem:-30@0.057~0.2,ov_pisca:-29@0.114~0.2
+  >@0.1878 encena vivo72.p43 som=pagina:-26@0.197~0.4,ov_sopro:-31@0.227~0.25,noite_grilos:-33@0.297~0.45
+  >@0.4083 encena vivo72.p44 som=vassoura:-33@0.437~0.6
+  >@0.7031 encena vivo72.p45 som=ronco:-28@0.707~0.45
+  >@0.8079 encena vivo72.p46 som=dedo_vidro:-29@0.821~0.25
+  >@0.9061 encena vivo72.p47 som=suspiro:-29@0.930~0.3
+Eu larguei tudo e abracei ele. E a minha pedrinha virou areia. Só a minha.
+  >@0.0000 encena vivo72.p48 som=pop:-29@0.040,toc_balao:-28@0.081,ov_batida:-27@0.090,pedras_caem:-31@0.094~0.25,ov_corrida:-29@0.121~0.3
+  >@0.1978 encena vivo72.p49 som=impacto:-26@0.243~0.3,suspiro:-30@0.301~0.5,coracao:-30@0.346~0.4
+  >@0.4764 encena vivo72.p50 som=rachadura:-28@0.517~0.2,rachadura:-27@0.571~0.2,rachadura:-26@0.616~0.2,ov_batida:-23@0.661,queda_folhas:-28@0.670~0.6
+  >@0.8180 encena vivo72.p51 som=apito_triste:-31@0.908~0.35
+Então eu peguei o telefone, e liguei pra lista inteira.
+  >@0.0000 encena vivo72.p52 som=encaixe:-24@0.130,linha_puxao:-32@0.137~0.2
+  >@0.2308 encena vivo72.p53 som=relogio_tique:-25@0.251~0.5
+  >@0.4482 encena vivo72.p54 som=risco_caneta:-27@0.485~0.12,risco_caneta:-27@0.525~0.12,risco_caneta:-27@0.565~0.12,risco_caneta:-27@0.605~0.12,risco_caneta:-27@0.645~0.12
+  >@0.6756 encena vivo72.p55 som=telefone:-29@0.686~0.35,pop:-28@0.692,pop:-28@0.739,pop:-28@0.786,telefone:-31@0.846~0.4
+No domingo, tinha fila no portão. O meu pai. A minha prima. O carteiro.
+  >@0.0000 encena vivo72.p56 som=pagina:-27@0.005~0.2,impacto:-25@0.028~0.25,canarinho:-31@0.065~0.3
+  >@0.1455 encena vivo72.p57 som=bar_amb:-33@0.152~1.2,ov_notif:-26@0.305~0.3,passos:-31@0.323~0.4
+  >@0.4642 encena vivo72.p58 som=encaixe:-27@0.480,encaixe:-27@0.503,encaixe:-27@0.527,impacto:-28@0.577~0.2,queda_folhas:-31@0.591~0.25
+  >@0.6420 encena vivo72.p59 som=desliga:-27@0.693~0.2,impacto:-28@0.758~0.2,queda_folhas:-31@0.771~0.2
+  >@0.8176 encena vivo72.p60 som=adesivo_plec:-26@0.859,pop:-22@0.878,papel_amassa:-31@0.882~0.3
+A cada abraço, uma pedra virava areia. A sala parecia uma praia.
+  >@0.0000 encena vivo72.p61 som=impacto:-29@0.016~0.15,impacto:-29@0.101~0.15,impacto:-29@0.181~0.15,queda_folhas:-29@0.026~0.9
+  >@0.2512 encena vivo72.p62 som=ov_batida:-25@0.275,ov_batida:-25@0.312,ov_batida:-25@0.350,ov_batida:-25@0.387
+  >@0.4108 encena vivo72.p63 som=racao:-27@0.420~0.7,canarinho:-35@0.528~0.12
+  >@0.6103 encena vivo72.p64 som=rio:-33@0.622~1.5,asas_passaro:-32@0.692~0.3,festa_amb:-36@0.622~1.5
+O último foi o meu tio. Ele parou na porta, e não entrava. O bolso dele também arrastava no chão.
+  >@0.0000 encena vivo72.p65 som=disco_risca:-28@0.016~0.35,passos:-31@0.073~0.3,impacto:-25@0.134~0.5
+  >@0.2804 encena vivo72.p66 som=passos:-27@0.302~0.15,suspiro:-31@0.359~0.3,passos:-28@0.398~0.15
+  >@0.4536 encena vivo72.p67 som=noite_grilos:-30@0.463~0.9
+  >@0.6500 encena vivo72.p68 som=saco_arrasta:-28@0.666~0.4,linha_puxao:-28@0.730~0.15,saco_arrasta:-26@0.845~0.7
+Porque um dia ele também pediu. E foi o meu avô que disse não.
+  >@0.0000 encena vivo72.p69 som=pagina:-28@0.092~0.3
+  >@0.2158 encena vivo72.p70 som=passos:-32@0.224~0.3
+  >@0.5868 encena vivo72.p71 som=pagina:-27@0.608~0.3,ov_corte:-27@0.855~0.45,pedras_caem:-27@0.918~0.3,impacto:-26@0.929~0.3
+Aí o meu avô levantou. Sozinho. E foi até ele.
+  >@0.0000 encena vivo72.p72 som=ronco:-32@0.082~0.35,coracao:-28@0.224~0.6,canarinho:-31@0.394~0.12
+  >@0.4537 encena vivo72.p73 som=vizinhos_oh:-32@0.468~0.6,passos:-28@0.632~0.25
+  >@0.7203 encena vivo72.p74 som=passos:-30@0.734~0.5,queda_folhas:-31@0.763~0.6
