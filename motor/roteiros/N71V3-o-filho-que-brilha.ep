@@ -1,0 +1,100 @@
+# Regra 65 (janeiro/2027). Cenas em motor/pecas/encena2.py; gerado por gera_ep.py
+id: N71V
+saida: N71V3-o-filho-que-brilha.mp4
+regra: 65
+regra_ate: 2.2
+voz: Jonas
+pecas: encena,natal,linha,vivo
+energia: nao
+soco: nao
+acende: sim
+som_no_quadro: sim
+volume: -19
+musica: tenso@0 curioso@1 pad_triste@3 curioso@5 pad_triste@8 tenso@10 quente@12 leve@16
+titulo: O filho preferido brilha no escuro
+legenda: Regra nº 65: o filho preferido brilha no escuro. Lá em casa, quem brilhava era a minha irmã. Até eu ficar doente ✨
+legenda:
+legenda: Na sua casa, quem tá brilhando agora?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #nino
+comentario: Na sua casa, quem tá brilhando agora? ✨
+quando: 2027-01-05T18:00:00-03:00
+redes: instagram tiktok youtube
+---
+Na minha rua, o filho preferido brilha no escuro. Lá em casa, quem brilha é a minha irmã.
+  >@0.0000 encena vivo71.p00 som=magia_sobe:-30@0.007,asas_passaro:-35@0.023,puf_penas:-27@0.052
+  >@0.1411 encena vivo71.p01 som=camera:-30@0.150~0.3
+  >@0.2237 encena vivo71.p02 som=ov_interruptor:-25@0.224,plic:-31@0.268,magia_sobe:-28@0.334
+  >@0.3932 encena vivo71.p03 som=noite_grilos:-34@0.395~0.6,plic:-29@0.399,plic:-28@0.416,plic:-27@0.467
+  >@0.5735 encena vivo71.p04 som=magia_sobe:-28@0.578,asas_passaro:-36@0.596
+  >@0.6937 encena vivo71.p05 som=porta_abre:-29@0.704~0.35,magia_sobe:-28@0.725
+  >@0.7998 encena vivo71.p06 som=brilho:-29@0.824~0.5,plic:-27@0.936,coro_anjo:-33@0.862~0.45
+Todo pai jura que não tem preferido. Aí acaba a luz.
+  >@0.0000 encena vivo71.p07 som=pop:-30@0.008,gaveta_fecha:-34@0.169
+  >@0.3486 encena vivo71.p08 som=encaixe:-28@0.377,boing:-31@0.464~0.4
+  >@0.6377 encena vivo71.p09 som=desliga:-27@0.667,desliga:-29@0.719,desliga:-29@0.760
+  >@0.7680 encena vivo71.p10 som=plic:-31@0.795,plic:-29@0.874,assobio_mao:-34@0.902~0.3
+Na casa do Léo, quem brilha é o cachorro.
+  >@0.0000 encena vivo71.p11 som=noite_grilos:-35@0.004~0.7,magia_sobe:-31@0.256
+  >@0.3752 encena vivo71.p12 som=brilho:-30@0.487~0.5,latido:-28@0.654~0.6
+A Lara nem usa abajur. E eu dormia do lado dela, olhando a minha mão no escuro. Nada. Nem um dedo.
+  >@0.0000 encena vivo71.p13 som=pagina:-29@0.032~0.35,coracao:-33@0.064~0.25
+  >@0.0934 encena vivo71.p14 som=ov_interruptor:-27@0.161,ov_interruptor:-28@0.176,adesivo_plec:-31@0.106
+  >@0.1905 encena vivo71.p15 som=noite_grilos:-34@0.208~1.2,ronco:-34@0.276~0.5
+  >@0.4654 encena vivo71.p16 som=whoosh:-33@0.518,chinelo:-31@0.551
+  >@0.5774 encena vivo71.p17 som=plic:-32@0.592
+  >@0.7149 encena vivo71.p18 som=asas_passaro:-34@0.774~0.4,magia_sobe:-29@0.835,asas_passaro:-34@0.885~0.4
+  >@0.9291 encena vivo71.p19 som=suspiro:-31@0.941~0.5
+Eu tentei de tudo. Tirei dez. Lavei o quintal. Fui dormir cedo só pra conferir. Nada.
+  >@0.0000 encena vivo71.p20 som=risco_caneta:-28@0.015~0.25,risco_caneta:-28@0.028~0.25,risco_caneta:-28@0.045~0.25
+  >@0.0661 encena vivo71.p21 som=ov_liga:-29@0.073~0.4,ov_liga:-28@0.086~0.4,ov_liga:-27@0.099~0.4,desliga:-27@0.137
+  >@0.1912 encena vivo71.p22 som=sinal_escola:-34@0.193~0.4,carimbo:-24@0.246,palmas:-33@0.264~0.4
+  >@0.3572 encena vivo71.p23 som=vassoura:-29@0.359~0.7,respingo:-29@0.383,brilho:-29@0.405~0.5,suspiro:-33@0.446~0.4
+  >@0.4972 encena vivo71.p24 som=risadas_criancas:-33@0.501~1.0,puf_penas:-26@0.555,plic:-28@0.593
+  >@0.6329 encena vivo71.p25 som=saco_arrasta:-31@0.638~0.35,plic:-31@0.740,plic:-31@0.785
+  >@0.8379 encena vivo71.p26 som=apito_triste:-35@0.850~0.6
+Então eu perguntei pra minha vó: "O meu pai brilhava?"
+  >@0.0000 encena vivo71.p27 som=passos:-31@0.000~0.45,chinelo:-31@0.072,puf_penas:-31@0.133~0.3
+  >@0.2280 encena vivo71.p28 som=palmas:-30@0.300~0.25,puf_penas:-28@0.307~0.3
+  >@0.5461 encena vivo71.p29 som=pagina:-30@0.553~0.3,magia_sobe:-31@0.703,plic:-29@0.816
+Ela riu. "Eu tive cinco filhos. Os cinco brilhavam. Um de cada vez."
+  >@0.0000 encena vivo71.p30 som=risadinha:-30@0.016~0.7,puf_penas:-31@0.077~0.3
+  >@0.1388 encena vivo71.p31 som=plic:-28@0.245,plic:-28@0.277,plic:-28@0.308,plic:-28@0.340,choro_bebe:-34@0.385~0.35
+  >@0.4830 encena vivo71.p32 som=magia_sobe:-31@0.510,plic:-30@0.546,plic:-30@0.580,plic:-30@0.617,plic:-30@0.660,plic:-30@0.703
+  >@0.7052 encena vivo71.p33 som=suspiro:-32@0.719~0.3,trovao:-27@0.803~0.5,choro_crianca:-30@0.902~0.4
+Eu não entendi nada.
+  >@0.0000 encena vivo71.p34 som=toc_balao:-29@0.104,toc_balao:-29@0.153,toc_balao:-28@0.222,boing:-29@0.486~0.35
+Naquela semana, a Lara perdeu o medo de escuro. E o brilho dela foi sumindo.
+  >@0.0000 encena vivo71.p35 som=relogio_tique:-30@0.000~0.8,plic:-31@0.042,plic:-31@0.085,plic:-31@0.169
+  >@0.2505 encena vivo71.p36 som=coracao:-31@0.272~0.25,passos:-30@0.408~0.35,ov_interruptor:-24@0.488,risadinha:-31@0.509~0.3
+  >@0.6244 encena vivo71.p37 som=asas_passaro:-34@0.716~0.4,desliga:-27@0.864
+E na sexta eu fiquei doente. Quarenta de febre.
+  >@0.0000 encena vivo71.p38 som=pagina:-29@0.065~0.3,carimbo:-28@0.097,suspiro:-31@0.324~0.4,fritura:-29@0.492~0.24
+  >@0.5718 encena vivo71.p39 som=ov_corrida:-29@0.583~0.35,fritura:-27@0.770~0.55
+De madrugada, eu acordei com uma luz na cara. Falei: "Apaga isso, Lara."
+  >@0.0000 encena vivo71.p40 som=noite_grilos:-34@0.000~0.6,plic:-28@0.051
+  >@0.1922 encena vivo71.p41 som=magia_sobe:-28@0.230,whoosh:-31@0.365
+  >@0.6103 encena vivo71.p42 som=whoosh:-27@0.880,puf_penas:-26@0.953~0.35
+Mas a Lara tava dormindo. Apagada.
+  >@0.0000 encena vivo71.p43 som=puf_penas:-29@0.000~0.3,ronco:-31@0.097~0.6,plic:-28@0.699,plic:-28@0.818
+A luz era minha. Do pé até o cabelo.
+  >@0.0000 encena vivo71.p44 som=magia_sobe:-26@0.029,brilho:-29@0.149~0.5
+  >@0.3783 encena vivo71.p45 som=pop:-27@0.482
+  >@0.5866 encena vivo71.p46 som=coro_anjo:-32@0.620~0.7,asas_passaro:-37@0.746~0.4
+A minha mãe segurava uma mão. O meu pai segurava a outra. Os dois sem dormir.
+  >@0.0000 encena vivo71.p47 som=saco_arrasta:-30@0.006~0.22,coracao:-29@0.126~0.3,coracao:-29@0.216~0.3,coracao:-31@0.301~0.18
+  >@0.3397 encena vivo71.p48 som=saco_arrasta:-30@0.346~0.22,coracao:-29@0.457~0.3,coracao:-29@0.545~0.3,coracao:-31@0.630~0.25
+  >@0.6887 encena vivo71.p49 som=relogio_tique:-30@0.699~0.7,plic:-29@0.897
+Aí eu entendi. Não brilha o mais amado. Brilha quem tá precisando mais.
+  >@0.0000 encena vivo71.p50 som=plic:-31@0.022,plic:-31@0.065,magia_sobe:-29@0.080
+  >@0.2125 encena vivo71.p51 som=encaixe:-30@0.267,linha_puxao:-31@0.341,impacto:-28@0.384~0.7,pop:-29@0.425
+  >@0.5545 encena vivo71.p52 som=brilho:-30@0.569~0.5,choro_bebe:-31@0.662~0.35,latido:-31@0.744~0.3,magia_sobe:-29@0.823
+De manhã a febre passou, e eu apaguei. Nunca fiquei tão feliz de ficar no escuro.
+  >@0.0000 encena vivo71.p53 som=canarinho:-32@0.004~0.6,ov_corrida:-33@0.150~0.25
+  >@0.3257 encena vivo71.p54 som=desliga:-26@0.367
+  >@0.5204 encena vivo71.p55 som=risadinha:-31@0.543~0.5,plic:-30@0.723,palmas:-26@0.900~0.2
+Na sua casa, quem tá brilhando agora?
+  >@0.0000 encena vivo71.p56 som=passos:-31@0.000~0.6,porta_abre:-31@0.460~0.3
+  >@0.5692 encena vivo71.p57 som=magia_sobe:-28@0.594,coracao:-29@0.771~0.25

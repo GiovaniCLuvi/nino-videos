@@ -24,85 +24,84 @@ quando: 2027-01-03T18:00:00-03:00
 redes: instagram tiktok youtube
 ---
 Na minha rua, toda mãe tem uma bateria na testa. A da minha tava em quatro por cento.
-  >@0.0000 encena vivo69.p00 som=passos:-31@0.000~0.9,ov_notif:-29@0.030~0.3,whoosh:-30@0.068
-  >@0.1021 encena vivo69.p01 som=passos:-32@0.105~0.6
-  >@0.1589 encena vivo69.p02 som=sinal_escola:-34@0.161~0.3,caminhao:-31@0.194~0.34,plic:-28@0.236
-  >@0.2601 encena vivo69.p03 som=adesivo_plec:-27@0.283,brilho:-29@0.293~0.5
-  >@0.3509 encena vivo69.p04 som=ov_liga:-28@0.358~0.4,plic:-28@0.403
-  >@0.4417 encena vivo69.p05 som=toc_balao:-24@0.482,risadinha:-29@0.491~0.6
-  >@0.5551 encena vivo69.p06 som=colher_panela:-31@0.563~0.5,ov_notif:-29@0.616~0.3,ov_notif:-29@0.651~0.3
-  >@0.6791 encena vivo69.p07 som=whoosh:-29@0.683,ov_buzz:-34@0.716~0.4
-  >@0.7698 encena vivo69.p08 som=impacto:-25@0.775~0.7,ov_buzz:-33@0.794~0.4
-  >@0.8493 encena vivo69.p09 som=ov_notif:-26@0.854~0.3,plic:-25@0.918,ov_notif:-27@0.950~0.3,ov_notif:-27@0.969~0.3
+  >@0.0000 encena vivo69.p00 som=passos:-31@0.000~0.9,ov_notif:-29@0.050~0.3,whoosh:-30@0.115
+  >@0.1743 encena vivo69.p01 som=sinal_escola:-34@0.178~0.3,caminhao:-31@0.242~0.34,plic:-28@0.313
+  >@0.3545 encena vivo69.p02 som=adesivo_plec:-27@0.386,brilho:-29@0.400~0.5
+  >@0.4594 encena vivo69.p03 som=toc_balao:-24@0.505,risadinha:-29@0.515~0.6
+  >@0.5842 encena vivo69.p04 som=colher_panela:-31@0.592~0.5,ov_notif:-29@0.638~0.3,ov_notif:-29@0.657~0.3
+  >@0.6733 encena vivo69.p05 som=whoosh:-29@0.675,ov_buzz:-34@0.703~0.4
+  >@0.7525 encena vivo69.p06 som=impacto:-25@0.764~0.7,ov_buzz:-33@0.790~0.4
+  >@0.8634 encena vivo69.p07 som=ov_notif:-26@0.867~0.3,plic:-25@0.919,ov_notif:-27@0.947~0.3,ov_notif:-27@0.968~0.3
 E ela ainda tava fazendo o jantar.
-  >@0.0000 encena vivo69.p10 som=fritura:-32@0.010~0.6,colher_panela:-29@0.065~0.4
-  >@0.3371 encena vivo69.p11 som=whoosh:-29@0.346,telefone:-33@0.473~0.3,vassoura:-31@0.382~0.4
-  >@0.7137 encena vivo69.p12 som=encaixe:-27@0.736,encaixe:-27@0.791,encaixe:-27@0.845,encaixe:-26@0.900
+  >@0.0000 encena vivo69.p08 som=fritura:-32@0.005~0.6,colher_panela:-29@0.049~0.4
+  >@0.2446 encena vivo69.p09 som=whoosh:-29@0.250,telefone:-33@0.348~0.3,vassoura:-31@0.277~0.4
+  >@0.5272 encena vivo69.p10 som=encaixe:-27@0.565,encaixe:-27@0.652,encaixe:-27@0.745,encaixe:-26@0.837
 Cada vez que alguém grita "mãe", a bateria cai.
-  >@0.0000 encena vivo69.p13 som=grito_abafado:-29@0.329~0.2
-  >@0.4530 encena vivo69.p14 som=impacto:-26@0.546~0.7,desliga:-27@0.598~0.3
+  >@0.0000 encena vivo69.p11 som=grito_abafado:-29@0.325~0.2
+  >@0.3664 encena vivo69.p12 som=impacto:-26@0.408~0.7,desliga:-27@0.425~0.3
+  >@0.5514 encena vivo69.p13 som=desliga:-29@0.613~0.2,desliga:-28@0.675~0.2,desliga:-26@0.736~0.3,suspiro:-32@0.846~0.35
 "Mãe, cadê a minha meia?" Três. "Mãe, tem pão?" Dois. "Amor, viu a minha chave?" Um.
-  >@0.0000 encena vivo69.p15 som=chinelo:-29@0.013,chinelo:-29@0.101,desliga:-27@0.312~0.3,papel_amassa:-29@0.391~0.2,desliga:-27@0.545~0.3,chaves:-31@0.646~0.3,desliga:-26@0.896~0.3
+  >@0.0000 encena vivo69.p14 som=chinelo:-29@0.006,chinelo:-29@0.058,desliga:-27@0.240~0.3,papel_amassa:-29@0.336~0.2,desliga:-27@0.554~0.3,chaves:-31@0.661~0.3,desliga:-26@0.936~0.3
 A minha mãe piscou, e apagou. Em pé, no meio da cozinha, com a colher na mão.
-  >@0.0000 encena vivo69.p16 som=ov_buzz:-33@0.018~0.5,ov_pisca:-29@0.159~0.4,suspiro:-31@0.175~0.4
-  >@0.2530 encena vivo69.p17 som=desliga:-23@0.273,ov_interruptor:-24@0.277
-  >@0.3705 encena vivo69.p18 som=noite_grilos:-31@0.374~0.6
-  >@0.4898 encena vivo69.p19 som=colher_panela:-28@0.498~0.6,fritura:-30@0.527~0.7
-  >@0.6894 encena vivo69.p20 som=respingo:-28@0.746~0.2,respingo:-28@0.805~0.2,whoosh:-31@0.871,whoosh:-31@0.922
+  >@0.0000 encena vivo69.p15 som=ov_buzz:-33@0.014~0.5,ov_pisca:-29@0.094~0.4,suspiro:-31@0.121~0.4
+  >@0.2584 encena vivo69.p16 som=desliga:-23@0.273,ov_interruptor:-24@0.277
+  >@0.4605 encena vivo69.p17 som=noite_grilos:-31@0.465~0.6
+  >@0.6102 encena vivo69.p18 som=colher_panela:-28@0.617~0.6,fritura:-30@0.643~0.7
+  >@0.8021 encena vivo69.p19 som=respingo:-28@0.824~0.2,respingo:-28@0.857~0.2,whoosh:-31@0.898,whoosh:-31@0.938
 A casa inteira ficou em silêncio. Ninguém sabia onde ficava o carregador.
-  >@0.0000 encena vivo69.p21 som=torcida:-33@0.003~0.8,disco_risca:-26@0.204~0.25,noite_grilos:-31@0.238~0.35
-  >@0.3222 encena vivo69.p22 som=porta_abre:-31@0.327~0.3,whoosh:-33@0.460,whoosh:-33@0.499
-  >@0.5518 encena vivo69.p23 som=gaveta_fecha:-28@0.557~0.3,saco_arrasta:-31@0.600~0.35,linha_puxao:-30@0.697~0.3
-  >@0.8057 encena vivo69.p24 som=toc_balao:-25@0.842,toc_balao:-25@0.900,ov_buzz:-29@0.943~0.22
+  >@0.0000 encena vivo69.p20 som=torcida:-33@0.002~0.8,disco_risca:-26@0.210~0.25,noite_grilos:-31@0.242~0.35
+  >@0.2920 encena vivo69.p21 som=porta_abre:-31@0.300~0.3,whoosh:-33@0.543,whoosh:-33@0.582
+  >@0.6338 encena vivo69.p22 som=gaveta_fecha:-28@0.640~0.3,saco_arrasta:-31@0.691~0.35,linha_puxao:-30@0.758~0.3
+  >@0.8389 encena vivo69.p23 som=toc_balao:-25@0.870,toc_balao:-25@0.915,ov_buzz:-29@0.952~0.22
 Aliás, ninguém sabia onde ficava nada.
-  >@0.0000 encena vivo69.p25 som=porta_abre:-29@0.038~0.2,pedras_caem:-28@0.118~0.55,colher_panela:-27@0.251~0.25
-  >@0.3835 encena vivo69.p26 som=papel_amassa:-29@0.401~0.35,boing:-33@0.508~0.2
-  >@0.6360 encena vivo69.p27 som=plic:-29@0.667,apito_triste:-31@0.782~0.4
+  >@0.0000 encena vivo69.p24 som=porta_abre:-29@0.031~0.2,pedras_caem:-28@0.170~0.55,colher_panela:-27@0.348~0.25
+  >@0.4473 encena vivo69.p25 som=papel_amassa:-29@0.464~0.35,boing:-33@0.563~0.2
+  >@0.6156 encena vivo69.p26 som=plic:-29@0.647,apito_triste:-31@0.763~0.4
 O meu pai tentou café. Subiu um. A Lara tentou um desenho. Subiu dois.
-  >@0.0000 encena vivo69.p28 som=passos:-31@0.006~0.5,cafe:-31@0.101~0.5,respingo:-33@0.163~0.3
-  >@0.2461 encena vivo69.p29 som=ov_liga:-27@0.327~0.4,torcida:-32@0.381~0.5
-  >@0.4616 encena vivo69.p30 som=risco_caneta:-29@0.478~0.7
-  >@0.6501 encena vivo69.p31 som=papel_amassa:-31@0.656~0.2,pop:-28@0.739
-  >@0.8138 encena vivo69.p32 som=ov_liga:-27@0.818~0.4,ov_liga:-26@0.895~0.4,brilho:-31@0.909~0.4
+  >@0.0000 encena vivo69.p27 som=passos:-31@0.002~0.5,cafe:-31@0.067~0.5,respingo:-33@0.107~0.3
+  >@0.1569 encena vivo69.p28 som=ov_liga:-27@0.308~0.4,torcida:-32@0.358~0.5
+  >@0.5241 encena vivo69.p29 som=risco_caneta:-29@0.542~0.7
+  >@0.6772 encena vivo69.p30 som=papel_amassa:-31@0.680~0.2,pop:-28@0.747
+  >@0.8291 encena vivo69.p31 som=ov_liga:-27@0.833~0.4,ov_liga:-26@0.891~0.4,brilho:-31@0.906~0.4
 Ela acordou, viu a pia cheia de louça, e apagou de novo.
-  >@0.0000 encena vivo69.p33 som=magia_sobe:-34@0.018~0.4,risadas_criancas:-34@0.097~0.45
-  >@0.2386 encena vivo69.p34 som=encaixe:-29@0.266,encaixe:-28@0.302,impacto:-28@0.408~0.7,ov_corte:-27@0.555~0.45
-  >@0.6730 encena vivo69.p35 som=desliga:-24@0.706~0.4,whoosh:-28@0.730,impacto:-27@0.821~0.7
+  >@0.0000 encena vivo69.p32 som=magia_sobe:-34@0.012~0.4,risadas_criancas:-34@0.098~0.45
+  >@0.2849 encena vivo69.p33 som=encaixe:-29@0.314,encaixe:-28@0.349,impacto:-28@0.432~0.7,ov_corte:-27@0.568~0.45
+  >@0.7497 encena vivo69.p34 som=desliga:-24@0.772~0.4,whoosh:-28@0.793,impacto:-27@0.861~0.7
 Aí eu liguei pra minha vó. "Vó, como é que carrega uma mãe?"
-  >@0.0000 encena vivo69.p36 som=plic:-27@0.118,orbe:-31@0.186~0.3
-  >@0.2848 encena vivo69.p37 som=telefone:-30@0.288~0.3,encaixe:-29@0.371
-  >@0.4367 encena vivo69.p38
-  >@0.6839 encena vivo69.p39 som=saco_arrasta:-30@0.699~0.8
+  >@0.0000 encena vivo69.p35 som=plic:-27@0.080,orbe:-31@0.122~0.3
+  >@0.1786 encena vivo69.p36 som=telefone:-30@0.182~0.3,encaixe:-29@0.223
+  >@0.4473 encena vivo69.p37
+  >@0.7063 encena vivo69.p38 som=saco_arrasta:-30@0.720~0.8
 Ela ficou quieta. E falou: "Não sei, meu filho. Nunca ninguém perguntou."
-  >@0.0000 encena vivo69.p40 som=relogio_tique:-31@0.020~0.6
-  >@0.4856 encena vivo69.p41
-  >@0.6331 encena vivo69.p42 som=vassoura:-31@0.647~0.3,asas_passaro:-33@0.701~0.35
-  >@0.8057 encena vivo69.p43 som=camera:-29@0.810~0.25,camera:-29@0.860~0.25,camera:-29@0.910~0.25
+  >@0.0000 encena vivo69.p39 som=relogio_tique:-31@0.016~0.6
+  >@0.5492 encena vivo69.p40
+  >@0.6925 encena vivo69.p41 som=vassoura:-31@0.712~0.3,asas_passaro:-33@0.789~0.35
+  >@0.8587 encena vivo69.p42 som=camera:-29@0.862~0.25,camera:-29@0.898~0.25,camera:-29@0.934~0.25
 Então a gente mudou. O meu pai lavou a louça. E não avisou ninguém que lavou.
-  >@0.0000 encena vivo69.p44 som=impacto:-28@0.060~0.7
-  >@0.2753 encena vivo69.p45 som=chuveiro:-32@0.280~1.1,dedo_vidro:-31@0.437~0.25,brilho:-30@0.506~0.3
-  >@0.5790 encena vivo69.p46 som=ov_sopro:-31@0.589~0.2,pop:-26@0.701
-  >@0.8337 encena vivo69.p47 som=brilho:-32@0.848~0.3
+  >@0.0000 encena vivo69.p43 som=impacto:-28@0.050~0.7
+  >@0.3255 encena vivo69.p44 som=chuveiro:-32@0.330~1.1,dedo_vidro:-31@0.482~0.25,brilho:-30@0.545~0.3
+  >@0.6780 encena vivo69.p45 som=ov_sopro:-31@0.685~0.2,pop:-26@0.758
+  >@0.8878 encena vivo69.p46 som=brilho:-32@0.895~0.3
 A Lara achou a meia sozinha. E eu sentei do lado dela e falei: "Mãe, como foi o seu dia?"
-  >@0.0000 encena vivo69.p48 som=ov_liga:-30@0.008~0.4,plic:-28@0.121
-  >@0.2281 encena vivo69.p49 som=coro_anjo:-31@0.234~0.45
-  >@0.3255 encena vivo69.p50 som=chinelo:-31@0.335~0.2,sopro_velas:-31@0.452~0.25
-  >@0.5924 encena vivo69.p51
+  >@0.0000 encena vivo69.p47 som=ov_liga:-30@0.006~0.4,plic:-28@0.151
+  >@0.2238 encena vivo69.p48 som=coro_anjo:-31@0.230~0.45
+  >@0.3369 encena vivo69.p49 som=chinelo:-31@0.366~0.2,sopro_velas:-31@0.480~0.25
+  >@0.5750 encena vivo69.p50
 Ela ia dizer "tudo bem". Parou. E contou. Por uma hora e meia.
-  >@0.0000 encena vivo69.p52 som=saco_arrasta:-32@0.127~0.2,carimbo:-28@0.225,carimbo:-28@0.319,encaixe:-27@0.444
-  >@0.4838 encena vivo69.p53 som=pagina:-31@0.493~0.2,pop:-30@0.520,pop:-30@0.546,pop:-30@0.573,pop:-30@0.600,pop:-30@0.627
-  >@0.6400 encena vivo69.p54 som=relogio_tique:-29@0.644~1.4,plic:-31@0.765,plic:-31@0.874
+  >@0.0000 encena vivo69.p51 som=saco_arrasta:-32@0.091~0.2,carimbo:-28@0.208,carimbo:-28@0.257,encaixe:-27@0.476
+  >@0.5334 encena vivo69.p52 som=pagina:-31@0.538~0.2,pop:-30@0.558,pop:-30@0.597,pop:-30@0.635,pop:-30@0.675,pop:-30@0.712
+  >@0.7321 encena vivo69.p53 som=relogio_tique:-29@0.735~1.4,plic:-31@0.836,plic:-31@0.894
 Quando ela terminou, a testa dela iluminava a cozinha. Setenta e um por cento.
-  >@0.0000 encena vivo69.p55 som=suspiro:-29@0.139~0.55,ov_sopro:-31@0.157~0.5
-  >@0.2831 encena vivo69.p56 som=ov_liga:-29@0.299~0.4,ov_liga:-28@0.345~0.4,magia_sobe:-29@0.352~0.4
-  >@0.4478 encena vivo69.p57 som=ov_liga:-26@0.455~0.4,orbe:-36@0.466~0.7
-  >@0.6904 encena vivo69.p58 som=magia_sobe:-34@0.693~0.4,impacto:-27@0.798~0.7,palmas:-32@0.857~0.5
+  >@0.0000 encena vivo69.p54 som=suspiro:-29@0.073~0.55,ov_sopro:-31@0.083~0.5
+  >@0.2174 encena vivo69.p55 som=ov_liga:-29@0.245~0.4,ov_liga:-28@0.303~0.4,magia_sobe:-29@0.310~0.4
+  >@0.4085 encena vivo69.p56 som=ov_liga:-26@0.415~0.4,orbe:-36@0.429~0.7
+  >@0.7002 encena vivo69.p57 som=magia_sobe:-34@0.704~0.4,impacto:-27@0.844~0.7,palmas:-32@0.885~0.5
 É o recorde da rua.
-  >@0.0000 encena vivo69.p59 som=bar_amb:-33@0.015~0.6,vizinhos_oh:-31@0.280~0.6,impacto:-26@0.590~0.7
+  >@0.0000 encena vivo69.p58 som=bar_amb:-33@0.000~0.6,vizinhos_oh:-31@0.292~0.6,impacto:-26@0.646~0.7
 E no domingo a gente foi todo mundo pra casa da minha vó. Com uma pergunta só.
-  >@0.0000 encena vivo69.p60 som=pagina:-28@0.022~0.2,pagina:-27@0.077~0.2
-  >@0.1753 encena vivo69.p61 som=caminhao:-34@0.178~1.0,risadas_criancas:-32@0.248~0.6
-  >@0.4523 encena vivo69.p62 som=campainha:-30@0.465~0.35,porta_abre:-30@0.561~0.2
-  >@0.7142 encena vivo69.p63 som=chinelo:-32@0.722~0.2,pop:-28@0.777,ov_liga:-27@0.923~0.4,brilho:-31@0.938~0.25
+  >@0.0000 encena vivo69.p59 som=pagina:-28@0.018~0.2,pagina:-27@0.058~0.2
+  >@0.1605 encena vivo69.p60 som=caminhao:-34@0.161~1.0,risadas_criancas:-32@0.202~0.6
+  >@0.4186 encena vivo69.p61 som=campainha:-30@0.428~0.35,porta_abre:-30@0.506~0.2
+  >@0.7008 encena vivo69.p62 som=chinelo:-32@0.710~0.2,pop:-28@0.771,ov_liga:-27@0.912~0.4,brilho:-31@0.927~0.25
 Quanto tá a bateria da sua mãe agora?
-  >@0.0000 encena vivo69.p64 som=ov_notif:-29@0.019~0.3,ov_notif:-29@0.365~0.3,plic:-26@0.838
+  >@0.0000 encena vivo69.p63 som=ov_notif:-29@0.006~0.3,ov_notif:-29@0.254~0.3,plic:-26@0.695
