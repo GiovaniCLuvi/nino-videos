@@ -4201,7 +4201,11 @@
       "tiktok_conta": "nino.youtube",
       "redes": {
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2026-12-31T15:06-03:00",
+          "id": "6D_w7L-Akuo",
+          "link": "https://youtube.com/shorts/6D_w7L-Akuo",
+          "privacidade": "public"
         }
       }
     },
