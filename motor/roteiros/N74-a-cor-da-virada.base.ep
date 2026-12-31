@@ -1,0 +1,61 @@
+# Regra 68 (08/01/2027). Ideia de 24/12 (ranking 31/12, 3o lugar). Voz ainda por gravar.
+id: N74V
+saida: N74V3-a-cor-da-virada.mp4
+regra: 68
+regra_ate: 2.2
+voz: Jonas
+pecas: encena,natal,linha,vivo
+energia: nao
+soco: nao
+acende: sim
+som_no_quadro: sim
+volume: -19
+musica: leve@0 curioso@3 pad_triste@5 curioso@7 tenso@9 pad_triste@11 quente@14 pad_quente@16
+titulo: O meu pai passou a virada de bege (Regra 68)
+legenda: Regra nº 68: a cor que você veste na virada pinta o seu ano inteiro. O meu pai foi de bege 🤎
+legenda:
+legenda: Quem na sua casa compra pra todo mundo e deixa o dele pra depois?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #nino
+comentario: Quem na sua casa compra pra todo mundo e deixa o dele pra depois? 🤎
+quando: 2027-01-08T18:00:00-03:00
+redes: instagram tiktok youtube
+---
+Na minha rua, a cor que você veste na virada pinta o seu ano inteiro.
+  > encena linha.interroga
+A dona Cida foi de amarelo. Chove moeda nela desde o dia primeiro.
+  > encena linha.interroga
+A minha prima foi de vermelho. Já se apaixonou quatro vezes. Hoje.
+  > encena linha.interroga
+E o meu pai foi de bege.
+  > encena linha.interroga
+Ele acordou bege. O café dele ficou bege. Até a barba.
+  > encena linha.interroga
+E quem é bege, ninguém enxerga.
+  > encena linha.interroga
+A porta do mercado não abre pra ele. O ônibus passa direto.
+  > encena linha.interroga
+Ontem ele sentou no sofá, que também é bege. A gente demorou três horas pra achar.
+  > encena linha.interroga
+Tentamos pintar. De azul. De roxo. De bolinha. A tinta escorre, e ele volta.
+  > encena linha.interroga
+A regra é clara: do bege ninguém sai, até a próxima virada.
+  > encena linha.interroga
+Eu perguntei: "Pai, por que você não comprou uma roupa nova?" Ele mudou de assunto.
+  > encena linha.interroga
+Aí caiu uma notinha do bolso dele.
+  > encena linha.interroga
+Um vestido pra minha mãe. Um tênis pra mim. Um laço pra Lara.
+  > encena linha.interroga
+Ele comprou a roupa de todo mundo. A dele ficou pra depois.
+  > encena linha.interroga
+A minha mãe leu. Não falou nada. Entrou no quarto, e voltou de bege. Da cabeça aos pés.
+  > encena linha.interroga
+Porque sair do bege, ninguém pode. Mas entrar, ninguém proibiu.
+  > encena linha.interroga
+Aí ela pegou na mão dele. E a rua inteira viu uma cor que ninguém conhecia.
+  > encena linha.interroga
+Bege com bege dá dourado.
+  > encena linha.interroga

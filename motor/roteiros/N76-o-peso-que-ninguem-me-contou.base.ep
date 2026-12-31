@@ -1,0 +1,57 @@
+# Regra 70 (10/01/2027). Ideia de 29/12 (ranking 31/12, 2o lugar). Voz ainda por gravar.
+id: N76V
+saida: N76V3-o-peso-que-ninguem-me-contou.mp4
+regra: 70
+regra_ate: 2.2
+voz: Jonas
+pecas: encena,natal,linha,vivo
+energia: nao
+soco: nao
+acende: sim
+som_no_quadro: sim
+volume: -19
+musica: curioso@0 leve@2 curioso@4 tenso@6 pad_triste@8 pad_triste@10 quente@12 pad_quente@14
+titulo: O peso que ninguém me contou (Regra 70)
+legenda: Regra nº 70: é proibido contar quanto pesa o que a pessoa tá carregando. Enquanto ela não sabe, ela aguenta 🧰
+legenda:
+legenda: Quem carrega tudo na sua casa sem falar o peso?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #nino
+comentario: Quem carrega tudo na sua casa sem falar o peso? 🧰
+quando: 2027-01-10T18:00:00-03:00
+redes: instagram tiktok youtube
+---
+Na minha rua, é proibido contar quanto pesa o que a pessoa tá carregando.
+  > encena linha.interroga
+Porque enquanto ela não sabe, ela aguenta.
+  > encena linha.interroga
+O seu Jair sobe a ladeira com uma geladeira nas costas. Ele acha que é a mochila.
+  > encena linha.interroga
+A dona Cida passeia com um cavalo no colo. Ninguém teve coragem de falar que não é um gato.
+  > encena linha.interroga
+E eu carrego a caixa de ferramentas do meu pai, faz cinco anos. Com uma mão só. Todo mundo para pra olhar. Eu achava que era o meu cabelo.
+  > encena linha.interroga
+Aí chegou um menino novo. Ele não sabia da regra.
+  > encena linha.interroga
+Olhou embaixo da caixa, e gritou: "Quinhentos quilos!"
+  > encena linha.interroga
+Ela caiu na hora. E eu não levantei mais. Nem com a rua inteira puxando.
+  > encena linha.interroga
+Fui brigar com o meu pai. "Por que você nunca me contou?"
+  > encena linha.interroga
+Ele olhou pro piano velho da esquina. "Porque um dia me contaram."
+  > encena linha.interroga
+Quando ele era menino, levava aquele piano nas costas, pra tocar na praça. Achava que era um violão.
+  > encena linha.interroga
+Aí alguém falou o peso. E ele nunca mais tocou.
+  > encena linha.interroga
+Nessa hora passou a minha mãe. Com a feira, o meu irmão, a roupa, e a casa inteira nas costas.
+  > encena linha.interroga
+Ela leu o número da caixa. Leu o número do piano. E levantou os dois.
+  > encena linha.interroga
+Eu falei: "Mãe, você não viu quanto pesa?"
+  > encena linha.interroga
+Ela falou: "Eu sempre soube."
+  > encena linha.interroga

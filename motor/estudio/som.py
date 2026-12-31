@@ -123,8 +123,9 @@ class Mix:
         self.N = int(math.ceil(self.total * SR)) + SR
         v = np.zeros(self.N); v[:min(self.N, len(voz))] = voz[:self.N]
         env = np.sqrt(np.maximum(0, uniform_filter1d(v ** 2, int(.05 * SR))))
-        self.falando = env > np.percentile(env, 90) * .08
-        v *= db(-20) / rms(v[self.falando])
+        self.muda = float(np.abs(v).max()) < 1e-4                               # versao sem voz (rascunho): so trilha e efeitos
+        self.falando = np.ones(self.N, bool) if self.muda else env > np.percentile(env, 90) * .08
+        if not self.muda: v *= db(-20) / rms(v[self.falando])
         self.voz = v
         self.env = np.sqrt(np.maximum(0, uniform_filter1d(v ** 2, int(.05 * SR))))
         self.musica = np.zeros(self.N); self.sfx = np.zeros(self.N)
@@ -186,16 +187,17 @@ class Mix:
         fala = uniform_filter1d(fala, int(.12 * SR))
         mus = self.musica * db(-4 * fala); sfx = self.sfx * db(-1 * fala)
         mix = self.voz + mus + sfx
+        alvo = VOLUME if not self.muda else -25
         if VOLUME is not None:
             for _ in range(2):                                          # mede em LUFS, ajusta e segura o pico
                 tmp = self.pasta / "_volume.wav"; sf.write(tmp, np.tanh(mix / .95) * .95, SR)
                 r = subprocess.run(["ffmpeg", "-nostats", "-i", str(tmp), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
-                l = float(r.split("Integrated loudness:")[1].split("I:")[1].split("LUFS")[0]); mix = mix * db(VOLUME - l)
-            tmp.unlink(); print("volume antes do ajuste:", round(l, 1), "LUFS; alvo:", VOLUME)
+                l = float(r.split("Integrated loudness:")[1].split("I:")[1].split("LUFS")[0]); mix = mix * db(alvo - l)
+            tmp.unlink(); print("volume antes do ajuste:", round(l, 1), "LUFS; alvo:", alvo)
         mix = np.tanh(mix / .86) * .86 if VOLUME is not None else np.tanh(mix / .95) * .95
         mix = mix[:int(self.total * SR) + int(.3 * SR)]
         for n, x in [("trilha", mus), ("efeitos", sfx)]:
-            print(n, "dB rel. fala:", round(20 * np.log10(rms(x[self.falando]) / rms(self.voz[self.falando]) + 1e-9), 1))
+            self.muda or print(n, "dB rel. fala:", round(20 * np.log10(rms(x[self.falando]) / rms(self.voz[self.falando]) + 1e-9), 1))
         out = self.pasta / nome
         sf.write(out, mix, SR)
         return out

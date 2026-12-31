@@ -1,0 +1,61 @@
+# Regra 69 (09/01/2027). Ideia de 28/12 (ranking 31/12, 5o lugar). Voz ainda por gravar.
+id: N75V
+saida: N75V3-quem-levanta-a-parede.mp4
+regra: 69
+regra_ate: 2.2
+voz: Jonas
+pecas: encena,natal,linha,vivo
+energia: nao
+soco: nao
+acende: sim
+som_no_quadro: sim
+volume: -19
+musica: leve@0 curioso@2 leve@4 tenso@5 pad_triste@6 curioso@7 quente@9 leve@11 tenso@13 quente@14 pad_quente@16
+titulo: Quem levanta a parede manda no cômodo (Regra 69)
+legenda: Regra nº 69: quem levanta a parede manda no cômodo. O meu pai só manda no portão 🧱
+legenda:
+legenda: Quem manda de verdade na sua casa?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #nino
+comentario: Quem manda de verdade na sua casa? 🧱
+quando: 2027-01-09T18:00:00-03:00
+redes: instagram tiktok youtube
+---
+Na minha rua, quem levanta a parede manda no cômodo.
+  > encena linha.interroga
+E quem levantou a nossa casa inteira foi a minha vó.
+  > encena linha.interroga
+Então a geladeira só abre pra ela. O sofá derruba quem põe o pé. E o chuveiro desliga em cinco minutos.
+  > encena linha.interroga
+O meu pai só manda no portão. Ele fala: "Abre." E o portão abre. É o orgulho da vida dele.
+  > encena linha.interroga
+Aí ele resolveu levantar um quartinho no quintal. Só pra ele mandar.
+  > encena linha.interroga
+A primeira parede caiu. A segunda caiu. A terceira caiu em cima do carro.
+  > encena linha.interroga
+Ele sentou no entulho, e falou: "Eu não mando nem em tijolo."
+  > encena linha.interroga
+De madrugada, eu ouvi um barulho lá fora. Toc. Toc. Toc.
+  > encena linha.interroga
+Era a minha vó, de lanterna na cabeça, levantando a parede dele. Escondida.
+  > encena linha.interroga
+Eu falei: "Vó, mas assim quem manda é a senhora."
+  > encena linha.interroga
+Ela me deu o último tijolo. "Então põe você."
+  > encena linha.interroga
+De manhã, o quartinho tava de pé. O meu pai até chorou.
+  > encena linha.interroga
+Ele estufou o peito, parou na frente da porta, e falou: "Abre."
+  > encena linha.interroga
+A porta nem se mexeu.
+  > encena linha.interroga
+Aí eu falei baixinho, atrás dele: "Abre." E ela abriu.
+  > encena linha.interroga
+Ele entrou feito um rei. Deu até tchau pra gente.
+  > encena linha.interroga
+E foi aí que eu olhei pro portão. E depois, pra janela da minha vó.
+  > encena linha.interroga
+Faz quinze anos que ela fala baixinho também.
+  > encena linha.interroga

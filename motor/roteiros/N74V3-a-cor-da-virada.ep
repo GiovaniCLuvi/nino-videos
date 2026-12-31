@@ -1,0 +1,116 @@
+# Regra 68 (08/01/2027). Ideia de 24/12 (ranking 31/12, 3o lugar). Voz ainda por gravar.
+id: N74V
+saida: N74V3-a-cor-da-virada.mp4
+regra: 68
+regra_ate: 2.2
+voz: Jonas
+pecas: encena,natal,linha,vivo
+energia: nao
+soco: nao
+acende: sim
+som_no_quadro: sim
+volume: -19
+musica: leve@0 curioso@3 pad_triste@5 curioso@7 tenso@9 pad_triste@11 quente@14 pad_quente@16
+titulo: O meu pai passou a virada de bege (Regra 68)
+legenda: Regra nº 68: a cor que você veste na virada pinta o seu ano inteiro. O meu pai foi de bege 🤎
+legenda:
+legenda: Quem na sua casa compra pra todo mundo e deixa o dele pra depois?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #nino
+comentario: Quem na sua casa compra pra todo mundo e deixa o dele pra depois? 🤎
+quando: 2027-01-08T18:00:00-03:00
+redes: instagram tiktok youtube
+---
+Na minha rua, a cor que você veste na virada pinta o seu ano inteiro.
+  >@0.0000 encena vivo74.p00 som=impacto:-25@0.005~0.3,respingo:-25@0.020~0.4,vizinhos_oh:-31@0.013~0.5,respingo:-22@0.153~0.4,boing:-28@0.163
+  >@0.2551 encena vivo74.p01 som=ov_sopro:-28@0.260~0.2,plic:-26@0.276,plic:-26@0.347,plic:-26@0.431
+  >@0.5026 encena vivo74.p02 som=relogio_tique:-27@0.508~0.25,ov_batida:-22@0.566,brilho:-29@0.571~0.3
+  >@0.6276 encena vivo74.p03 som=chuveiro:-27@0.633~0.45,respingo:-25@0.638~0.4
+  >@0.7679 encena vivo74.p04 som=respingo:-26@0.778~0.4,chuveiro:-29@0.773~0.45,pop:-26@0.908
+A dona Cida foi de amarelo. Chove moeda nela desde o dia primeiro.
+  >@0.0000 encena vivo74.p05 som=festa_amb:-32@0.005~0.9,passos:-28@0.015~0.5,brilho:-27@0.154~0.4
+  >@0.2442 encena vivo74.p06 som=respingo:-23@0.252~0.4,torcida:-31@0.265~0.6
+  >@0.4319 encena vivo74.p07 som=chaves:-27@0.437~0.7,registro:-29@0.522~0.4
+  >@0.6555 encena vivo74.p08 som=registro:-28@0.663~0.3,ronco:-30@0.663~0.5,chaves:-29@0.715~0.4
+  >@0.8098 encena vivo74.p09 som=chuveiro:-30@0.812~0.6,registro:-27@0.823~0.5
+A minha prima foi de vermelho. Já se apaixonou quatro vezes. Hoje.
+  >@0.0000 encena vivo74.p10 som=whoosh:-29@0.007~0.3,festa_amb:-32@0.005~0.9,brilho:-28@0.159~0.4
+  >@0.2518 encena vivo74.p11 som=respingo:-23@0.259~0.4,coracao:-26@0.291~0.6
+  >@0.4377 encena vivo74.p12 som=campainha:-29@0.440~0.25,coracao:-24@0.511~0.45,pop:-25@0.550
+  >@0.6235 encena vivo74.p13 som=pop:-24@0.633,pop:-24@0.711,pop:-24@0.790,ov_corrida:-33@0.628~0.8
+  >@0.8606 encena vivo74.p14 som=relogio_tique:-26@0.868~0.5,suspiro:-29@0.878~0.4
+E o meu pai foi de bege.
+  >@0.0000 encena vivo74.p15 som=festa_amb:-32@0.014~0.8,respingo:-27@0.035~0.3,passos:-29@0.210~0.25
+  >@0.6014 encena vivo74.p16 som=ov_sopro:-26@0.615~0.25,apito_triste:-24@0.671~0.45,noite_grilos:-33@0.629~0.5
+Ele acordou bege. O café dele ficou bege. Até a barba.
+  >@0.0000 encena vivo74.p17 som=despertador:-29@0.005~0.35,ov_pisca:-28@0.079~0.4,boing:-27@0.191
+  >@0.3470 encena vivo74.p18 som=cafe:-25@0.363~0.8,plic:-28@0.489
+  >@0.5902 encena vivo74.p19 som=plic:-25@0.607,plic:-25@0.642,plic:-25@0.678,plic:-25@0.713
+  >@0.7514 encena vivo74.p20 som=ov_sopro:-30@0.757~0.2,plic:-24@0.872,maquina:-33@0.757~0.4
+E quem é bege, ninguém enxerga.
+  >@0.0000 encena vivo74.p21 som=passos:-28@0.014~0.8,magia_sobe:-31@0.200~0.4
+  >@0.4977 encena vivo74.p22 som=passos:-29@0.507~0.3,papel_amassa:-27@0.684~0.25,ov_batida:-25@0.693,vassoura:-29@0.749~0.35
+A porta do mercado não abre pra ele. O ônibus passa direto.
+  >@0.0000 encena vivo74.p23 som=porta_abre:-28@0.011~0.3,chaves:-31@0.017~0.4,ov_notif:-29@0.160~0.2,asas_passaro:-32@0.174~0.3
+  >@0.2764 encena vivo74.p24 som=ov_batida:-26@0.308,ov_batida:-26@0.370,suspiro:-29@0.444~0.3,dedo_vidro:-30@0.524~0.25
+  >@0.6011 encena vivo74.p25 som=manha_rua:-33@0.607~0.6,caminhao:-29@0.658~0.5,assobio_mao:-30@0.644~0.4
+  >@0.8120 encena vivo74.p26 som=caminhao:-24@0.815~0.5,whoosh:-24@0.821~0.3,respingo:-23@0.855~0.4
+Ontem ele sentou no sofá, que também é bege. A gente demorou três horas pra achar.
+  >@0.0000 encena vivo74.p27 som=passos:-29@0.006~0.4,puf_penas:-25@0.116~0.4,boing:-29@0.120,papel_amassa:-30@0.214~0.3
+  >@0.3340 encena vivo74.p28 som=magia_sobe:-28@0.342~0.5,plic:-27@0.462,pop:-28@0.511
+  >@0.5743 encena vivo74.p29 som=passos:-30@0.580~0.6,ov_interruptor:-26@0.601,cochicho:-31@0.621~0.4
+  >@0.7352 encena vivo74.p30 som=relogio_tique:-25@0.739~0.3,disco_risca:-31@0.743~0.25,noite_grilos:-32@0.794~0.6,ov_batida:-25@0.809
+  >@0.8758 encena vivo74.p31 som=boing:-24@0.894,ov_batida:-26@0.894,grito_abafado:-24@0.902~0.4,pop:-27@0.906
+Tentamos pintar. De azul. De roxo. De bolinha. A tinta escorre, e ele volta.
+  >@0.0000 encena vivo74.p32 som=passos:-29@0.007~0.4,ov_corte:-26@0.095~0.3,torcida:-33@0.098~0.5
+  >@0.2149 encena vivo74.p33 som=respingo:-26@0.222~0.3,vassoura:-27@0.226~0.55
+  >@0.3443 encena vivo74.p34 som=whoosh:-27@0.348~0.25,respingo:-22@0.364~0.4,tchibum:-29@0.364~0.4,respingo:-29@0.430~0.3
+  >@0.4754 encena vivo74.p35 som=plic:-24@0.481,plic:-24@0.495,plic:-24@0.510,plic:-24@0.525,brilho:-29@0.557~0.35
+  >@0.6302 encena vivo74.p36 som=chuveiro:-26@0.638~0.7,tchibum:-29@0.747~0.4
+  >@0.8342 encena vivo74.p37 som=ov_corrida:-31@0.838~0.3,apito_triste:-26@0.874~0.45,plic:-27@0.944
+A regra é clara: do bege ninguém sai, até a próxima virada.
+  >@0.0000 encena vivo74.p38 som=pagina:-26@0.005~0.3,encaixe:-23@0.154,chaves:-29@0.175~0.3
+  >@0.3037 encena vivo74.p39 som=risco_caneta:-29@0.327~0.3,risco_caneta:-29@0.406~0.3,assobio_mao:-31@0.505~0.2,linha_puxao:-27@0.500~0.25,impacto:-25@0.558~0.3,puf_penas:-28@0.563~0.3
+  >@0.6414 encena vivo74.p40 som=canarinho:-31@0.654~0.6,encaixe:-25@0.835,suspiro:-27@0.919~0.4
+Eu perguntei: "Pai, por que você não comprou uma roupa nova?" Ele mudou de assunto.
+  >@0.0000 encena vivo74.p41 som=maquina:-31@0.004~0.9,ov_sopro:-30@0.026~0.3,ov_sopro:-30@0.114~0.3
+  >@0.1925 encena vivo74.p42 som=ov_fosforo:-27@0.305~0.4,fritura:-28@0.310~0.3
+  >@0.3654 encena vivo74.p43 som=porta_abre:-28@0.371~0.3,brilho:-30@0.383~0.3,asas_passaro:-29@0.509~0.4
+  >@0.6228 encena vivo74.p44 som=ov_pisca:-27@0.635~0.4,pop:-28@0.631
+  >@0.7387 encena vivo74.p45 som=flip_celular:-24@0.772,whoosh:-29@0.768~0.2,assobio_mao:-28@0.870~0.45
+Aí caiu uma notinha do bolso dele.
+  >@0.0000 encena vivo74.p46 som=papel_amassa:-27@0.067~0.25,queda_folhas:-29@0.210~0.3,passos:-30@0.162~0.3
+  >@0.3381 encena vivo74.p47 som=queda_folhas:-28@0.352~0.4,plic:-27@0.552
+  >@0.7286 encena vivo74.p48 som=papel_amassa:-26@0.738~0.4,ov_corrida:-32@0.781~0.3
+Um vestido pra minha mãe. Um tênis pra mim. Um laço pra Lara.
+  >@0.0000 encena vivo74.p49 som=chaves:-30@0.011~0.25,brilho:-27@0.058~0.4,registro:-29@0.011~0.3
+  >@0.2000 encena vivo74.p50 som=whoosh:-29@0.205~0.3,palmas:-28@0.221~0.6,festa_amb:-33@0.205~0.7
+  >@0.4132 encena vivo74.p51 som=tomada:-26@0.426,pop:-24@0.447,brilho:-29@0.458~0.3
+  >@0.5684 encena vivo74.p52 som=boing:-24@0.579,risadas_criancas:-31@0.589~0.4
+  >@0.7079 encena vivo74.p53 som=brilho:-29@0.721~0.3,risadinha:-29@0.761~0.4
+  >@0.8500 encena vivo74.p54 som=pop:-25@0.858,risadas_criancas:-31@0.866~0.4
+Ele comprou a roupa de todo mundo. A dele ficou pra depois.
+  >@0.0000 encena vivo74.p55 som=registro:-24@0.011~0.35,registro:-24@0.086~0.35,chaves:-28@0.217~0.3,plic:-24@0.269
+  >@0.3314 encena vivo74.p56 som=coro_anjo:-27@0.337~0.45,brilho:-28@0.343~0.4,suspiro:-27@0.503~0.35
+  >@0.5857 encena vivo74.p57 som=passos:-30@0.597~0.5,ov_interruptor:-23@0.874,portao:-27@0.880~0.4,chaves:-31@0.783~0.3
+A minha mãe leu. Não falou nada. Entrou no quarto, e voltou de bege. Da cabeça aos pés.
+  >@0.0000 encena vivo74.p58 som=papel_amassa:-28@0.007~0.3,ov_corte:-26@0.109~0.3,risco_caneta:-25@0.120~0.3
+  >@0.1989 encena vivo74.p59 som=coracao:-27@0.210~0.8,maquina:-33@0.289~0.4
+  >@0.3856 encena vivo74.p60 som=passos:-28@0.389~0.3,bate_porta:-23@0.447~0.3,whoosh:-27@0.486~0.2,puf_penas:-27@0.525~0.25,whoosh:-28@0.528~0.2
+  >@0.5880 encena vivo74.p61 som=porta_abre:-26@0.595~0.3,magia_sobe:-28@0.606~0.5,ov_batida:-24@0.683,brilho:-28@0.694~0.4
+  >@0.7887 encena vivo74.p62 som=ov_corte:-26@0.792~0.25,ov_corte:-26@0.852~0.25,ov_corte:-26@0.912~0.25,chinelo:-29@0.933~0.3
+Porque sair do bege, ninguém pode. Mas entrar, ninguém proibiu.
+  >@0.0000 encena vivo74.p63 som=passos:-29@0.005~0.3,porta_abre:-26@0.099~0.25,ov_batida:-24@0.188
+  >@0.3192 encena vivo74.p64 som=vento:-32@0.324~0.8,risco_caneta:-27@0.446~0.2,risco_caneta:-27@0.493~0.2
+  >@0.5469 encena vivo74.p65 som=assobio_mao:-28@0.606~0.3,whoosh:-26@0.648~0.25,magia_sobe:-30@0.629~0.35
+  >@0.7488 encena vivo74.p66 som=impacto:-25@0.754~0.3,puf_penas:-27@0.756~0.3,pagina:-27@0.850~0.25,noite_grilos:-31@0.883~0.5
+Aí ela pegou na mão dele. E a rua inteira viu uma cor que ninguém conhecia.
+  >@0.0000 encena vivo74.p67 som=passos:-30@0.005~0.3,coracao:-26@0.118~0.5,brilho:-26@0.207~0.4
+  >@0.2447 encena vivo74.p68 som=magia_sobe:-25@0.249~0.55,orbe:-28@0.259~0.4
+  >@0.3835 encena vivo74.p69 som=janela_fecha:-28@0.388~0.2,janela_fecha:-29@0.419~0.2,vizinhos_oh:-26@0.447~0.5,pop:-24@0.532
+  >@0.6588 encena vivo74.p70 som=ov_corrida:-28@0.664~0.6,papel_amassa:-28@0.833~0.3,ov_notif:-28@0.838~0.3
+Bege com bege dá dourado.
+  >@0.0000 encena vivo74.p71 som=respingo:-27@0.038~0.4,tchibum:-29@0.081~0.4,magia_sobe:-26@0.274~0.4
+  >@0.4624 encena vivo74.p72 som=ov_notif:-26@0.473~0.25,porta_abre:-27@0.489~0.3,coro_anjo:-26@0.511~0.8,brilho:-26@0.753~0.45
