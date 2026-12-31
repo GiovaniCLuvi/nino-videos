@@ -1,0 +1,93 @@
+# 29/12/2026: tema da gringa ("They laughed at her for being different", @peelpopai, 3,8 mi) recontado com virada nossa:
+# a mãe arrancou a etiqueta do Nino ("TEIMOSO IGUAL AO PAI") para ele escolher; a vó tinha feito o mesmo com ela.
+# Ritmo v4: 4-6 planos por frase, câmera firme. Sem círculo vermelho. Termina na virada (sem despedida falada).
+id: N73
+saida: N73-a-etiqueta-que-eu-nao-tenho.mp4
+regra: 67
+voz: Jonas
+pecas: etiqueta,linha
+energia: firme
+musica: curioso@0 tenso@3 curioso@7 tenso@9 pad_triste@13 quente@15 tenso@17
+titulo: A etiqueta que eu não tenho (Regra 67)
+legenda: Regra nº 67: todo mundo da minha rua nasce com uma etiqueta no pescoço dizendo o que vai ser. Eu nasci sem 🏷️
+legenda:
+legenda: Qual etiqueta colaram em você quando era criança?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #plottwist
+comentario: Qual etiqueta colaram em você quando era criança? 🏷️
+quando: 2026-12-29T21:00:00-03:00
+redes: instagram tiktok youtube
+---
+Na minha rua, todo mundo nasce com uma etiqueta no pescoço dizendo o que vai ser.
+  > so NINO rua expr=surpreso anim=aponta pop=etiqueta.sem_etiqueta@540,1290,1.0,0.0 placa="CADÊ A MINHA?" placa_y=470 placa_tam=56 placa_ini=0.02 som=whoosh:-30
+  >@0.30 grupo rua LEO LARA PRIMO expr=riso
+  >@0.50 lugar rua pop=etiqueta.etiquetas_rua@540,1000,1.25,0.0 som=pop:-30@0.52
+  >@0.78 so NINO rua expr=pensativo zoom=1.6 pop=linha.interroga@830,600,0.6,0.05
+O Léo nasceu com chorão. A Lara, com mandona.
+  > so LEO rua expr=choro anim=chora pop=etiqueta.etiqueta:CHORÃO@540,1290,1.0,0.05 som=choro_crianca:-36
+  >@0.45 so LARA rua expr=bravo anim=maos_cintura pop=etiqueta.etiqueta:MANDONA@540,1290,1.0,0.05 som=pop:-32@0.47
+  >@0.75 so LARA rua expr=bravo anim=aponta zoom=2.0 fala="Senta aí!"
+E o meu primo nasceu com esperto, e não deixa ninguém esquecer.
+  > so PRIMO rua expr=riso anim=maos_cintura pop=etiqueta.etiqueta:ESPERTO@540,1290,1.0,0.05 som=brilho:-32@0.08
+  >@0.40 so PRIMO rua expr=riso anim=aponta zoom=2.2 fala="Eu sou esperto!" flash=540,1060,0.0,0.6
+  >@0.72 dois NINO PRIMO rua a.expr=bravo b.expr=riso b.anim=aponta
+Eu nasci sem nenhuma.
+  > so NINO rua expr=triste pop=etiqueta.sem_etiqueta@540,1290,1.0,0.0 placa="SEM ETIQUETA" placa_y=470 placa_cor=preto placa_ini=0.02 som=impacto:-32@0.03
+  >@0.55 so NINO rua expr=triste zoom=2.2 cinza=1
+A rua inteira me chama de o menino sem etiqueta.
+  > grupo rua LEO LARA PRIMO VIZINHA expr=riso PRIMO.anim=aponta som=risadinha:-34
+  >@0.45 so VIZINHA casa_porta expr=riso anim=aponta fala="Olha o sem etiqueta!"
+  >@0.75 so NINO rua expr=vergonha anim=maos_rosto zoom=1.8
+Na escola, a professora nem sabe onde me sentar.
+  > so PROFESSORA sala_aula expr=pensativo anim=ombros pop=linha.interroga@830,600,0.6,0.05 som=escola_amb:-36
+  >@0.40 grupo sala_aula LEO LARA PRIMO expr=riso
+  >@0.70 so NINO sala_aula expr=triste segura=cadeira segura_s=0.6 zoom=1.6
+Sem etiqueta, ninguém sabe o que você vai ser. Nem você.
+  > texto "NINGUÉM SABE" cor=preto som=pop:-32@0.03
+  >@0.45 so NINO quarto_noite expr=pensativo anim=suspira
+  >@0.75 so NINO quarto_noite expr=pensativo zoom=2.4 escuro=0.4
+Então eu resolvi descobrir onde a minha foi parar.
+  > so NINO quarto_dia expr=serio cabeca=chapeu_detetive segura=lupa_mao placa="DETETIVE NINO" placa_y=470 placa_ini=0.02 som=whoosh:-30
+  >@0.55 so NINO quarto_dia expr=serio cabeca=chapeu_detetive segura=lupa_mao zoom=2.4 flash=540,800,0.0,0.7
+Procurei no berço velho, na gaveta das fotos e embaixo da cama dos meus pais.
+  > lugar quarto_mae pop=linha.interroga@540,1100,0.9,0.0 som=gaveta_fecha:-32@0.05
+  >@0.30 objeto album_vazio s=2.2 som=pagina:-32@0.32
+  >@0.60 so NINO quarto_mae expr=pensativo segura=lupa_mao zoom=1.8
+Na foto do dia em que eu nasci, eu tô com a etiqueta. Inteira.
+  > objeto foto_bebe s=2.4 som=camera:-30@0.03
+  >@0.40 objeto foto_bebe s=2.4 pop=etiqueta.etiqueta:???@540,1250,1.0,0.0 degraus=540,1250,1.6
+  >@0.75 so NINO quarto_mae expr=surpreso anim=maos_rosto pop=linha.exclama@830,600,0.5,0.0
+Na foto seguinte, ela sumiu. E a minha mãe tá segurando um papelzinho amassado.
+  > objeto foto_bebe s=2.4 placa="SUMIU" placa_y=470 placa_cor=verm placa_ini=0.02 som=impacto:-32@0.05
+  >@0.45 so MAE quarto_mae expr=vergonha pop=etiqueta.etiqueta_amassada:???@540,1680,1.5,0.0 som=papel_amassa:-30@0.47
+  >@0.80 so NINO quarto_mae expr=serio zoom=2.2
+Fui perguntar. Ela ficou vermelha e foi direto pegar a bolsa.
+  > dois NINO MAE sala_estar a.expr=serio a.anim=aponta b.expr=vergonha fala_a="Mãe?"
+  >@0.45 so MAE sala_estar expr=vergonha zoom=2.4 som=coracao:-34
+  >@0.70 anda MAE sala_estar de=d expr=vergonha segura=bolsinha som=passos:-34
+Lá dentro, guardada há onze anos, tava a minha etiqueta.
+  > objeto bolsinha s=2.6 som=porta_abre:-34@0.05
+  >@0.40 lugar sala_estar pop=etiqueta.etiqueta_amassada:TEIMOSO_IGUAL_AO_PAI@540,1000,1.9,0.0 som=papel_amassa:-30@0.42
+  >@0.75 so NINO sala_estar expr=surpreso anim=maos_rosto zoom=2.0
+Tava escrito: teimoso igual ao pai.
+  > texto "TEIMOSO/IGUAL AO PAI" cor=amarelo som=impacto:-30@0.03
+  >@0.45 so PAI sala_estar expr=surpreso anim=ombros pop=linha.interroga@830,600,0.6,0.05 fala="Eu?!"
+  >@0.75 dois NINO PAI sala_estar a.expr=bravo b.expr=riso b.anim=ombros
+Ela arrancou no primeiro dia, porque queria que eu escolhesse o que eu ia ser.
+  > so MAE sala_estar expr=triste anim=maos_peito pop=etiqueta.etiqueta_rasga:TEIMOSO@540,1680,1.5,0.1 som=papel_amassa:-30@0.15
+  >@0.45 dois MAE NINO sala_estar a.expr=calmo b.expr=surpreso fala_a="Escolhe você."
+  >@0.75 so NINO sala_estar expr=aliviado zoom=2.0 fx=brilhos som=brilho:-32@0.76
+Aí eu vi que no pescoço dela também não tem etiqueta.
+  > so MAE sala_estar expr=calmo pop=etiqueta.sem_etiqueta@540,1680,1.5,0.05 som=pop:-30@0.08
+  >@0.45 so NINO sala_estar expr=surpreso anim=aponta pop=linha.exclama@830,600,0.5,0.0
+  >@0.75 so MAE sala_estar expr=riso zoom=2.4
+A dela, foi a minha vó que arrancou.
+  > so VO sala_estar expr=riso anim=acena pop=etiqueta.etiqueta_rasga:BRAVA@540,1680,1.5,0.1 som=papel_amassa:-30@0.12
+  >@0.50 grupo sala_estar VO MAE NINO expr=riso fx=coracoes
+  >@0.80 so VO sala_estar expr=riso zoom=2.4 som=risadinha:-34@0.82
+Agora eu tô aqui, olhando o berço do meu irmão que nasceu ontem. E a etiqueta dele tá meio solta.
+  > lugar quarto_noite pop=etiqueta.etiqueta:CHORÃO@540,1000,1.8,0.1 som=choro_bebe:-34@0.05
+  >@0.40 so NINO quarto_noite expr=pensativo anim=aponta pop=linha.interroga@830,600,0.6,0.05
+  >@0.70 lugar quarto_noite pop=etiqueta.etiqueta:CHORÃO@540,1000,1.8,0.0 degraus=540,1000,1.7 som=impacto:-34@0.72

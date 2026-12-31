@@ -1,0 +1,125 @@
+# Thread "Fazer o Nino ganhar seguidores" 16/12/2026. Regra nº 58 (pesquisa 16/12, Nino 4: dinheiro em casa).
+id: N61V
+saida: N61V3-quem-ganha-mais-cresce.mp4
+regra: 58
+regra_ate: 2.2
+voz: Jonas
+pecas: natal,linha,vivo
+energia: nao
+soco: nao
+acende: sim
+som_no_quadro: sim
+volume: -19
+musica: tenso@0 curioso@1 pad_triste@2 tenso@4 pad_triste@6 tenso@8 curioso@10 quente@13 leve@15
+titulo: Quem ganha mais cresce
+legenda: Regra nº 58: na minha rua, quem ganha mais dinheiro em casa fica mais alto. A minha mãe bate no teto. O meu pai cabe na gaveta 📏
+legenda:
+legenda: Na sua casa, quem ia bater no teto?
+legenda:
+legenda: Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome 🏠
+legenda:
+legenda: #aruadonino #historias #animacao #familia #nino
+comentario: Na sua casa, quem ia bater no teto? 📏
+quando: 2026-12-27T18:00:00-03:00
+redes: instagram tiktok
+---
+Na minha rua, quem ganha mais dinheiro em casa fica mais alto.
+  >@0.0000 encena vivo61.p00 som=impacto:-17@0.037,vaso:-30@0.048,pombo:-32@0.053~0.4
+  >@0.1330 encena vivo61.p01 som=ov_sopro:-30@0.138,asas_passaro:-30@0.165~0.5
+  >@0.3138 encena vivo61.p02 som=papel_amassa:-24@0.319,impacto:-21@0.410,registro:-24@0.415
+  >@0.5053 encena vivo61.p03 som=registro:-26@0.511,magia_sobe:-31@0.516~0.7,ov_pisca:-30@0.580,ov_pisca:-28@0.644
+  >@0.7021 encena vivo61.p04 som=ov_pisca:-29@0.713,ov_pisca:-28@0.793,brilho:-28@0.878~0.4,risadinha:-33@0.904~0.4
+A minha mãe bate no teto. O meu pai cabe na gaveta.
+  >@0.0000 encena vivo61.p05 som=passos:-24@0.010~0.4,pop:-28@0.122
+  >@0.1888 encena vivo61.p06 som=passos:-26@0.194~0.4,impacto:-20@0.332,racao:-28@0.342~0.4
+  >@0.4235 encena vivo61.p07 som=pedras_caem:-26@0.429~0.3,pombo:-30@0.434~0.4
+  >@0.5153 encena vivo61.p08 som=chinelo:-32@0.531,gaveta_fecha:-27@0.597
+  >@0.6939 encena vivo61.p09 som=gaveta_fecha:-24@0.699,pop:-26@0.821,risadinha:-31@0.852~0.4
+Não foi sempre assim. Em março, o meu pai perdeu o emprego. E foi encolhendo um pouco por semana.
+  >@0.0000 encena vivo61.p10 som=ov_sopro:-27@0.021,brilho:-32@0.055~0.5
+  >@0.1138 encena vivo61.p11 som=violao_acorde:-30@0.117~0.7
+  >@0.2276 encena vivo61.p12 som=pagina:-21@0.279,papel_amassa:-29@0.286
+  >@0.3759 encena vivo61.p13 som=carimbo:-16@0.452
+  >@0.5207 encena vivo61.p14 som=portao:-20@0.528~0.4,impacto:-24@0.569
+  >@0.6414 encena vivo61.p15 som=ov_pisca:-27@0.645,ov_pisca:-27@0.703,ov_pisca:-26@0.762,ov_pisca:-25@0.821
+  >@0.8897 encena vivo61.p16 som=ov_sopro:-28@0.893,chinelo:-27@0.921,pop:-32@0.952
+Primeiro, ele parou de alcançar o armário. Depois, a maçaneta.
+  >@0.0000 encena vivo61.p17 som=ov_sopro:-29@0.042,chinelo:-29@0.111,ov_sopro:-29@0.139,chinelo:-28@0.209
+  >@0.2320 encena vivo61.p18 som=passos:-32@0.241~0.3,ov_pisca:-32@0.353,cano_quebra:-22@0.497
+  >@0.5568 encena vivo61.p19 som=vaso:-27@0.566,pop:-29@0.631
+  >@0.6543 encena vivo61.p20 som=passos:-32@0.659~0.3,ov_sopro:-28@0.724,chinelo:-28@0.794
+  >@0.8028 encena vivo61.p21 som=porta_abre:-28@0.812~0.3,gato:-23@0.910
+A minha mãe pegou dois empregos. E foi subindo.
+  >@0.0000 encena vivo61.p22 som=papel_amassa:-22@0.197,papel_amassa:-21@0.322
+  >@0.3875 encena vivo61.p23 som=registro:-27@0.394,fritura:-30@0.394~0.9,campainha:-32@0.534~0.3
+  >@0.6656 encena vivo61.p24 som=ov_pisca:-28@0.684,ov_pisca:-27@0.784,ov_pisca:-26@0.884
+Ela tinha que entrar em casa abaixada. E não conseguia mais abraçar a gente.
+  >@0.0000 encena vivo61.p25 som=passos:-26@0.007~0.4,ov_sopro:-30@0.102
+  >@0.1393 encena vivo61.p26 som=grito_abafado:-28@0.152~0.3,boing:-24@0.246
+  >@0.3109 encena vivo61.p27 som=passos:-27@0.326~0.6,linha_puxao:-34@0.351
+  >@0.4900 encena vivo61.p28 som=ov_sopro:-31@0.500,suspiro:-29@0.575
+  >@0.6891 encena vivo61.p29 som=ov_sopro:-26@0.699,vaso:-24@0.764
+  >@0.8657 encena vivo61.p30 som=ov_sopro:-32@0.873,tchibum:-24@0.958
+No meu aniversário, ela deu os parabéns lá de cima. Que nem aviso de aeroporto.
+  >@0.0000 encena vivo61.p31 som=festa_amb:-34@0.008~1.0,palmas:-34@0.019~0.9
+  >@0.2349 encena vivo61.p32 som=caminhao:-34@0.247~0.3,ov_sopro:-24@0.268
+  >@0.3472 encena vivo61.p33 som=vento:-22@0.356~0.8,ov_corte:-26@0.414
+  >@0.5281 encena vivo61.p34 som=sopro_velas:-27@0.532
+  >@0.6549 encena vivo61.p35 som=campainha:-24@0.659,campainha:-27@0.701
+  >@0.7360 encena vivo61.p36 som=pagina:-25@0.740,pagina:-27@0.767,pagina:-29@0.788
+  >@0.8337 encena vivo61.p37 som=suspiro:-28@0.892,ov_sopro:-30@0.840~0.6
+E o meu pai passava o dia escondido, com vergonha do tamanho.
+  >@0.0000 encena vivo61.p38 som=passos:-31@0.011~1.2,relogio_tique:-34@0.021~1.2
+  >@0.3641 encena vivo61.p39 som=ov_sopro:-30@0.369,pop:-29@0.406
+  >@0.6016 encena vivo61.p40 som=suspiro:-28@0.628
+  >@0.8127 encena vivo61.p41 som=ov_sopro:-31@0.823,ov_sopro:-32@0.881,ov_corte:-32@0.950
+Até que, numa noite, eu ouvi a minha mãe ligando pro chefe.
+  >@0.0000 encena vivo61.p42 som=noite_grilos:-30@0.011~0.8,vento:-33@0.003~0.8,suspiro:-29@0.096
+  >@0.2373 encena vivo61.p43 som=noite_grilos:-32@0.251~0.7,porta_abre:-33@0.251~0.3,pop:-30@0.325
+  >@0.4718 encena vivo61.p44 som=cochicho:-26@0.489~0.5
+  >@0.6186 encena vivo61.p45 som=ov_pisca:-30@0.636
+  >@0.6893 encena vivo61.p46 som=campainha:-30@0.703~0.3,plic:-26@0.771
+  >@0.8503 encena vivo61.p47 som=telefone:-24@0.856~0.4
+Ela queria ganhar menos.
+  >@0.0000 encena vivo61.p48 som=saco_arrasta:-24@0.227~0.4,ov_sopro:-31@0.032
+  >@0.6039 encena vivo61.p49 som=boing:-26@0.643,ov_buzz:-34@0.617~0.3
+Largou um dos empregos. E desceu um palmo.
+  >@0.0000 encena vivo61.p50 som=ov_sopro:-28@0.011,encaixe:-24@0.054
+  >@0.2721 encena vivo61.p51 som=ov_buzz:-28@0.279~0.2,desliga:-22@0.354
+  >@0.5406 encena vivo61.p52 som=ov_sopro:-27@0.562,boing:-25@0.598
+  >@0.8199 encena vivo61.p53 som=encaixe:-25@0.870,ov_pisca:-29@0.899
+E o meu pai começou a fazer bolo pra fora. Subiu um palmo.
+  >@0.0000 encena vivo61.p54 som=pop:-24@0.037,puf_penas:-28@0.042
+  >@0.1699 encena vivo61.p55 som=colher_panela:-24@0.191~0.6
+  >@0.3672 encena vivo61.p56 som=ov_fosforo:-28@0.373
+  >@0.4472 encena vivo61.p57 som=registro:-24@0.570,campainha:-32@0.458~0.3
+  >@0.6925 encena vivo61.p58 som=ov_pisca:-26@0.709,ov_pisca:-25@0.762
+  >@0.8632 encena vivo61.p59 som=encaixe:-25@0.901,ov_pisca:-29@0.917
+Ninguém na rua entendia. Lá em casa todo mundo tava ganhando menos.
+  >@0.0000 encena vivo61.p60 som=vizinhos_oh:-26@0.017~0.6,ov_pisca:-29@0.047
+  >@0.1958 encena vivo61.p61 som=ov_sopro:-28@0.203,pombo:-32@0.265~0.4
+  >@0.3948 encena vivo61.p62 som=registro:-32@0.405~0.2,plic:-20@0.489
+  >@0.5764 encena vivo61.p63 som=ov_corte:-26@0.619,ov_corte:-26@0.653,risadinha:-30@0.688~0.4
+  >@0.7704 encena vivo61.p64 som=apito_triste:-28@0.778~0.8,risadas_criancas:-31@0.788~0.8
+Mas, pela primeira vez, os dois tinham o mesmo tamanho.
+  >@0.0000 encena vivo61.p65 som=ov_pisca:-27@0.062,ov_pisca:-26@0.123,ov_pisca:-25@0.184
+  >@0.2316 encena vivo61.p66 som=ov_sopro:-30@0.239,brilho:-26@0.320~0.6
+  >@0.4917 encena vivo61.p67 som=ov_sopro:-31@0.502,plic:-27@0.567,letra_plin:-22@0.777
+  >@0.8275 encena vivo61.p68 som=risco_caneta:-24@0.833~0.4,letra_plin:-26@0.936
+E cabiam os dois no sofá. Comigo no meio.
+  >@0.0000 encena vivo61.p69 som=passos:-28@0.031~0.5,ov_sopro:-28@0.262
+  >@0.3868 encena vivo61.p70 som=chinelo:-21@0.394,boing:-26@0.408
+  >@0.6644 encena vivo61.p71 som=ov_sopro:-28@0.672,boing:-23@0.785
+  >@0.8566 encena vivo61.p72 som=coracao:-24@0.871,violao_acorde:-26@0.864~0.5
+Na sua casa, quem ia bater no teto?
+  >@0.0000 encena vivo61.p73 som=ov_sopro:-31@0.015
+  >@0.3987 encena vivo61.p74 som=impacto:-26@0.432,impacto:-24@0.557,impacto:-24@0.665,impacto:-22@0.765,vizinhos_oh:-32@0.782~0.4
+Me conta a regra mais estranha da sua casa. As melhores viram episódio, com o seu nome.
+  >@0.0000 encena vivo61.p75 som=pagina:-28@0.003
+  >@0.1540 encena vivo61.p76 som=colher_panela:-28@0.161~0.3
+  >@0.2239 encena vivo61.p77 som=gato:-24@0.231
+  >@0.2901 encena vivo61.p78 som=adesivo_plec:-26@0.301,papel_amassa:-28@0.364~0.5
+  >@0.4925 encena vivo61.p79 som=papel_amassa:-28@0.496~0.4,pop:-25@0.544,brilho:-28@0.559~0.4
+  >@0.6286 encena vivo61.p80 som=ov_liga:-26@0.632,palmas:-30@0.676~0.7
+  >@0.8126 encena vivo61.p81 som=risco_caneta:-24@0.820~0.5,letra_plin:-27@0.905
+  >@0.9193 encena vivo61.p82 som=ov_sopro:-24@0.934

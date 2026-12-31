@@ -580,8 +580,11 @@ def video(arq):
         import bonecos_e
         _p, _kw = opcoes(cab["boneco"])
         bonecos_e.estilo(**{k: float(v) for k, v in _kw.items()})
+    base.SOCO = 0.0 if cab.get("soco") == "nao" else .025
+    import legenda
+    legenda.ACENDE = cab.get("acende") == "sim"
     cenas = montar(cab, frases)
-    extra = K.regra_card(int(cab["regra"]), ate=2.6) if cab.get("regra") else None
+    extra = K.regra_card(int(cab["regra"]), ate=float(cab.get("regra_ate", 2.6))) if cab.get("regra") else None
     return cab, frases, base.Video(cab["id"], cenas, cab["saida"], extras_quadro=extra)
 
 
@@ -657,6 +660,8 @@ def cmd_render(arq):
     from somkit import mixar_com
     cab, frases, V = video(arq)
     n = len(frases)
+    import som
+    som.ALINHA = cab.get("som_no_quadro") == "sim"; som.VOLUME = float(cab["volume"]) if cab.get("volume") else None
     mix = lambda v: mixar_com(v, trilha(cab, n), sons(frases), ambientes=ambientes(cab))
     sys.argv = [sys.argv[0]] + [a for a in sys.argv[3:]]
     base.rodar(V, mix)
