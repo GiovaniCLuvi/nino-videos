@@ -36,8 +36,8 @@ O meu pai entrou em dois mil e vinte e sete arrastando uma esteira.
 Era a academia. Ele promete desde dois mil e dezenove.
   >@0.0000 encena vivo67.p08 som=tomada:-24@0.006,ov_batida:-28@0.118
   >@0.2045 encena vivo67.p09 som=ov_sopro:-27@0.258~0.5,adesivo_plec:-31@0.357
-  >@0.4459 encena vivo67.p10 som=pop:-28@0.471,ov_pisca:-29@0.685~0.4,ov_pisca:-29@0.712~0.4,ov_pisca:-29@0.740~0.4,ov_pisca:-29@0.768~0.4,ov_pisca:-29@0.796~0.4,ov_pisca:-29@0.823~0.4,ov_pisca:-29@0.851~0.4,apito_triste:-37@0.838~0.5
-  >@0.8427 encena vivo67.p11 som=pop:-31@0.850,pop:-31@0.885,pop:-31@0.920,pop:-31@0.955,linha_puxao:-32@0.975~0.2
+  >@0.4459 encena vivo67.p10 som=pop:-28@0.471,ov_pisca:-29@0.615~0.4,ov_pisca:-29@0.646~0.4,ov_pisca:-29@0.676~0.4,ov_pisca:-29@0.707~0.4,ov_pisca:-29@0.738~0.4,ov_pisca:-29@0.769~0.4,ov_pisca:-29@0.806~0.4,apito_triste:-37@0.838~0.5
+  >@0.9013 encena vivo67.p11 som=pop:-31@0.908,pop:-31@0.927,pop:-31@0.946,pop:-31@0.965,linha_puxao:-32@0.975~0.2
 Atrás da esteira vinha um violão. Atrás do violão, um curso de inglês inteiro.
   >@0.0000 encena vivo67.p12 som=saco_arrasta:-23@0.000~1.1,ov_batida:-29@0.103
   >@0.2248 encena vivo67.p13 som=saco_arrasta:-27@0.226~0.5,violao_desafinado:-25@0.409~0.8

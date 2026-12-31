@@ -165,7 +165,7 @@ def letras_batem():                                                             
     return plano(cen(escola69, "#5E4A5E", .5), [f, riscos(560, 880, T(h), .2, 12, 150, 420, (1, 1, 1), 22), papelada(600, 890, T(h), 10, 700, ("#F7C948", "#F4F7FA"), 26, .6)], cam=C0, livre=True)
 
 
-@pl(8.500, "desliga:-29@8.68~0.2", "desliga:-28@8.86~0.2", "desliga:-26@9.04~0.3", "suspiro:-32@9.36~0.35", cortes=[(9.32, (540, 830, 1.55))])
+@pl(8.500, "desliga:-29@8.68~0.2", "desliga:-28@8.86~0.2", "desliga:-26@9.04~0.3", "suspiro:-32@9.36~0.35", cortes=[(9.32, (540, 907, 1.36))])
 def cai_():                                                                     # a bateria de perto: cada MAE! que bate, um numero a menos
     hs = (8.68, 8.86, 9.04); nv = lambda t: 22 - sum(t >= T(a) for a in hs); w = lambda t: sum(math.exp(-(t - T(a)) * 11) * (t >= T(a)) for a in hs)
     m = V(com_bat(M3, nv), 540, 1080 + 610 * 3.7, 3.7, lambda t: P(expr="serio" if t < T(8.86) else "cansado", olhar=(.12 * sen(t * 30) * w(t), -1 if t < T(9.32) else .3), cab=9 * w(t) * sen(t * 40)), sem=1.0, anda=False, idle=0, sombra=False)
@@ -667,7 +667,7 @@ def plaquinha(cr, x, y, rot=0.0, s=1.0, a=True, b=True):
     cr.new_path(); cr.arc(0, 20, 110, .55, 2.59); cr.set_source_rgb(*hexc("#E2553F")); cr.set_line_width(17); cr.set_line_cap(cairo.LINE_CAP_ROUND); cr.stroke(); [(cr.save(), cr.translate(q, w), cr.rotate(r), rrect(cr, -56, -20, 112, 40, 4, hexc("#F2D37A"), lw=6), cr.restore()) for q, w, r in ((-320, -160, -.7), (322, 160, -.7))]; cr.restore()
 
 
-@pl(53.490, "saco_arrasta:-32@53.90~0.2", "carimbo:-28@54.43", "carimbo:-28@54.65", "encaixe:-27@55.64", clima="dentro", cortes=[(55.18, (620, 830, 1.26))])
+@pl(53.490, "saco_arrasta:-32@53.90~0.2", "carimbo:-28@54.43", "carimbo:-28@54.65", "encaixe:-27@55.64", clima="dentro", cortes=[(55.18, (620, 935, 1.26))])
 def tudo_bem():                                                                 # a plaquinha de sempre sobe sozinha; ela olha pro filho e larga
     up = lambda t: ek(t, 53.89, 54.09); cai = lambda t: max(0, t - T(55.37)); nv = 8
     m = V(com_bat(MAE, nv), 645, 860 + 458 * 2.0, 2.0, lambda t: (lambda q: P(agacha=152, be=q[0], ae=q[1], bd=q[0], ad=q[1], frente=(True, True), expr="surpreso" if t < T(53.81) else "sorri_cansado" if t < T(55.18) else "triste", olhar=(-.8, .5) if t < T(53.77) or t > T(55.18) else (0, 0), cab=-4))((24 + 34 * up(t) * (cai(t) <= 0), -30 - 60 * up(t) * (cai(t) <= 0))), sem=1.0, anda=False, idle=.25, sombra=False)

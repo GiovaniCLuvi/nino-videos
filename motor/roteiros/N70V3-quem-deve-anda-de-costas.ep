@@ -24,108 +24,108 @@ quando: 2027-01-04T18:00:00-03:00
 redes: instagram tiktok youtube
 ---
 Na minha rua, quem deve um pedido de desculpa anda de costas.
-  >@0.0000 encena vivo70c.p00 som=passos:-27@0.013~0.5,ov_sopro:-34@0.005
-  >@0.2083 encena vivo70c.p01 som=risco_caneta:-26@0.224~0.9,carimbo:-20@0.555,impacto:-30@0.555
-  >@0.6771 encena vivo70c.p02 som=passos:-24@0.682~0.45
-  >@0.8021 encena vivo70c.p03 som=passos:-28@0.807~0.7,pombo:-34@0.833~0.5
+  >@0.0000 encena vivo70c.p00 som=passos:-27@0.016~0.5,ov_sopro:-34@0.005~0.5
+  >@0.2173 encena vivo70c.p01 som=risco_caneta:-26@0.233~0.9,carimbo:-20@0.487,impacto:-30@0.487~0.7
+  >@0.6623 encena vivo70c.p02 som=passos:-24@0.670~0.45
+  >@0.7401 encena vivo70c.p03 som=passos:-28@0.746~0.7,pombo:-34@0.777~0.5
 O seu Jorge anda de costas faz quarenta anos.
-  >@0.0000 encena vivo70c.p04 som=porta_abre:-28@0.004,passos:-26@0.022~0.35,ov_pisca:-30@0.149
-  >@0.2689 encena vivo70c.p05 som=passos:-27@0.276~0.25,ov_sopro:-28@0.366,chinelo:-28@0.478,passos:-27@0.493~0.2
-  >@0.5601 encena vivo70c.p06 som=pagina:-25@0.560,pagina:-25@0.702,pagina:-25@0.836,brilho:-33@0.702~0.4,brilho:-33@0.836~0.4
+  >@0.0000 encena vivo70c.p04 som=porta_abre:-28@0.000,passos:-26@0.011~0.35,ov_pisca:-30@0.123~0.4
+  >@0.2907 encena vivo70c.p05 som=passos:-27@0.295~0.25,ov_sopro:-28@0.351~0.5,chinelo:-28@0.459,passos:-27@0.474~0.2
+  >@0.5466 encena vivo70c.p06 som=pagina:-25@0.547,pagina:-25@0.690,pagina:-25@0.843,brilho:-33@0.690~0.4,brilho:-33@0.843~0.4
 Ele vai na padaria de costas. Sobe a escada de costas. Dança de costas.
-  >@0.0004 encena vivo70c.p07 som=campainha:-30@0.017~0.5,ov_sopro:-28@0.174,papel_amassa:-25@0.241
-  >@0.2739 encena vivo70c.p08 som=campainha:-28@0.278~0.4,passos:-26@0.286~0.6
-  >@0.4107 encena vivo70c.p09 som=passos:-26@0.421~0.9,vaso:-34@0.601,toc_balao:-30@0.643,toc_balao:-28@0.672,boing:-32@0.717
-  >@0.7422 encena vivo70c.p10 som=disco_risca:-32@0.746~0.4,palmas:-28@0.858~0.7,festa_amb:-36@0.763~1.0,assobio_mao:-34@0.929~0.3
+  >@0.0000 encena vivo70c.p07 som=campainha:-30@0.012~0.5,ov_sopro:-28@0.110~0.5,papel_amassa:-25@0.156
+  >@0.1798 encena vivo70c.p08 som=campainha:-28@0.183~0.4,passos:-26@0.189~0.6
+  >@0.3622 encena vivo70c.p09 som=passos:-26@0.376~0.9,vaso:-34@0.536,toc_balao:-30@0.568,toc_balao:-28@0.617,boing:-32@0.694
+  >@0.7372 encena vivo70c.p10 som=disco_risca:-32@0.744~0.4,palmas:-28@0.867~0.7,festa_amb:-36@0.765~1.0,assobio_mao:-34@0.929~0.3
 Ninguém sabe pra quem ele deve. Ele fala que esqueceu.
-  >@0.0000 encena vivo70c.p11 som=cochicho:-26@0.019~0.6,passos:-32@0.053~0.6,ov_pisca:-34@0.221
-  >@0.3156 encena vivo70c.p12 som=toc_balao:-26@0.322,toc_balao:-26@0.376,toc_balao:-26@0.430,toc_balao:-26@0.484
-  >@0.5651 encena vivo70c.p13 som=orbe:-32@0.592~0.4
-  >@0.7808 encena vivo70c.p14 som=gaveta_fecha:-20@0.882,plic:-18@0.956
+  >@0.0000 encena vivo70c.p11 som=cochicho:-26@0.013~0.6,passos:-32@0.050~0.6,ov_pisca:-34@0.262~0.4
+  >@0.3366 encena vivo70c.p12 som=toc_balao:-26@0.342,toc_balao:-26@0.376,toc_balao:-26@0.413,toc_balao:-26@0.477
+  >@0.6540 encena vivo70c.p13 som=orbe:-32@0.678~0.4
+  >@0.8104 encena vivo70c.p14 som=gaveta_fecha:-20@0.896,plic:-18@0.960
 Ontem eu levantei da cama, e bati na parede. Eu tava andando de costas.
-  >@0.0000 encena vivo70c.p15 som=despertador:-24@0.002~0.36,impacto:-26@0.078
-  >@0.1320 encena vivo70c.p16 som=chinelo:-22@0.159,boing:-32@0.163,passos:-28@0.190~0.4
-  >@0.2797 encena vivo70c.p17 som=passos:-28@0.289~0.8,bate_porta:-19@0.472,impacto:-24@0.472,rachadura:-28@0.486
-  >@0.6870 encena vivo70c.p18 som=passos:-27@0.691~1.2,boing:-30@0.886
+  >@0.0000 encena vivo70c.p15 som=despertador:-24@0.000~0.36,impacto:-26@0.089~0.7
+  >@0.1250 encena vivo70c.p16 som=chinelo:-22@0.143,boing:-32@0.145,passos:-28@0.163~0.4
+  >@0.2339 encena vivo70c.p17 som=passos:-28@0.246~0.8,bate_porta:-19@0.467,impacto:-24@0.467~0.7,rachadura:-28@0.471
+  >@0.7292 encena vivo70c.p18 som=passos:-27@0.732~1.2,boing:-30@0.871
 E eu sabia muito bem por quê. Eu chamei o Léo de burro, na frente da sala inteira.
-  >@0.0002 encena vivo70c.p19 som=vassoura:-34@0.004~0.4,orbe:-26@0.093~0.5,ov_pisca:-30@0.145
-  >@0.2139 encena vivo70c.p20 som=ov_pisca:-28@0.250,coracao:-26@0.256~0.5
-  >@0.3610 encena vivo70c.p21 som=giz_escreve:-24@0.367~0.5,ov_sopro:-32@0.476
-  >@0.5767 encena vivo70c.p22 som=grito_abafado:-30@0.585~0.3
-  >@0.6614 encena vivo70c.p23 som=pedras_caem:-24@0.665~0.6,encaixe:-28@0.722
-  >@0.7742 encena vivo70c.p24 som=risadas_criancas:-25@0.774~1.1
-  >@0.8690 encena vivo70c.p25 som=coracao:-26@0.881~0.6
+  >@0.0000 encena vivo70c.p19 som=vassoura:-34@0.000~0.4,orbe:-26@0.064~0.5,ov_pisca:-30@0.123~0.4
+  >@0.2229 encena vivo70c.p20 som=ov_pisca:-28@0.254~0.4,coracao:-26@0.258~0.5
+  >@0.4312 encena vivo70c.p21 som=giz_escreve:-24@0.437~0.5,ov_sopro:-32@0.511~0.5
+  >@0.5819 encena vivo70c.p22 som=grito_abafado:-30@0.592~0.3
+  >@0.6905 encena vivo70c.p23 som=pedras_caem:-24@0.694~0.6,encaixe:-28@0.740
+  >@0.7853 encena vivo70c.p24 som=risadas_criancas:-25@0.785~1.1
+  >@0.8742 encena vivo70c.p25 som=coracao:-26@0.885~0.6
 Tentei disfarçar. Fui pra escola de ré. Entrei na sala errada. Duas vezes.
-  >@0.0000 encena vivo70c.p26 som=fita_adesiva:-22@0.048~0.4
-  >@0.1129 encena vivo70c.p27 som=passos:-28@0.117~0.5,vento:-30@0.153~0.5,papel_amassa:-28@0.177
-  >@0.2338 encena vivo70c.p28 som=ov_sopro:-34@0.238,passos:-32@0.254~0.4
-  >@0.3345 encena vivo70c.p29 som=monitor:-28@0.339~0.8,apito_juiz:-28@0.459~0.3
-  >@0.5159 encena vivo70c.p30 som=porta_abre:-28@0.520,passos:-30@0.536~0.4,tchibum:-28@0.705,faisca:-32@0.717~0.4
-  >@0.8162 encena vivo70c.p31 som=porta_abre:-32@0.818,pop:-26@0.883,pop:-26@0.895,pop:-26@0.907,choro_bebe:-25@0.911~0.5
+  >@0.0000 encena vivo70c.p26 som=fita_adesiva:-22@0.034~0.4
+  >@0.0840 encena vivo70c.p27 som=passos:-28@0.089~0.5,vento:-30@0.138~0.5,papel_amassa:-28@0.170
+  >@0.2411 encena vivo70c.p28 som=ov_sopro:-34@0.243~0.5,passos:-32@0.253~0.4
+  >@0.2935 encena vivo70c.p29 som=monitor:-28@0.298~0.8,apito_juiz:-28@0.385~0.3
+  >@0.5069 encena vivo70c.p30 som=porta_abre:-28@0.510,passos:-30@0.522~0.4,tchibum:-28@0.644,faisca:-32@0.656~0.4
+  >@0.7921 encena vivo70c.p31 som=porta_abre:-32@0.796,pop:-26@0.887,pop:-26@0.897,pop:-26@0.909,choro_bebe:-25@0.913~0.5
 Só que, de costas, você só enxerga o que deixou pra trás.
-  >@0.0000 encena vivo70c.p32 som=passos:-28@0.013~0.55,ov_sopro:-30@0.043,vento:-34@0.000~0.6
-  >@0.1518 encena vivo70c.p33 som=passos:-30@0.163~0.6,ov_sopro:-32@0.190,ov_pisca:-30@0.250
-  >@0.3260 encena vivo70c.p34 som=orbe:-28@0.380~0.6,ov_batida:-30@0.462,coracao:-28@0.489~0.6,ov_batida:-28@0.593
-  >@0.6906 encena vivo70c.p35 som=ov_batida:-30@0.691,ov_batida:-28@0.789,ov_batida:-26@0.870
+  >@0.0000 encena vivo70c.p32 som=passos:-28@0.008~0.55,ov_sopro:-30@0.044~0.5,vento:-34@0.000~0.6
+  >@0.2311 encena vivo70c.p33 som=passos:-30@0.243~0.6,ov_sopro:-32@0.276~0.5,ov_pisca:-30@0.366~0.4
+  >@0.4855 encena vivo70c.p34 som=orbe:-28@0.530~0.6,ov_batida:-30@0.590,coracao:-28@0.615~0.6,ov_batida:-28@0.713
+  >@0.7516 encena vivo70c.p35 som=ov_batida:-30@0.752,ov_batida:-28@0.809,ov_batida:-26@0.863
 E lá atrás tava o Léo. Sozinho, no recreio.
-  >@0.0009 encena vivo70c.p36 som=portao_range:-30@0.037~0.4,impacto:-32@0.153
-  >@0.2589 encena vivo70c.p37 som=queda_folhas:-30@0.265
-  >@0.3651 encena vivo70c.p38 som=suspiro:-28@0.402~0.5
-  >@0.5047 encena vivo70c.p39 som=escola_amb:-24@0.505~0.6,bola_chute:-28@0.529
-  >@0.7354 encena vivo70c.p40 som=bola_chute:-32@0.741,ov_corrida:-30@0.832~0.4,risadinha:-32@0.857~0.3
+  >@0.0000 encena vivo70c.p36 som=portao_range:-30@0.027~0.4,impacto:-32@0.148~0.7
+  >@0.2991 encena vivo70c.p37 som=queda_folhas:-30@0.301
+  >@0.3587 encena vivo70c.p38 som=suspiro:-28@0.370~0.5
+  >@0.5331 encena vivo70c.p39 som=escola_amb:-24@0.533~0.6,bola_chute:-28@0.566
+  >@0.8090 encena vivo70c.p40 som=bola_chute:-32@0.813,ov_corrida:-30@0.877~0.4,risadinha:-32@0.895~0.3
 Eu fui até ele. Demorou. De costas, tudo fica mais longe.
-  >@0.0000 encena vivo70c.p41 som=passos:-28@0.007~1.0,bola_chute:-32@0.079
-  >@0.1361 encena vivo70c.p42 som=passos:-26@0.151~0.5
-  >@0.2656 encena vivo70c.p43 som=relogio_tique:-24@0.275~0.2,relogio_tique:-24@0.311~0.2,relogio_tique:-24@0.347~0.2,relogio_tique:-24@0.383~0.2,canarinho:-36@0.270~0.2,noite_grilos:-28@0.318~0.3
-  >@0.4166 encena vivo70c.p44 som=linha_puxao:-24@0.438~0.7,passos:-30@0.438~0.8
-  >@0.6850 encena vivo70c.p45 som=ov_sopro:-30@0.690,respingo:-34@0.726
-  >@0.7689 encena vivo70c.p46 som=ov_interruptor:-24@0.774,ov_interruptor:-24@0.812,ov_interruptor:-22@0.855,linha_puxao:-30@0.798~0.5
+  >@0.0000 encena vivo70c.p41 som=passos:-28@0.005~1.0,bola_chute:-32@0.048
+  >@0.0829 encena vivo70c.p42 som=passos:-26@0.102~0.5
+  >@0.2724 encena vivo70c.p43 som=relogio_tique:-24@0.286~0.2,relogio_tique:-24@0.338~0.2,relogio_tique:-24@0.390~0.2,relogio_tique:-24@0.443~0.2,canarinho:-36@0.279~0.2,noite_grilos:-28@0.350~0.3
+  >@0.4914 encena vivo70c.p44 som=linha_puxao:-24@0.512~0.7,passos:-30@0.512~0.8
+  >@0.7657 encena vivo70c.p45 som=ov_sopro:-30@0.769~0.5,respingo:-34@0.798
+  >@0.8300 encena vivo70c.p46 som=ov_interruptor:-24@0.833,ov_interruptor:-24@0.855,ov_interruptor:-22@0.881,linha_puxao:-30@0.848~0.5
 Falei: "Desculpa." E as minhas pernas viraram na hora.
-  >@0.0000 encena vivo70c.p47 som=suspiro:-26@0.016~0.4
-  >@0.4687 encena vivo70c.p48 som=tomada:-30@0.519~0.4,magia_sobe:-26@0.575~0.4
-  >@0.6700 encena vivo70c.p49 som=whoosh:-24@0.670,magia_sobe:-22@0.687~0.4,letra_plin:-26@0.787
-  >@0.8266 encena vivo70c.p50 som=boing:-24@0.877,risadinha:-27@0.897~0.5
+  >@0.0000 encena vivo70c.p47 som=suspiro:-26@0.011~0.4
+  >@0.5769 encena vivo70c.p48 som=tomada:-30@0.603~0.4,magia_sobe:-26@0.645~0.4
+  >@0.7355 encena vivo70c.p49 som=whoosh:-24@0.735,magia_sobe:-22@0.746~0.4,letra_plin:-26@0.817
+  >@0.8462 encena vivo70c.p50 som=boing:-24@0.890,risadinha:-27@0.907~0.5
 O seu Jorge viu tudo do portão. E falou um nome: "Valdir."
-  >@0.0000 encena vivo70c.p51 som=risadas_criancas:-34@0.008~0.6,chuveiro:-32@0.000~0.8,ov_pisca:-28@0.116
-  >@0.2170 encena vivo70c.p52 som=coracao:-24@0.233~0.5
-  >@0.3652 encena vivo70c.p53 som=risadas_criancas:-31@0.365~0.6,portao_range:-34@0.392~0.3
-  >@0.5425 encena vivo70c.p54 som=suspiro:-28@0.550~0.5
-  >@0.7886 encena vivo70c.p55 som=magia_sobe:-26@0.804~0.6,plic:-28@0.947
+  >@0.0000 encena vivo70c.p51 som=risadas_criancas:-34@0.005~0.6,chuveiro:-32@0.000~0.8,ov_pisca:-28@0.085~0.4
+  >@0.2050 encena vivo70c.p52 som=coracao:-24@0.222~0.5
+  >@0.3410 encena vivo70c.p53 som=risadas_criancas:-31@0.341~0.6,portao_range:-34@0.354~0.3
+  >@0.5458 encena vivo70c.p54 som=suspiro:-28@0.553~0.5
+  >@0.7915 encena vivo70c.p55 som=magia_sobe:-26@0.817~0.6,plic:-28@0.947
 Era o irmão dele. Moram na mesma rua. Quarenta anos sem se falar, por causa de um fusca.
-  >@0.0002 encena vivo70c.p56 som=camera:-24@0.004,ov_corte:-20@0.146,papel_amassa:-22@0.149
-  >@0.2029 encena vivo70c.p57 som=porta_abre:-34@0.207,janela_fecha:-21@0.341,bate_porta:-26@0.341,encaixe:-24@0.362,encaixe:-24@0.377,encaixe:-22@0.392
-  >@0.4190 encena vivo70c.p58 som=colher_panela:-26@0.440,relogio_tique:-24@0.425~0.2,relogio_tique:-26@0.463~0.2,relogio_tique:-24@0.501~0.2,relogio_tique:-26@0.539~0.2,colher_panela:-26@0.509
-  >@0.5720 encena vivo70c.p59 som=toc_balao:-26@0.585,pop:-22@0.643,ov_sopro:-30@0.654
-  >@0.7231 encena vivo70c.p60 som=saco_arrasta:-24@0.727~0.7,linha_puxao:-24@0.784~0.4
-  >@0.8684 encena vivo70c.p61 som=cano_quebra:-21@0.880,impacto:-28@0.922
+  >@0.0000 encena vivo70c.p56 som=camera:-24@0.002,ov_corte:-20@0.103~0.45,papel_amassa:-22@0.111
+  >@0.2071 encena vivo70c.p57 som=porta_abre:-34@0.211,janela_fecha:-21@0.314,bate_porta:-26@0.314,encaixe:-24@0.337,encaixe:-24@0.366,encaixe:-22@0.397
+  >@0.4529 encena vivo70c.p58 som=colher_panela:-26@0.483,relogio_tique:-24@0.462~0.2,relogio_tique:-26@0.513~0.2,relogio_tique:-24@0.567~0.2,relogio_tique:-26@0.602~0.2,colher_panela:-26@0.577
+  >@0.6193 encena vivo70c.p59 som=toc_balao:-26@0.628,pop:-22@0.670,ov_sopro:-30@0.684~0.5
+  >@0.7701 encena vivo70c.p60 som=saco_arrasta:-24@0.772~0.7,linha_puxao:-24@0.810~0.4
+  >@0.8586 encena vivo70c.p61 som=cano_quebra:-21@0.864,impacto:-28@0.902~0.7
 O seu Jorge respirou fundo, e saiu andando. De costas, do jeito dele.
-  >@0.0005 encena vivo70c.p62 som=gaveta_fecha:-26@0.030,papel_amassa:-28@0.076~0.3,brilho:-28@0.108~0.4
-  >@0.1654 encena vivo70c.p63 som=vento:-26@0.177~0.6,pop:-22@0.314,plic:-24@0.342,suspiro:-24@0.349~0.3
-  >@0.3830 encena vivo70c.p64 som=porta_abre:-26@0.397,passos:-26@0.463~0.6,magia_sobe:-34@0.406~0.5
-  >@0.6051 encena vivo70c.p65 som=passos:-26@0.612~0.6,vizinhos_oh:-28@0.635~0.5
-  >@0.7632 encena vivo70c.p66 som=passos:-24@0.772~0.4,chinelo:-26@0.772,chinelo:-26@0.818
+  >@0.0000 encena vivo70c.p62 som=gaveta_fecha:-26@0.021,papel_amassa:-28@0.055~0.3,brilho:-28@0.080~0.4
+  >@0.1483 encena vivo70c.p63 som=vento:-26@0.162~0.6,pop:-22@0.263,plic:-24@0.304,suspiro:-24@0.316~0.3
+  >@0.3664 encena vivo70c.p64 som=porta_abre:-26@0.387,passos:-26@0.449~0.6,magia_sobe:-34@0.396~0.5
+  >@0.6256 encena vivo70c.p65 som=passos:-26@0.634~0.6,vizinhos_oh:-28@0.657~0.5
+  >@0.8270 encena vivo70c.p66 som=passos:-24@0.833~0.4,chinelo:-26@0.833,chinelo:-26@0.858
 Só que, da outra ponta da rua, vinha outro velho. Também de costas.
-  >@0.0000 encena vivo70c.p67 som=trovao:-34@0.001~0.7,passaro_canto_triste:-32@0.046~0.6
-  >@0.1629 encena vivo70c.p68 som=passos:-28@0.172~0.7,ov_sopro:-32@0.203
-  >@0.3401 encena vivo70c.p69 som=ov_batida:-26@0.340,ov_batida:-24@0.405,ov_batida:-22@0.468,brilho:-26@0.484~0.3
-  >@0.5375 encena vivo70c.p70 som=letra_plin:-24@0.544,passos:-28@0.562~0.6
-  >@0.7214 encena vivo70c.p71 som=passos:-24@0.730~1.0
-  >@0.8358 encena vivo70c.p72 som=ov_pisca:-28@0.854,ov_pisca:-28@0.932
+  >@0.0000 encena vivo70c.p67 som=trovao:-34@0.000~0.7,passaro_canto_triste:-32@0.043~0.6
+  >@0.1861 encena vivo70c.p68 som=passos:-28@0.193~0.7,ov_sopro:-32@0.222~0.5
+  >@0.3289 encena vivo70c.p69 som=ov_batida:-26@0.329,ov_batida:-24@0.390,ov_batida:-22@0.480,brilho:-26@0.496~0.3
+  >@0.5446 encena vivo70c.p70 som=letra_plin:-24@0.549,passos:-28@0.565~0.6
+  >@0.7475 encena vivo70c.p71 som=passos:-24@0.756~1.0
+  >@0.8451 encena vivo70c.p72 som=ov_pisca:-28@0.857~0.4,ov_pisca:-28@0.930~0.4
 O Valdir também devia.
-  >@0.0000 encena vivo70c.p73 som=assobio_mao:-32@0.030~0.4
-  >@0.6257 encena vivo70c.p74 som=pagina:-20@0.664,carimbo:-20@0.790
+  >@0.0000 encena vivo70c.p73 som=assobio_mao:-32@0.019~0.4
+  >@0.6282 encena vivo70c.p74 som=pagina:-20@0.667,carimbo:-20@0.788
 Nenhum dos dois tava vendo. Até que bateram. Costas com costas, no meio da rua.
-  >@0.0000 encena vivo70c.p75 som=passos:-26@0.004~1.0,ov_sopro:-34@0.093
-  >@0.2085 encena vivo70c.p76 som=ov_sopro:-28@0.212,respingo:-30@0.292
-  >@0.3516 encena vivo70c.p77 som=passos:-24@0.352~0.45,asas_passaro:-26@0.407~0.3
-  >@0.4470 encena vivo70c.p78 som=impacto:-17@0.447,bate_porta:-23@0.447
-  >@0.5544 encena vivo70c.p79 som=noite_grilos:-30@0.590~0.8,ov_pisca:-26@0.678
-  >@0.7829 encena vivo70c.p80 som=queda_folhas:-26@0.789~0.4,encaixe:-16@0.888,letra_plin:-22@0.892
+  >@0.0000 encena vivo70c.p75 som=passos:-26@0.000~1.0,ov_sopro:-34@0.093~0.5
+  >@0.1749 encena vivo70c.p76 som=ov_sopro:-28@0.178~0.5,respingo:-30@0.253
+  >@0.3412 encena vivo70c.p77 som=passos:-24@0.341~0.45,asas_passaro:-26@0.396~0.3
+  >@0.4101 encena vivo70c.p78 som=impacto:-17@0.410~0.7,bate_porta:-23@0.410
+  >@0.5681 encena vivo70c.p79 som=noite_grilos:-30@0.608~0.8,ov_pisca:-26@0.685~0.4
+  >@0.8063 encena vivo70c.p80 som=queda_folhas:-26@0.810~0.4,encaixe:-16@0.899,letra_plin:-22@0.901
 E os dois viraram ao mesmo tempo.
-  >@0.0000 encena vivo70c.p81 som=suspiro:-30@0.019~0.4
-  >@0.2842 encena vivo70c.p82 som=whoosh:-20@0.294,magia_sobe:-24@0.314~0.4
-  >@0.5202 encena vivo70c.p83 som=coracao:-20@0.535~0.4
-  >@0.7070 encena vivo70c.p84 som=palmas:-20@0.717~0.6,festa_amb:-26@0.707~0.6,campainha:-32@0.805~0.3
+  >@0.0000 encena vivo70c.p81 som=suspiro:-30@0.010~0.4
+  >@0.3040 encena vivo70c.p82 som=whoosh:-20@0.317,magia_sobe:-24@0.337~0.4
+  >@0.5079 encena vivo70c.p83 som=coracao:-20@0.515~0.4
+  >@0.6881 encena vivo70c.p84 som=palmas:-20@0.703~0.6,festa_amb:-26@0.688~0.6,campainha:-32@0.797~0.3
 Pra quem você tá devendo uma desculpa?
-  >@0.0022 encena vivo70c.p85 som=caminhao:-32@0.029~0.6,campainha:-34@0.164~0.3
-  >@0.4876 encena vivo70c.p86 som=risco_caneta:-24@0.520~0.4
+  >@0.0000 encena vivo70c.p85 som=caminhao:-32@0.016~0.6,campainha:-34@0.160~0.3
+  >@0.4686 encena vivo70c.p86 som=risco_caneta:-24@0.495~0.4

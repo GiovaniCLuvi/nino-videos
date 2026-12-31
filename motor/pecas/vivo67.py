@@ -193,7 +193,7 @@ def cabide():                                                                   
 
 
 ANOS = [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019]
-_QUANDO = [8.36] + [9.08 + .087 * i for i in range(7)]
+_QUANDO = [8.36] + [8.86 + .097 * i for i in range(6)] + [9.46]                      # 2019 fica na placa enquanto ele fala "dezenove"
 _CAMISAS = ["#7DBB6A", "#4FA3E3", "#E2553F", "#F2C230", "#8E6BC9", "#F08A3C", "#6BC2B4", "#F2879B"]
 
 
@@ -207,14 +207,14 @@ def todo_ano():                                                                 
     return plano(cen(reveillon(lambda t: str(ANOS[i_(t)]), i_), "#3A2A5E", .74), [f], cam=(540, 1130, 1.0))
 
 
-@pl(9.576, *[f"pop:-31@{9.60 + .055 * i:.3f}" for i in range(0, 8, 2)], "linha_puxao:-32@9.99~0.2", clima="dentro")
+@pl(9.760, *[f"pop:-31@{9.78 + .03 * i:.3f}" for i in range(0, 8, 2)], "linha_puxao:-32@9.99~0.2", clima="dentro")
 def oito_voltas():                                                              # cada ano que ele prometeu virou mais uma volta na perna
     p = V(PAI, 600, 1300, 3.7, P(be=0, bd=0), idle=0, anda=False, sem=1.0)
     def f(cr, t, d):
-        fininho(p)(cr, t, d); x, y = pe(cr, -1); y -= 60; n = min(8, int(max(0, t - T(9.60)) / .055) + 1); corda_(cr, [(-260, y + 20), (60, y + 14), (x - 130, y + 6)], 52)
-        for i in range(n): e = 1 + .22 * math.exp(-(t - T(9.60) - .055 * i) * 22); cr.save(); cr.translate(x + 26 * (i > 5), y - i * 62); cr.rotate(-.08); cr.scale(3.25 * e, 3.25 * e); rrect(cr, -46, -12, 92, 24, 12, H(COR_C), lw=7); [linha(cr, [(q, -7), (q + 9, 7)], esc(H(COR_C), .3), 4) for q in range(-32, 34, 17)]; cr.restore()
+        fininho(p)(cr, t, d); x, y = pe(cr, -1); y -= 60; n = min(8, int(max(0, t - T(9.78)) / .03) + 1); corda_(cr, [(-260, y + 20), (60, y + 14), (x - 130, y + 6)], 52)
+        for i in range(n): e = 1 + .22 * math.exp(-(t - T(9.78) - .03 * i) * 22); cr.save(); cr.translate(x + 26 * (i > 5), y - i * 62); cr.rotate(-.08); cr.scale(3.25 * e, 3.25 * e); rrect(cr, -46, -12, 92, 24, 12, H(COR_C), lw=7); [linha(cr, [(q, -7), (q + 9, 7)], esc(H(COR_C), .3), 4) for q in range(-32, 34, 17)]; cr.restore()
         laco(cr, x, y, 3.25, 1, n=1)
-        a = pop_(t, 9.97); a > 0 and (cr.save(), cr.translate(800, 700), cr.scale(a, a), cr.rotate(.07), etiqueta(cr, 0, 0, "2019", 1.7), cr.restore())
+        a = pop_(t, 9.77); a > 0 and (cr.save(), cr.translate(800, 700), cr.scale(a, a), cr.rotate(.07), etiqueta(cr, 0, 0, "2019", 1.7), cr.restore())
     return plano(cen(chao_perto, "#4A2A4E", .74), [f], cam=C0)
 
 
