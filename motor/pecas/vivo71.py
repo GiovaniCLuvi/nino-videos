@@ -230,7 +230,7 @@ def carrega_():                                                                 
     return plano(NOITE, [escuro(.30), f], cam=(540, 1060, 1.0), livre=True)
 
 
-@pl(19.667, "sinal_escola:-34@19.68~0.4", "carimbo:-24@20.00", "palmas:-33@20.11~0.4", clima="dentro", cortes=[(20.34, (580, 1010, 1.55))])
+@pl(19.667, "sinal_escola:-34@19.68~0.4", "carimbo:-24@20.00", "palmas:-33@20.11~0.4", clima="dentro", cortes=[(20.34, (580, 1215, 1.55))])
 def dez_():                                                                     # a prova com o dez carimbado; ele confere o braco: nada
     ps = lambda t: _maos(N, 1.36, 168, -330) if t < T(20.36) else dict(_maos(N, 1.36, 168, -330), bd=88, ad=-92)
     n = V(N, 540, 1530, 1.36, lambda t: P(**dict(ps(t), expr="feliz" if t < T(20.36) else "triste", olhar=(0, .1) if t < T(20.36) else (.8, .4), cab=4 * sen(t * 6))), sem=2.0, anda=False)
