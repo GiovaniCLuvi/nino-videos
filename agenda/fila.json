@@ -3749,13 +3749,27 @@
       "comentario": "Que promessa ia tá amarrada no seu pé? 🪁",
       "redes": {
         "instagram": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2027-01-01T18:05-03:00",
+          "id": "18124073944804203",
+          "link": "https://www.instagram.com/reel/DhqucE7i1lt/",
+          "comentario": "feito (fixar no app)"
         },
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2027-01-01T18:10-03:00",
+          "id": "6b38151f6da2893ebe92bfd6",
+          "estado": "publishing",
+          "modo": "zernio",
+          "conta": "nino.historia",
+          "link": null
         },
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2027-01-01T18:10-03:00",
+          "id": "SFErpTdF-Sg",
+          "link": "https://youtube.com/shorts/SFErpTdF-Sg",
+          "privacidade": "public"
         }
       }
     },
@@ -4429,7 +4443,13 @@
       "comentario": "O que é pior: 212 mentiras pequenas ou um celular escondido?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2027-01-01T18:15-03:00",
+          "id": "6b3816645914d86d41779f2f",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "cidade.semregra",
+          "link": "https://www.tiktok.com/@cidade.semregra/video/7725949739019128116"
         }
       },
       "tiktok_conta": "cidade.semregra"
@@ -4671,7 +4691,13 @@
       "comentario": "Você daria mais um dia pra ele?",
       "redes": {
         "tiktok": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2027-01-01T18:20-03:00",
+          "id": "6b38177b8c18d1f07e2b06d8",
+          "estado": "published",
+          "modo": "zernio",
+          "conta": "opiorpai.darua",
+          "link": "https://www.tiktok.com/@opiorpai.darua/video/7725950950225087751"
         }
       },
       "tiktok_conta": "opiorpai.darua",
