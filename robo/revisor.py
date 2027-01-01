@@ -7,6 +7,7 @@ Checa (com ffmpeg, sem rede e sem créditos):
   - formato 1080x1920 vertical, tem áudio, tamanho < 95 MB (GitHub recusa > 100 MB)
   - duração dentro da faixa da conta (funcionarios/contas.json); Nino nunca < 61 s
   - volume integrado entre -24 e -12 LUFS (os vídeos aprovados de ouvido ficam em -21) e pico < -0,5 dBTP
+  - no Nino: volume acima de -16 LUFS (meta -14) e saturação média de 27 para cima (meta 28 ou mais)
   - nenhum silêncio > 0,9 s (receita: pausas de no máximo 0,2 s) fora do último segundo
   - nenhuma tela preta > 0,4 s e nenhum congelamento > 3 s
   - primeiro segundo não é tela preta nem parada (lição do 1º post: a queda maior é em 0:01)
@@ -80,6 +81,17 @@ def checar(video, conta="nino", legenda=None, folha=None):
             avisos.append("silêncio longo em " + ", ".join(f"{a:.1f}s ({b-a:.1f}s)" for a, b in longos[:4]))
         if sil and sil[0][0] <= 0.05 and sil[0][1] > 0.6:
             bloqueia.append("começa mudo (voz ou som deve entrar no 1º segundo)")
+
+    if conta == "nino" and vids:    # Gio, 01/01/2027, sobre o N61: "meio apagado, com pouca saturação, até a voz parece mais baixa"
+        if info.get("lufs", 0) < -16:
+            avisos.append(f"volume {info['lufs']:.1f} LUFS, baixo para o TikTok (a meta do Nino é -14)")
+        r = rodar(["ffmpeg", "-v", "error", "-i", str(video), "-an", "-vf",
+                   "fps=1,scale=216:384,signalstats,metadata=print:file=-", "-f", "null", "-"])
+        sat, luz = ([float(x) for x in re.findall(k + r"=([\d.]+)", r.stdout)] for k in ("SATAVG", "YAVG"))
+        if sat and luz:
+            info["saturacao"] = round(sum(sat) / len(sat), 1)
+            if info["saturacao"] < 27 and sum(sat) / sum(luz) < .20:       # história de noite tem menos cor por ser escura, não por ser apagada
+                avisos.append(f"imagem apagada: saturação {info['saturacao']} (a meta do Nino é 28 ou mais)")
 
     r = rodar(["ffmpeg", "-hide_banner", "-nostats", "-i", str(video), "-vf",
                "blackdetect=d=0.4:pix_th=0.08,freezedetect=n=0.003:d=3", "-an", "-f", "null", "-"])

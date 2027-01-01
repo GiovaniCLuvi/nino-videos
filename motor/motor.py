@@ -667,8 +667,13 @@ def cmd_render(arq):
     base.rodar(V, mix)
     final = Path("/mnt/project-files/videos/novos") / cab["saida"]
     leve = final.with_name(final.stem + "-leve.mp4")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(final), "-c:v", "libx264", "-crf", "22", "-maxrate", "2500k", "-bufsize", "5000k",
-                    "-preset", "medium", "-c:a", "copy", "-movflags", "+faststart", str(leve)], check=True)
+    if cab.get("volume"):                                       # estilo vivo: cor mais viva, cor marcada bt709 e voz na altura do TikTok (ferramentas/acaba.sh)
+        import soundfile as sf
+        muda = abs(sf.read(PROD / cab["id"] / "narracao.wav")[0]).max() < 1e-3
+        subprocess.run(["bash", str(Path(__file__).resolve().parent / "ferramentas" / "acaba.sh"), str(final), str(leve), cab.get("cor", "1.25"), "-25" if muda else cab.get("mestre", "-14")], check=True)
+    else:
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(final), "-c:v", "libx264", "-crf", "22", "-maxrate", "2500k", "-bufsize", "5000k",
+                        "-preset", "medium", "-c:a", "copy", "-movflags", "+faststart", str(leve)], check=True)
     print("Leve (para postar):", leve, round(leve.stat().st_size / 1e6, 1), "MB")
 
 

@@ -12,8 +12,8 @@ Para começar rápido: copie `pecas/modelo_vivo.py`, troque o ID e escreva os pl
 | tela que muda por quadro (mediana) | 5,9% | 4,5% | 6,8% | 5 a 8% |
 | quadros quase parados | 2,1% | 8,2% | 1,9% | até 3% |
 | lugares diferentes em 70 s | uns 25 | uns 8 | mais de 30 | 25 ou mais |
-| volume (LUFS) | -19,5 | -21,3 | -19 | -19 |
-| cor (saturação / contraste) | .27 / 44 | .46 / 54 | .34 / 45 | perto do dele |
+| volume (LUFS) | -19,5 | -21,3 | -19 | **-14** no `-leve.mp4` |
+| cor (saturação / contraste) | .27 / 44 | .46 / 54 | .34 / 45 | **.37 / 45 ou mais**, viva como o Nino antigo (seção 14) |
 
 ## 2. As regras de cena
 
@@ -82,7 +82,7 @@ soco: nao             (nada de tranco na câmera a cada corte)
 acende: sim           (a palavra falada acende na legenda)
 regra_ate: 2.2        (segundo em que o selo da regra sai)
 som_no_quadro: sim    (cada efeito é adiantado para a batida cair no quadro marcado)
-volume: -19           (LUFS do vídeo pronto)
+volume: -19           (LUFS da mixagem; o acabamento sobe o -leve para -14)
 ```
 
 Som de um plano: `"nome:ganho@segundo~duração"`, por exemplo `"bate_porta:-26@48.98"`. Os nomes estão em `CATALOGO.md`.
@@ -196,3 +196,13 @@ Feito nos N73 a N76 em 31/12: uns 30 minutos por episódio, sem mexer em desenho
 
 ## Capa do Instagram (01/01/2027)
 Todo episodio do Nino sai com capa. Ver capas/LEIAME.md: por a cena em capas/cenas_capa.py ANTES de rodar ferramentas/poe.py.
+
+## 14. Cor e volume: nada apagado, nada baixo (Gio, 01/01/2027)
+
+O Gio viu o N61 no TikTok e achou "meio apagado, com pouca saturação", e a voz baixa. Ele tinha razão na cor: copiamos do Vitinho também o que não era para copiar. O estilo novo pintava um véu creme no fundo, uma claridade amarela por cima de tudo e uma borda escura. O N61 perdeu 18% da cor em relação à versão antiga e o N67 perdeu 30%.
+
+- **A cor do Nino é viva**, contorno quase preto, cor chapada forte. Do Vitinho vêm o ritmo e a animação, não a cor.
+- `vivo.py`: `ar()` e `luz()` agora são quase transparentes. Não aumentar. Cena triste ou de noite muda a cor da própria cena, não põe véu.
+- O `-leve.mp4` sai do `ferramentas/acaba.sh`, chamado sozinho pelo `motor.py render` quando o roteiro tem `volume:`. Ele sobe a saturação em 25%, marca a cor como bt709 (sem a marca, cada celular adivinha) e leva o som a -14 LUFS com pico em -1,5. No roteiro dá para mudar com `cor: 1.25` e `mestre: -14`. Episódio sem voz fica em -25.
+- `ferramentas/cor.py video...` mede tudo em uma linha. Metas: croma 68 a 86, saturação 37 ou mais, p5 (o escuro) até 50, -14 LUFS. Abaixo disso, não vai para a fila.
+- Para comparar, as contas Cidade e Roça já saem em -14. O Nino saía em -19.
