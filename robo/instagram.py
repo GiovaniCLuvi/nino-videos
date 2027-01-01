@@ -140,6 +140,18 @@ def _esperar(G, cid, tk):
     raise RuntimeError("Instagram demorou demais para processar a mídia.")
 
 
+def _reel(G, uid, tk, dados, capa=None):
+    """Cria o Reel já processado. Com capa (endereço público de um JPG 9:16), usa ela; se a capa der problema, posta sem."""
+    if capa:
+        try:
+            cid = _container(G, uid, tk, {**dados, "cover_url": capa})
+            _esperar(G, cid, tk)
+            return cid
+        except Exception as e:
+            print("   Instagram: a capa falhou, vou postar sem ela:", str(e)[:200])
+    return _container(G, uid, tk, dados)
+
+
 def _midias(post):
     """Lista de mídias do post: 'midias' (carrossel/foto) ou só 'video' (Reel)."""
     if post.get("midias"):
@@ -163,8 +175,8 @@ def postar(cofre, post, arquivo, cfg):
         return ja
     midias = _midias(post)
     if len(midias) == 1 and _eh_video(midias[0]):          # Reel
-        cid = _container(G, uid, tk, {"media_type": "REELS", "video_url": midias[0], "caption": post["legenda"],
-                                      "share_to_feed": "true"})
+        cid = _reel(G, uid, tk, {"media_type": "REELS", "video_url": midias[0], "caption": post["legenda"],
+                                 "share_to_feed": "true"}, post.get("capa"))
     elif len(midias) == 1:                                  # foto única
         cid = _container(G, uid, tk, {"image_url": midias[0], "caption": post["legenda"]})
     else:                                                   # carrossel (2 a 10 fotos/vídeos)

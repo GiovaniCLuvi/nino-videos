@@ -191,5 +191,8 @@ Feito nos N73 a N76 em 31/12: uns 30 minutos por episódio, sem mexer em desenho
 5. `ferramentas/duracoes.py copia.py vivoNN.py 1.25 TOTAL` mostra as cenas que esticaram ou encolheram. Cena parada por mais de .80 s ganha um corte novo de perto. Contagem com passo fixo dentro da cena (1, 2, 3, 4, 5) não anda com o reloja2: acertar à mão com a palavra, e o som junto.
 6. `ferramentas/tres.py vivoNN TOTAL` dá os tempos do meio de cada imagem. Fazer a prévia (`previa.sh`, a pasta tem de existir) só das cenas mexidas.
 7. No corte de perto, plaquinha e rosto descem para cima da legenda (y 1380 a 1490). Subir o segundo número da câmera levanta o desenho.
-8. `ferramentas/gera.sh vivoNN`, `vaos2.py`, um render (`rend.sh`), `meio.py` (com o caminho inteiro do vídeo, senão sai vazio), `mov.py`, `quieto.py` e o `robo/revisor.py`. Olhar todas as folhas (0.12 e 0.85) antes de pôr na fila.
+8. `ferramentas/gera.sh vivoNN`, `vaos2.py`, um render (`rend.sh`), `meio.py` (com o caminho inteiro do vídeo, senão sai vazio), `retile.py pasta` (junta tudo em folhas menores), `mov.py`, `quieto.py` e o `robo/revisor.py`. Olhar todas as folhas (0.12 e 0.85) antes de pôr na fila.
 9. Na fila: copiar o `-leve.mp4` para `videos/motor/` do repositório, pôr o item em `agenda/fila.json` e rodar `ferramentas/falas.py ID vivoNN nome-do-video repo`, que grava o que é dito e o que aparece em cada frase. O robô usa isso para dizer em que frase o público sai.
+
+## Capa do Instagram (01/01/2027)
+Todo episodio do Nino sai com capa. Ver capas/LEIAME.md: por a cena em capas/cenas_capa.py ANTES de rodar ferramentas/poe.py.
