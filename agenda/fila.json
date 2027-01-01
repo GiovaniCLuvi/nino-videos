@@ -4237,7 +4237,11 @@
       "tiktok_conta": "nino.youtube",
       "redes": {
         "youtube": {
-          "status": "pendente"
+          "status": "postado",
+          "em": "2027-01-01T15:04-03:00",
+          "id": "CcPvx2xjgP0",
+          "link": "https://youtube.com/shorts/CcPvx2xjgP0",
+          "privacidade": "public"
         }
       }
     },
