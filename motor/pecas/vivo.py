@@ -412,20 +412,20 @@ def cinza(cr, a):
 def ar(clima):
     """logo depois do fundo: acalma o cenario para o personagem saltar."""
     def f(cr, t, d):
-        cr.set_source_rgba(*{"dia": (1, .97, .88, .20), "poente": (1, .74, .50, .30), "frio": (.72, .78, .92, .26), "sepia": (.96, .86, .68, .22), "dentro": (1, .95, .86, .16), "noite": (.72, .78, .92, .10)}[clima]); cr.paint()
-        g = __import__("cairo").LinearGradient(0, 1250, 0, 1920); g.add_color_stop_rgba(0, .2, .08, .25, 0); g.add_color_stop_rgba(1, .2, .08, .25, .22); cr.set_source(g); cr.paint()
+        cr.set_source_rgba(*{"dia": (1, .97, .88, .04), "poente": (1, .74, .50, .14), "frio": (.72, .78, .92, .12), "sepia": (.96, .86, .68, .14), "dentro": (1, .95, .86, .03), "noite": (.72, .78, .92, .04)}[clima]); cr.paint()
+        g = __import__("cairo").LinearGradient(0, 1250, 0, 1920); g.add_color_stop_rgba(0, .2, .08, .25, 0); g.add_color_stop_rgba(1, .2, .08, .25, .07); cr.set_source(g); cr.paint()
     return f
 
 
 def luz(clima):
     """por cima de tudo, na tela: claridade de um lado e borda escura."""
     def f(cr, t, d):
-        if clima == "noite": _grad(cr, 540, 900, 560, 1240, (.03, .03, .12), 0, .55); return          # noite sem desbotar: so a borda escura (para luz que brilha)
+        if clima == "noite": _grad(cr, 540, 900, 560, 1240, (.03, .03, .12), 0, .36); return          # noite sem desbotar: so a borda escura (para luz que brilha)
         if clima == "frio": cinza(cr, .26); cr.set_source_rgba(.22, .32, .66, .12); cr.paint()
         if clima == "sepia": cinza(cr, .16); cr.set_source_rgba(.90, .56, .20, .13); cr.paint()
-        if clima == "poente": cr.set_source_rgba(1, .42, .18, .08); cr.paint(); _grad(cr, 900, 330, 40, 1000, (1, .86, .45), .30, 0)
-        elif clima != "frio": _grad(cr, 180, 200, 50, 1300, (1, .96, .74), .26, 0)
-        _grad(cr, 540, 900, 620, 1260, (.13, .05, .22), 0, .42 if clima in ("frio", "sepia") else .30)
+        if clima == "poente": cr.set_source_rgba(1, .42, .18, .06); cr.paint(); _grad(cr, 900, 330, 40, 1000, (1, .86, .45), .12, 0)
+        elif clima != "frio": _grad(cr, 180, 200, 50, 1300, (1, .96, .74), .05, 0)
+        _grad(cr, 540, 900, 620, 1260, (.13, .05, .22), 0, .24 if clima in ("frio", "sepia") else .08)
     return f
 
 
