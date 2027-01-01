@@ -4594,7 +4594,7 @@
     },
     {
       "id": "roca-r23",
-      "quando": "2027-01-01T21:00:00-03:00",
+      "quando": "2027-01-02T21:00:00-03:00",
       "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R23-na-roca-da-vo-o-galo-da-meia-noite-parte2.mp4",
       "titulo": "Na roça da vó: O galo da meia-noite (parte 2, final)",
       "legenda": "O galo cantou pro homem sem sombra. E de manhã não tinha nenhuma marca 🐓🌑 Parte 2 (final)\n\nNa sua família, tem algum bicho que avisa alguma coisa?\n\n#roça #causo #vó #terror #lenda",
@@ -4609,7 +4609,7 @@
     },
     {
       "id": "roca-r24",
-      "quando": "2027-01-02T21:00:00-03:00",
+      "quando": "2027-01-03T21:00:00-03:00",
       "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R24-na-roca-da-vo-o-radio-do-vo-parte1.mp4",
       "titulo": "Na roça da vó: O rádio do vô (parte 1)",
       "legenda": "O rádio da minha vó não tem pilha. E toda noite, às onze, ele liga sozinho 📻 Parte 1\n\nDe quem você acha que era a cama?\n\n#roça #causo #vó #terror #rádio",
@@ -4624,7 +4624,7 @@
     },
     {
       "id": "roca-r25",
-      "quando": "2027-01-03T21:00:00-03:00",
+      "quando": "2027-01-04T21:00:00-03:00",
       "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R25-na-roca-da-vo-o-radio-do-vo-parte2.mp4",
       "titulo": "Na roça da vó: O rádio do vô (parte 2)",
       "legenda": "Eu joguei o rádio no chão. Ele não quebrou. Ele ligou com a voz do meu avô 📻 Parte 2\n\nSe fosse a sua vó, você deixaria ela ir?\n\n#roça #causo #vó #terror #rádio",
@@ -4639,7 +4639,7 @@
     },
     {
       "id": "roca-r26",
-      "quando": "2027-01-04T21:00:00-03:00",
+      "quando": "2027-01-05T21:00:00-03:00",
       "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R26-na-roca-da-vo-o-radio-do-vo-parte3.mp4",
       "titulo": "Na roça da vó: O rádio do vô (parte 3, final)",
       "legenda": "Eu pedi pro vô me levar no lugar da vó. Ele respondeu pelo rádio 📻 Parte 3 (final)\n\nVocê acredita que eles voltam pra visitar?\n\n#roça #causo #vó #terror #rádio",
@@ -4711,6 +4711,21 @@
       },
       "tiktok_conta": "opiorpai.darua",
       "zernio_chave": "ZERNIO_API_KEY_FORMATOS"
+    },
+    {
+      "id": "roca-r27-corpo-seco",
+      "quando": "2027-01-01T21:00:00-03:00",
+      "video": "https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/formatos/videos/R27-na-roca-da-vo-o-corpo-seco.mp4",
+      "titulo": "Na roça da vó: O Corpo-Seco",
+      "legenda": "Minha vó sempre disse: quem bate na mãe, nem a terra quer. Naquela noite, ele bateu na nossa porta 🌕\n\nVocê já ouviu falar do Corpo-Seco?\n\n#roça #causo #vó #terror #lenda #corposeco",
+      "comentario": "Você já ouviu falar do Corpo-Seco?",
+      "tiktok_conta": "naroca.davo",
+      "zernio_chave": "ZERNIO_API_KEY_FORMATOS",
+      "redes": {
+        "tiktok": {
+          "status": "pendente"
+        }
+      }
     }
   ]
 }
