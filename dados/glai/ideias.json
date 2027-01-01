@@ -1,36 +1,21 @@
 {
  "_leia": "Ideias do dia para o @glai.ia (pesquisador automático, sem IA paga). O Produtor escreve o post a partir daqui.",
- "data": "2026-12-30",
- "atualizado": "2026-12-30T14:59-03:00",
+ "data": "2027-01-01",
+ "atualizado": "2027-01-01T15:29-03:00",
  "sugestao_do_dia": {
   "tipo": "noticia",
-  "titulo": "VEJA OS NÚMEROS SUGERIDOS PELO CHATGPT, GEMINI E CLAUDE PARA A MEGA DA VIRADA",
+  "titulo": "Tem-lhe aparecido o bonequinho Muse no Whatsapp e Instagram? Muita atenção aos perigos, alerta DECO",
   "formato": "carrossel 7 slides",
-  "paleta": "claude",
-  "cta": "PROMPT",
-  "fonte": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2J4Y0N1ZWwxTWl1WVJ3VzBqMVlZcTNOLVB1RldGcEJnTTgzcjdpZzF0dC1hXzFXTkdfVXgtVmN4SGNMVEkyRTRLRUZjcy1OX0RRY1ZZYTc1bmdUN1gySzc4SjR6T0RITHFZbmtjLXZ5MW1VakdZVmdiajhMUzZfbU9mYy1RSkt4cEVNNlV2dTlTNHVaS29GeVo0Mll4TTAyY0pGcVctTGRfYnBINGo5SjFhUTRpVF9YaTk1b1JMcjVxQQ?oc=5"
+  "paleta": "whatsapp",
+  "cta": "WHATS",
+  "fonte": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZlZnakhDQ29PX2hLcFlxWFVoX3RTNG5fdnlwNVJwa1lWTlA5SjRmOVFvOFNwVkZYTExMaXBzYjB5TWQ2cTZPLXNGMGx6QTdpNWthdVdtaFRkT09sclZJTEdrZjlXNWJzTE1LRm94UU9id190S1ZKQU5zV1hJQ29rU1NUTUNVdWFzOGc?oc=5"
  },
  "noticias": [
   {
-   "titulo": "VEJA OS NÚMEROS SUGERIDOS PELO CHATGPT, GEMINI E CLAUDE PARA A MEGA DA VIRADA",
-   "fonte": "PORTAL CAMPO BELO",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2J4Y0N1ZWwxTWl1WVJ3VzBqMVlZcTNOLVB1RldGcEJnTTgzcjdpZzF0dC1hXzFXTkdfVXgtVmN4SGNMVEkyRTRLRUZjcy1OX0RRY1ZZYTc1bmdUN1gySzc4SjR6T0RITHFZbmtjLXZ5MW1VakdZVmdiajhMUzZfbU9mYy1RSkt4cEVNNlV2dTlTNHVaS29GeVo0Mll4TTAyY0pGcVctTGRfYnBINGo5SjFhUTRpVF9YaTk1b1JMcjVxQQ?oc=5",
-   "publicado": "2026-12-30T14:38-03:00",
-   "nota": 16,
-   "temas": [
-    "claude",
-    "openai",
-    "google"
-   ],
-   "paleta": "claude",
-   "cta": "PROMPT",
-   "gancho": "VEJA OS NÚMEROS SUGERIDOS PELO CHATGPT, GEMINI E CLAUDE PARA A MEGA DA VIRADA. Explicado em 7 slides, sem enrolação."
-  },
-  {
-   "titulo": "Como tirar o Muse do WhatsApp e do Instagram? Apagar o aplicativo não encerra o acesso, e cada rede tem um caminho para desconectar",
-   "fonte": "Super Rádio Tupi",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV0pUdi1DQ1Bac1drSDdJbUpfT0pqY1kybHoxQ0FzenFqWlJ5Qy1wMzFyWXBxQ0VSTjdQS2hSUVZ4VHN2WnJMclBHUnVENm5EaTg0VWFFWFVqYmRtUGlTWVkyd0FTX1plSkprY1VJa0NXYnNCYlBsUDQxVzMxeWpTaTJrNUZycGhQUGdSd0c2eGZ5WmMyLUdRRUJ2TQ?oc=5",
-   "publicado": "2026-12-30T04:10-03:00",
+   "titulo": "Tem-lhe aparecido o bonequinho Muse no Whatsapp e Instagram? Muita atenção aos perigos, alerta DECO",
+   "fonte": "Human Resources Portugal",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZlZnakhDQ29PX2hLcFlxWFVoX3RTNG5fdnlwNVJwa1lWTlA5SjRmOVFvOFNwVkZYTExMaXBzYjB5TWQ2cTZPLXNGMGx6QTdpNWthdVdtaFRkT09sclZJTEdrZjlXNWJzTE1LRm94UU9id190S1ZKQU5zV1hJQ29rU1NUTUNVdWFzOGc?oc=5",
+   "publicado": "2027-01-01T11:00-03:00",
    "nota": 16,
    "temas": [
     "whatsapp",
@@ -39,44 +24,29 @@
    ],
    "paleta": "whatsapp",
    "cta": "WHATS",
-   "gancho": "Mudou no WhatsApp: Como tirar o Muse do WhatsApp e do Instagram? Apagar o aplicativo não encerra o acesso, e cada rede tem um caminho para desconectar. O que isso muda pro seu negócio?"
+   "gancho": "Mudou no WhatsApp: Tem-lhe aparecido o bonequinho Muse no Whatsapp e Instagram? Muita atenção aos perigos, alerta DECO. O que isso muda pro seu negócio?"
   },
   {
-   "titulo": "Cuidado com falha grave no WhatsApp: Golpistas podem invadir qualquer grupo fechado e enviar golpes — falha já tem quase 1 ano e Meta não resolve",
-   "fonte": "Seletronic",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2bGJaVWI2ZElEMUxtbURranVyU0dScW9JdEVTNlp6Y1N0aklvUXlIVWYtRFFLeDd3THFpTlRRY1ZsTWZvcTV0RWxOTDlLS1ZqamhCRENYcjdEVFNibmRHOGE1UjhWUklKZlI1YzIzTQ?oc=5",
-   "publicado": "2026-12-29T16:18-03:00",
-   "nota": 14,
+   "titulo": "EVA: IA grátis no WhatsApp analisa links, prints e Pix e alerta sobre golpes",
+   "fonte": "Espaço do Povo",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xWFJ0a2tnNm14OE9UT3Q1alY4aEVoZlkxbF9JTWhHR19NMmZrM19CYVVHOHRqZ1NOSDRCejl1b2JpVzJfODFRSF9XN3ppUGkzVi1yUkZudFBHU21wMVAwQmNtenp4Zw?oc=5",
+   "publicado": "2027-01-01T12:51-03:00",
+   "nota": 15,
    "temas": [
     "whatsapp",
-    "meta",
+    "negocio",
     "golpe"
    ],
    "paleta": "whatsapp",
    "cta": "WHATS",
-   "gancho": "Mudou no WhatsApp: Cuidado com falha grave no WhatsApp: Golpistas podem invadir qualquer grupo fechado e enviar golpes — falha já tem quase 1 ano e Meta não resolve. O que isso muda pro seu negócio?"
+   "gancho": "Mudou no WhatsApp: EVA: IA grátis no WhatsApp analisa links, prints e Pix e alerta sobre golpes. O que isso muda pro seu negócio?"
   },
   {
-   "titulo": "ChatGPT, Gemini, Claude ou Copilot: qual IA usar em cada tarefa do seu dia de trabalho",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONWlrUnRqYXUtTUg4cVFaVXFYYldhREJmaFFwWWZJNHZtNXVMQVlfbnIzM2V5UkNENndfQmtsbG4wYkY5OE9vd2F1N3pEYTFlSDQzX1I4akNsekZDbF9yVXctVlZwT2xCM1ZlNG9MR280czRiR244VG1NUk5HNm9kT3dtY3NoRk5UbWM3ckVwWFhNcGt1VUFPODctNDZ4bFNsXzRlQk83NEZaQmluNHNJYXlzRzFPcTlJU1owQ0hJNzJ0N3kw?oc=5",
-   "publicado": "2026-12-29T13:03-03:00",
-   "nota": 14,
-   "temas": [
-    "claude",
-    "openai",
-    "google"
-   ],
-   "paleta": "claude",
-   "cta": "PROMPT",
-   "gancho": "ChatGPT, Gemini, Claude ou Copilot: qual IA usar em cada tarefa do seu dia de trabalho. Explicado em 7 slides, sem enrolação."
-  },
-  {
-   "titulo": "Como tirar o Muse do WhatsApp e do Instagram? Veja o que dá para desativar e o que a Meta não deixa",
-   "fonte": "Folha Vitória",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOblJmQlBsaVEwMXhCX3V5ZDZ2bmEwSjNpQm9qR1J6UWVKdkNxdDlRN0pTVHVQM05rZHB2OXZGWjJudG9MMDFxZTY5ektKX1ZjRkkteGZ5Nk5iZ0JNQmZtR3o2NnRLeno3RGFKbl81eERiS0c5UjZaR1RQQzhqZTdsMy0xbDBDZ3REUmFkYnV6SVAxX3c5?oc=5",
-   "publicado": "2026-12-29T12:02-03:00",
-   "nota": 14,
+   "titulo": "Como tirar o Muse do Instagram e do WhatsApp",
+   "fonte": "Portal 6",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1BvSjRYNzZlRTdDYy1vZXFuWVhoMGItZVBReUsyUVZaM1Q4Vmp2cjJxNXd3d3pHS3haU2NGUGNWaEExc01zU2RXZXNtS0NzQ29qd1FpQzJpRE9SWUN0OTY5T1pWOUlrTDdvYVE0YndYckV1dFkyZW5CYzZSMWJuSldXSlVVZw?oc=5",
+   "publicado": "2026-12-30T21:55-03:00",
+   "nota": 13,
    "temas": [
     "whatsapp",
     "instagram",
@@ -84,69 +54,13 @@
    ],
    "paleta": "whatsapp",
    "cta": "WHATS",
-   "gancho": "Mudou no WhatsApp: Como tirar o Muse do WhatsApp e do Instagram? Veja o que dá para desativar e o que a Meta não deixa. O que isso muda pro seu negócio?"
+   "gancho": "Mudou no WhatsApp: Como tirar o Muse do Instagram e do WhatsApp. O que isso muda pro seu negócio?"
   },
   {
-   "titulo": "WhatsApp Business vai perder funções de vendas; veja o que muda no app",
-   "fonte": "TechTudo",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQkdMSmFENU5aVzZKSkoxYTlvcGlpcnZReC14U3ZlTHRKLUZ1eG9lRnc2QWtLbkF2N3NqbHhqMjZ1WW9ZT042VDZHQm1XVklEbXJMejJTTWhiQ3BSanVEMWs2N1I1SGFoRnAycEhFdlFiQXY0am5GNnBQVnZBZVhrVUdaM09qYVVZcmNRMHpPeDd4Y0xCemZBNi05R1pxcG9XZ2FoRm9TbnNYMmgza3dZUWtLM01WT3JiN3R1NmVIcUtXSTAzLUHSAdQBQVVfeXFMUF9QLVFoOVVSVHJScENDa2o2a29vOWVZc0F6bGlXeVMtSU5TT1RKMU5qRTUyZHJCZnV6b0QxOXFKenhyLXpqenEyMEJXWnFraWhpZ29CMkI2X0x0ejlLcWUxaTVuM1Y0MzFQUlBKMjZKME9ia3B5TFI1RFZ5TWFSTkExR3lfOGV1aEVrZ2pETE1udUlkSTEwdERHVmszYXVndHA5ZzZDUGlHVHI5X0xOQkF5MGFrSDZiN2poZlJkdF83VzF3ZVJYQlFUTmU0VEFoR1NjNkc?oc=5",
-   "publicado": "2026-12-30T11:18-03:00",
-   "nota": 13,
-   "temas": [
-    "whatsapp",
-    "negocio"
-   ],
-   "paleta": "whatsapp",
-   "cta": "WHATS",
-   "gancho": "Mudou no WhatsApp: WhatsApp Business vai perder funções de vendas; veja o que muda no app. O que isso muda pro seu negócio?"
-  },
-  {
-   "titulo": "Juceb lança central de atendimento pelo WhatsApp; veja como funciona",
-   "fonte": "A TARDE",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPME9JZm1Qa19oV0dqY3lxc19LYk5QX1Z3LWlFTWZlTnJyUmFiblcwdmJSdjdYY2V3Y2RVcjF4bWltTVlhVmFvZnZ3M3lHa0N4NkhROFRDNFAyU2tQOEI2OWxSLWVvbW85d0RtZTk3RUZ4WHhiVUZmWEt5RUtDblFKLTc5dThoNEF3bElsaEtuaXNxaGxPRUk5S1Q5YUU3VkthSTI3LVN30gGuAUFVX3lxTE1udzlSSXNwajQ2bE56UXFxRDhyVmpfbFh4TDNYNjJSNXFLeURtR21DUlFvNkVGcmxMQ3BzS1NYTERIQlNxS1lEdk9scURBMlBNLWZlcWJERURVMUd5QzFKMnNkamdiUWxDVUExY3duNnJpb1dZUGNnTkpkZm9MYUtORWdaWkNFSjJ3SnBaQlF0TTFDSmRXdTdTNkNZUTRZbk13TVJpdWdDZzRVM18tUQ?oc=5",
-   "publicado": "2026-12-29T20:27-03:00",
-   "nota": 13,
-   "temas": [
-    "whatsapp",
-    "negocio"
-   ],
-   "paleta": "whatsapp",
-   "cta": "WHATS",
-   "gancho": "Mudou no WhatsApp: Juceb lança central de atendimento pelo WhatsApp; veja como funciona. O que isso muda pro seu negócio?"
-  },
-  {
-   "titulo": "Lojas MM faz 40% das vendas pelo WhatsApp",
-   "fonte": "allconnected.media",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nXzNCZzVtOXRQYnZ3eENMY0RpUVk0RFViQWFBdVoxUnFvWDhTd0xvMU1oYkx2aWllNksxV3NfSGxSZ3AwVUwzWjJQaGtrUnVUWGVVR29pdmZCb3YwOUJQcDZlMjBQNnBwT1F6UVlpbVZQVEp0ekJR?oc=5",
-   "publicado": "2026-12-30T12:10-03:00",
-   "nota": 12,
-   "temas": [
-    "whatsapp",
-    "negocio"
-   ],
-   "paleta": "whatsapp",
-   "cta": "WHATS",
-   "gancho": "Mudou no WhatsApp: Lojas MM faz 40% das vendas pelo WhatsApp. O que isso muda pro seu negócio?"
-  },
-  {
-   "titulo": "IA no WhatsApp: o que as empresas devem considerar antes de automatizar o atendimento",
-   "fonte": "Contadores.cnt.br",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYVQ4SDJhNDdKMklpQ0pkOFlzQVJzem00Vzk1bUxpeUtIMVJ0aVp2TXgxMERpQTliUnIxbGlNMjZMTVl5U1FDRGh3Z2tzcDBVcWxjMTBSZEs3RzFUUEJwbDY3R0JnYW9iamNlN01zSS04LVdHbzJldWdKWFJHUUdqRUpZYy1FT3J6bU9FdGpwVk9hLWNBRkFHdVNkM085RHV5dkQwemVZVFR0SXFwRjAwSTdkUVQzRWtweVJZc2p2QjREODBHZFM3OFdtV1J3dk40SWZtREhnNTBxVVBuSXo0c2xYQk91OGc?oc=5",
-   "publicado": "2026-12-30T08:46-03:00",
-   "nota": 12,
-   "temas": [
-    "whatsapp",
-    "negocio"
-   ],
-   "paleta": "whatsapp",
-   "cta": "WHATS",
-   "gancho": "Mudou no WhatsApp: IA no WhatsApp: o que as empresas devem considerar antes de automatizar o atendimento. O que isso muda pro seu negócio?"
-  },
-  {
-   "titulo": "“Boneco” aos saltos no WhatsApp: o que é o Muse e para que serve?",
-   "fonte": "Idealista",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUmhJNl9kQ0ljM2p0WU9ESUYzMDR1amlsSnFMVXVoSW1DOU1KWkxrQUxhaDFTal9jbjFzRkFBLVVscTFMZ1FqenpVUmtPa1FLSmJJRnJ4WDNaWUhWanMtb3YwOWVvT1p6Q2ZCaTExU2dSUFUxS0VFYm91YVVWa2VkYTRQWDJ5Y3hOejBSaDFaYUFUN2xrVVV1VWVpUnFIZjhxdTNYSVhUM0dhYUExcjdsLVB1Tk5nVGtFVUFSQ0lPVFZhNUVXcDJz?oc=5",
-   "publicado": "2026-12-30T05:07-03:00",
+   "titulo": "O que o Muse pode fazer pelo WhatsApp?",
+   "fonte": "Canaltech",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVXdENTkwZzRRd3U3di1iMVdwZmIxTHNmZFhxMHdyYW0yaFNzX19HWkI3QUZqTDNlSUotRDBGVmJiSklZMFBLWlZGVVY0VkhES2d1MXIzd0NELVpuV25BQ2xyUDJiTks2MDA5Z2xjNHJpZGhkT3d4OVYtVGRvZlZ1MkRkRmE4aE0?oc=5",
+   "publicado": "2027-01-01T11:00-03:00",
    "nota": 12,
    "temas": [
     "whatsapp",
@@ -154,27 +68,69 @@
    ],
    "paleta": "whatsapp",
    "cta": "WHATS",
-   "gancho": "Mudou no WhatsApp: “Boneco” aos saltos no WhatsApp: o que é o Muse e para que serve?. O que isso muda pro seu negócio?"
+   "gancho": "Mudou no WhatsApp: O que o Muse pode fazer pelo WhatsApp?. O que isso muda pro seu negócio?"
   },
   {
-   "titulo": "TOTVS e Vitafor elevam vendas no WhatsApp em 90% na Black Friday com IA conversacional",
-   "fonte": "Brasil Inovador",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3YzWXBBV0pTNkdQUVFWY3FMY2pOd3k4VHNCU1R2OVVZRm1CTWF5ZkRNTWZ1b21zcUFwWVBZdTdKMVMyVG43cldjUkFJNVRpS2o1djk3aVUyZ1BxYkxySnA3cG85Zlg4NXZlel9rbU5EYUdYSm1GcFNOeGpvRGZ3VGY4bk9hY2dLc1ZyYThlTmhXNUo1bW5MRGNWNlVYYW5BVzNyVEdFdXRuZlg2NEs1bWEzclBOVXM?oc=5",
-   "publicado": "2026-12-29T16:15-03:00",
+   "titulo": "Anthropic se torna alvo de hacker de IA de férias e rouba código do Google",
+   "fonte": "Segunda Base",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbEJNLVBuWlhBWkdUZlRWbzJ3M0tVeU9FcFZtMEJQalM1TXJMcE1TUk51ZlRuVk9pYTJGMVFQQ0tOVzFQZDhzQjQtazVXckhkeDJrekdpVGdjWmFTSVhhQUhwTktFaGdFcDlPN2wwcWY3a2JvSDFTNzNEdHE0aEZMNHJsc29lMHRJbERpYVZkcDNpR2JXOUZNdWN2MnlDYVlXSkZEbE0yeDNja0lHVTk5QVhIeC1jNWxhWW82RFZKMA?oc=5",
+   "publicado": "2027-01-01T06:09-03:00",
    "nota": 12,
    "temas": [
+    "claude",
+    "google"
+   ],
+   "paleta": "claude",
+   "cta": "PROMPT",
+   "gancho": "Anthropic se torna alvo de hacker de IA de férias e rouba código do Google. Explicado em 7 slides, sem enrolação."
+  },
+  {
+   "titulo": "Anthropic: ataque parecido ao do Gemini 4 foi bloqueado",
+   "fonte": "iMasters",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQczdRVV9RdW5YcE9KX2txcUl0M3pjdUY2SGx2S3VhWjdtdWdEc2N6S2x5LUN2RmxKRjU0NjRJTkw5c3U1N1M0aGszdzg3VDEyakJiMEpCbnhaMFBtazRUakdGVGg5eXNFbTJWVkhsSXQtVGFRdkp0UjhkZ000YlFRMFl6aVprVjJkaXRhVXdtUHZKeXZXTnJOVTVuNGg2Sk93bmc?oc=5",
+   "publicado": "2027-01-01T06:04-03:00",
+   "nota": 12,
+   "temas": [
+    "claude",
+    "google"
+   ],
+   "paleta": "claude",
+   "cta": "PROMPT",
+   "gancho": "Anthropic: ataque parecido ao do Gemini 4 foi bloqueado. Explicado em 7 slides, sem enrolação."
+  },
+  {
+   "titulo": "Muse: como funciona o agente de inteligência artificial da Meta que atua pelo WhatsApp",
+   "fonte": "observatoriotech.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY0ZOVGxYVHNlQXZpdEc2UGtlcFNwRWhIdGZvWFBpeXdOb2s3cFBDcGZCOFhrM2E3MVNhdWxIUXMxWTU1clZ0UWp2TDduWWFGTElTNXNSNm5RbW9vQXg4VWU5LTc1MDA3bElXam5YRVhab1dNNUZuMWpQNGRoaUd1ZEhiei01bDhRVGJv?oc=5",
+   "publicado": "2027-01-01T13:28-03:00",
+   "nota": 11,
+   "temas": [
     "whatsapp",
-    "negocio"
+    "meta"
    ],
    "paleta": "whatsapp",
    "cta": "WHATS",
-   "gancho": "Mudou no WhatsApp: TOTVS e Vitafor elevam vendas no WhatsApp em 90% na Black Friday com IA conversacional. O que isso muda pro seu negócio?"
+   "gancho": "Mudou no WhatsApp: Muse: como funciona o agente de inteligência artificial da Meta que atua pelo WhatsApp. O que isso muda pro seu negócio?"
   },
   {
-   "titulo": "Golpe usa cobranças e ameaça de corte para pressionar clientes da Nio no WhatsApp",
-   "fonte": "www.tecstudio.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTFdSakU0TTIyZzVONUtJcG02dHhkNTlqMlQ4cTlpbHYzWk9kY3dwV2ZMQnJRWXE1TU03S1pkdXJCTmktdmY4UWxNa0l6ZmhkbUdZcHBVVHczaG1UdjRDUGU1R0JHYXdrSkdWRTFEZmY2bEhGYWZfYnBJZmR1VEJROG9heXVHMzk3REdBWkpCS2tCRVloX1lTbFJwTUVhQU1DTWt5dFlhREVWdURueXZwSUx5c2xwTGE5bUE?oc=5",
-   "publicado": "2026-12-30T14:48-03:00",
+   "titulo": "WhatsApp: Muse vira assistente de IA com agenda, compras e lembretes",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNSEg0R1BPTWg5aHlSRWlwYnRmMzc0bnY3VzdlYk1sVlk4TjdlQTRnWWJ5Znh0eGY1ZHRFNFFHZnZ6enFwV21MWElLakZRbVBRcndmVmRveUFxMmVadUFlT1luZ3VVU2Q4NlNSTzBVei0xOFlsQms1XzBTNXZCNVU?oc=5",
+   "publicado": "2027-01-01T11:49-03:00",
+   "nota": 11,
+   "temas": [
+    "whatsapp",
+    "meta"
+   ],
+   "paleta": "whatsapp",
+   "cta": "WHATS",
+   "gancho": "Mudou no WhatsApp: WhatsApp: Muse vira assistente de IA com agenda, compras e lembretes. O que isso muda pro seu negócio?"
+  },
+  {
+   "titulo": "Inteligência artificial gratuita no WhatsApp ajuda a identificar golpes digitais antes que vítimas tenham prejuízo",
+   "fonte": "Natal em Foco",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPa0ZhWTViOHlnR3ZTZTRadk9Mb0pUNVl4cHpqYXJYNjZLYmRTR0U3cmY4QmluUHlHa2U5SUhsN1Nyc3drazZDRHV1RXNZQnk4elFHQy1Ya1Zsckl5dVR1STZ4cU84dDVYTHE3MjdST0VOQjRoU0VFWXBJSGltV01BNU5nRUxSRERmTGJoWElqa2ZXVTN6MzhzeFUwcVdqM1NQbWxnSzlwaHVHMnd3OGRtbUFaVE5jbzAxUmVJakhEeklCRGhnUl9KaFNHemRKaHcwRlZaRE8zZml4aHRHYThySDNrQ2o0Y29xVHlN?oc=5",
+   "publicado": "2027-01-01T10:19-03:00",
    "nota": 11,
    "temas": [
     "whatsapp",
@@ -182,33 +138,75 @@
    ],
    "paleta": "whatsapp",
    "cta": "WHATS",
-   "gancho": "Mudou no WhatsApp: Golpe usa cobranças e ameaça de corte para pressionar clientes da Nio no WhatsApp. O que isso muda pro seu negócio?"
+   "gancho": "Mudou no WhatsApp: Inteligência artificial gratuita no WhatsApp ajuda a identificar golpes digitais antes que vítimas tenham prejuízo. O que isso muda pro seu negócio?"
+  },
+  {
+   "titulo": "IA grátis no WhatsApp tenta travar 'pandemia de golpes' no Brasil",
+   "fonte": "TV Sim Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSjktSlVCSXFwdWVEYjRjNUpMQzNSb3dRX1EzSUc1ZWZobkhrWHRSbWNDRWF1ZmVZMDFaM2tYZWloTzVEX0JtMFFBMnc3QWozRVVNaDd3NjZxc2ZYWDNWd1ZXMmg0ZVNNc09jVk1NUHlmaWRtVC1aOTRSRlZWdHgwRlpYWG1KdkZDc0p3dEFLVGdCSm9NQ1d6Z2RNM2NGMm1jX1JfVTVlTlk?oc=5",
+   "publicado": "2027-01-01T09:34-03:00",
+   "nota": 11,
+   "temas": [
+    "whatsapp",
+    "golpe"
+   ],
+   "paleta": "whatsapp",
+   "cta": "WHATS",
+   "gancho": "Mudou no WhatsApp: IA grátis no WhatsApp tenta travar 'pandemia de golpes' no Brasil. O que isso muda pro seu negócio?"
+  },
+  {
+   "titulo": "Ferramenta contra golpes digitais no WhatsApp usa IA para alertar",
+   "fonte": "Ubiratã Online Notícias",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZHUtOEU3WDdxbjU1OVlLNTBJSk5lSnJhSlQ1T0dNbjVNZjU2NmRiQm9DMi0yaE5lYU55RlRJd29fOUFSUW0xd2lRcVJab1JaQWUyemc4M0QtM2dvTnNfQ0tmT3N4WGluQ29zd3hGdkZXZm5jVXBSUDEyWF9hTFJwUEM1MmdsSkpyMGFld3I2RmF2elJwaHQxSXZpVQ?oc=5",
+   "publicado": "2027-01-01T06:03-03:00",
+   "nota": 11,
+   "temas": [
+    "whatsapp",
+    "golpe"
+   ],
+   "paleta": "whatsapp",
+   "cta": "WHATS",
+   "gancho": "Mudou no WhatsApp: Ferramenta contra golpes digitais no WhatsApp usa IA para alertar. O que isso muda pro seu negócio?"
+  },
+  {
+   "titulo": "IA contra golpe digital: ferramenta grátis no WhatsApp alerta contra fraude",
+   "fonte": "UOL",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZVVOYUVRVV91X0traFZXOVloQ1c4dVZmMWxYcFRxRGs1VWhBckV3bUVRaHJEYjlLQV9KQnc3X204dnFXdGx0bHBFSWtXM2xsN1o2TTRxYWtYeHV3QXZoQmR3SzJtVkZWbFRPRjRrQnl4NmFlcWROQlotTTN5VEVoMGlkNVhXRHcxcnNmay01WFNpZGt6QzFfbzJvajY2U2oySHk0ZUgzNUU2N1VEamNYdWc1TW1jejc1amlzYXYzMVltWGdKbmZsWjZ5Snl2TlVR?oc=5",
+   "publicado": "2027-01-01T05:30-03:00",
+   "nota": 11,
+   "temas": [
+    "whatsapp",
+    "golpe"
+   ],
+   "paleta": "whatsapp",
+   "cta": "WHATS",
+   "gancho": "Mudou no WhatsApp: IA contra golpe digital: ferramenta grátis no WhatsApp alerta contra fraude. O que isso muda pro seu negócio?"
   }
  ],
  "pautas_evergreen": [
   {
-   "titulo": "5 respostas rápidas que todo WhatsApp Business devia ter",
+   "titulo": "Catálogo do WhatsApp: monta em 10 minutos",
    "pilar": "dica",
    "formato": "carrossel",
    "cta": "WHATS",
    "paleta": "whatsapp",
-   "gancho": "Tu responde a mesma pergunta 20 vezes por dia? Salva essas 5."
+   "gancho": "O cliente não quer pedir foto do produto. Ele quer ver."
   },
   {
-   "titulo": "Etiquetas do WhatsApp Business: o CRM de graça que ninguém usa",
+   "titulo": "Como escrever a bio do Instagram do teu negócio",
    "pilar": "dica",
    "formato": "carrossel",
-   "cta": "WHATS",
-   "paleta": "whatsapp",
-   "gancho": "Novo cliente, orçamento, pagou, sumiu. 4 etiquetas e acabou a bagunça."
+   "cta": "PROMPTS",
+   "paleta": "meta",
+   "gancho": "Quem tu atende, onde, e o que a pessoa faz agora. 3 linhas."
   },
   {
-   "titulo": "Como eu fiz um vídeo animado só pedindo pro Claude",
-   "pilar": "bastidor",
-   "formato": "reel",
-   "cta": "PROMPT",
+   "titulo": "O prompt que escreve a legenda do teu post em 1 minuto",
+   "pilar": "ia-pratica",
+   "formato": "carrossel",
+   "cta": "PROMPTS",
    "paleta": "claude",
-   "gancho": "Sem After Effects, sem câmera. Comenta PROMPT que te mando."
+   "gancho": "Copia, cola, troca 3 palavras. Pronto."
   }
  ],
  "falhas": []

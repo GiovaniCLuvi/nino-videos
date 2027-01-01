@@ -127,10 +127,45 @@
   [
    "2026-12-30",
    4
+  ],
+  [
+   "2026-12-31",
+   4
+  ],
+  [
+   "2026-12-31",
+   4
+  ],
+  [
+   "2027-01-01",
+   4
+  ],
+  [
+   "2027-01-01",
+   4
   ]
  ],
- "posts": 31,
+ "posts": 33,
  "melhores": [
+  {
+   "titulo": "A sua IA conversa com a IA dos seus amigos",
+   "data": "2026-12-30T15:10:36+0000",
+   "link": "https://www.instagram.com/p/Dhk8TjRD8nD/",
+   "formato": "carrossel",
+   "pilar": "",
+   "cta": "",
+   "alcance": 2,
+   "views": 4,
+   "curtidas": 2,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "seguidores_ganhos": null,
+   "taxa_salvar": 0.0,
+   "taxa_enviar": 0.0,
+   "taxa_curtir": 1.0,
+   "nota": 1.0
+  },
   {
    "titulo": "Agentes de IA fizeram um casamento virtual",
    "data": "2026-12-27T15:05:54+0000",
@@ -159,25 +194,6 @@
    "cta": "PROMPT",
    "alcance": 2,
    "views": 6,
-   "curtidas": 2,
-   "comentarios": 0,
-   "salvos": 0,
-   "envios": 0,
-   "seguidores_ganhos": null,
-   "taxa_salvar": 0.0,
-   "taxa_enviar": 0.0,
-   "taxa_curtir": 1.0,
-   "nota": 1.0
-  },
-  {
-   "titulo": "WhatsApp fecha a porta pras IAs",
-   "data": "2026-12-18T15:05:03+0000",
-   "link": "https://www.instagram.com/p/DhGCI1dGkPe/",
-   "formato": "carrossel",
-   "pilar": "",
-   "cta": "",
-   "alcance": 2,
-   "views": 12,
    "curtidas": 2,
    "comentarios": 0,
    "salvos": 0,
@@ -251,14 +267,14 @@
  "grupos": {
   "formato": {
    "carrossel": {
-    "posts": 19,
-    "alcance_medio": 15,
-    "nota_media": 0.2159
+    "posts": 21,
+    "alcance_medio": 14,
+    "nota_media": 0.2588
    },
    "reel": {
-    "posts": 11,
-    "alcance_medio": 2,
-    "nota_media": 0.1364
+    "posts": 12,
+    "alcance_medio": 5,
+    "nota_media": 0.1271
    }
   },
   "pilar": {},
@@ -291,10 +307,10 @@
   }
  },
  "recomendacoes": [
-  "No formato, 'carrossel' está indo melhor que 'reel' (19 x 11 posts). Faz mais 'carrossel'."
+  "No formato, 'carrossel' está indo melhor que 'reel' (21 x 12 posts). Faz mais 'carrossel'."
  ],
  "comentarios_total": 1,
  "_leia": "Análise diária do @glai.ia (gerada por glai/agentes/analista.py).",
- "atualizado": "2026-12-30T14:59-03:00",
- "metricas_de": "2026-12-30T14:42-03:00"
+ "atualizado": "2027-01-01T15:29-03:00",
+ "metricas_de": "2027-01-01T15:16-03:00"
 }
