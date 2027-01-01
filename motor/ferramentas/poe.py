@@ -7,6 +7,9 @@ cab, _ = motor.ler(f'{MOT}/roteiros/{base}'); leve = Path('/mnt/project-files/vi
 F = json.loads((repo / 'agenda/fila.json').read_text()); P = F['posts']; pid = nome.lower()
 post = dict(id=pid, quando=cab['quando'], video=f'https://raw.githubusercontent.com/GiovaniCLuvi/nino-videos/main/videos/motor/{nome}.mp4', titulo=re.sub(r' \(Regra \d+\)$', '', cab['titulo']),
             legenda='\n'.join(cab.get('legenda', [])).replace('\\n', '\n'), comentario=cab.get('comentario', ''), redes={r: {'status': 'pendente'} for r in cab.get('redes', 'instagram tiktok').split()})
+cp = subprocess.run([sys.executable, MOT + '/capas/por_na_fila.py', ID.rstrip('V'), nome, str(repo)], capture_output=True, text=True); capa = cp.stdout.strip().split('\n')[-1] if cp.returncode == 0 else ''
+if capa.startswith('http'): post['capa'] = capa
+else: print('AVISO: sem capa. Ponha a cena em motor/capas/cenas_capa.py e rode de novo.')
 k = [i for i, p in enumerate(P) if p['id'] == pid]
 if k: P[k[0]] = post; print('trocado', pid)
 else: j = [i for i, p in enumerate(P) if p['id'] == dep]; P.insert(j[0] + 1 if j else len(P), post); print('na fila', pid, post['quando'], '|', post['titulo'])
