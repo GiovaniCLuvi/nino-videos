@@ -6,7 +6,7 @@ M = "/mnt/project-files/fabrica/estudio/motor"; sys.path[:0] = [M + "/capas", M,
 import motor, base, cairo
 from palco import *
 from cen61 import H, lustre
-from PIL import Image
+from PIL import Image, ImageEnhance
 AMARELO, BRANCO, ESC = H("#FFD23F"), (1, 1, 1), H("#241E38")
 
 
@@ -57,7 +57,8 @@ def capa(ep, regra, t, l1, l2, tam2, cx=540, cy=900, z=1.0, tam1=102, cor=AMAREL
 
 def faz(f, saida):
     s, cr = base.novo_cr(); f(cr); s.flush()
-    Image.frombuffer("RGBA", (1080, 1920), bytes(s.get_data()), "raw", "BGRA", 0, 1).convert("RGB").save(saida, quality=95, subsampling=0)
+    im = Image.frombuffer("RGBA", (1080, 1920), bytes(s.get_data()), "raw", "BGRA", 0, 1).convert("RGB")
+    ImageEnhance.Color(im).enhance(1.25).save(saida, quality=95, subsampling=0)
 
 
 if __name__ == "__main__":
