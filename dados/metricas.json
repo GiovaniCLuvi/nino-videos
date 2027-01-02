@@ -1,19 +1,29 @@
 {
-  "atualizado": "2027-01-01T15:16-03:00",
+  "atualizado": "2027-01-02T07:17-03:00",
   "redes": {
     "youtube": {
       "conta": "Nino",
-      "seguidores": 786,
-      "views_total": 312768,
+      "seguidores": 796,
+      "views_total": 317705,
       "videos": [
+        {
+          "id": "SFErpTdF-Sg",
+          "titulo": "A promessa amarrada no pé #shorts",
+          "data": "2027-01-01T21:11:31Z",
+          "privacidade": "public",
+          "link": "https://youtube.com/shorts/SFErpTdF-Sg",
+          "views": 1883,
+          "likes": 54,
+          "comentarios": 0
+        },
         {
           "id": "CcPvx2xjgP0",
           "titulo": "O radar da mãe (Regra 37) #shorts",
           "data": "2027-01-01T18:05:18Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/CcPvx2xjgP0",
-          "views": 1,
-          "likes": 0,
+          "views": 1950,
+          "likes": 62,
           "comentarios": 0
         },
         {
@@ -22,8 +32,8 @@
           "data": "2027-01-01T15:06:55Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/1Z3VpsH9NMI",
-          "views": 886,
-          "likes": 64,
+          "views": 2139,
+          "likes": 96,
           "comentarios": 0
         },
         {
@@ -32,8 +42,8 @@
           "data": "2026-12-31T21:13:22Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/vDk_IMtJNPk",
-          "views": 2590,
-          "likes": 100,
+          "views": 3365,
+          "likes": 101,
           "comentarios": 2
         },
         {
@@ -42,8 +52,8 @@
           "data": "2026-12-31T18:10:24Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/6D_w7L-Akuo",
-          "views": 1433,
-          "likes": 50,
+          "views": 1525,
+          "likes": 52,
           "comentarios": 2
         },
         {
@@ -52,8 +62,8 @@
           "data": "2026-12-31T15:07:22Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/mAZPtEpr5hI",
-          "views": 1956,
-          "likes": 96,
+          "views": 2239,
+          "likes": 102,
           "comentarios": 0
         },
         {
@@ -62,9 +72,14 @@
           "data": "2026-12-30T21:11:44Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/-W2m3gmqAu0",
-          "views": 6621,
+          "views": 6768,
           "likes": 140,
-          "comentarios": 2
+          "comentarios": 2,
+          "tempo_medio_s": 55,
+          "assistido_pct": 83.0,
+          "seguidores_ganhos": 11,
+          "compartilhamentos": 0,
+          "tempo_total_s": 94440
         },
         {
           "id": "0ceAYkNxrpg",
@@ -72,9 +87,14 @@
           "data": "2026-12-30T18:05:17Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/0ceAYkNxrpg",
-          "views": 5288,
-          "likes": 174,
-          "comentarios": 0
+          "views": 5450,
+          "likes": 177,
+          "comentarios": 0,
+          "tempo_medio_s": 70,
+          "assistido_pct": 101.0,
+          "seguidores_ganhos": 20,
+          "compartilhamentos": 0,
+          "tempo_total_s": 175860
         },
         {
           "id": "umdBFaJxlwA",
@@ -82,9 +102,14 @@
           "data": "2026-12-30T15:09:23Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/umdBFaJxlwA",
-          "views": 4018,
+          "views": 4064,
           "likes": 125,
-          "comentarios": 0
+          "comentarios": 0,
+          "tempo_medio_s": 64,
+          "assistido_pct": 91.5,
+          "seguidores_ganhos": 18,
+          "compartilhamentos": 0,
+          "tempo_total_s": 160860
         },
         {
           "id": "023NEtCpcAU",
@@ -92,14 +117,14 @@
           "data": "2026-12-29T21:11:21Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/023NEtCpcAU",
-          "views": 3329,
+          "views": 3341,
           "likes": 102,
           "comentarios": 2,
-          "tempo_medio_s": 58,
-          "assistido_pct": 94.7,
-          "seguidores_ganhos": 2,
+          "tempo_medio_s": 61,
+          "assistido_pct": 99.6,
+          "seguidores_ganhos": 3,
           "compartilhamentos": 0,
-          "tempo_total_s": 74100
+          "tempo_total_s": 141240
         },
         {
           "id": "vyPMmzZDtmI",
@@ -107,14 +132,14 @@
           "data": "2026-12-29T18:15:07Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/vyPMmzZDtmI",
-          "views": 2762,
-          "likes": 115,
-          "comentarios": 43,
+          "views": 2778,
+          "likes": 114,
+          "comentarios": 44,
           "tempo_medio_s": 30,
-          "assistido_pct": 49.9,
-          "seguidores_ganhos": 73,
+          "assistido_pct": 50.4,
+          "seguidores_ganhos": 116,
           "compartilhamentos": 0,
-          "tempo_total_s": 44400
+          "tempo_total_s": 55440
         },
         {
           "id": "4ZeVcCgGVsI",
@@ -122,14 +147,14 @@
           "data": "2026-12-29T15:08:51Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/4ZeVcCgGVsI",
-          "views": 2848,
+          "views": 2854,
           "likes": 104,
           "comentarios": 0,
           "tempo_medio_s": 64,
-          "assistido_pct": 81.3,
-          "seguidores_ganhos": 8,
+          "assistido_pct": 81.7,
+          "seguidores_ganhos": 9,
           "compartilhamentos": 0,
-          "tempo_total_s": 99420
+          "tempo_total_s": 128520
         },
         {
           "id": "ewOf5Ef2P_4",
@@ -141,10 +166,10 @@
           "likes": 48,
           "comentarios": 0,
           "tempo_medio_s": 39,
-          "assistido_pct": 60.4,
+          "assistido_pct": 60.5,
           "seguidores_ganhos": 2,
           "compartilhamentos": 0,
-          "tempo_total_s": 52320
+          "tempo_total_s": 53340
         },
         {
           "id": "YNTaeUieU3c",
@@ -156,10 +181,10 @@
           "likes": 41,
           "comentarios": 1,
           "tempo_medio_s": 52,
-          "assistido_pct": 78.0,
+          "assistido_pct": 77.7,
           "seguidores_ganhos": 6,
           "compartilhamentos": 0,
-          "tempo_total_s": 46380
+          "tempo_total_s": 46920
         },
         {
           "id": "z0RohwfAhMs",
@@ -170,11 +195,11 @@
           "views": 2895,
           "likes": 125,
           "comentarios": 1,
-          "tempo_medio_s": 56,
-          "assistido_pct": 67.6,
+          "tempo_medio_s": 57,
+          "assistido_pct": 68.3,
           "seguidores_ganhos": 9,
           "compartilhamentos": 0,
-          "tempo_total_s": 117840
+          "tempo_total_s": 122880
         },
         {
           "id": "wx4zpl13eUQ",
@@ -186,10 +211,10 @@
           "likes": 326,
           "comentarios": 14,
           "tempo_medio_s": 57,
-          "assistido_pct": 89.9,
+          "assistido_pct": 89.7,
           "seguidores_ganhos": 19,
           "compartilhamentos": 2,
-          "tempo_total_s": 600480
+          "tempo_total_s": 604140
         },
         {
           "id": "k6pOX2bugXw",
@@ -197,14 +222,14 @@
           "data": "2026-12-27T18:05:10Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/k6pOX2bugXw",
-          "views": 1834,
+          "views": 1835,
           "likes": 44,
           "comentarios": 3,
           "tempo_medio_s": 56,
           "assistido_pct": 85.8,
           "seguidores_ganhos": 7,
           "compartilhamentos": 0,
-          "tempo_total_s": 78540
+          "tempo_total_s": 78660
         },
         {
           "id": "YB4AoT_3F5Y",
@@ -212,14 +237,14 @@
           "data": "2026-12-27T15:05:36Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/YB4AoT_3F5Y",
-          "views": 23822,
-          "likes": 776,
+          "views": 23848,
+          "likes": 777,
           "comentarios": 3,
           "tempo_medio_s": 64,
           "assistido_pct": 88.3,
           "seguidores_ganhos": 58,
           "compartilhamentos": 1,
-          "tempo_total_s": 1095420
+          "tempo_total_s": 1097400
         },
         {
           "id": "YF7EH4hzKts",
@@ -242,14 +267,14 @@
           "data": "2026-12-26T21:16:42Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/FNu0p5V3sa0",
-          "views": 20133,
+          "views": 20138,
           "likes": 508,
           "comentarios": 5,
           "tempo_medio_s": 56,
           "assistido_pct": 88.2,
           "seguidores_ganhos": 36,
           "compartilhamentos": 2,
-          "tempo_total_s": 698760
+          "tempo_total_s": 700560
         },
         {
           "id": "3PPqmh53eKs",
@@ -279,7 +304,7 @@
           "assistido_pct": 90.0,
           "seguidores_ganhos": 29,
           "compartilhamentos": 3,
-          "tempo_total_s": 636540
+          "tempo_total_s": 637080
         },
         {
           "id": "0IFaRkj5tf0",
@@ -317,14 +342,14 @@
           "data": "2026-12-25T15:07:40Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/orkFjm_c-08",
-          "views": 16929,
+          "views": 16931,
           "likes": 386,
           "comentarios": 4,
           "tempo_medio_s": 65,
-          "assistido_pct": 80.5,
+          "assistido_pct": 80.4,
           "seguidores_ganhos": 50,
           "compartilhamentos": 5,
-          "tempo_total_s": 817680
+          "tempo_total_s": 818220
         },
         {
           "id": "QilyvwIq79A",
@@ -332,7 +357,7 @@
           "data": "2026-12-24T21:07:57Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/QilyvwIq79A",
-          "views": 13312,
+          "views": 13313,
           "likes": 301,
           "comentarios": 4,
           "tempo_medio_s": 67,
@@ -362,7 +387,7 @@
           "data": "2026-12-24T15:03:28Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/UiyAQU8JA74",
-          "views": 16176,
+          "views": 16179,
           "likes": 413,
           "comentarios": 2,
           "tempo_medio_s": 67,
@@ -377,14 +402,14 @@
           "data": "2026-12-24T00:07:38Z",
           "privacidade": "public",
           "link": "https://youtube.com/shorts/Nj_PrlDnyLI",
-          "views": 26379,
+          "views": 26381,
           "likes": 921,
           "comentarios": 4,
           "tempo_medio_s": 67,
           "assistido_pct": 89.1,
           "seguidores_ganhos": 110,
           "compartilhamentos": 12,
-          "tempo_total_s": 1276080
+          "tempo_total_s": 1276200
         },
         {
           "id": "P4MQJNGSrLg",
@@ -399,7 +424,7 @@
           "assistido_pct": 90.5,
           "seguidores_ganhos": 25,
           "compartilhamentos": 1,
-          "tempo_total_s": 353280
+          "tempo_total_s": 353580
         },
         {
           "id": "GqL7m1IpGdY",
@@ -624,10 +649,6 @@
       ],
       "seguidores_por_dia": [
         {
-          "data": "2026-12-03",
-          "novos": 0
-        },
-        {
           "data": "2026-12-04",
           "novos": 0
         },
@@ -726,13 +747,33 @@
         {
           "data": "2026-12-29",
           "novos": 83
+        },
+        {
+          "data": "2026-12-30",
+          "novos": 81
         }
       ]
     },
     "instagram": {
       "conta": "nino.historia",
-      "seguidores": 2831,
+      "seguidores": 2832,
       "videos": [
+        {
+          "id": "18124073944804203",
+          "titulo": "Regra nº 61: promessa que não é cumprida fica amarrada no se",
+          "data": "2027-01-01T21:05:24+0000",
+          "link": "https://www.instagram.com/reel/DhqucE7i1lt/",
+          "likes": 42,
+          "comentarios": 1,
+          "views": 1948,
+          "alcance": 1364,
+          "salvos": 1,
+          "compartilhamentos": 0,
+          "interacoes": 44,
+          "pularam_pct": 20.8,
+          "tempo_medio_s": 34.5,
+          "tempo_total_s": 46078.1
+        },
         {
           "id": "18150907354507196",
           "titulo": "Regra nº 58: na minha rua, quem ganha mais dinheiro em casa ",
@@ -740,14 +781,14 @@
           "link": "https://www.instagram.com/reel/DhoJ46BB5QU/",
           "likes": 82,
           "comentarios": 1,
-          "views": 1795,
-          "alcance": 1543,
+          "views": 1819,
+          "alcance": 1562,
           "salvos": 2,
           "compartilhamentos": 5,
           "interacoes": 90,
-          "pularam_pct": 21.6,
-          "tempo_medio_s": 32.3,
-          "tempo_total_s": 51294.4
+          "pularam_pct": 22,
+          "tempo_medio_s": 32.2,
+          "tempo_total_s": 51786.9
         },
         {
           "id": "17900407185686848",
@@ -756,14 +797,14 @@
           "link": "https://www.instagram.com/reel/Dhlk6NOCgFi/",
           "likes": 86,
           "comentarios": 1,
-          "views": 1512,
-          "alcance": 1220,
+          "views": 1523,
+          "alcance": 1227,
           "salvos": 1,
           "compartilhamentos": 0,
           "interacoes": 88,
-          "pularam_pct": 26.3,
-          "tempo_medio_s": 32.6,
-          "tempo_total_s": 40361.2
+          "pularam_pct": 26.5,
+          "tempo_medio_s": 32.5,
+          "tempo_total_s": 40450.7
         },
         {
           "id": "17934311703203036",
@@ -772,14 +813,14 @@
           "link": "https://www.instagram.com/reel/DhjAOqGhszb/",
           "likes": 97,
           "comentarios": 1,
-          "views": 1719,
-          "alcance": 1489,
+          "views": 1725,
+          "alcance": 1491,
           "salvos": 2,
           "compartilhamentos": 1,
           "interacoes": 101,
-          "pularam_pct": 24.8,
-          "tempo_medio_s": 30.4,
-          "tempo_total_s": 45792.9
+          "pularam_pct": 24.9,
+          "tempo_medio_s": 30.3,
+          "tempo_total_s": 45856.7
         },
         {
           "id": "18197734741410052",
@@ -788,14 +829,14 @@
           "link": "https://www.instagram.com/reel/DhgbWgHBYRq/",
           "likes": 54,
           "comentarios": 1,
-          "views": 1336,
-          "alcance": 1155,
+          "views": 1341,
+          "alcance": 1159,
           "salvos": 1,
           "compartilhamentos": 2,
           "interacoes": 59,
-          "pularam_pct": 27.6,
+          "pularam_pct": 27.7,
           "tempo_medio_s": 26.3,
-          "tempo_total_s": 29951.5
+          "tempo_total_s": 30055.3
         },
         {
           "id": "17919174204487986",
@@ -804,14 +845,14 @@
           "link": "https://www.instagram.com/reel/Dhd2nh3Bb1l/",
           "likes": 129,
           "comentarios": 2,
-          "views": 1992,
-          "alcance": 1648,
+          "views": 2007,
+          "alcance": 1659,
           "salvos": 2,
           "compartilhamentos": 3,
           "interacoes": 138,
           "pularam_pct": 28.5,
           "tempo_medio_s": 28.4,
-          "tempo_total_s": 48192.4
+          "tempo_total_s": 48354.9
         },
         {
           "id": "18035905820688711",
@@ -820,14 +861,14 @@
           "link": "https://www.instagram.com/reel/DhbSlvqBuQS/",
           "likes": 51,
           "comentarios": 1,
-          "views": 1849,
-          "alcance": 1262,
+          "views": 1854,
+          "alcance": 1266,
           "salvos": 0,
           "compartilhamentos": 0,
           "interacoes": 52,
-          "pularam_pct": 29.6,
+          "pularam_pct": 29.5,
           "tempo_medio_s": 31.0,
-          "tempo_total_s": 39916.9
+          "tempo_total_s": 40006.7
         },
         {
           "id": "18000873420028061",
@@ -836,14 +877,14 @@
           "link": "https://www.instagram.com/reel/DhYtPm7h70x/",
           "likes": 122,
           "comentarios": 2,
-          "views": 2415,
-          "alcance": 1955,
+          "views": 2422,
+          "alcance": 1960,
           "salvos": 1,
           "compartilhamentos": 0,
           "interacoes": 125,
           "pularam_pct": 24.1,
-          "tempo_medio_s": 32.4,
-          "tempo_total_s": 63192.5
+          "tempo_medio_s": 32.5,
+          "tempo_total_s": 63397.6
         },
         {
           "id": "17970876767980664",
@@ -852,14 +893,14 @@
           "link": "https://www.instagram.com/reel/DhWIRdCR7Gj/",
           "likes": 82,
           "comentarios": 1,
-          "views": 1809,
+          "views": 1812,
           "alcance": 1432,
           "salvos": 1,
           "compartilhamentos": 1,
           "interacoes": 85,
-          "pularam_pct": 23.8,
+          "pularam_pct": 23.9,
           "tempo_medio_s": 33.7,
-          "tempo_total_s": 48414.3
+          "tempo_total_s": 48482.0
         },
         {
           "id": "17878394523600417",
@@ -868,14 +909,14 @@
           "link": "https://www.instagram.com/reel/DhTjlg7RQB2/",
           "likes": 139,
           "comentarios": 1,
-          "views": 2808,
+          "views": 2811,
           "alcance": 2149,
           "salvos": 4,
           "compartilhamentos": 0,
           "interacoes": 144,
           "pularam_pct": 22.1,
-          "tempo_medio_s": 34.8,
-          "tempo_total_s": 75781.2
+          "tempo_medio_s": 34.9,
+          "tempo_total_s": 75871.9
         },
         {
           "id": "18385987516242106",
@@ -884,14 +925,14 @@
           "link": "https://www.instagram.com/reel/DhRTaMlT5Jv/",
           "likes": 84,
           "comentarios": 1,
-          "views": 2136,
-          "alcance": 1595,
+          "views": 2138,
+          "alcance": 1597,
           "salvos": 1,
           "compartilhamentos": 0,
           "interacoes": 86,
-          "pularam_pct": 28.9,
+          "pularam_pct": 28.8,
           "tempo_medio_s": 29.5,
-          "tempo_total_s": 48641.7
+          "tempo_total_s": 48733.2
         },
         {
           "id": "17881579293636242",
@@ -900,14 +941,14 @@
           "link": "https://www.instagram.com/reel/DhQ-wXYCaw5/",
           "likes": 57,
           "comentarios": 1,
-          "views": 1743,
-          "alcance": 1330,
+          "views": 1745,
+          "alcance": 1331,
           "salvos": 2,
           "compartilhamentos": 0,
           "interacoes": 61,
           "pularam_pct": 29.6,
           "tempo_medio_s": 28.7,
-          "tempo_total_s": 38414.6
+          "tempo_total_s": 38419.8
         },
         {
           "id": "17918396565583903",
@@ -916,14 +957,14 @@
           "link": "https://www.instagram.com/reel/DhOZ4wcNmsL/",
           "likes": 92,
           "comentarios": 2,
-          "views": 2397,
-          "alcance": 2019,
+          "views": 2403,
+          "alcance": 2022,
           "salvos": 3,
           "compartilhamentos": 1,
           "interacoes": 99,
           "pularam_pct": 26.3,
-          "tempo_medio_s": 27.9,
-          "tempo_total_s": 58441.5
+          "tempo_medio_s": 27.8,
+          "tempo_total_s": 58462.3
         },
         {
           "id": "17955984972055345",
@@ -932,14 +973,14 @@
           "link": "https://www.instagram.com/reel/DhL03-_uoTR/",
           "likes": 55,
           "comentarios": 1,
-          "views": 1563,
+          "views": 1565,
           "alcance": 1316,
           "salvos": 1,
           "compartilhamentos": 0,
           "interacoes": 57,
-          "pularam_pct": 35,
+          "pularam_pct": 35.1,
           "tempo_medio_s": 25.3,
-          "tempo_total_s": 34146.1
+          "tempo_total_s": 34146.7
         },
         {
           "id": "17974234157965227",
@@ -948,14 +989,14 @@
           "link": "https://www.instagram.com/reel/DhJQGsfSZx2/",
           "likes": 73,
           "comentarios": 1,
-          "views": 1687,
-          "alcance": 1442,
+          "views": 1688,
+          "alcance": 1443,
           "salvos": 0,
           "compartilhamentos": 0,
           "interacoes": 74,
-          "pularam_pct": 31.2,
+          "pularam_pct": 31.3,
           "tempo_medio_s": 26.4,
-          "tempo_total_s": 38610.3
+          "tempo_total_s": 38611.1
         },
         {
           "id": "18070845956794351",
@@ -1028,14 +1069,14 @@
           "link": "https://www.instagram.com/reel/Dg8aAqPJJGU/",
           "likes": 742,
           "comentarios": 13,
-          "views": 16131,
-          "alcance": 13046,
+          "views": 16148,
+          "alcance": 13061,
           "salvos": 44,
           "compartilhamentos": 5,
           "interacoes": 828,
           "pularam_pct": 19.1,
           "tempo_medio_s": 44.3,
-          "tempo_total_s": 589659.7
+          "tempo_total_s": 590130.2
         },
         {
           "id": "17959867404318455",
@@ -1314,16 +1355,16 @@
           "titulo": "Regra nº 28 da minha rua 🎨 #historias #animacao #familia #ir",
           "data": "2026-12-01T21:04:26+0000",
           "link": "https://www.instagram.com/reel/Dga5ssktYEB/",
-          "likes": 582,
+          "likes": 581,
           "comentarios": 1,
-          "views": 12810,
-          "alcance": 11135,
+          "views": 12811,
+          "alcance": 11136,
           "salvos": 23,
           "compartilhamentos": 6,
-          "interacoes": 625,
+          "interacoes": 624,
           "pularam_pct": 19.6,
           "tempo_medio_s": 41.1,
-          "tempo_total_s": 463003.6
+          "tempo_total_s": 463005.4
         },
         {
           "id": "17897203359437528",
@@ -1348,14 +1389,14 @@
           "link": "https://www.instagram.com/reel/DgYprTeKkhr/",
           "likes": 338,
           "comentarios": 1,
-          "views": 6296,
-          "alcance": 5315,
+          "views": 6297,
+          "alcance": 5316,
           "salvos": 14,
           "compartilhamentos": 2,
           "interacoes": 359,
           "pularam_pct": 23.5,
           "tempo_medio_s": 39.7,
-          "tempo_total_s": 214772.8
+          "tempo_total_s": 214794.8
         },
         {
           "id": "17907810159603697",
@@ -1412,14 +1453,14 @@
           "link": "https://www.instagram.com/reel/DgVwMEksAhM/",
           "likes": 155,
           "comentarios": 5,
-          "views": 4466,
+          "views": 4468,
           "alcance": 3764,
           "salvos": 8,
           "compartilhamentos": 5,
           "interacoes": 175,
           "pularam_pct": 27.4,
           "tempo_medio_s": 27.8,
-          "tempo_total_s": 106084.6
+          "tempo_total_s": 106100.4
         },
         {
           "id": "18030605126876998",
@@ -1458,16 +1499,16 @@
           "titulo": "A caixa de correio da esquina atende um pedido por ano. Um s",
           "data": "2026-11-28T21:04:55+0000",
           "link": "https://www.instagram.com/reel/DgTLWhghfqv/",
-          "likes": 777,
+          "likes": 776,
           "comentarios": 79,
-          "views": 20472,
+          "views": 20473,
           "alcance": 14564,
           "salvos": 38,
           "compartilhamentos": 8,
-          "interacoes": 914,
+          "interacoes": 913,
           "pularam_pct": 23.1,
           "tempo_medio_s": 38.8,
-          "tempo_total_s": 586413.2
+          "tempo_total_s": 586443.3
         },
         {
           "id": "17984875176152842",
@@ -1490,13 +1531,13 @@
           "titulo": "Mãe não descobre tudo porque é espiã. É porque presta atençã",
           "data": "2026-11-28T00:05:09+0000",
           "link": "https://www.instagram.com/reel/DgQ7LpdOdUt/",
-          "likes": 204,
+          "likes": 203,
           "comentarios": 2,
           "views": 7110,
           "alcance": 6040,
           "salvos": 15,
           "compartilhamentos": 5,
-          "interacoes": 233,
+          "interacoes": 232,
           "pularam_pct": 22.8,
           "tempo_medio_s": 32.5,
           "tempo_total_s": 199813.6
@@ -1516,29 +1557,9 @@
           "pularam_pct": 23.2,
           "tempo_medio_s": 33.3,
           "tempo_total_s": 269248.7
-        },
-        {
-          "id": "17985865335129212",
-          "titulo": "Na minha rua, cada \"tô bem\" do pai vira um fio branco 🤍 E o ",
-          "data": "2026-11-27T15:04:54+0000",
-          "link": "https://www.instagram.com/reel/DgP9XQzifsE/",
-          "likes": 206,
-          "comentarios": 3,
-          "views": 8136,
-          "alcance": 6784,
-          "salvos": 17,
-          "compartilhamentos": 8,
-          "interacoes": 242,
-          "pularam_pct": 21.3,
-          "tempo_medio_s": 34.4,
-          "tempo_total_s": 240690.4
         }
       ],
       "seguidores_por_dia": [
-        {
-          "data": "2026-12-04",
-          "novos": 36
-        },
         {
           "data": "2026-12-05",
           "novos": 46
@@ -1650,21 +1671,36 @@
         {
           "data": "2027-01-01",
           "novos": 0
+        },
+        {
+          "data": "2027-01-02",
+          "novos": 0
         }
       ]
     },
     "tiktok": {
       "conta": "Nino",
       "seguidores": 498,
-      "curtidas_total": 29557,
+      "curtidas_total": 29759,
       "videos": [
+        {
+          "id": "7725948400423718164",
+          "titulo": "Regra nº 61: promessa que não é cumprida fica amarrada no se",
+          "data": 1798837541,
+          "link": "https://www.tiktok.com/@nino.historia/video/7725948400423718164?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
+          "views": 3695,
+          "likes": 197,
+          "comentarios": 0,
+          "compartilhamentos": 2,
+          "duracao_s": 70
+        },
         {
           "id": "7725577790451485958",
           "titulo": "Regra nº 58: na minha rua, quem ganha mais dinheiro em casa ",
           "data": 1798751257,
           "link": "https://www.tiktok.com/@nino.historia/video/7725577790451485958?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 383,
-          "likes": 25,
+          "views": 388,
+          "likes": 26,
           "comentarios": 1,
           "compartilhamentos": 0,
           "duracao_s": 63
@@ -1674,8 +1710,8 @@
           "titulo": "Regra nº 57: na minha rua, os filhos podem demitir os pais u",
           "data": 1798664768,
           "link": "https://www.tiktok.com/@nino.historia/video/7725206332017544449?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 385,
-          "likes": 15,
+          "views": 388,
+          "likes": 16,
           "comentarios": 0,
           "compartilhamentos": 0,
           "duracao_s": 66
@@ -1685,7 +1721,7 @@
           "titulo": "Regra nº 54: na minha rua, toda criança nasce com um número ",
           "data": 1798578432,
           "link": "https://www.tiktok.com/@nino.historia/video/7724835517824519476?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 635,
+          "views": 638,
           "likes": 50,
           "comentarios": 0,
           "compartilhamentos": 0,
@@ -1696,7 +1732,7 @@
           "titulo": "Regra nº 59: na minha rua, no dia 28 de dezembro, dá pra dev",
           "data": 1798491987,
           "link": "https://www.tiktok.com/@nino.historia/video/7724464179662376199?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 285,
+          "views": 287,
           "likes": 15,
           "comentarios": 0,
           "compartilhamentos": 0,
@@ -1707,7 +1743,7 @@
           "titulo": "Regra nº 5: cada professor tem o tamanho do que te ensinou. ",
           "data": 1798405619,
           "link": "https://www.tiktok.com/@nino.historia/video/7724093291716693256?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 429,
+          "views": 431,
           "likes": 20,
           "comentarios": 0,
           "compartilhamentos": 0,
@@ -1718,7 +1754,7 @@
           "titulo": "Regra nº 4: quem é comparado fica com a cara do outro. A min",
           "data": 1798319622,
           "link": "https://www.tiktok.com/@nino.historia/video/7723723924814531892?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 1067,
+          "views": 1076,
           "likes": 79,
           "comentarios": 1,
           "compartilhamentos": 0,
@@ -1729,7 +1765,7 @@
           "titulo": "Regra nº 56: na minha rua, quem mexe no celular durante o ja",
           "data": 1798232934,
           "link": "https://www.tiktok.com/@nino.historia/video/7723351586499497234?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 705,
+          "views": 707,
           "likes": 32,
           "comentarios": 1,
           "compartilhamentos": 0,
@@ -1740,7 +1776,7 @@
           "titulo": "Regra nº 55: na minha rua, o Papai Noel só entra na casa ond",
           "data": 1798146433,
           "link": "https://www.tiktok.com/@nino.historia/video/7722980066690354450?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 223,
+          "views": 225,
           "likes": 6,
           "comentarios": 1,
           "compartilhamentos": 0,
@@ -1751,7 +1787,7 @@
           "titulo": "Regra nº 45: quem entra sem bater vira visita por um mês. De",
           "data": 1798060083,
           "link": "https://www.tiktok.com/@nino.historia/video/7722609216678153473?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 1872,
+          "views": 1874,
           "likes": 110,
           "comentarios": 0,
           "compartilhamentos": 0,
@@ -1762,7 +1798,7 @@
           "titulo": "Regra nº 60: toda mentira escurece a pulseira de quem mentiu",
           "data": 1797984494,
           "link": "https://www.tiktok.com/@nino.historia/video/7722284547957656840?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 202,
+          "views": 203,
           "likes": 16,
           "comentarios": 0,
           "compartilhamentos": 0,
@@ -1784,7 +1820,7 @@
           "titulo": "Regra nº 47, parte 2: quem usa o dia de faltar pelos outros ",
           "data": 1797887232,
           "link": "https://www.tiktok.com/@nino.historia/video/7721866830066879796?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 489,
+          "views": 492,
           "likes": 35,
           "comentarios": 1,
           "compartilhamentos": 0,
@@ -1795,7 +1831,7 @@
           "titulo": "Regra nº 53: na minha rua, o amigo secreto não pode custar n",
           "data": 1797800718,
           "link": "https://www.tiktok.com/@nino.historia/video/7721495278376717586?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 534,
+          "views": 536,
           "likes": 40,
           "comentarios": 0,
           "compartilhamentos": 0,
@@ -1806,7 +1842,7 @@
           "titulo": "Regra nº 52: em dezembro, toda criança da rua ganha um 13º d",
           "data": 1797714332,
           "link": "https://www.tiktok.com/@nino.historia/video/7721124193617579270?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 579,
+          "views": 580,
           "likes": 39,
           "comentarios": 0,
           "compartilhamentos": 1,
@@ -1817,7 +1853,7 @@
           "titulo": "Regra nº 51: quem conta mentira ganha uma flor na cabeça. A ",
           "data": 1797627937,
           "link": "https://www.tiktok.com/@nino.historia/video/7720753101099060481?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 242,
+          "views": 243,
           "likes": 25,
           "comentarios": 1,
           "compartilhamentos": 0,
@@ -1866,17 +1902,6 @@
           "comentarios": 1,
           "compartilhamentos": 10,
           "duracao_s": 72
-        },
-        {
-          "id": "7718898105806048519",
-          "titulo": "Regra nº 46: quando o pai tira férias, ele fica do tamanho d",
-          "data": 1797196023,
-          "link": "https://www.tiktok.com/@nino.historia/video/7718898105806048519?utm_campaign=tt4d_open_api&utm_source=sbawoxjnm20dli8mu2",
-          "views": 475,
-          "likes": 31,
-          "comentarios": 0,
-          "compartilhamentos": 0,
-          "duracao_s": 73
         }
       ]
     }
@@ -2362,11 +2387,21 @@
       "seguidores": 15,
       "videos": [
         {
+          "id": "6b3845c39ba04f7c03feef27",
+          "titulo": "Nessa cidade, no 1º dia do ano, o celular mostra quantas men",
+          "data": "2027-01-01T21:11:04.000Z",
+          "link": "https://www.tiktok.com/@cidade.semregra/video/7725949739019128116?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+          "views": 466,
+          "likes": 28,
+          "comentarios": 0,
+          "compartilhamentos": 1
+        },
+        {
           "id": "6b36c7794d6a30e8f35f1f9c",
           "titulo": "Nessa cidade, à meia-noite do Ano Novo, o corpo beija sozinh",
           "data": "2026-12-31T21:12:56.000Z",
           "link": "https://www.tiktok.com/@cidade.semregra/video/7725579179231612181?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 570,
+          "views": 584,
           "likes": 41,
           "comentarios": 0,
           "compartilhamentos": 0
@@ -2376,7 +2411,7 @@
           "titulo": "Nessa cidade, todo casal tem um boneco na janela. Briga feia",
           "data": "2026-12-30T21:11:28.000Z",
           "link": "https://www.tiktok.com/@cidade.semregra/video/7725207723993959681?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 540,
+          "views": 541,
           "likes": 38,
           "comentarios": 0,
           "compartilhamentos": 1
@@ -2456,7 +2491,7 @@
           "titulo": "Nessa cidade, todo primeiro encontro começa com os dois most",
           "data": "2026-12-22T21:06:21.000Z",
           "link": "https://www.tiktok.com/@cidade.semregra/video/7722237605911219462?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 427,
+          "views": 428,
           "likes": 49,
           "comentarios": 0,
           "compartilhamentos": 0
@@ -2496,7 +2531,7 @@
           "titulo": "Parte 2: nessa cidade, casado troca de celular todo mês 📱💍 E",
           "data": "2026-12-19T15:05:39.000Z",
           "link": "https://www.tiktok.com/@cidade.semregra/video/7721031491089599764?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 1207,
+          "views": 1213,
           "likes": 126,
           "comentarios": 0,
           "compartilhamentos": 0
@@ -2550,21 +2585,11 @@
           "likes": 57,
           "comentarios": 0,
           "compartilhamentos": 0
-        },
-        {
-          "id": "6b208ab4288c9ec89334bca2",
-          "titulo": "Nessa cidade, todo ex mora na mesma rua que você 🏠😬 Quantas ",
-          "data": "2026-12-14T21:05:41.000Z",
-          "link": "https://www.tiktok.com/@cidade.semregra/video/7719268844015013172?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 2755,
-          "likes": 386,
-          "comentarios": 0,
-          "compartilhamentos": 11
         }
       ],
       "avisos": [],
-      "curtidas_total": 2156,
-      "total_videos": 24
+      "curtidas_total": 2184,
+      "total_videos": 25
     },
     "opiorpai.darua": {
       "conta": "opiorpai.darua",
@@ -2572,12 +2597,22 @@
       "seguidores": 11,
       "videos": [
         {
+          "id": "6b3845dc8a70a1474a3287bb",
+          "titulo": "Meu pai pediu mais um dia no meu corpo. E me mandou no lugar",
+          "data": "2027-01-01T21:15:43.000Z",
+          "link": "https://www.tiktok.com/@opiorpai.darua/video/7725950950225087751?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+          "views": 151,
+          "likes": 11,
+          "comentarios": 0,
+          "compartilhamentos": 0
+        },
+        {
           "id": "6b36c778534e6d673190d2b2",
           "titulo": "Virada do ano na porta da minha mãe, no corpo do meu pai. El",
           "data": "2026-12-31T21:15:57.000Z",
           "link": "https://www.tiktok.com/@opiorpai.darua/video/7725579962132057352?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 215,
-          "likes": 23,
+          "views": 308,
+          "likes": 31,
           "comentarios": 0,
           "compartilhamentos": 0
         },
@@ -2596,7 +2631,7 @@
           "titulo": "Temporada 3. Dessa vez eu acordei no corpo do MEU pai. O que",
           "data": "2026-12-29T21:11:23.000Z",
           "link": "https://www.tiktok.com/@opiorpai.darua/video/7724836605873097990?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 619,
+          "views": 620,
           "likes": 63,
           "comentarios": 0,
           "compartilhamentos": 0
@@ -2666,7 +2701,7 @@
           "titulo": "Eu tô no corpo do pai que sumiu por 5 anos. A filha de 5 ano",
           "data": "2026-12-22T21:06:37.000Z",
           "link": "https://www.tiktok.com/@opiorpai.darua/video/7722237722303352065?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 198,
+          "views": 200,
           "likes": 24,
           "comentarios": 0,
           "compartilhamentos": 2
@@ -2676,7 +2711,7 @@
           "titulo": "Eu já troquei de corpo com o pior pai da rua. Agora o seu Va",
           "data": "2026-12-21T21:07:49.000Z",
           "link": "https://www.tiktok.com/@opiorpai.darua/video/7721866988921834759?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 540,
+          "views": 547,
           "likes": 41,
           "comentarios": 0,
           "compartilhamentos": 2
@@ -2760,21 +2795,11 @@
           "likes": 54,
           "comentarios": 1,
           "compartilhamentos": 0
-        },
-        {
-          "id": "6b1de7633e706fb155a7d34f",
-          "titulo": "Contei tudo pra Cláudia. E aí chegou uma carta com a minha l",
-          "data": "2026-12-12T21:06:29.000Z",
-          "link": "https://www.tiktok.com/@opiorpai.darua/video/7718526895377124614?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 353,
-          "likes": 37,
-          "comentarios": 0,
-          "compartilhamentos": 0
         }
       ],
       "avisos": [],
-      "curtidas_total": 646,
-      "total_videos": 22
+      "curtidas_total": 661,
+      "total_videos": 23
     },
     "naroca.davo": {
       "conta": "naroca.davo",
@@ -2782,11 +2807,21 @@
       "seguidores": 44,
       "videos": [
         {
+          "id": "6b3847a34c53d68ed14c0450",
+          "titulo": "Minha vó sempre disse: quem bate na mãe, nem a terra quer. N",
+          "data": "2027-01-02T00:05:53.000Z",
+          "link": "https://www.tiktok.com/@naroca.davo/video/7725994816554732852?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+          "views": 141,
+          "likes": 14,
+          "comentarios": 0,
+          "compartilhamentos": 1
+        },
+        {
           "id": "6b36feb5e7c8c800c5382f17",
           "titulo": "O galo da minha vó só canta à meia-noite. Na virada, eu desc",
           "data": "2027-01-01T00:04:13.000Z",
           "link": "https://www.tiktok.com/@naroca.davo/video/7725623297345375508?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 144,
+          "views": 149,
           "likes": 13,
           "comentarios": 0,
           "compartilhamentos": 0
@@ -2796,7 +2831,7 @@
           "titulo": "Eu levei o copo até a porteira e esperei. Às três da manhã, ",
           "data": "2026-12-31T00:05:35.000Z",
           "link": "https://www.tiktok.com/@naroca.davo/video/7725252595618532614?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 120,
+          "views": 121,
           "likes": 7,
           "comentarios": 0,
           "compartilhamentos": 0
@@ -2806,7 +2841,7 @@
           "titulo": "Toda noite, às três da manhã, o cachorro late pra porteira. ",
           "data": "2026-12-30T00:05:36.000Z",
           "link": "https://www.tiktok.com/@naroca.davo/video/7724881495067757831?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 134,
+          "views": 135,
           "likes": 14,
           "comentarios": 0,
           "compartilhamentos": 0
@@ -2816,7 +2851,7 @@
           "titulo": "O poço não mata ninguém. Ele só avisa pra gente aproveitar 🪣",
           "data": "2026-12-29T00:15:26.000Z",
           "link": "https://www.tiktok.com/@naroca.davo/video/7724512914178051348?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 207,
+          "views": 208,
           "likes": 16,
           "comentarios": 0,
           "compartilhamentos": 0
@@ -2866,7 +2901,7 @@
           "titulo": "Só uma pessoa sabia os nomes errados de todo mundo. E ela ti",
           "data": "2026-12-25T00:10:50.000Z",
           "link": "https://www.tiktok.com/@naroca.davo/video/7723027377760144660?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 227,
+          "views": 229,
           "likes": 7,
           "comentarios": 0,
           "compartilhamentos": 0
@@ -2970,21 +3005,11 @@
           "likes": 13,
           "comentarios": 0,
           "compartilhamentos": 0
-        },
-        {
-          "id": "6b208ab446fc3b1a907a1210",
-          "titulo": "Alguém bateu na janela com a voz do Tiago. Só que o Tiago ta",
-          "data": "2026-12-15T00:06:43.000Z",
-          "link": "https://www.tiktok.com/@naroca.davo/video/7719315508696239367?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-          "views": 72,
-          "likes": 4,
-          "comentarios": 0,
-          "compartilhamentos": 0
         }
       ],
       "avisos": [],
-      "curtidas_total": 540,
-      "total_videos": 30
+      "curtidas_total": 554,
+      "total_videos": 31
     }
   }
 }
