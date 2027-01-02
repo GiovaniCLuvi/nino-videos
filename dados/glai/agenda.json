@@ -1,5 +1,5 @@
 {
- "dias_de_fila": 2,
+ "dias_de_fila": 1,
  "ultimo_dia": "2027-01-02",
  "pendentes": 1,
  "postados": 27,
@@ -13,10 +13,10 @@
   {
    "nivel": "aviso",
    "post": "",
-   "texto": "Fila da Glai acaba em 2 dia(s): hora de produzir"
+   "texto": "Fila da Glai acaba em 1 dia(s): hora de produzir"
   }
  ],
  "links_conferidos_em": "2026-12-29T15:18-03:00",
  "_leia": "Revisão da agenda da Glai (glai/agentes/revisor_agenda.py).",
- "atualizado": "2027-01-01T00:22-03:00"
+ "atualizado": "2027-01-02T04:06-03:00"
 }

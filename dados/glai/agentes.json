@@ -3,9 +3,9 @@
  "agentes": {
   "revisor": {
    "estado": "ok",
-   "resumo": "Agenda ok: 2 dia(s) de fila, próximo: 4 erros que todo mundo comete com IA",
-   "em": "2027-01-01T00:22-03:00",
-   "dias_de_fila": 2
+   "resumo": "Agenda ok: 1 dia(s) de fila, próximo: 4 erros que todo mundo comete com IA",
+   "em": "2027-01-02T04:06-03:00",
+   "dias_de_fila": 1
   },
   "analista": {
    "estado": "trabalhou",
@@ -45,5 +45,5 @@
    "fora_da_curva": 77
   }
  },
- "atualizado": "2027-01-01T15:29-03:00"
+ "atualizado": "2027-01-02T04:06-03:00"
 }
