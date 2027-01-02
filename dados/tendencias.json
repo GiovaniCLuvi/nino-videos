@@ -1,49 +1,49 @@
 {
- "data": "2027-01-01",
- "atualizado": "2027-01-01T08:05:00-03:00",
- "arquivo": "tendencias/2027-01-01.md",
+ "data": "2027-01-02",
+ "atualizado": "2027-01-02T08:05:00-03:00",
+ "arquivo": "tendencias/2027-01-02.md",
  "temas": [
   {
    "conta": "nino",
    "nota": 6,
-   "titulo": "O colo contado",
-   "gancho": "O meu pai tem um número no pulso. Cada vez que ele me pega no colo, o número diminui.",
-   "fonte": "https://www.tiktok.com/@mindclash_/video/7724711895348940084"
+   "titulo": "O meu pai é um fantasma",
+   "gancho": "O meu pai é um fantasma. Eu só vejo ele quando todo mundo está dormindo.",
+   "fonte": "https://www.tiktok.com/@dontrekirah281/video/7724436068925312269"
   },
   {
    "conta": "cidade.semregra",
    "nota": 5,
-   "titulo": "O dia em que a IA caiu",
-   "gancho": "Nessa cidade, quando a IA cai, cada um volta a ter as opiniões que tinha antes dela.",
-   "fonte": "https://quenty.com.br/resumo/31-dezembro-2026/chatgpt-fica-fora-do-ar-em-31-de-dezembro-e-internautas-reagem-entre-alivio-humor-e-dependencia"
+   "titulo": "O ano repetido",
+   "gancho": "Nessa cidade, quando o calendário repete, a sua vida repete junto.",
+   "fonte": "https://quenty.com.br/resumo/31-dezembro-2026/calendario-de-2027-repete-2021-o-que-coincide-e-o-que-muda"
   },
   {
    "conta": "nino",
    "nota": 4,
-   "titulo": "O bem-me-quer do ano",
-   "gancho": "Na minha rua, no dia 1º, a última pétala da flor diz quem você vai ser no ano.",
-   "fonte": "https://quenty.com.br/resumo/30-dezembro-2026/oraculo-de-bem-me-quer-para-a-resolucao-de-2027-vira-febre-arranca-petala-sai-carta-e-todo-mundo-se-sente-vigiado"
+   "titulo": "A fila da sorte",
+   "gancho": "Na minha rua, a sorte do ano é distribuída numa fila. Quem chega por último fica sem.",
+   "fonte": "https://quenty.com.br/resumo/1-janeiro-2027/caixa-fora-do-ar-na-mega-da-virada-app-e-site-caem-a-horas-do-fim-das-apostas-do-premio-de-r-1-bilhao"
   },
   {
    "conta": "cidade.semregra",
    "nota": 3,
-   "titulo": "A dívida na testa",
-   "gancho": "Nessa cidade, a dívida do casal aparece escrita na testa de quem gastou.",
-   "fonte": "https://quenty.com.br/resumo/30-dezembro-2026/dividas-das-familias-passam-de-metade-da-renda-anual-e-rotativo-bate-recorde"
+   "titulo": "O pessimista fica com o ano ruim de todo mundo",
+   "gancho": "Nessa cidade, quem diz que o ano vai ser ruim fica com o ano ruim de todo mundo.",
+   "fonte": "https://quenty.com.br/resumo/1-janeiro-2027/datafolha-registra-pessimismo-recorde-para-2027-mas-58-esperam-melhora-pessoal"
   },
   {
    "conta": "nino",
    "nota": 2,
-   "titulo": "Pai, grita comigo",
-   "gancho": "Pai, eu preciso que você grite comigo.",
-   "fonte": "https://www.tiktok.com/@storiesofthebest5/video/7723161426046618902"
+   "titulo": "Os quatro envelopes da vó",
+   "gancho": "A minha vó deixou quatro envelopes. O meu estava vazio.",
+   "fonte": "https://www.tiktok.com/@familyplotdrama/video/7724753839693335822"
   },
   {
    "conta": "cidade.semregra",
    "nota": 1,
-   "titulo": "O pensamento da vó que não fala",
-   "gancho": "Nessa cidade, no dia 1º de janeiro, você ouve o pensamento da família inteira por uma hora.",
-   "fonte": "https://www.tiktok.com/@lostmemoryplanet/video/7724310486879046951"
+   "titulo": "O chá da mãe",
+   "gancho": "Nessa cidade, quem toma o chá da sogra só consegue falar a verdade.",
+   "fonte": "https://www.tiktok.com/@lostmemoryplanet/video/7725170409468972321"
   }
  ]
 }
